@@ -1,0 +1,166 @@
+name: Aggiornamento giornaliero
+
+on:
+  schedule:
+    # 05:20 UTC = 06:20 ora italiana d'inverno, 07:20 d'estate
+    - cron: "20 5 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Data dell'edizione (AAAA-MM-GG). Vuoto = oggi (Europe/Rome)"
+        required: false
+  push:
+    branches: [feature/sito-dati-istat]
+    paths: ["pipeline/themes/**", "pipeline/build.py", "pipeline/istat/**", ".github/workflows/daily.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: istat-api
+  cancel-in-progress: false
+
+jobs:
+  data:
+    name: Dati ISTAT e pacchetto del giorno
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: pipeline/.cache
+          key: istat-http-${{ github.run_id }}
+          restore-keys: istat-http-
+      - run: pip install -r pipeline/requirements.txt pytest
+      - name: Test dei calcoli
+        working-directory: pipeline
+        run: python -m pytest -q tests
+      - name: Scarica, analizza, scegli i temi del giorno
+        working-directory: pipeline
+        timeout-minutes: 60
+        env:
+          EDITION_DATE: ${{ inputs.date }}
+        run: python build.py
+      - name: Salva i dati nel repository (ultimo dato valido)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data pipeline/store
+          git diff --cached --quiet && exit 0
+          git commit -m "dati: aggiornamento $(TZ=Europe/Rome date +%F)"
+          git pull --no-rebase --no-edit origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: data
+          path: public/data
+          retention-days: 30
+
+  build:
+    name: Build del sito
+    needs: data
+    runs-on: ubuntu-latest
+    outputs:
+      site_url: ${{ steps.pages.outputs.base_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: data
+          path: public/data
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - id: pages
+        uses: actions/configure-pages@v5
+        continue-on-error: true
+      - run: npm ci
+      - run: npm run lint && npm run check && npm test
+      - name: Build
+        env:
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+        run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: dist
+          retention-days: 7
+
+  stories:
+    name: Video delle story (MP4 H.264)
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: dist
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Playwright e ffmpeg
+        run: |
+          npm i --no-save playwright@1
+          npx playwright install --with-deps chromium
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Render
+        run: |
+          npx http-server dist -p 4321 -s &
+          for i in $(seq 1 30); do curl -sf http://localhost:4321/ >/dev/null && break; sleep 1; done
+          node scripts/render-stories.mjs --base http://localhost:4321/ --out dist
+      - name: Verifica visiva (console e rete)
+        run: |
+          node scripts/verify.mjs --base http://localhost:4321/ --out shots
+      - name: Recupera i video dei 6 giorni precedenti dal sito pubblicato
+        if: github.ref == 'refs/heads/main'
+        env:
+          SITE: ${{ needs.build.outputs.site_url }}
+        run: |
+          [ -z "$SITE" ] && exit 0
+          for k in 1 2 3 4 5 6; do
+            d=$(TZ=Europe/Rome date -d "-$k day" +%F)
+            curl -sf "$SITE/stories/media/$d/manifest.json" -o /tmp/m.json || continue
+            mkdir -p "dist/stories/media/$d" && cp /tmp/m.json "dist/stories/media/$d/manifest.json"
+            for id in $(python3 -c "import json;print(' '.join(json.load(open('/tmp/m.json'))['stories']))"); do
+              for f in "$id.mp4" "$id.png" "$id-og.png"; do curl -sf "$SITE/stories/media/$d/$f" -o "dist/stories/media/$d/$f" || true; done
+            done
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: story-del-giorno
+          path: dist/stories/media
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshot-verifica
+          path: shots
+          retention-days: 7
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    name: Pubblica su GitHub Pages
+    needs: stories
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

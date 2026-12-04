@@ -128,7 +128,7 @@ export interface Card {
     dataflow: string;
     name: string;
     url: string;
-    updated: string;
+    updated: string | null;
     fetched: string;
     stale: boolean;
   };
