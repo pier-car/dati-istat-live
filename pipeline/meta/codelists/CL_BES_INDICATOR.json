@@ -1,0 +1,757 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:35:38Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_BES_INDICATOR/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Indicatori BES",
+ "codes": {
+  "01SAL001": {
+   "name": "speranza di vita alla nascita"
+  },
+  "01SAL002": {
+   "name": "Speranza di vita in buona salute alla nascita"
+  },
+  "01SAL003": {
+   "name": "Indice SF36 di salute mentale (14 anni e più)"
+  },
+  "01SAL014": {
+   "name": "Mortalità evitabile (0-74 anni)"
+  },
+  "01SAL015": {
+   "name": "Multicronicità e limitazioni gravi (75 anni e più)"
+  },
+  "01SAL004": {
+   "name": "mortalità infantile"
+  },
+  "01SAL005": {
+   "name": "mortalità per incidenti stradali (15-34 anni)"
+  },
+  "01SAL006": {
+   "name": "mortalità per tumore (20-64 anni)"
+  },
+  "01SAL007": {
+   "name": "mortalità per demenze e malattie del sistema nervoso (65 anni e più)"
+  },
+  "01SAL008": {
+   "name": "Speranza di vita senza limitazioni nelle attività a 65 anni"
+  },
+  "01SAL009": {
+   "name": "Eccesso di peso (persone di 18 anni e più in sovrappeso o obese)"
+  },
+  "01SAL010": {
+   "name": "Fumo (persone di 14 anni e più che dichiarano di fumare attualmente)"
+  },
+  "01SAL011": {
+   "name": "Alcol (persone di 14 anni e più che hanno abitudini rischiose nel consumo di alcol)"
+  },
+  "01SAL012": {
+   "name": "Sedentarietà (persone di 14 anni e più che non praticano alcuna attività fisica)"
+  },
+  "01SAL013": {
+   "name": "Adeguata alimentazione (persone di 3 anni e più che consumano quotidianamente frutta e/o verdura)"
+  },
+  "01SAL013B": {
+   "name": "Adeguata alimentazione (persone di 6 anni e più che consumano quotidianamente frutta e/o verdura)"
+  },
+  "01SAL091AMPI": {
+   "name": "Indice composito Salute"
+  },
+  "02IST001": {
+   "name": "partecipazione al sistema scolastico dei bambini di 4-5 anni"
+  },
+  "02IST002": {
+   "name": "Persone con almeno il diploma (25-64 anni)"
+  },
+  "02IST003": {
+   "name": "Laureati e altri titoli terziari (30-34 anni)"
+  },
+  "02IST003P": {
+   "name": "Laureati e altri titoli terziari (25-39 anni)"
+  },
+  "02IST004": {
+   "name": "passaggio all'università"
+  },
+  "02IST005": {
+   "name": "Uscita precoce dal sistema di istruzione e formazione (18-24 anni)"
+  },
+  "02IST006": {
+   "name": "Giovani di 15-29 anni né occupati né inseriti in un percorso di istruzione o formazione - Neet"
+  },
+  "02IST007": {
+   "name": "Partecipazione alla formazione continua (25-64 anni)"
+  },
+  "02IST008": {
+   "name": "Competenza alfabetica non adeguata degli studenti delle classi II della scuola secondaria di secondo grado"
+  },
+  "02IST009": {
+   "name": "Competenza numerica non adeguata degli studenti delle classi II della scuola secondaria di secondo grado"
+  },
+  "02IST010": {
+   "name": "Competenze digitali avanzate (16-74 anni)"
+  },
+  "02IST011": {
+   "name": "Partecipazione culturale fuori casa (6 anni e più)"
+  },
+  "02IST012": {
+   "name": "Bambini di 0-2 anni iscritti al nido"
+  },
+  "02IST013": {
+   "name": "Laureati in discipline tecnico-scientifiche (STEM)"
+  },
+  "02IST014": {
+   "name": "Lettura di libri e quotidiani (6 anni e più)"
+  },
+  "02IST015": {
+   "name": "Fruizione delle biblioteche (3 anni e più)"
+  },
+  "02IST091AMPI": {
+   "name": "Indice composito Istruzione e formazione"
+  },
+  "03LAV001": {
+   "name": "Tasso di occupazione (20-64 anni)"
+  },
+  "03LAV002": {
+   "name": "Tasso di mancata partecipazione al lavoro (15-74 anni)"
+  },
+  "03LAV002F": {
+   "name": "Tasso di mancata partecipazione al lavoro (femmine di 15-74 anni)"
+  },
+  "03LAV002M": {
+   "name": "Tasso di mancata partecipazione al lavoro (maschi di 15-74 anni)"
+  },
+  "03LAV003": {
+   "name": "Trasformazioni da lavori instabili a lavori stabili ad un anno di distanza"
+  },
+  "03LAV003P": {
+   "name": "Tasso di occupazione giovanile (15-29 anni)"
+  },
+  "03LAV004": {
+   "name": "Occupati in lavori a termine da almeno 5 anni (15 anni e più)"
+  },
+  "03LAV004P": {
+   "name": "giornate retribuite nell'anno (lavoratori dipendenti)"
+  },
+  "03LAV005": {
+   "name": "Dipendenti con bassa paga (15 anni e più)"
+  },
+  "03LAV006": {
+   "name": "Occupati sovraistruiti (15 anni e più)"
+  },
+  "03LAV006P": {
+   "name": "Tasso di mancata partecipazione al lavoro giovanile (15-29 anni)"
+  },
+  "03LAV007": {
+   "name": "tasso di infortuni sul lavoro mortali e con inabilità permanente"
+  },
+  "03LAV008": {
+   "name": "Occupati non regolari"
+  },
+  "03LAV009": {
+   "name": "Rapporto tra i tassi di occupazione (25-49 anni) delle donne con figli in età prescolare e delle donne senza figli"
+  },
+  "03LAV010": {
+   "name": "Occupati (15-64 anni) che svolgono più di 60 ore settimanali di lavoro retribuito e/o familiare"
+  },
+  "03LAV011": {
+   "name": "Asimmetria nel lavoro familiare per le donne di 25-44 anni"
+  },
+  "03LAV012": {
+   "name": "Soddisfazione per il lavoro svolto"
+  },
+  "03LAV013": {
+   "name": "Percezione di insicurezza dell'occupazione"
+  },
+  "03LAV014": {
+   "name": "Part time involontario"
+  },
+  "03LAV015": {
+   "name": "Occupati che lavorano da casa"
+  },
+  "03LAV091AMPI": {
+   "name": "Indice composito Occupazione"
+  },
+  "03LAV092AMPI": {
+   "name": "Indice composito Qualità del lavoro"
+  },
+  "04BEC001": {
+   "name": "Reddito medio disponibile pro capite"
+  },
+  "04BEC001B": {
+   "name": "Reddito disponibile lordo pro capite"
+  },
+  "04BEC001DEF": {
+   "name": "Reddito medio disponibile aggiustato pro capite"
+  },
+  "04BEC002": {
+   "name": "Disuguaglianza del reddito netto - s80/s20"
+  },
+  "04BEC002B": {
+   "name": "Disuguaglianza del reddito netto - s80/s20 (16 anni e più)"
+  },
+  "04BEC003": {
+   "name": "Rischio di povertà, cioè reddito equivalente inferiore o pari al 60% del reddito equivalente mediano"
+  },
+  "04BEC003B": {
+   "name": "Rischio di povertà, cioè reddito equivalente inferiore o pari al 60% del reddito equivalente mediano (16 anni e più)"
+  },
+  "04BEC004": {
+   "name": "Ricchezza netta media pro capite"
+  },
+  "04BEC005": {
+   "name": "Vulnerabilità finanziaria - servizio del debito superiore al 30% del reddito disponibile"
+  },
+  "04BEC006": {
+   "name": "Povertà assoluta - spesa per consumi pari o al di sotto del valore soglia di povertà assoluta"
+  },
+  "04BEC007": {
+   "name": "Grave deprivazione materiale - persone che vivono in famiglie con alcuni gravi problemi di deprivazione"
+  },
+  "04BEC007B": {
+   "name": "Grave deprivazione materiale - persone di 16 anni e più che vivono in famiglie con alcuni gravi problemi di deprivazione"
+  },
+  "04BEC008": {
+   "name": "Grave deprivazione abitativa - persone che vivono in abitazioni sovraffollate e che presentano problemi"
+  },
+  "04BEC008B": {
+   "name": "Grave deprivazione abitativa - persone di 16 anni e più che vivono in abitazioni sovraffollate e che presentano problemi"
+  },
+  "04BEC009": {
+   "name": "Grande difficoltà economica - persone in famiglie che dichiarano di arrivare alla fine del mese con grande difficoltà"
+  },
+  "04BEC009B": {
+   "name": "Grande difficoltà economica - persone di 16 anni e più in famiglie che dichiarano di arrivare alla fine del mese con grande difficoltà"
+  },
+  "04BEC010": {
+   "name": "Bassa intensità lavorativa - persone di 0-59 anni che vivono in famiglie con intensità di lavoro minore di 0,20"
+  },
+  "04BEC010B": {
+   "name": "Bassa intensità lavorativa - persone di 16-59 anni che vivono in famiglie con intensità di lavoro minore di 0,20"
+  },
+  "04BEC011": {
+   "name": "Sovraccarico del costo dell'abitazione"
+  },
+  "04BEC011B": {
+   "name": "Sovraccarico del costo dell'abitazione (16 anni e più)"
+  },
+  "04BEC091AMPI": {
+   "name": "Indice composito Reddito e disuguaglianza"
+  },
+  "04BEC092AMPI": {
+   "name": "Indice composito Condizioni economiche minime"
+  },
+  "05REL001": {
+   "name": "Soddisfazione per le relazioni familiari (14 anni e più)"
+  },
+  "05REL002": {
+   "name": "Soddisfazione per le relazioni amicali (14 anni e più)"
+  },
+  "05REL003": {
+   "name": "Persone che hanno parenti, amici o vicini su cui contare (14 anni e più)"
+  },
+  "05REL004": {
+   "name": "Partecipazione sociale negli ultimi 12 mesi (14 anni e più)"
+  },
+  "05REL005": {
+   "name": "Partecipazione civica e politica (14 anni e più)"
+  },
+  "05REL006": {
+   "name": "Attività di volontariato negli ultimi 12 mesi (14 anni e più)"
+  },
+  "05REL007": {
+   "name": "Finanziamento delle associazioni negli ultimi 12 mesi (14 anni e più)"
+  },
+  "05REL008": {
+   "name": "organizzazioni non profit"
+  },
+  "05REL009": {
+   "name": "Fiducia generalizzata nella gente (14 anni e più)"
+  },
+  "05REL091AMPI": {
+   "name": "Indice composito Relazioni sociali"
+  },
+  "06POL001": {
+   "name": "partecipazione elettorale"
+  },
+  "06POL002": {
+   "name": "Fiducia nel Parlamento italiano (14 anni e più)"
+  },
+  "06POL003": {
+   "name": "Fiducia nel sistema giudiziario (14 anni e più)"
+  },
+  "06POL004": {
+   "name": "Fiducia nei partiti (14 anni e più)"
+  },
+  "06POL005": {
+   "name": "Fiducia nelle Forze dell'ordine e nei Vigili del fuoco (14 anni e più)"
+  },
+  "06POL006": {
+   "name": "Donne e rappresentanza politica in Parlamento (esclusi gli eletti nelle circoscrizioni estero e i senatori a vita)"
+  },
+  "06POL007": {
+   "name": "Donne e rappresentanza politica a livello locale (Consigli Regionali)"
+  },
+  "06POL008": {
+   "name": "Donne in posizione apicale negli organi decisionali"
+  },
+  "06POL009": {
+   "name": "Donne nei consigli di amministrazione delle società quotate in borsa"
+  },
+  "06POL010": {
+   "name": "Età media dei parlamentari italiani (esclusi gli eletti nelle circoscrizioni estero e i senatori a vita)"
+  },
+  "06POL011": {
+   "name": "Durata dei procedimenti civili"
+  },
+  "06POL012": {
+   "name": "Affollamento degli istituti di pena"
+  },
+  "06POL091AMPI": {
+   "name": "Indice composito Politica e istituzioni"
+  },
+  "07SIC001": {
+   "name": "Omicidi"
+  },
+  "07SIC002": {
+   "name": "Furti in abitazione"
+  },
+  "07SIC003": {
+   "name": "Borseggi"
+  },
+  "07SIC003B": {
+   "name": "Borseggi (14 anni e più)"
+  },
+  "07SIC004": {
+   "name": "Rapine"
+  },
+  "07SIC004B": {
+   "name": "Rapine (14 anni e più)"
+  },
+  "07SIC002T004": {
+   "name": "Indice di criminalità predatoria"
+  },
+  "07SIC005": {
+   "name": "Violenza fisica negli ultimi 5 anni sulle donne di 16-70 anni"
+  },
+  "07SIC006": {
+   "name": "Violenza sessuale negli ultimi 5 anni sulle donne di 16-70 anni"
+  },
+  "07SIC007": {
+   "name": "Violenza nella coppia negli ultimi 5 anni sulle donne di 16-70 anni"
+  },
+  "07SIC008": {
+   "name": "Preoccupazione di subire una violenza sessuale (14 anni e più)"
+  },
+  "07SIC009": {
+   "name": "Percezione di sicurezza camminando da soli quando è buio (14 anni e più)"
+  },
+  "07SIC010": {
+   "name": "Paura di stare per subire un reato (14 anni e più)"
+  },
+  "07SIC011": {
+   "name": "Presenza di elementi di degrado nella zona in cui si vive (14 anni e più)"
+  },
+  "07SIC012": {
+   "name": "Percezione del rischio di criminalità nella zona in cui si vive"
+  },
+  "07SIC091AMPI": {
+   "name": "Indice composito Omicidi"
+  },
+  "07SIC092AMPI": {
+   "name": "Indice composito Criminalità predatoria"
+  },
+  "08BSO001": {
+   "name": "Soddisfazione per la propria vita (14 anni e più)"
+  },
+  "08BSO002": {
+   "name": "Soddisfazione per il tempo libero (14 anni e più)"
+  },
+  "08BSO003": {
+   "name": "Giudizio positivo sulle prospettive future a 5 anni (14 anni e più)"
+  },
+  "08BSO004": {
+   "name": "Giudizio negativo sulle prospettive future a 5 anni (14 anni e più)"
+  },
+  "08BSO091AMPI": {
+   "name": "Indice composito Soddisfazione per la vita"
+  },
+  "09PAE001": {
+   "name": "Spesa corrente dei comuni in conto competenza per la cultura"
+  },
+  "09PAE002": {
+   "name": "densità e rilevanza del patrimonio museale"
+  },
+  "09PAE003": {
+   "name": "Abusivismo edilizio"
+  },
+  "09PAE004": {
+   "name": "Erosione dello spazio rurale da dispersione urbana (urban sprawl)"
+  },
+  "09PAE005": {
+   "name": "Erosione dello spazio rurale da abbandono"
+  },
+  "09PAE006": {
+   "name": "Pressione delle attività estrattive"
+  },
+  "09PAE007": {
+   "name": "Impatto degli incendi boschivi"
+  },
+  "09PAE008": {
+   "name": "diffusione delle aziende agrituristiche"
+  },
+  "09PAE009": {
+   "name": "Densità di verde storico"
+  },
+  "09PAE010": {
+   "name": "Insoddisfazione per il paesaggio del luogo di vita (14 anni e più)"
+  },
+  "09PAE011": {
+   "name": "Preoccupazione per il deterioramento del paesaggio per eccessiva costruzione di edifici (14 anni e più)"
+  },
+  "09PAE091AMPI": {
+   "name": "Indice composito Paesaggio e patrimonio culturale"
+  },
+  "10AMB001": {
+   "name": "Emissioni di CO2 e altri gas clima alteranti"
+  },
+  "10AMB002": {
+   "name": "Consumo materiale interno trasformato in emissioni, rifiuti o nuovi stock del sistema antropico"
+  },
+  "10AMB003": {
+   "name": "dispersione da rete idrica comunale"
+  },
+  "10AMB004": {
+   "name": "Conferimento dei rifiuti urbani in discarica"
+  },
+  "10AMB005": {
+   "name": "Qualità dell'aria urbana - PM10"
+  },
+  "10AMB019": {
+   "name": "Qualità dell'aria urbana - PM2,5"
+  },
+  "10AMB006": {
+   "name": "Qualità dell'aria urbana - Biossido di azoto"
+  },
+  "10AMB007": {
+   "name": "Coste marine balneabili"
+  },
+  "10AMB008": {
+   "name": "disponibilità di verde urbano"
+  },
+  "10AMB009": {
+   "name": "Soddisfazione per la situazione ambientale (14 anni e più)"
+  },
+  "10AMB015": {
+   "name": "Preoccupazione per la perdita di biodiversità (14 anni e più)"
+  },
+  "10AMB020": {
+   "name": "Preoccupazione per i cambiamenti climatici (14 anni e più)"
+  },
+  "10AMB010": {
+   "name": "Siti contaminati"
+  },
+  "10AMB011": {
+   "name": "popolazione esposta al rischio di frane"
+  },
+  "10AMB012": {
+   "name": "popolazione esposta al rischio di alluvioni"
+  },
+  "10AMB013": {
+   "name": "Trattamento delle acque reflue"
+  },
+  "10AMB014": {
+   "name": "aree protette"
+  },
+  "10AMB016": {
+   "name": "energia elettrica da fonti rinnovabili"
+  },
+  "10AMB017": {
+   "name": "raccolta differenziata dei rifiuti urbani"
+  },
+  "10AMB018": {
+   "name": "Impermeabilizzazione del suolo da copertura artificiale"
+  },
+  "10AMB021": {
+   "name": "Rifiuti urbani raccolti"
+  },
+  "10AMB022": {
+   "name": "Indice di durata dei periodi di caldo"
+  },
+  "10AMB023": {
+   "name": "Giorni con precipitazione estremamente intensa"
+  },
+  "10AMB024": {
+   "name": "Giorni consecutivi senza pioggia"
+  },
+  "10AMB091AMPI": {
+   "name": "Indice composito Ambiente"
+  },
+  "11RIC001": {
+   "name": "Intensità di ricerca e sviluppo"
+  },
+  "11RIC002": {
+   "name": "propensione alla brevettazione"
+  },
+  "11RIC003": {
+   "name": "Lavoratori della conoscenza (15 anni e più)"
+  },
+  "11RIC004": {
+   "name": "Innovazione del sistema produttivo negli ultimi 3 anni"
+  },
+  "11RIC005": {
+   "name": "Investimenti in proprietà intellettuale"
+  },
+  "11RIC006": {
+   "name": "Occupati in imprese creative (15 anni e più)"
+  },
+  "11RIC007": {
+   "name": "Mobilità dei laureati italiani (25-39 anni)"
+  },
+  "11RIC008": {
+   "name": "Utenti regolari - almeno una volta a settimana - di internet (11 anni e più)"
+  },
+  "11RIC009": {
+   "name": "Disponibilità in famiglia di almeno un computer e della connessione a Internet"
+  },
+  "11RIC010": {
+   "name": "Comuni con servizi per le famiglie interamente on line"
+  },
+  "11RIC011": {
+   "name": "Imprese con 10 e più addetti con vendite via web a clienti finali"
+  },
+  "11RIC012": {
+   "name": "Occupati con competenze digitali complessive di base o elevate (20-64 anni)"
+  },
+  "11RIC091AMPI": {
+   "name": "Indice composito Ricerca e innovazione"
+  },
+  "12SER001": {
+   "name": "Posti letto nei presidi residenziali socio-assistenziali e socio-sanitari"
+  },
+  "12SER002": {
+   "name": "bambini che hanno usufruito dei servizi comunali per l'infanzia"
+  },
+  "12SER003": {
+   "name": "Anziani di 65 anni e più trattati in assistenza domiciliare integrata"
+  },
+  "12SER004": {
+   "name": "Difficoltà di accesso ad alcuni servizi essenziali per le famiglie"
+  },
+  "12SER005": {
+   "name": "Copertura della banda larga ad almeno 30 Mbps"
+  },
+  "12SER006": {
+   "name": "Irregolarità nella distribuzione dell'acqua"
+  },
+  "12SER007": {
+   "name": "irregolarità del servizio elettrico"
+  },
+  "12SER008": {
+   "name": "posti-km offerti dal tpl"
+  },
+  "12SER009": {
+   "name": "Tempo dedicato alla mobilità in un giorno feriale medio (15 anni e più)"
+  },
+  "12SER010": {
+   "name": "Soddisfazione per i servizi di mobilità (14 anni e più)"
+  },
+  "12SER011": {
+   "name": "Utenti assidui - più volte a settimana - dei mezzi pubblici (14 anni e più)"
+  },
+  "12SER012": {
+   "name": "Copertura della rete fissa di accesso ultra veloce a internet"
+  },
+  "12SER013": {
+   "name": "Servizio di raccolta differenziata dei rifiuti urbani"
+  },
+  "12SER014": {
+   "name": "Posti letto per specialità ad elevata assistenza"
+  },
+  "12SER015": {
+   "name": "Emigrazione ospedaliera in altra regione"
+  },
+  "12SER016": {
+   "name": "Rinuncia a prestazioni sanitarie"
+  },
+  "12SER017": {
+   "name": "Medici di medicina generale con un numero di assistiti oltre soglia"
+  },
+  "12SER018": {
+   "name": "Medici praticanti"
+  },
+  "12SER019": {
+   "name": "Infermieri e ostetriche praticanti"
+  },
+  "12SER091AMPI": {
+   "name": "Indice composito Qualità dei servizi"
+  },
+  "01SAL020": {
+   "name": "mortalità evitabile (0-74 anni)"
+  },
+  "04BEC009P": {
+   "name": "tasso di ingresso in sofferenza dei prestiti bancari alle famiglie"
+  },
+  "06POL001P": {
+   "name": "partecipazione elettorale (elezioni regionali)"
+  },
+  "06POL002P": {
+   "name": "amministratori comunali donne"
+  },
+  "06POL003P": {
+   "name": "amministratori comunali con meno di 40 anni"
+  },
+  "06POL012P": {
+   "name": "affollamento degli istituti di pena"
+  },
+  "07SIC008P": {
+   "name": "mortalità stradale in ambito extraurbano"
+  },
+  "12SER025": {
+   "name": "emigrazione ospedaliera in altra regione"
+  },
+  "12SER003P": {
+   "name": "Posti letto negli ospedali"
+  },
+  "07SIC001P": {
+   "name": "omicidi volontari"
+  },
+  "07SIC007P": {
+   "name": "altri delitti mortali denunciati"
+  },
+  "07SIC004P": {
+   "name": "denunce di furto in abitazione"
+  },
+  "07SIC005P": {
+   "name": "denunce di borseggio"
+  },
+  "07SIC006P": {
+   "name": "denunce di rapina"
+  },
+  "06POL009P": {
+   "name": "comuni: capacità di riscossione"
+  },
+  "06POL007P": {
+   "name": "amministrazioni provinciali: capacità di riscossione"
+  },
+  "04BEC002P": {
+   "name": "retribuzione media annua dei lavoratori dipendenti"
+  },
+  "11RIC004P": {
+   "name": "addetti nelle imprese culturali"
+  },
+  "10AMB024P": {
+   "name": "rifiuti urbani prodotti"
+  },
+  "12SER024": {
+   "name": "servizio di raccolta differenziata dei rifiuti urbani"
+  },
+  "04BEC005P": {
+   "name": "importo medio annuo pro-capite dei redditi pensionistici"
+  },
+  "04BEC006P": {
+   "name": "pensionati con reddito pensionistico di basso importo"
+  },
+  "12SER002P": {
+   "name": "medici specialisti"
+  },
+  "12SER022": {
+   "name": "posti letto per specialità ad elevata assistenza"
+  },
+  "10AMB025": {
+   "name": "Indice di durata dei periodi di caldo"
+  },
+  "10AMB026": {
+   "name": "Giorni con precipitazione estremamente intensa"
+  },
+  "10AMB027": {
+   "name": "Giorni consecutivi senza pioggia"
+  },
+  "04BEC001P": {
+   "name": "reddito medio disponibile pro capite"
+  },
+  "04BEC007P": {
+   "name": "Patrimonio pro capite"
+  },
+  "10AMB001P": {
+   "name": "concentrazione media annua di pm10"
+  },
+  "10AMB002P": {
+   "name": "concentrazione media annua di pm2.5"
+  },
+  "02IST002-N22": {
+   "name": "persone con almeno il diploma (25-64 anni)"
+  },
+  "02IST007-N22": {
+   "name": "partecipazione alla formazione continua"
+  },
+  "03LAV002-N22": {
+   "name": "tasso di mancata partecipazione al lavoro"
+  },
+  "02IST003P-N22": {
+   "name": "laureati e altri titoli terziari (25-39 anni)"
+  },
+  "02IST006-N22": {
+   "name": "giovani che non lavorano e non studiano (neet)"
+  },
+  "03LAV001-N22": {
+   "name": "tasso di occupazione (20-64 anni)"
+  },
+  "03LAV003P-N22": {
+   "name": "tasso di occupazione giovanile (15-29 anni)"
+  },
+  "03LAV006P-N22": {
+   "name": "tasso di mancata partecipazione al lavoro giovanile (15-29 anni)"
+  },
+  "02IST010P": {
+   "name": "competenza numerica non adeguata (studenti classi iii scuola secondaria primo grado)"
+  },
+  "02IST011P": {
+   "name": "competenza alfabetica non adeguata (studenti classi iii scuola secondaria primo grado)"
+  },
+  "11RIC022": {
+   "name": "comuni con servizi per le famiglie interamente online"
+  },
+  "11RIC025": {
+   "name": "mobilità dei laureati italiani (25-39 anni)"
+  },
+  "12SER020": {
+   "name": "copertura della rete fissa di accesso ultra veloce a internet"
+  },
+  "05REL007P": {
+   "name": "scuole accessibili"
+  },
+  "10AMB018P": {
+   "name": "impermeabilizzazione del suolo da copertura artificiale"
+  },
+  "09PAE009-N25": {
+   "name": "densità di verde storico"
+  },
+  "12SER003P-N25": {
+   "name": "posti letto negli ospedali"
+  },
+  "04BEC011P": {
+   "name": "Reddito disponibile equivalente mediano"
+  },
+  "05REL011P": {
+   "name": "Parenti su cui contare"
+  },
+  "05REL012P": {
+   "name": "Amici su cui contare"
+  },
+  "05REL013P": {
+   "name": "Vicini su cui contare"
+  },
+  "07SIC020P": {
+   "name": "Percezione di sicurezza camminando da soli quando è buio"
+  },
+  "07SIC022P": {
+   "name": "Percezione del rischio di criminalità"
+  },
+  "08BSO001P": {
+   "name": "Soddisfazione per la vita"
+  }
+ }
+}

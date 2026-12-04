@@ -1,0 +1,658 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:35:58Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_BES_INDICATOR_NOTE/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Nota indicatore",
+ "codes": {
+  "01SAL002": {
+   "name": "Le regioni piccole, come Valle d'Aosta e Molise, presentano ampi intervalli di confidenza al 95%, che possono discostarsi dalla stima di -3 e +3 anni al massimo. Per l'Italia l'intervallo intorno alla stima ha l'ampiezza di al massimo un anno"
+  },
+  "01SAL003": {
+   "name": "L'indice di salute mentale è una misura di disagio psicologico (psychological distress) ottenuta dalla sintesi dei punteggi a 5 quesiti estratti dal questionario SF36 (36-Item Short Form Survey). I quesiti fanno riferimento alle quattro dimensioni principali della salute mentale (ansia, depressione, perdita di controllo comportamentale o emozionale e benessere psicologico)"
+  },
+  "01SAL005": {
+   "name": "tassi di mortalità per incidenti stradali standardizzati con la popolazione europea al 2013 all'interno della classe di età 15-34 anni, per 10.000 residenti."
+  },
+  "01SAL009": {
+   "name": "L'indicatore fa riferimento alla classificazione dell'Organizzazione mondiale della sanità (Oms) dell'Indice di Massa corporea (Imc: rapporto tra il peso, in kg, e il quadrato dell'altezza in metri)"
+  },
+  "01SAL011": {
+   "name": "Sono \"consumatori a rischio\" tutti quegli individui che praticano almeno uno dei comportamenti a rischio, eccedendo nel consumo quotidiano di alcol (secondo soglie specifiche per sesso e età) o concentrando in un'unica occasione di consumo l'assunzione di oltre 6 unità alcoliche di una qualsiasi bevanda (binge drinking)"
+  },
+  "01SAL012": {
+   "name": "Persone che non praticano sport né continuamente né saltuariamente nel tempo libero e che non svolgono alcun tipo di attività fisica nel tempo libero, come passeggiate di almeno 2 km, nuotare, andare in bicicletta, ecc."
+  },
+  "01SAL014": {
+   "name": "Decessi aventi causa di morte trattabile (il decesso poteva essere evitato mediante assistenza sanitaria tempestiva ed efficace) o prevenibile (il decesso poteva essere evitato mediante efficaci interventi di prevenzione primaria e di salute pubblica)"
+  },
+  "01SAL015": {
+   "name": "Persone che dichiarano di essere affette da 3 o più patologie croniche e/o di avere gravi limitazioni, da almeno 6 mesi, a causa di problemi di salute nel compiere le attività che abitualmente le persone svolgono"
+  },
+  "02IST004": {
+   "name": "percentuale di neo-diplomati che si iscrivono per la prima volta all'università nello stesso anno in cui hanno conseguito il diploma di scuola secondaria di ii grado (tasso specifico di coorte). sono esclusi gli iscritti a istituti tecnici superiori, istituti di alta formazione artistica, musicale e coreutica, scuole superiori per mediatori linguistici e presso università straniere."
+  },
+  "02IST005": {
+   "name": "Persone con al più il diploma di scuola secondaria di primo grado (licenza media), che non sono in possesso di qualifiche professionali regionali ottenute in corsi con durata di almeno 2 anni e non inserite in un percorso di istruzione o formazione"
+  },
+  "02IST010": {
+   "name": "Le competenze fanno riferimento ai domini individuati dal Digital competence framework: informazione, comunicazione, creazione di contenuti, problem solving. Hanno competenze avanzate le persone che per tutti i domini hanno livello sopra base. Alcune variabili utilizzate nel 2019 presentano un break nelle serie"
+  },
+  "02IST011": {
+   "name": "Pratica di due o più attività culturali tra le seguenti: (1) almeno quattro volte al cinema (2) almeno una volta a teatro (3) almeno una volta a musei e/o mostre (4) almeno una volta a siti archeologici, monumenti (5) almeno una volta a concerti di musica classica, opera (6) almeno una volta a concerti di altra musica"
+  },
+  "02IST012": {
+   "name": "Media mobile a tre termini. L'anno indicato è il termine centrale"
+  },
+  "02IST013": {
+   "name": "Il titolo di livello terziario comprende i laureati, i dottori di ricerca, i diplomati dei corsi di specializzazione, dei master di I e II livello e degli ITS (livelli 5-8 Isced) che hanno conseguito il titolo nelle aree disciplinari di Scienze naturali, Fisica, Matematica, Statistica, Informatica, Ingegneria dell’informazione, Ingegneria industriale, Architettura e Ingegneria civile. Per gli anni 2012 e 2015 l'indicatore non comprende i diplomati dei corsi ITS (non disponibili), per gli anni 2015, 2016, 2017 e 2018 non comprende i master universitari di I e II livello (non disponibili per regione di residenza). L'indicatore regionale è calcolato con i dati più aggiornati al momento della pubblicazione pertanto il valore del totale Italia può differire da quello indicato nelle tavole di confronto internazionale"
+  },
+  "02IST014": {
+   "name": "Lettura di almeno quattro libri l’anno (libri cartacei, e-book, libri on line, audiolibri) per motivi non strettamente scolastici o professionali e/o lettura di quotidiani (cartacei e/o on line) almeno tre volte a settimana"
+  },
+  "03LAV002": {
+   "name": "Rapporto tra la somma di disoccupati e inattivi \"disponibili\" (persone che non hanno cercato lavoro nelle ultime 4 settimane ma sono disponibili a lavorare), e la somma di forze lavoro (insieme di occupati e disoccupati) e inattivi \"disponibili\""
+  },
+  "03LAV008": {
+   "name": "Occupati che non rispettano la normativa vigente in materia lavoristica, fiscale e contributiva"
+  },
+  "03LAV012": {
+   "name": "Media della soddisfazione per i seguenti aspetti del lavoro svolto (punteggio da 0 a 10): guadagno, numero di ore lavorate, relazioni di lavoro, stabilità del posto, distanza casa-lavoro, interesse per il lavoro."
+  },
+  "03LAV013": {
+   "name": "Occupati che nei successivi 6 mesi ritengono sia probabile perdere il lavoro attuale e sia poco o per nulla probabile trovarne un altro simile"
+  },
+  "03LAV014": {
+   "name": "Occupati che dichiarano di svolgere un lavoro a tempo parziale perché non ne hanno trovato uno a tempo pieno"
+  },
+  "04BEC_ABITA": {
+   "name": "Persone che vivono in abitazioni sovraffollate e che presentano almeno uno tra i seguenti tre problemi: a) problemi strutturali dell'abitazione (soffitti, infissi, ecc.) b) non avere bagno/doccia con acqua corrente c) problemi di luminosità"
+  },
+  "04BEC_MATER": {
+   "name": "Persone in famiglie che registrano almeno quattro segnali di deprivazione materiale sui nove elencati di seguito: i) non poter sostenere spese impreviste di 800 euro ii) non potersi permettere una settimana di ferie all'anno lontano da casa iii) avere arretrati per il mutuo, l'affitto, le bollette o per altro tipo di prestito iv) non potersi permettere un pasto adeguato ogni due giorni, cioè con proteine della carne o del pesce (o equivalente vegetariano) v) non poter riscaldare adeguatamente l'abitazione. non potersi permettere: vi) una lavatrice vii) un televisore a colori viii) un telefono ix) un'automobile"
+  },
+  "04BEC_SILC": {
+   "name": "L'indicatore è riferito all'anno d'indagine (t) mentre il reddito è riferito all'anno precedente (t-1)"
+  },
+  "04BEC010": {
+   "name": "Persone che vivono in famiglie per le quali il rapporto fra il numero totale di mesi lavorati dai componenti della famiglia durante l’anno di riferimento dei redditi (quello precedente all’anno di rilevazione) e il numero totale di mesi teoricamente disponibili per attività lavorative è inferiore a 0,20. Ai fini del calcolo di tale rapporto, si considerano i membri della famiglia di età compresa fra i 18 e i 59 anni, escludendo gli studenti nella fascia di età tra i 18 e i 24 anni. Le famiglie composte soltanto da minori, da studenti di età inferiore a 25 anni e da persone di 60 anni o più non sono considerate"
+  },
+  "04BEC011": {
+   "name": "Persone che vivono in famiglie in cui il costo totale dell'abitazione dove si vive rappresenta piu' del 40% del reddito familiare netto. L'indicatore è riferito all'anno d'indagine (t) mentre il reddito è riferito all'anno precedente (t-1)"
+  },
+  "05REL003": {
+   "name": "Oltre ai genitori, figli, fratelli, sorelle, nonni, nipoti"
+  },
+  "05REL004": {
+   "name": "Le attività considerate sono: (1) partecipato a riunioni di associazioni (culturali/ricreative, ecologiche, diritti civili, per la pace) (2) partecipato a riunioni di organizzazioni sindacali, associazioni professionali o di categoria (3) partecipato a riunioni di partiti politici e/o hanno svolto attività gratuita per un partito (4) pagano una retta mensile o periodica per un circolo/club sportivo"
+  },
+  "05REL005": {
+   "name": "Le attività considerate sono: (1) parlano di politica almeno una volta a settimana (2) si informano dei fatti della politica italiana almeno una volta a settimana (3) hanno partecipato online a consultazioni o votazioni su problemi sociali o politici almeno una volta nei 3 mesi precedenti l'intervista (attività non rilevata nel 2018) (4) hanno letto e postato opinioni su problemi sociali o politici sul web almeno una volta nei 3 mesi precedenti l'intervista"
+  },
+  "06POL007": {
+   "name": "L'indicatore si aggiorna in corrispondenza della prima seduta del Consiglio regionale eletto"
+  },
+  "06POL008": {
+   "name": "Gli organi considerati sono: Corte costituzionale, Consiglio Superiore della Magistratura, Autorità di garanzia e regolazione (Autorità garante della concorrenza e del mercato, Autorità per le garanzie nelle comunicazioni, Garante per la protezione dei dati personali), Consob, Ambasciate"
+  },
+  "06POL011": {
+   "name": "Procedimenti definiti presso i tribunali ordinari (Settore CIVILE - Area SICID al netto dell'attività del Giudice tutelare, dell'Accertamento Tecnico Preventivo in materia di previdenza e dal 2017 della Verbalizzazione di dichiarazione giurata)"
+  },
+  "07SIC_G": {
+   "name": "Corretto per le mancate denunce attraverso un fattore di correzione specifico per ripartizione geografica"
+  },
+  "07SIC_GE": {
+   "name": "Corretto per le mancate denunce attraverso un fattore di correzione specifico per ripartizione geografica e classe di età"
+  },
+  "07SIC011": {
+   "name": "Persone che vedono spesso almeno un elemento di degrado sociale e ambientale (persone che si drogano, persone che spacciano droga, atti di vandalismo contro il bene pubblico, prostitute in cerca di clienti) nella zona in cui vivono"
+  },
+  "09PAE001": {
+   "name": "A partire dal 2016, spese per \"Tutela e valorizzazione dei beni e delle attività culturali\", fino al 2015, spese per \"Funzioni relative alla cultura ed ai beni culturali\""
+  },
+  "09PAE009": {
+   "name": "Superficie in m2 delle aree di Verde storico e Parchi urbani di notevole interesse pubblico (D.Lgs. 42/2004) nei Comuni capoluogo di provincia, per 100 m2 di superficie urbanizzata (centri e nuclei abitati) rilevata dal Censimento della popolazione (2011)."
+  },
+  "09PAE010": {
+   "name": "Persone che dichiarano che il paesaggio del luogo di vita è affetto da evidente degrado"
+  },
+  "09PAE011": {
+   "name": "Persone che indicano la rovina del paesaggio causata dall'eccessiva costruzione di edifici tra i cinque problemi ambientali più preoccupanti"
+  },
+  "10AMB_MOS": {
+   "name": "La popolazione considerata è quella del Censimento 2011. L'Indicatore è calcolato sulla base della Mosaicatura nazionale ISPRA dei Piani di assetto idrogeologico (PAI), con riferimento allo scenario di rischio P2"
+  },
+  "10AMB007": {
+   "name": "Si tiene conto dei tratti di costa stabilmente interdetti alla balneazione a norma di legge e di quelli interdetti stagionalmente per livelli di contaminanti oltre le soglie di rischio per la salute"
+  },
+  "10AMB009": {
+   "name": "Persone molto o abbastanza soddisfatte della situazione ambientale (aria, acqua,rumore) della zona in cui vivono"
+  },
+  "10AMB010": {
+   "name": "I dati sono parziali per il Veneto e la Basilicata. I dati dell'Emilia-Romagna non coprendono il Sito di interesse nazionale di Officina Grande Riparazione ETR di Bologna.  I dati relativi a Marche, Umbria, Lazio e Calabria non comprendono le superfici dei Siti di interesse regionale"
+  },
+  "10AMB015": {
+   "name": "Persone che ritengono l'estinzione di specie vegetali/animali tra le 5 preoccupazioni ambientali prioritarie."
+  },
+  "10AMB016": {
+   "name": "percentuale di consumi di energia elettrica coperti da fonti rinnovabili sul totale dei consumi interni lordi. l'indicatore è ottenuto come rapporto tra la produzione lorda elettrica da fer effettiva (non normalizzata) e il consumo interno lordo di energia elettrica (pari alla produzione lorda di energia elettrica al lordo della produzione da apporti di pompaggio più il saldo scambi con l'estero o tra le regioni)."
+  },
+  "10AMB020": {
+   "name": "Persone che ritengono il cambiamento climatico o l’aumento dell’effetto serra e il buco dell’ozono tra le 5 preoccupazioni ambientali prioritarie"
+  },
+  "11RIC003": {
+   "name": "Occupati con istruzione universitaria (Isced 6-7-8) in professioni Scientifico-Tecnologiche (Isco 2-3)"
+  },
+  "11RIC004": {
+   "name": "Si fa riferimento all'ultimo anno del triennio di riferimento"
+  },
+  "11RIC006": {
+   "name": "Occupati in imprese culturali e creative (Isco-08, Ateco 2007)"
+  },
+  "11RIC007": {
+   "name": "I valori per l'Italia comprendono solo i movimenti da/per l'estero, per i valori ripartizionali si considerano anche i movimenti inter-ripartizionali"
+  },
+  "11RIC009": {
+   "name": "Inclusi computer fisso da tavolo, computer portatile, notebook, tablet. Sono esclusi smartphone, palmare con funzioni di telefonia, lettore di e-book e console per videogiochi"
+  },
+  "11RIC012": {
+   "name": "Le competenze fanno riferimento ai domini individuati dal Digital competence framework: informazione, comunicazione, creazione di contenuti, problem solving"
+  },
+  "12SER004": {
+   "name": "Famiglie che dichiarano molta difficoltà a raggiungere tre o più servizi essenziali (farmacie, pronto soccorso, ufficio Postale, polizia, carabinieri, uffici comunali, asilo nido, scuola materna, scuola elementare, scuola media inferiore, negozi di generi alimentari, mercati, supermercati). L'indicatore è calcolato mediante media mobile a tre termini. L'anno indicato è il termine centrale"
+  },
+  "12SER008": {
+   "name": "prodotto del numero complessivo di km percorsi nell'anno dai veicoli del tpl per la loro capacità media, rapportato alla popolazione residente (posti-km per abitante). l'indicatore è riferito ai comuni capoluogo di provincia e considera le seguenti modalità di tpl: autobus, tram, filobus, metropolitana, funicolare o funivia (inclusi i servizi ettometrici di navetta a guida automatica), trasporti per vie d'acqua."
+  },
+  "12SER014": {
+   "name": "Degenza ordinaria in istituti di cura pubblici e privati"
+  },
+  "12SER015": {
+   "name": "I dati si riferiscono ai soli ricoveri ospedalieri in regime ordinario per \"acuti\" (sono esclusi i ricoveri dei reparti di \"unità spinale\", \"recupero e riabilitazione funzionale\", \"neuro-riabilitazione\" e \"lungodegenti\")"
+  },
+  "12SER016": {
+   "name": "Rinuncia a visita specialistica o esame diagnostico (es. radiografie, ecografie, risonanza magnetica, TAC, ecodoppler, o altro tipo di accertamento, ecc.) pur avendone bisogno, a causa di uno dei seguenti motivi: (1)non poteva pagarla, costava troppo (2) scomodità (struttura lontana, mancanza di trasporti, orari scomodi) (3) lista d’attesa lunga"
+  },
+  "01SAL001": {
+   "name": "la speranza di vita esprime il numero medio di anni che un bambino che nasce in un certo anno di calendario può aspettarsi di vivere."
+  },
+  "01SAL020": {
+   "name": "decessi di persone di 0-74 anni la cui causa di morte è identificata come trattabile (gran parte dei decessi per tale causa potrebbe essere evitata grazie a un'assistenza sanitaria tempestiva ed efficace, che include la prevenzione secondaria e i trattamenti) o prevenibile (gran parte dei decessi per tale causa potrebbe essere evitata con efficaci interventi di prevenzione primaria e di salute pubblica). la definizione delle liste di cause trattabili e prevenibili si basa sul lavoro congiunto oecd/eurostat, rivisto nel novembre 2019. tassi standardizzati con la popolazione europea al 2013 all'interno della classe di età 0-74 per 10.000 residenti."
+  },
+  "01SAL004": {
+   "name": "decessi nel primo anno di vita per 1.000 nati vivi residenti."
+  },
+  "01SAL006": {
+   "name": "tassi di mortalità per tumori (causa iniziale) standardizzati con la popolazione europea al 2013 all'interno della classe di età 20-64 anni, per 10.000 residenti."
+  },
+  "01SAL007": {
+   "name": "tassi di mortalità per malattie del sistema nervoso e disturbi psichici e comportamentali (causa iniziale) standardizzati con la popolazione europea al 2013 all'interno della classe di età 65 anni e più, per 10.000 residenti."
+  },
+  "12SER002": {
+   "name": "percentuale di bambini di 0-2 anni che hanno usufruito dei servizi per l'infanzia offerti da strutture pubbliche di titolarità comunale o strutture private in convenzione o finanziate dai comuni. i servizi compresi sono asili nido, sezioni primavera, servizi integrativi per la prima infanzia."
+  },
+  "02IST001": {
+   "name": "percentuale di bambini di 4-5 anni che frequentano la scuola dell'infanzia o il primo anno di scuola primaria sul totale dei bambini di 4-5 anni."
+  },
+  "02IST002-N22": {
+   "name": "percentuale di persone di 25-64 anni che hanno completato almeno la scuola secondaria di ii grado (titolo non inferiore a isced 3) sul totale delle persone di 25-64 anni."
+  },
+  "02IST003P-N22": {
+   "name": "percentuale di persone di 25-39 anni che hanno conseguito un titolo di livello terziario (isced 5, 6, 7 o 8) sul totale delle persone di 25-39 anni."
+  },
+  "02IST006-N22": {
+   "name": "percentuale di persone di 15-29 anni né occupate né inserite in un percorso di istruzione o formazione sul totale delle persone di 15-29 anni."
+  },
+  "02IST007-N22": {
+   "name": "percentuale di persone di 25-64 anni che hanno partecipato ad attività di istruzione e formazione nelle 4 settimane precedenti l'intervista sul totale delle persone di 25-64 anni."
+  },
+  "02IST010P": {
+   "name": "percentuale di studenti delle classi iii della scuola secondaria di primo grado che non raggiungono un livello sufficiente (livello i + livello ii di 5 livelli) di competenza numerica"
+  },
+  "02IST011P": {
+   "name": "percentuale di studenti delle classi iii della scuola secondaria di primo grado che non raggiungono un livello sufficiente (livello i + livello ii di 5 livelli) di competenza alfabetica"
+  },
+  "03LAV001-N22": {
+   "name": "percentuale di occupati di 20-64 anni sulla popolazione di 20-64 anni."
+  },
+  "03LAV002-N22": {
+   "name": "rapporto tra la somma di disoccupati e inattivi \"disponibili\" (persone che non hanno cercato lavoro nelle ultime 4 settimane ma sono disponibili a lavorare), e la somma di forze lavoro (insieme di occupati e disoccupati) e inattivi \"disponibili\", riferito alla popolazione tra 15 e 74 anni."
+  },
+  "03LAV007": {
+   "name": "numero di infortuni sul lavoro mortali e con inabilità permanente sul totale degli occupati (al netto delle forze armate) per 10.000."
+  },
+  "03LAV003P-N22": {
+   "name": "percentuale di occupati di 15-29 anni sulla popolazione di 15-29 anni."
+  },
+  "03LAV006P-N22": {
+   "name": "percentuale di disoccupati di 15-29 anni + forze di lavoro potenziali di 15-29 anni che non cercano lavoro nelle 4 settimane ma sono disponibili a lavorare sul totale delle forze di lavoro 15-29 anni + forze di lavoro potenziali 15-29 anni che non cercano lavoro nelle 4 settimane ma sono disponibili a lavorare."
+  },
+  "03LAV004P": {
+   "name": "rapporto percentuale tra il numero medio di giornate di lavoro effettivamente retribuite nell'anno a un lavoratore dipendente assicurato inps ed il numero teorico delle giornate retribuite in un anno a un lavoratore dipendente occupato a tempo pieno (312 giorni)."
+  },
+  "04BEC001P": {
+   "name": "rapporto tra il totale del reddito disponibile delle delle famiglie consumatrici e il numero totale di persone residenti (in euro correnti)."
+  },
+  "04BEC002P": {
+   "name": "rapporto tra la retribuzione totale annua (al lordo irpef) dei lavoratori dipendenti del settore privato non agricolo assicurati presso l'inps e il numero dei lavoratori dipendenti (in euro)."
+  },
+  "04BEC005P": {
+   "name": "rapporto tra l'importo complessivo delle pensioni erogate nell'anno (in euro) e il numero dei pensionati."
+  },
+  "04BEC006P": {
+   "name": "percentuale di pensionati che percepiscono un reddito pensionistico lordo mensile inferiore a 500 euro sul totale dei pensionati."
+  },
+  "04BEC007P": {
+   "name": "Rapporto tra l'ammontare totale del patrimonio delle famiglie (in migliaia di euro) e il numero delle famiglie residenti. Il patrimonio comprende le attività reali (fabbricati, terreni) e finanziarie (depositi bancari e postali, titoli e fondi comuni di investimento, azioni e partecipazioni, riserve tecniche varie)."
+  },
+  "04BEC009P": {
+   "name": "rapporto percentuale tra le consistenze delle nuove sofferenze nell'anno (prestiti a soggetti dichiarati insolventi o difficili da recuperare nel corso dell'anno) e lo stock dei prestiti non in sofferenza nell'anno."
+  },
+  "05REL008": {
+   "name": "quota di organizzazioni non profit per 10.000 abitanti"
+  },
+  "05REL007P": {
+   "name": "percentuale di edifici scolastici accessibili dal punto di vista fisico sul totale degli edifici scolastici. sono considerati accessibili i plessi scolastici che possiedono i seguenti elementi a norma (ascensori, bagni, porte, scale) e che dispongono, nel caso sia necessario, di rampe esterne e/o servoscala. l'indicatore non tiene conto delle barriere per persone con disabilità sensoriale. la rilevazione si riferisce a tutte le scuole statali e non statali di ogni grado di istruzione.l'indicatore potrebbe risentire della quota delle mancate risposte. inoltre nell'anno scolastico 2022-2023 sono state apportate alcune modifiche ai quesiti che rilevano la presenza di barriere."
+  },
+  "06POL001": {
+   "name": "percentuale di persone che hanno votato alle ultime elezioni del parlamento europeo sul totale degli aventi diritto (escluso il voto all'estero)."
+  },
+  "06POL001P": {
+   "name": "percentuale di persone che hanno partecipato al voto alle elezioni dei consigli regionali sul totale degli aventi diritto."
+  },
+  "06POL002P": {
+   "name": "percentuale di donne sul totale degli amministratori comunali di origine elettiva."
+  },
+  "06POL003P": {
+   "name": "percentuale di amministratori di età inferiore ai 40 anni sul totale degli amministratori comunali di origine elettiva."
+  },
+  "06POL012P": {
+   "name": "percentuale di detenuti presenti in istituti di detenzione sul totale dei posti disponibili definiti dalla capienza regolamentare, al netto degli istituti non in funzione."
+  },
+  "06POL009P": {
+   "name": "rapporto percentuale tra l'ammontare delle riscossioni in conto competenza e le entrate accertate."
+  },
+  "06POL007P": {
+   "name": "rapporto percentuale tra l'ammontare delle riscossioni in conto competenza e le entrate accertate."
+  },
+  "07SIC001P": {
+   "name": "numero di omicidi volontari consumati per 100.000 abitanti."
+  },
+  "07SIC007P": {
+   "name": "numero di denunce di omicidio preterintenzionale e colposo, strage, infanticidio per 100.000 residenti. sono esclusi gli omicidi volontari."
+  },
+  "07SIC004P": {
+   "name": "numero di denunce di furto in abitazione per 100.000 residenti."
+  },
+  "07SIC005P": {
+   "name": "numero di denunce di borseggio (furto con destrezza) per 100.000 residenti."
+  },
+  "07SIC006P": {
+   "name": "numero di denunce di rapina per 100.000 residenti."
+  },
+  "07SIC008P": {
+   "name": "rapporto percentuale tra il numero dei morti a seguito di incidenti stradali avvenuti su strade extraurbane (statali, regionali, provinciali, comunali) e il numero di incidenti accaduti sulle stesse strade nell'anno."
+  },
+  "09PAE002": {
+   "name": "numero di strutture espositive permanenti per 100 km2 (musei, aree archeologiche e monumenti aperti al pubblico), ponderato per il numero dei visitatori. il peso di ciascuna struttura si assume pari a vi / (v/m), dove vi è il numero di visitatori della struttura, m il totale delle strutture e v il totale dei visitatori."
+  },
+  "09PAE008": {
+   "name": "numero di aziende agrituristiche per 100 km2."
+  },
+  "10AMB001P": {
+   "name": "valore più elevato della concentrazione media annua di pm10 rilevato tra tutte le centraline fisse per il monitoraggio della qualita' dell'aria nei comuni capoluogo di provincia. per i valori regionali, ripartizionali e italia si indica il numero di comuni capoluogo con valore superiore al limite definito dall'organizzazione mondiale della sanità (oms) per la protezione della salute umana (20 µg/m³)."
+  },
+  "10AMB002P": {
+   "name": "valore più elevato della concentrazione media annua di pm2.5 rilevato tra tutte le centraline fisse per il monitoraggio della qualita' dell'aria nei comuni capoluogo di provincia. per i valori regionali, ripartizionali e italia si indica il numero di comuni capoluogo con valore superiore al limite definito dall'organizzazione mondiale della sanità (oms) per la protezione della salute umana (10 µg/m³)."
+  },
+  "10AMB025": {
+   "name": "Numero di giorni nell’anno in cui la temperatura massima è superiore al 90° percentile della distribuzione nel periodo climatologico di riferimento (1981-2010), per almeno sei giorni consecutivi."
+  },
+  "10AMB026": {
+   "name": "Numero di giorni dell’anno in cui la cumulata giornaliera delle precipitazioni supera o è uguale al valore di 50 mm."
+  },
+  "10AMB027": {
+   "name": "Numero massimo di giorni consecutivi nell’anno con precipitazione giornaliera inferiore o uguale a 1 mm."
+  },
+  "10AMB011": {
+   "name": "percentuale di popolazione residente in aree con pericolosità da frana elevata e molto elevata, individuate sulla base della mosaicatura nazionale ispra dei piani di assetto idrogeologico (pai) e dei relativi aggiornamenti. la popolazione considerata è quella del censimento 2011."
+  },
+  "10AMB012": {
+   "name": "percentuale di popolazione residente in aree a pericolosità idraulica media (tempo di ritorno 100-200 anni ex d. lgs. 49/2010), individuate sulla base della mosaicatura nazionale ispra dei piani di assetto idrogeologico (pai) e dei relativi aggiornamenti, con riferimento allo scenario di rischio p2. la popolazione considerata è quella del censimento 2011."
+  },
+  "10AMB003": {
+   "name": "percentuale del volume complessivo delle perdite idriche totali nelle reti comunali di distribuzione dell'acqua potabile (differenza fra volume immesso in rete e volume erogato autorizzato) sul totale dell'acqua immessa."
+  },
+  "10AMB014": {
+   "name": "percentuale di superficie territoriale coperta da aree naturali protette terrestri incluse nell'elenco ufficiale delle aree protette (euap) o appartenenti alla rete natura 2000."
+  },
+  "10AMB008": {
+   "name": "metri quadrati di verde urbano per abitante nei comuni capoluogo di provincia/città metropolitana."
+  },
+  "10AMB024P": {
+   "name": "rifiuti urbani prodotti per abitante (in kg)"
+  },
+  "10AMB017": {
+   "name": "percentuale di rifiuti urbani oggetto di raccolta differenziata sul totale dei rifiuti urbani raccolti."
+  },
+  "11RIC002": {
+   "name": "numero totale di domande di brevetto presentate all'ufficio europeo dei brevetti (epo) per milione di abitanti."
+  },
+  "11RIC022": {
+   "name": "percentuale di comuni che erogano online almeno un servizio rivolto alle famiglie o agli individui ad un livello che consente l'avvio e la conclusione per via telematica dell'intero iter (incluso leventuale pagamento online)."
+  },
+  "11RIC025": {
+   "name": "tasso di migratorietà specifico dei laureati italiani di 25-39 anni (differenza tra iscritti e cancellati per trasferimento di residenza/popolazione residente *1000).sia il numeratore che il denominatore si riferiscono ai cittadini italiani di 25-39 anni con titolo di studio terziario (laurea, afam, dottorato). i valori per l'italia comprendono solo i movimenti da/per l'estero, poiché il saldo migratorio interno a livello nazionale è pari a zero; la disaggregazione territoriale comprende anche i movimenti interni."
+  },
+  "11RIC004P": {
+   "name": "percentuale di addetti nelle unità locali delle imprese che svolgono un'attività economica di tipo culturale sul totale degli addetti nelle unità locali delle imprese. eurostat definisce \"totalmente culturali\" le seguenti attività economiche: pubblicazione di libri, di giornali, di riviste e periodici, di giochi per computer; produzione di film, video e programmi televisivi, registrazione sonora e attività di editoria musicale; attività di programmazione e trasmissione; attività delle agenzie di stampa; attività architettoniche; attività di design specializzate; attività creative, artistiche e di intrattenimento; biblioteche, archivi, musei e altre attività culturali."
+  },
+  "12SER007": {
+   "name": "numero medio per utente delle interruzioni accidentali lunghe (interruzioni senza preavviso e superiori ai 3 minuti) del servizio elettrico."
+  },
+  "12SER020": {
+   "name": "percentuale di famiglie che risiedono in una zona servita da una connessione di nuova generazione ad altissima capacità (ftth)."
+  },
+  "12SER024": {
+   "name": "percentuale di popolazione residente nei comuni con raccolta differenziata superiore o uguale al 65%."
+  },
+  "12SER022": {
+   "name": "posti letto nelle specialità ad elevata assistenza in degenza ordinaria in istituti di cura pubblici e privati per 10.000 abitanti.comprende le discipline: cardiochirurgia pediatrica, cardiochirurgia, malattie infettive e tropicali, unità spinale, neurochirurgia, psichiatria, nefrologia, emodialisi, neonatologia, neurochirurgia pediatrica."
+  },
+  "12SER025": {
+   "name": "rapporto percentuale tra le dimissioni ospedaliere effettuate in regioni diverse da quella di residenza e il totale delle dimissioni dei residenti nella regione. i dati si riferiscono ai soli ricoveri ospedalieri in regime ordinario per \"acuti\" (sono esclusi i ricoveri dei reparti di \"unità spinale\", \"recupero e riabilitazione funzionale\", \"neuro-riabilitazione\" e \"lungodegenti\")."
+  },
+  "12SER002P": {
+   "name": "medici specialisti (esclusi medici di medicina generale e pediatri di libera scelta) in attività nel sistema sanitario pubblico e privato per 10.000 abitanti."
+  },
+  "12SER003P": {
+   "name": "Posti letto ordinari e in day hospital in istituti di cura pubblici e privati accreditati per 10.000 abitanti."
+  },
+  "01SAL001_SOU": {
+   "name": "istat - tavole di mortalità della popolazione italiana"
+  },
+  "01SAL020_SOU": {
+   "name": "istat - indagine sui decessi e sulle cause di morte"
+  },
+  "01SAL004_SOU": {
+   "name": "istat - per i decessi: indagine sui decessi e sulle cause di morte. per i nati vivi: rilevazione annuale movimento e calcolo della popolazione residente"
+  },
+  "01SAL005_SOU": {
+   "name": "istat - per i decessi: rilevazione degli incidenti stradali con lesioni alle persone. per la popolazione: rilevazione sulla popolazione residente comunale per sesso, anno di nascita e stato civile"
+  },
+  "01SAL006_SOU": {
+   "name": "istat - per i decessi: istat, indagine sui decessi e sulle cause di morte. per la popolazione: istat, rilevazione sulla popolazione residente comunale."
+  },
+  "01SAL007_SOU": {
+   "name": "istat - per i decessi: istat, indagine sui decessi e sulle cause di morte. per la popolazione: istat, rilevazione sulla popolazione residente comunale."
+  },
+  "12SER002_SOU": {
+   "name": "istat - indagine sugli interventi e i servizi sociali dei comuni singoli e associati"
+  },
+  "02IST001_SOU": {
+   "name": "istat - elaborazione su dati ministero dell'istruzione e del merito"
+  },
+  "02IST002-N22_SOU": {
+   "name": "istat - rilevazione sulle forze di lavoro"
+  },
+  "02IST003P-N22_SOU": {
+   "name": "istat - rilevazione sulle forze di lavoro"
+  },
+  "02IST004_SOU": {
+   "name": "ministero dell'istruzione; ministero dell'università e ricerca"
+  },
+  "02IST006-N22_SOU": {
+   "name": "istat - rilevazione sulle forze di lavoro"
+  },
+  "02IST007-N22_SOU": {
+   "name": "istat - rilevazione sulle forze di lavoro"
+  },
+  "02IST010P_SOU": {
+   "name": "invalsi - rilevazioni nazionali sugli apprendimenti"
+  },
+  "02IST011P_SOU": {
+   "name": "invalsi - rilevazioni nazionali sugli apprendimenti"
+  },
+  "03LAV001-N22_SOU": {
+   "name": "istat - rilevazione sulle forze di lavoro"
+  },
+  "03LAV002-N22_SOU": {
+   "name": "istat - rilevazione sulle forze di lavoro"
+  },
+  "03LAV007_SOU": {
+   "name": "inail"
+  },
+  "03LAV003P-N22_SOU": {
+   "name": "istat - rilevazione sulle forze di lavoro"
+  },
+  "03LAV006P-N22_SOU": {
+   "name": "istat - rilevazione sulle forze di lavoro"
+  },
+  "03LAV004P_SOU": {
+   "name": "istat - elaborazioni su dati inps - osservatorio sui lavoratori dipendenti"
+  },
+  "04BEC001P_SOU": {
+   "name": "istituto tagliacarne - stime provinciali degli aggregati macroeconomici"
+  },
+  "04BEC002P_SOU": {
+   "name": "istat - elaborazioni su dati inps - osservatorio sui lavoratori dipendenti"
+  },
+  "04BEC005P_SOU": {
+   "name": "istat - statistiche della previdenza e dell'assistenza sociale"
+  },
+  "04BEC006P_SOU": {
+   "name": "istat - statistiche della previdenza e dell'assistenza sociale"
+  },
+  "04BEC007P_SOU": {
+   "name": "Istituto Tagliacarne: Stime provinciali degli aggregati macroeconomici"
+  },
+  "04BEC009P_SOU": {
+   "name": "banca d'italia - centrale dei rischi"
+  },
+  "05REL008_SOU": {
+   "name": "istat - censimento sulle istituzioni non profit; registro statistico delle istituzioni non profit"
+  },
+  "05REL007P_SOU": {
+   "name": "istat - indagine sull'inserimento degli alunni con disabilità nelle scuole primarie e secondarie di 1° grado, statali e non statali"
+  },
+  "06POL001_SOU": {
+   "name": "ministero dell'interno - -"
+  },
+  "06POL001P_SOU": {
+   "name": "ministero dell'interno"
+  },
+  "06POL002P_SOU": {
+   "name": "istat - elaborazione su dati ministero dell'interno - anagrafe degli amministratori locali"
+  },
+  "06POL003P_SOU": {
+   "name": "istat - elaborazione su dati ministero dell'interno - anagrafe degli amministratori locali"
+  },
+  "06POL012P_SOU": {
+   "name": "istat - elaborazione su dati ministero della giustizia, dipartimento amministrazione penitenziaria"
+  },
+  "06POL009P_SOU": {
+   "name": "istat - elaborazione su dati ministero dell'economia e delle finanze"
+  },
+  "06POL007P_SOU": {
+   "name": "istat - elaborazione su dati ministero dell'economia e delle finanze"
+  },
+  "07SIC001P_SOU": {
+   "name": "istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)"
+  },
+  "07SIC007P_SOU": {
+   "name": "istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)"
+  },
+  "07SIC004P_SOU": {
+   "name": "istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)"
+  },
+  "07SIC005P_SOU": {
+   "name": "istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)"
+  },
+  "07SIC006P_SOU": {
+   "name": "istat - elaborazione su dati ministero dell'interno - sdi (sistema di indagine)"
+  },
+  "07SIC008P_SOU": {
+   "name": "istat - rilevazione degli incidenti stradali con lesione a persone"
+  },
+  "09PAE002_SOU": {
+   "name": "istat - indagine sui musei e le istituzioni similari"
+  },
+  "09PAE008_SOU": {
+   "name": "istat - rilevazione delle aziende agrituristiche"
+  },
+  "09PAE009_SOU": {
+   "name": "Istat: Elaborazione su dati Indagine Dati ambientali nelle città, Basi territoriali dei censimenti"
+  },
+  "10AMB001P_SOU": {
+   "name": "istat - indagine dati ambientali nelle città"
+  },
+  "10AMB002P_SOU": {
+   "name": "istat - indagine dati ambientali nelle città"
+  },
+  "10AMB025_SOU": {
+   "name": "Copernicus - European Union's Earth Observation Programme: Gridded dataset di rianalisi climatica, ERA5 hourly data"
+  },
+  "10AMB026_SOU": {
+   "name": "Copernicus - European Union's Earth Observation Programme: Gridded dataset di rianalisi climatica, ERA5 hourly data"
+  },
+  "10AMB027_SOU": {
+   "name": "Copernicus - European Union's Earth Observation Programme: Gridded dataset di rianalisi climatica, ERA5 hourly data"
+  },
+  "10AMB011_SOU": {
+   "name": "ispra - dissesto idrogeologico in italia: pericolosità e indicatori di rischio"
+  },
+  "10AMB012_SOU": {
+   "name": "ispra - dissesto idrogeologico in italia: pericolosità e indicatori di rischio"
+  },
+  "10AMB003_SOU": {
+   "name": "istat - censimento delle acque per uso civile"
+  },
+  "10AMB014_SOU": {
+   "name": "istat - elaborazione su dati ministero dell'ambiente e della sicurezza energetica"
+  },
+  "10AMB008_SOU": {
+   "name": "istat - indagine dati ambientali nelle città"
+  },
+  "10AMB024P_SOU": {
+   "name": "istat - elaborazione su dati ispra"
+  },
+  "10AMB017_SOU": {
+   "name": "istat - elaborazione su dati ispra"
+  },
+  "10AMB016_SOU": {
+   "name": "terna s.p.a. - statistica annuale della produzione e del consumo di energia elettrica in italia"
+  },
+  "11RIC002_SOU": {
+   "name": "ocse - database regpat"
+  },
+  "11RIC022_SOU": {
+   "name": "istat - rilevazione sulle tecnologie dell'informazione e della comunicazione nelle pubbliche amministrazioni"
+  },
+  "11RIC025_SOU": {
+   "name": "istat - iscrizioni e cancellazioni all'anagrafe per trasferimento di residenza e censimento permanente della popolazione"
+  },
+  "11RIC004P_SOU": {
+   "name": "istat - registro statistico delle unità locali (asia ul)"
+  },
+  "12SER007_SOU": {
+   "name": "istat - elaborazione su dati autorità di regolazione per energia reti e ambiente (arera)"
+  },
+  "12SER008_SOU": {
+   "name": "istat - indagine dati ambientali nelle città"
+  },
+  "12SER020_SOU": {
+   "name": "istat - elaborazione su dati agcom"
+  },
+  "12SER024_SOU": {
+   "name": "istat - elaborazione su dati ispra"
+  },
+  "12SER022_SOU": {
+   "name": "istat - elaborazione su dati ministero della salute"
+  },
+  "12SER025_SOU": {
+   "name": "istat - elaborazioni su dati delle schede di dimissione ospedaliera (sdo) del ministero della salute"
+  },
+  "12SER002P_SOU": {
+   "name": "istat - elaborazione su dati di iqvia (onekey database)"
+  },
+  "12SER003P_SOU": {
+   "name": "Istat: Elaborazione su dati Ministero della Salute"
+  },
+  "09PAE009-N25_SOU": {
+   "name": "istat - elaborazione su dati indagine dati ambientali nelle città, basi territoriali dei censimenti"
+  },
+  "10AMB018P_SOU": {
+   "name": "ispra - consumo di suolo, dinamiche territoriali e servizi ecosistemici"
+  },
+  "12SER003P-N25_SOU": {
+   "name": "istat - elaborazione su dati ministero della salute"
+  },
+  "09PAE009-N25": {
+   "name": "superficie in m2 delle aree di verde storico e parchi urbani di notevole interesse pubblico (d.lgs. 42/2004) nei comuni capoluogo di provincia, per 100 m2 di superficie urbanizzata (centri e nuclei abitati rilevati dal censimento della popolazione 2021)."
+  },
+  "10AMB018P": {
+   "name": "percentuale di suolo impermeabilizzato sul totale della superficie territoriale."
+  },
+  "12SER003P-N25": {
+   "name": "posti letto (ordinari, in day hospital e in day surgery) in istituti di cura pubblici e privati accreditati per 10.000 abitanti."
+  },
+  "04BEC011P_SOU": {
+   "name": "Istat - Banca dati reddituale integrata (BDR-I) e Registro statistico di base degli individui delle famiglie e delle convivenze (RBI)"
+  },
+  "05REL011P_SOU": {
+   "name": "Istat - Censimento permanente della popolazione e delle abitazioni"
+  },
+  "05REL012P_SOU": {
+   "name": "Istat - Censimento permanente della popolazione e delle abitazioni"
+  },
+  "05REL013P_SOU": {
+   "name": "Istat - Censimento permanente della popolazione e delle abitazioni"
+  },
+  "07SIC020P_SOU": {
+   "name": "Istat - Censimento permanente della popolazione e delle abitazioni"
+  },
+  "07SIC022P_SOU": {
+   "name": "Istat - Censimento permanente della popolazione e delle abitazioni"
+  },
+  "08BSO001P_SOU": {
+   "name": "Istat - Censimento permanente della popolazione e delle abitazioni"
+  },
+  "09PAE004_SOU": {
+   "name": "Istat - Elaborazione su dati Censimento generale dell'agricoltura, Censimento generale della popolazione e delle abitazioni, Basi territoriali dei censimenti"
+  },
+  "09PAE005_SOU": {
+   "name": "Istat - Elaborazione su dati Censimento generale dell'agricoltura, Censimento generale della popolazione e delle abitazioni, Basi territoriali dei censimenti"
+  },
+  "04BEC011P": {
+   "name": "Reddito calcolato come somma del reddito disponibile (al netto dellIrpef) di tutti i percettori della famiglia divisa per la scala di equivalenza OCSE modificata. Il reddito è attribuito a ciascun componente familiare, inclusi i non percettori. Il valore mediano è calcolato sulla distribuzione individuale. Si considerano i redditi di fonte amministrativa fiscale, previdenziale e assistenziale, ma non i redditi finanziari non presenti nelle fonti fiscali, quelli soggetti a tassazione separata, irregolari o prodotti all'estero."
+  },
+  "05REL011P": {
+   "name": "Percentuale di persone di 14 anni e più che (oltre alle persone con cui convivono) hanno altri parenti a cui tengono particolarmente e sui quali possono contare sul totale delle persone di 14 anni e più."
+  },
+  "05REL012P": {
+   "name": "Percentuale di persone di 14 anni e più che hanno uno o più amici su cui poter contare in caso di bisogno (esclusi i parenti) sul totale delle persone di 14 anni e più"
+  },
+  "05REL013P": {
+   "name": "Percentuale di persone di 14 anni e più che, escludendo i parenti (propri o del coniuge/partner), hanno una o più persone o famiglie che abitano vicino a loro e sulle quali possono contare in caso di necessità sul totale delle persone di 14 anni e più"
+  },
+  "07SIC020P": {
+   "name": "Percentuale di persone di 14 anni e più che si sentono molto o abbastanza sicure camminando per la strada al buio da sole nella zona in cui vivono sul totale delle persone di 14 anni e più."
+  },
+  "07SIC022P": {
+   "name": "Percentuale di famiglie che dichiarano che, nella zona in cui abitano, il rischio di criminalità è molto o abbastanza sul totale delle famiglie"
+  },
+  "08BSO001P": {
+   "name": "Percentuale di persone di 14 anni e più che hanno espresso un punteggio di soddisfazione per la vita tra 8 e 10 (su una scala tra 0 e 10) sul totale delle persone di 14 anni e più."
+  },
+  "09PAE004": {
+   "name": "Incidenza delle unità di analisi (regioni agrarie) classificate come affette dal fenomeno sul totale della superficie territoriale."
+  },
+  "09PAE005": {
+   "name": "Incidenza delle unità di analisi (regioni agrarie) classificate come affette dal fenomeno sul totale della superficie territoriale."
+  }
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:36:38Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_BES_UNIT_MEASURE/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Unità di misura",
+ "codes": {
+  "AVG_AGE": {
+   "name": "Età media"
+  },
+  "AVG_DAYS": {
+   "name": "Durata media effettiva in giorni"
+  },
+  "AVG_PWB": {
+   "name": "Punteggi medi tra 0 e 100, con migliori condizioni di benessere psicologico al crescere del valore medio"
+  },
+  "AVG_SPWB": {
+   "name": "Punteggi medi standardizzati tra 0 e 100, con migliori condizioni di benessere psicologico al crescere del valore medio"
+  },
+  "AVG_SCORE": {
+   "name": "Valore medio, con punteggio da 0 a 10"
+  },
+  "ASCERT": {
+   "name": "Rapporto % tra ammontare delle riscossioni in conto competenza e le entrate accertate"
+  },
+  "BADDEBTS": {
+   "name": "Rapporto % tra nuove sofferenze (prestiti a soggetti dichiarati insolventi o difficili da recuperare) nell'anno e lo stock dei prestiti non in sofferenza nell'anno"
+  },
+  "BUFOR": {
+   "name": "Superficie forestale (boscata e non boscata) percorsa dal fuoco per 1.000 km quadrati"
+  },
+  "COP_HEAT": {
+   "name": "Giorni nell’anno in cui la temperatura massima è superiore al 90° percentile della distribuzione nel periodo climatologico di riferimento, per almeno sei giorni consecutivi"
+  },
+  "COP_HVYRAIN": {
+   "name": "Giorni dell’anno in cui la cumulata giornaliera delle precipitazioni supera o è uguale al valore di 50mm"
+  },
+  "COP_NORAIN": {
+   "name": "Massimo di giorni consecutivi nell’anno con precipitazione giornaliera inferiore o uguale a 1 mm"
+  },
+  "CVRY2007": {
+   "name": "Spesa in ricerca e sviluppo, prospezione e valutazione mineraria, originali di opere artistiche, letterarie o d'intrattenimento"
+  },
+  "DICH_PC": {
+   "name": "Rapporto tra il reddito disponibile lordo delle famiglie consumatrici e il numero totale di persone residenti (in euro correnti)"
+  },
+  "DIH_PC": {
+   "name": "Rapporto tra il reddito lordo disponibile delle famiglie (consumatrici + produttrici) aggiustato (ovvero inclusivo del valore dei servizi in natura forniti dalle istituzioni pubbliche e senza fini di lucro) e il numero totale di persone residenti (in euro)"
+  },
+  "EL_CUTS": {
+   "name": "Numero medio di interruzioni accidentali lunghe (interruzioni senza preavviso e superiori ai 3 minuti) del servizio elettrico per utente"
+  },
+  "EMPL_4": {
+   "name": "Per 10.000 occupati (al netto delle forze armate)"
+  },
+  "EURO_PC": {
+   "name": "Euro pro capite"
+  },
+  "EURO_PENS": {
+   "name": "Rapporto tra l'importo complessivo delle pensioni erogate nell'anno (in euro) e il numero dei pensionati"
+  },
+  "EUROADS_D": {
+   "name": "Rapporto % tra numero morti in incidenti su strade extraurbane (statali, regionali, provinciali, comunali) e totale incidenti su strade extraurbane"
+  },
+  "HHLD_3": {
+   "name": "Per 1.000 famiglie"
+  },
+  "HL_INC": {
+   "name": "Rapporto fra il reddito equivalente totale ricevuto dal 20% della popolazione con il più alto reddito e quello ricevuto dal 20% della popolazione con il più basso reddito"
+  },
+  "HOU_ASSETS": {
+   "name": "Rapporto (in migliaia di euro) tra l’ammontare totale del patrimonio delle famiglie (attività reali e finanziarie) e il numero delle famiglie residenti"
+  },
+  "I_ACCSCHOOL": {
+   "name": "Incidenza % edifici scolastici accessibili sul totale degli edifici scolastici. Si intendono tutte le caratteristiche a norma (ascensori, bagni, porte, scale) e la eventuale disponibilità di rampe esterne e/o servoscala"
+  },
+  "I_ADMY": {
+   "name": "Incidenza % amministratori di età inferiore ai 40 anni sul totale degli amministratori comunali di origine elettiva"
+  },
+  "I_ARTCOV": {
+   "name": "Incidenza % suolo impermeabilizzato sul totale della superficie territoriale"
+  },
+  "I_COBATH": {
+   "name": "Incidenza % coste balneabili autorizzate sul totale della linea litoranea"
+  },
+  "I_EMPAGE": {
+   "name": "Incidenza % sul totale degli occupati aventi stessa classe di età"
+  },
+  "I_EMPLOY": {
+   "name": "Incidenza % sul totale degli occupati"
+  },
+  "I_FLOOD": {
+   "name": "Incidenza % popolazione residente in aree a pericolosità idraulica media (tempo di ritorno 100-200 anni) sul totale della popolazione residente"
+  },
+  "I_HHOLD": {
+   "name": "Incidenza % famiglie sul totale delle famiglie residenti"
+  },
+  "I_HHOLDSIC": {
+   "name": "Incidenza % famiglie che dichiarano molto o abbastanza rischio di criminalità nella zona in cui vivono sul totale delle famiglie residenti"
+  },
+  "I_HHVHCN": {
+   "name": "Incidenza % famiglie che risiedono in una zona servita da una connessione di nuova generazione ad altissima capacità (VHCN) sul totale delle famiglie residenti"
+  },
+  "I_HOSPANREG": {
+   "name": "Incidenza % residenti ricoverati in altra regione per ricoveri ordinari acuti sul totale dei residenti ricoverati"
+  },
+  "I_HQUAL": {
+   "name": "Incidenza % occupati che possiedono un titolo di studio superiore a quello maggiormente posseduto per svolgere quella professione sul totale degli occupati"
+  },
+  "I_INNOV": {
+   "name": "Incidenza % imprese che hanno introdotto innovazioni tecnologiche (di prodotto e processo), organizzative e di marketing sul totale delle imprese con almeno 10 addetti"
+  },
+  "I_LESSWAGE": {
+   "name": "Incidenza % dipendenti con una retribuzione oraria inferiore a 2/3 di quella mediana sul totale dei dipendenti"
+  },
+  "I_LSLIDE": {
+   "name": "Incidenza % popolazione residente in aree con pericolosità da frane elevata e molto elevata sul totale della popolazione residente"
+  },
+  "I_MUNONLINE": {
+   "name": "Incidenza % Comuni che erogano online almeno un servizio rivolto alle famiglie o agli individui ad un livello che consente l'avvio e la conclusione per via telematica dell'intero iter (incluso l’eventuale pagamento on line)"
+  },
+  "I_NONPART": {
+   "name": "Rapporto (disoccupati + inattivi disponibili) : (forze lavoro (occupati + disoccupati) + inattivi disponibili), riferito alla popolazione avente stessa classe di età"
+  },
+  "I_NSJOB": {
+   "name": "Incidenza % occupati in lavori instabili al tempo t0 (dipendenti a termine + collaboratori) che a un anno di distanza svolgono un lavoro stabile (dipendenti a tempo indeterminato) sul totale degli occupati in lavori instabili al tempo t0"
+  },
+  "I_ONLINE": {
+   "name": "Incidenza % imprese che nel corso dell'anno precedente hanno venduto via web a clienti finali (B2C) sul totale delle imprese con almeno 10 addetti"
+  },
+  "I_PENS": {
+   "name": "Incidenza % pensionati che percepiscono una pensione lorda mensile inferiore a 500 euro sul totale dei pensionati"
+  },
+  "I_PEOPLE": {
+   "name": "Incidenza % persone sul totale delle persone residenti"
+  },
+  "I_POLLUT": {
+   "name": "Incidenza % carichi inquinanti confluiti in impianti secondari o avanzati, in abitanti equivalenti rispetto ai carichi complessivi urbani (Aetu) generati"
+  },
+  "I_POV": {
+   "name": "Incidenza % persone a rischio di povertà sul totale delle persone residenti"
+  },
+  "I_PRISON": {
+   "name": "Percentuale di detenuti presenti in istituti di detenzione sul totale dei posti disponibili definiti dalla capienza regolamentare"
+  },
+  "I_PRIVEMP": {
+   "name": "Rapporto tra la retribuzione totale annua (al lordo Irpef) dei lavoratori dipendenti del settore privato non agricolo assicurati presso l'Inps e il numero dei lavoratori dipendenti (in euro)"
+  },
+  "I_QAIR25": {
+   "name": "Incidenza % misurazioni valide superiori al valore di riferimento per la salute (10 µg/m³) sul totale delle misurazioni valide delle concentrazioni medie annuali di PM2,5"
+  },
+  "I_QAIRND": {
+   "name": "Incidenza % centraline dei comuni capoluogo di provincia con misurazioni valide che hanno superato il valore limite annuo previsto per l'NO2 (40 µg/m³)"
+  },
+  "I_QAIRPM": {
+   "name": "Incidenza % centraline dei comuni capoluogo di provincia con misurazioni valide che hanno registrato più di 35 giorni/anno di superamenti del valore limite giornaliero previsto per il PM10 (50 µg/m³)"
+  },
+  "I_RDGDP": {
+   "name": "Percentuale di spesa per attività di ricerca e sviluppo intra muros svolte dalle imprese, istituzioni pubbliche, Università (pubbliche e private) e dal settore in rapporto al PIL"
+  },
+  "I_RENEW": {
+   "name": "Incidenza % consumi di energia elettrica coperti da fonti rinnovabili sul totale dei consumi interni lordi"
+  },
+  "I_RESAGE": {
+   "name": "Incidenza % sul totale delle persone residenti aventi stessa classe di età"
+  },
+  "I_RESAGE2029": {
+   "name": "Incidenza sul totale delle persone residenti aventi 20-29 anni, per mille"
+  },
+  "I_RURAB": {
+   "name": "Incidenza % aree rurali erose da abbandono sul totale delle aree rurali"
+  },
+  "I_RURUS": {
+   "name": "Incidenza % aree rurali erose da dispersione urbana sul totale delle aree rurali"
+  },
+  "I_SCOTRA": {
+   "name": "Incidenza % utenti che hanno espresso un voto uguale o superiore a 8 per tutti i mezzi di trasporto che utilizzano abitualmente (più volte a settimana) sul totale degli utenti assidui aventi stessa classe di età"
+  },
+  "I_SYUS": {
+   "name": "Incidenza % sul totale degli studenti della medesima classe scolastica"
+  },
+  "I_TAREA": {
+   "name": "Incidenza dei siti di interesse nazionale (Sin) e dei siti di competenza delle regioni sulla superficie territoriale sulla superficie territoriale, valori per 1.000"
+  },
+  "I_TETCW": {
+   "name": "Incidenza % dipendenti a tempo determinato e collaboratori che hanno iniziato l'attuale lavoro da almeno 5 anni sul totale dei dipendenti a tempo determinato e collaboratori"
+  },
+  "I_TPROT": {
+   "name": "Incidenza % aree naturali protette terrestri incluse nell'elenco ufficiale delle aree protette (Euap) o appartenenti alla Rete Natura 2000 sul totale della superficie territoriale"
+  },
+  "I_UNIVCOH": {
+   "name": "Incidenza % diplomati iscritti per la prima volta all'universita (tasso specifico di coorte)"
+  },
+  "I_VOTERS": {
+   "name": "Incidenza % persone che hanno votato alle ultime elezioni del Parlamento europeo sul totale degli aventi diritto"
+  },
+  "I_VOTERS_RC": {
+   "name": "Incidenza % persone che hanno votato alle elezioni dei Consigli regionali sul totale degli aventi diritto"
+  },
+  "I_WALOSS": {
+   "name": "Incidenza % volume immesso in rete sul totale volume erogato autorizzato"
+  },
+  "I_WASTE": {
+   "name": "Incidenza % rifiuti urbani conferiti in discarica (compresi i flussi di rifiuti urbani in ingresso e in uscita da altre regioni) sul totale dei rifiuti urbani raccolti"
+  },
+  "I_WOMCHI": {
+   "name": "Tasso di occupazione delle donne di 25-49 anni con almeno un figlio in età 0-5 anni sul tasso di occupazione delle donne di 25-49 anni senza figli, per 100"
+  },
+  "I_WOMEL": {
+   "name": "Incidenza % donne sul totale degli eletti"
+  },
+  "I_WOMEN": {
+   "name": "Incidenza % donne sul totale delle donne residenti aventi stessa classe di età"
+  },
+  "I_WOMHWT": {
+   "name": "Tempo dedicato al lavoro familiare dalla donna di 25-44 anni sul totale del tempo dedicato al lavoro familiare da entrambi i partner ambedue occupati per 100"
+  },
+  "I_WOMME": {
+   "name": "Incidenza % donne sul totale dei componenti"
+  },
+  "I_WOMPAR": {
+   "name": "Incidenza % donne sul totale delle donne residenti aventi stessa classe di età che hanno o hanno avuto un partner"
+  },
+  "I_WSEP": {
+   "name": "Incidenza % rifiuti urbani oggetto di raccolta differenziata sul totale dei rifiuti urbani raccolti"
+  },
+  "I_YRETR": {
+   "name": "Rapporto % tra numero medio di giornate di lavoro effettivamente retribuite nell'anno a un lavoratore dipendente assicurato Inps e numero teorico delle giornate retribuite in un anno a un lavoratore dipendente occupato a tempo pieno (312 giorni)"
+  },
+  "IDX_IT": {
+   "name": "Indice (Italia 2010=100)"
+  },
+  "INHAB_3": {
+   "name": "Per 1.000 abitanti"
+  },
+  "INHAB_3AGE": {
+   "name": "Per 1.000 abitanti aventi stessa classe di età"
+  },
+  "INHAB_4": {
+   "name": "Per 10.000 abitanti"
+  },
+  "INHAB_5": {
+   "name": "Per 100.000 abitanti"
+  },
+  "INHAB_6": {
+   "name": "Per milioni di abitanti"
+  },
+  "INHAB_KG": {
+   "name": "Kg per abitante"
+  },
+  "INHAB_VAL": {
+   "name": "Valori per abitante"
+  },
+  "LIVBIR_3": {
+   "name": "Per 1.000 nati vivi residenti"
+  },
+  "MIGGRAD": {
+   "name": "Tasso di migratorietà: rapporto tra il saldo migratorio (differenza tra iscritti e cancellati per trasferimento di residenza) e i residenti con titolo di studio terziario (laurea, AFAM, dottorato) per 1.000"
+  },
+  "MINUT": {
+   "name": "Minuti"
+  },
+  "MREXT": {
+   "name": "Volume di risorse minerali non energetiche estratte (metri cubi) per km quadrato"
+  },
+  "RS_2P": {
+   "name": "Tassi standardizzati con la popolazione europea al 2013 per 100 persone aventi stessa classe di età"
+  },
+  "RS_4R": {
+   "name": "Tassi standardizzati con la popolazione europea al 2013 per 10.000 residenti aventi stessa classe di età"
+  },
+  "SQKM_2": {
+   "name": "Per 100 km quadrati"
+  },
+  "SQKM2_WV": {
+   "name": "Per 100 km quadrati ponderato per il numero dei visitatori"
+  },
+  "SQM_INHAB": {
+   "name": "Metri quadrati per abitante"
+  },
+  "TNWH_PC": {
+   "name": "Rapporto tra il totale della ricchezza netta delle famiglie e il numero totale di persone residenti (in euro correnti)"
+  },
+  "TON_6": {
+   "name": "Milioni di tonnellate"
+  },
+  "TONCO2_INHAB": {
+   "name": "Tonnellate di CO2 equivalente per abitante"
+  },
+  "UNBUILD": {
+   "name": "Costruzioni abusive per 100 costruzioni autorizzate dai Comuni."
+  },
+  "URBAREA": {
+   "name": "Per 100 metri quadrati di superficie urbanizzata"
+  },
+  "YRS_AVG": {
+   "name": "Numero medio di anni che un bambino che nasce in un certo anno di calendario può aspettarsi di vivere"
+  },
+  "YRS_AVG65": {
+   "name": "Numero medio di anni che una persona di 65 anni può aspettarsi di vivere senza subire limitazioni nelle attività per problemi di salute"
+  },
+  "YRS_AVGG": {
+   "name": "Numero medio di anni che un bambino che nasce in un certo anno di calendario può aspettarsi di vivere in buone condizioni di salute"
+  },
+  "POP_SCW": {
+   "name": "Percentuale di popolazione residente nei comuni con raccolta differenziata superiore e uguale al 65%."
+  },
+  "HOSP_REG": {
+   "name": "Rapporto percentuale tra le dimissioni ospedaliere effettuate in regioni diverse da quella di residenza e il totale delle dimissioni dei residenti nella regione."
+  },
+  "I_DOCT": {
+   "name": "Incidenza % medici di medicina generale con un numero di pazienti oltre la soglia massima di 1500 assistiti prevista dal contratto dei medici di medicina generale"
+  },
+  "AVG_NUMB_USER": {
+   "name": "Numero medio per utente"
+  },
+  "AVG_NY": {
+   "name": "Numero medio di anni"
+  },
+  "DAYS": {
+   "name": "Numero di giorni"
+  },
+  "EURO": {
+   "name": "Euro"
+  },
+  "KG_PER_INHA": {
+   "name": "Kg per abitante"
+  },
+  "M2_PER_INHA": {
+   "name": "M2 per abitante"
+  },
+  "MICROGRAMS_PER_M3": {
+   "name": "Microgrammi per m3"
+  },
+  "PER_100_KM2": {
+   "name": "Per 100 km2"
+  },
+  "PER_100_M2": {
+   "name": "Per 100 m2"
+  },
+  "PER_100THOU_INHA": {
+   "name": "Per 100.000 abitanti"
+  },
+  "PER_10THOU_EMPL": {
+   "name": "Per 10.000 occupati"
+  },
+  "PER_10THOU_INHA": {
+   "name": "Per 10.000 abitanti"
+  },
+  "PER_1THOU_LBIRTHS": {
+   "name": "Per 1.000 nati vivi"
+  },
+  "PER_1THOU_RESGRAD": {
+   "name": "Per 1.000 laureati residenti"
+  },
+  "PER_MILLION_INHA": {
+   "name": "Per milione di abitanti"
+  },
+  "SPEC_COHORT_RATE": {
+   "name": "Tasso specifico di coorte"
+  },
+  "STA_RA_PER_10THOU": {
+   "name": "Tassi standardizzati per 10.000 residenti"
+  },
+  "VAL_PER_INHA": {
+   "name": "Valori per abitante"
+  },
+  "VAL_PERC": {
+   "name": "Valori percentuali"
+  },
+  "DECILE_ASCEND": {
+   "name": "classi di decili  (1= minima; 10=  massima)"
+  },
+  "PER_100_INHA": {
+   "name": "Per 100 abitanti"
+  },
+  "VENTILE_ASCEND": {
+   "name": "classi di ventili (1 =  minima; 20 =  massima)"
+  }
+ }
+}

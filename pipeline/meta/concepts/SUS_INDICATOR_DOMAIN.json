@@ -1,0 +1,26 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:34:58Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/conceptscheme/IT1/SUS_INDICATOR_DOMAIN/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Indicatori di sostenibilità",
+ "concepts": {
+  "DATA_TYPE": "Indicatore",
+  "NOTE_DATA_TYPE": "Indicatore",
+  "DOMAIN": "Dominio",
+  "NOTE_DOMAIN": "Dominio",
+  "SEX": "Sesso",
+  "NOTE_SEX": "Sesso",
+  "EDITION": "Edizione",
+  "NOTE_EDITION": "Edizione",
+  "NOTE_DATA_TYPE_DESCR": "Descrizione indicatore",
+  "W_GEO_TERRIT_CODE": "Codice territoriale BES",
+  "NOTE_DATA_TYPE_SOURCE": "Fonte",
+  "NOTE_INDIC_POLAR": "Polarità dell'indicatore",
+  "DATA_REF_PERIOD": "Periodo di riferimento dei dati"
+ }
+}
