@@ -28,8 +28,8 @@
     "u": "%"
    },
    "valueNote": "ottobre 2026",
-   "title": "Il tasso di disoccupazione: 6,5% a ottobre 2026",
-   "reading": "Il tasso di disoccupazione è a 6,5% (ottobre 2026). Dal gennaio 2004 il massimo è stato 13,1% (novembre 2014), il minimo 5,5% (gennaio 2026).",
+   "title": "La disoccupazione più alta di un anno fa: 6,5% a ottobre 2026",
+   "reading": "Un anno prima era 5,7% (ottobre 2025). Dal gennaio 2004 il massimo è stato 13,1% (novembre 2014), il minimo 5,5% (gennaio 2026).",
    "viz": {
     "type": "line",
     "periods": [
@@ -2770,6 +2770,37 @@
       "6,1%"
      ]
     ]
+   },
+   "regional": {
+    "label": "Il tasso di disoccupazione",
+    "period": "2025",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "values": {
+     "piedmont": 6.0332,
+     "aosta-valley": 3.8933,
+     "liguria": 4.6636,
+     "lombardy": 2.9576,
+     "veneto": 3.4206,
+     "friuli-venezia-giulia": 4.6039,
+     "emilia-romagna": 4.1056,
+     "trentino-south-tyrol": 2.0073,
+     "tuscany": 4.3013,
+     "umbria": 4.5544,
+     "marche": 5.0769,
+     "lazio": 5.5136,
+     "abruzzo": 6.5477,
+     "molise": 6.1879,
+     "campania": 13.9448,
+     "apulia": 10.0135,
+     "basilicata": 5.3169,
+     "calabria": 9.8321,
+     "sicily": 12.1664,
+     "sardinia": 9.2595
+    },
+    "italia": 6.1478
    },
    "method": "Classifica delle regioni nell'ultimo periodo. Nord = 8 regioni settentrionali, Mezzogiorno = 8 regioni del Sud e Isole; medie di ripartizione ponderate per popolazione.",
    "period": "2025"

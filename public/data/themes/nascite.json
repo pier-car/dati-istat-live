@@ -27,7 +27,7 @@
     "d": 2
    },
    "valueNote": "2025",
-   "title": "Mai così in basso: il numero medio di figli per donna al minimo storico",
+   "title": "La fecondità al minimo dal 2002: 1,14 nel 2025",
    "reading": "Il numero medio di figli per donna scende a 1,14 (2025): il valore più basso dal 2002, inizio della serie.",
    "viz": {
     "type": "line",
@@ -454,6 +454,36 @@
       "1,14"
      ]
     ]
+   },
+   "regional": {
+    "label": "Il numero medio di figli per donna",
+    "period": "2025",
+    "fmt": {
+     "d": 2
+    },
+    "values": {
+     "piedmont": 1.1,
+     "aosta-valley": 1.12,
+     "liguria": 1.11,
+     "lombardy": 1.16,
+     "veneto": 1.16,
+     "friuli-venezia-giulia": 1.15,
+     "emilia-romagna": 1.14,
+     "trentino-south-tyrol": 1.4,
+     "tuscany": 1.08,
+     "umbria": 1.06,
+     "marche": 1.11,
+     "lazio": 1.05,
+     "abruzzo": 1.07,
+     "molise": 1.02,
+     "campania": 1.22,
+     "apulia": 1.11,
+     "basilicata": 1.08,
+     "calabria": 1.19,
+     "sicily": 1.23,
+     "sardinia": 0.85
+    },
+    "italia": 1.14
    },
    "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
    "period": "2025"

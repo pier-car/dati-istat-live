@@ -1,0 +1,76 @@
+---
+import Base from "../../layouts/Base.astro";
+import Strip from "../../components/Strip.astro";
+import ShareBar from "../../components/ShareBar.astro";
+import { CATEGORIES, latest } from "../../lib/data";
+import { fmtDate, fmtNum, fmtPeriod } from "../../lib/format";
+import { REGION_LIST, diffText, inRegion, indicatorsFor, rankText, regionalBlocks, theRegion } from "../../lib/regions";
+import { u } from "../../lib/url";
+
+export function getStaticPaths() {
+  return REGION_LIST.map((r) => ({ params: { slug: r.slug }, props: { region: r } }));
+}
+const { region } = Astro.props;
+const blocks = regionalBlocks();
+const valuesOf = (theme: string) => Object.values(blocks.find((b) => b.theme === theme)!.block.values);
+const items = indicatorsFor(region.id);
+const groups = CATEGORIES.map((c) => ({ ...c, items: items.filter((i) => i.category === c.label) })).filter((g) => g.items.length);
+const date = latest()?.date;
+const head = `${theRegion(region)} in ${items.length} numeri`;
+const desc = `${head}: ` + items.slice(0, 3).map((i) => `${i.themeTitle.toLowerCase()} ${fmtNum(i.value, i.fmt)}`).join(", ") + ` e altri indicatori, confrontati con l'Italia. Dati ISTAT.`;
+const shareText = `${head} (dati ISTAT):\n` + items.map((i) => `• ${i.themeTitle}: ${fmtNum(i.value, i.fmt)}${i.comparable && i.italia !== null ? ` (Italia ${fmtNum(i.italia, i.fmt)})` : ""}`).join("\n");
+---
+<Base title={head} description={desc} current="regioni" ogImage={`og/regioni/${region.slug}.png`}>
+  <section class="hero hero-sm">
+    <div class="wrap">
+      <p class="mono"><a href={u("/regioni/")}>Regioni</a>{date && ` · dati aggiornati al ${fmtDate(date)}`}</p>
+      <h1>{theRegion(region)} <em>in {items.length} numeri</em></h1>
+      <p class="hero-lede">Gli ultimi dati ISTAT disponibili {inRegion(region)}, accanto al dato nazionale e alla posizione fra le 20 regioni. La posizione dice solo dove si colloca il valore, non se è un bene o un male: dipende dall'indicatore.</p>
+      <div class="region-tools">
+        <label class="region-pick">
+          <span class="mono">Cambia regione</span>
+          <select data-region-select aria-label="Scegli un'altra regione">
+            {REGION_LIST.map((r) => <option value={u(`/regioni/${r.slug}/`)} selected={r.id === region.id}>{r.name}</option>)}
+          </select>
+        </label>
+        <ShareBar title={head} text={shareText} />
+      </div>
+    </div>
+  </section>
+  {groups.map((g) => (
+    <section class="wrap region-area" aria-labelledby={`a-${g.id}`} style={`--accent:var(--s${g.color})`}>
+      <h2 id={`a-${g.id}`} class="area-title"><i aria-hidden="true"></i>{g.label}</h2>
+      <ul class="ind-list">
+        {g.items.map((it) => {
+          const diff = diffText(it);
+          return (
+            <li class="ind">
+              <p class="mono">{it.themeTitle} · {fmtPeriod(it.period)}</p>
+              <h3>{it.label}</h3>
+              <p class="ind-num">{fmtNum(it.value, it.fmt)}</p>
+              <p class="ind-cmp">
+                {it.comparable && it.italia !== null ? <>Italia <strong>{fmtNum(it.italia, it.fmt)}</strong>{diff && <> · {diff}</>}</> : <>Totale Italia {it.italia !== null ? fmtNum(it.italia, it.fmt) : "n.d."}</>}
+              </p>
+              <Strip it={it} values={valuesOf(it.theme)} />
+              <p class="ind-rank">{rankText(it)} <span class="mono">(min {fmtNum(it.min, it.fmt)} · max {fmtNum(it.max, it.fmt)})</span></p>
+              <a class="ind-link" href={u(`/temi/${it.theme}/#${it.cardId}`)}>Tutte le regioni e la fonte →</a>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  ))}
+  <section class="wrap region-area">
+    <h2 class="area-title">Le altre regioni</h2>
+    <ul class="region-grid">
+      {REGION_LIST.filter((r) => r.id !== region.id).map((r) => <li><a href={u(`/regioni/${r.slug}/`)}>{r.name}</a></li>)}
+    </ul>
+    <p class="mono note-src">Fonte: ISTAT, dataflow indicati in ogni tema · Elaborazione Istante. I valori sono quelli delle card territoriali dei temi, senza ulteriori calcoli.</p>
+  </section>
+</Base>
+<script>
+  import "../../scripts/share";
+  document.querySelector<HTMLSelectElement>("[data-region-select]")?.addEventListener("change", (e) => {
+    location.href = (e.currentTarget as HTMLSelectElement).value;
+  });
+</script>

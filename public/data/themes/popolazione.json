@@ -388,6 +388,36 @@
      ]
     ]
    },
+   "regional": {
+    "label": "La popolazione residente",
+    "period": "2026",
+    "fmt": {
+     "d": 0
+    },
+    "values": {
+     "piedmont": 4255006.0,
+     "aosta-valley": 122554.0,
+     "liguria": 1511988.0,
+     "lombardy": 10065694.0,
+     "veneto": 4857460.0,
+     "friuli-venezia-giulia": 1193496.0,
+     "emilia-romagna": 4477009.0,
+     "trentino-south-tyrol": 1090818.0,
+     "tuscany": 3659222.0,
+     "umbria": 850627.0,
+     "marche": 1479832.0,
+     "lazio": 5709444.0,
+     "abruzzo": 1267222.0,
+     "molise": 285940.0,
+     "campania": 5568703.0,
+     "apulia": 3865277.0,
+     "basilicata": 525281.0,
+     "calabria": 1827571.0,
+     "sicily": 4775194.0,
+     "sardinia": 1554490.0
+    },
+    "italia": 58942828.0
+   },
    "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
    "period": "2026"
   },

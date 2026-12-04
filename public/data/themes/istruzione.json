@@ -179,6 +179,37 @@
      ]
     ]
    },
+   "regional": {
+    "label": "La quota di laureati fra i 25 e i 39 anni",
+    "period": "2025",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "values": {
+     "piedmont": 29.0,
+     "aosta-valley": 29.6,
+     "liguria": 27.4,
+     "lombardy": 33.1,
+     "veneto": 33.3,
+     "friuli-venezia-giulia": 35.2,
+     "emilia-romagna": 35.8,
+     "trentino-south-tyrol": 28.3,
+     "tuscany": 31.5,
+     "umbria": 32.1,
+     "marche": 32.9,
+     "lazio": 35.4,
+     "abruzzo": 32.8,
+     "molise": 28.4,
+     "campania": 25.8,
+     "apulia": 27.0,
+     "basilicata": 28.8,
+     "calabria": 24.1,
+     "sicily": 22.7,
+     "sardinia": 22.8
+    },
+    "italia": 30.3
+   },
    "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
    "period": "2025"
   },
@@ -485,8 +516,8 @@
     "u": "%"
    },
    "valueNote": "2025",
-   "title": "La quota di laureati fra i 25 e i 39 anni: così basso non si vedeva dal 2023",
-   "reading": "La quota di laureati fra i 25 e i 39 anni è a 30,3% (2025). L'ultima volta che era a questo livello o più giù: 2023.",
+   "title": "La quota di laureati più bassa di un anno fa: 30,3% nel 2025",
+   "reading": "Un anno prima era 30,9% (2024). Dal 2018 il massimo è stato 30,9% (2024), il minimo 27,1% (2018).",
    "viz": {
     "type": "line",
     "periods": [

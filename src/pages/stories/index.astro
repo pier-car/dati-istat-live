@@ -9,11 +9,11 @@ const pkg = latest();
 const days = archive().filter((d) => !pkg || d.date !== pkg.date).slice(0, 30);
 const items = pkg ? pkg.themes.flatMap((t) => t.cards.map((c) => ({ card: c, color: t.color, date: pkg.date }))) : [];
 ---
-<Base title="Story di oggi" description="Le 9 story Instagram del giorno, in formato verticale 9:16, pronte da scaricare in MP4 e condividere." current="story">
+<Base title="Story di oggi" description="Le story del giorno sui dati ISTAT, in formato verticale 9:16, pronte da scaricare e condividere." current="story">
   <section class="wrap page">
     <p class="mono">Story di oggi{pkg && ` · ${fmtDate(pkg.date)}`}</p>
-    <h1>Nove story, pronte da pubblicare</h1>
-    <p class="prose">Formato 1080×1920, 10 secondi in loop, testo dentro l'area sicura di Instagram. Il video MP4 (H.264) viene generato ogni mattina; se non è ancora pronto, il pulsante registra la story direttamente nel browser (WebM) e salva anche l'immagine PNG. <a href={u("/come-usare-le-story/")}>Come usarle</a>.</p>
+    <h1>Le story di oggi, pronte da pubblicare</h1>
+    <p class="prose">Ogni grafico del giorno in formato verticale per Instagram, WhatsApp e TikTok: 10 secondi animati, con la fonte ISTAT sempre visibile. Tocca <strong>Condividi</strong> per inviarla direttamente, o <strong>Scarica</strong> per salvarla. <a href={u("/come-usare-le-story/")}>Come usarle</a>.</p>
     {pkg ? (
       <div class="stories-grid">
         {items.map((it) => (

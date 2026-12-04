@@ -27,7 +27,7 @@
     "d": 1
    },
    "valueNote": "2026",
-   "title": "Mai così in alto: l'indice di vecchiaia tocca il record",
+   "title": "L'indice di vecchiaia al massimo dal 2002: 216,3 nel 2026",
    "reading": "L'indice di vecchiaia vale 216,3 (2026): il valore più alto dal 2002, inizio della serie.",
    "viz": {
     "type": "line",
@@ -463,6 +463,36 @@
       "216,3"
      ]
     ]
+   },
+   "regional": {
+    "label": "L'indice di vecchiaia",
+    "period": "2026",
+    "fmt": {
+     "d": 1
+    },
+    "values": {
+     "piedmont": 248.3,
+     "aosta-valley": 237.4,
+     "liguria": 290.2,
+     "lombardy": 203.0,
+     "veneto": 221.4,
+     "friuli-venezia-giulia": 262.0,
+     "emilia-romagna": 218.6,
+     "trentino-south-tyrol": 168.5,
+     "tuscany": 251.7,
+     "umbria": 257.6,
+     "marche": 245.0,
+     "lazio": 209.6,
+     "abruzzo": 238.6,
+     "molise": 272.4,
+     "campania": 168.8,
+     "apulia": 219.7,
+     "basilicata": 250.2,
+     "calabria": 205.1,
+     "sicily": 192.0,
+     "sardinia": 299.7
+    },
+    "italia": 216.3
    },
    "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
    "period": "2026"

@@ -27,7 +27,7 @@
     "d": 2
    },
    "valueNote": "2025",
-   "title": "Mai così in basso: l'indice di mortalità stradale (morti ogni 100 incidenti) al minimo storico",
+   "title": "La mortalità stradale al minimo dal 2001: 1,62 nel 2025",
    "reading": "L'indice di mortalità stradale (morti ogni 100 incidenti) scende a 1,62 (2025): il valore più basso dal 2001, inizio della serie.",
    "viz": {
     "type": "line",
@@ -463,6 +463,36 @@
       "1,62"
      ]
     ]
+   },
+   "regional": {
+    "label": "L'indice di mortalità stradale (morti ogni 100 incidenti)",
+    "period": "2025",
+    "fmt": {
+     "d": 2
+    },
+    "values": {
+     "piedmont": 1.8405,
+     "aosta-valley": 2.7356,
+     "liguria": 0.9135,
+     "lombardy": 1.1295,
+     "veneto": 1.9294,
+     "friuli-venezia-giulia": 2.0792,
+     "emilia-romagna": 1.5348,
+     "trentino-south-tyrol": 1.7253,
+     "tuscany": 1.2088,
+     "umbria": 1.5306,
+     "marche": 1.6693,
+     "lazio": 1.4335,
+     "abruzzo": 2.1852,
+     "molise": 3.0738,
+     "campania": 2.1418,
+     "apulia": 1.689,
+     "basilicata": 3.9078,
+     "calabria": 2.2267,
+     "sicily": 2.084,
+     "sardinia": 2.7594
+    },
+    "italia": 1.6184
    },
    "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
    "period": "2025"

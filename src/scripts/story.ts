@@ -106,7 +106,7 @@ export async function shareStory(r: StoryRef, btn: HTMLButtonElement) {
     const file = mp4
       ? new File([mp4], fileName(r, "mp4"), { type: "video/mp4" })
       : new File([await pngBlob(r)], fileName(r, "png"), { type: "image/png" });
-    const url = location.origin + baseUrl(`/#${r.card.id}`);
+    const url = location.origin + baseUrl(`/temi/${r.card.theme}/#${r.card.id}`);
     const data: ShareData = { files: [file], title: r.card.title, text: `${r.card.title} — dati ISTAT rielaborati da Istante` };
     if (navigator.canShare?.(data)) {
       await navigator.share(data).catch(() => undefined);

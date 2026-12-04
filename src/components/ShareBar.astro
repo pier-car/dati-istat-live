@@ -1,0 +1,19 @@
+---
+/** Condivisione di una pagina: menu di sistema, WhatsApp, copia link. Il link è sempre quello della pagina. */
+interface Props { title: string; text: string; url?: string; label?: string }
+const { title, text, url, label = "Condividi" } = Astro.props;
+---
+<div class="sharebar" data-share data-title={title} data-text={text} data-url={url}>
+  <button class="btn icon" type="button" data-share-native>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" /></svg>
+    <span>{label}</span>
+  </button>
+  <a class="btn icon" data-share-wa href="https://wa.me/" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20z" /></svg>
+    <span>WhatsApp</span>
+  </a>
+  <button class="btn icon" type="button" data-share-copy>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" /></svg>
+    <span data-copy-label>Copia link</span>
+  </button>
+</div>

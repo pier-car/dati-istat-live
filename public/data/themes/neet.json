@@ -179,6 +179,37 @@
      ]
     ]
    },
+   "regional": {
+    "label": "La quota di giovani NEET (15-34 anni)",
+    "period": "2025",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "values": {
+     "piedmont": 10.2679,
+     "aosta-valley": 9.0035,
+     "liguria": 14.6511,
+     "lombardy": 9.9068,
+     "veneto": 9.4454,
+     "friuli-venezia-giulia": 10.3191,
+     "emilia-romagna": 9.5641,
+     "trentino-south-tyrol": 7.6521,
+     "tuscany": 10.9966,
+     "umbria": 10.0238,
+     "marche": 11.6483,
+     "lazio": 15.6421,
+     "abruzzo": 15.828,
+     "molise": 16.0366,
+     "campania": 26.1131,
+     "apulia": 22.8254,
+     "basilicata": 18.9678,
+     "calabria": 24.2809,
+     "sicily": 27.4734,
+     "sardinia": 18.5012
+    },
+    "italia": 15.5812
+   },
    "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
    "period": "2025"
   },
@@ -382,7 +413,7 @@
     "u": "%"
    },
    "valueNote": "2025",
-   "title": "Mai così in basso: la quota di giovani NEET (15-34 anni) al minimo storico",
+   "title": "La quota di NEET al minimo dal 2018: 15,6% nel 2025",
    "reading": "La quota di giovani NEET (15-34 anni) scende a 15,6% (2025): il valore più basso dal 2018, inizio della serie.",
    "viz": {
     "type": "line",

@@ -25,8 +25,15 @@ pipeline/ (Python)          public/data/*.json        src/ (Astro + TS)         
    `pipeline/store/<tema>/<query>.json` con provenienza (`istat/store.py`),
    calcola le card (`istat/cards.py`, funzioni in `istat/analysis.py`), sceglie i
    temi del giorno (`istat/selection.py`) e scrive i JSON in `public/data/`.
-2. **Astro** genera le pagine: home "Oggi in Italia in 3 numeri", `/stories/`,
+2. **Astro** genera le pagine: home "Oggi in Italia in 3 numeri", `/temi/`
+   (tutti i temi per area, una pagina per tema), `/regioni/` (una pagina per
+   regione con gli indicatori delle card territoriali, confrontati con l'Italia:
+   campo `regional` delle card, nessun calcolo aggiuntivo), `/stories/`,
    `/archivio/` (una pagina per giorno), `/metodo/`, `/come-usare-le-story/`.
+   Per la diffusione: anteprime social 1200×630 generate in build
+   (`src/pages/og/`, con `@napi-rs/canvas` e lo stesso motore di disegno),
+   `sitemap.xml`, `robots.txt`, feed `rss.xml`, manifest e icone per
+   "aggiungi a schermata Home", pulsanti Condividi / WhatsApp / Copia link.
 3. Il **motore di visualizzazione** (`src/viz/`) è un solo renderer Canvas 2D,
    deterministico rispetto al tempo: lo stesso codice disegna la card sul sito,
    l'anteprima della story, ogni fotogramma del video e l'immagine Open Graph.

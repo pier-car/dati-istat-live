@@ -1,0 +1,14 @@
+---
+/** Posizione della regione fra le 20: puntini = regioni, tacca = Italia. Solo decorativo: il testo accanto dice tutto. */
+import type { Indicator } from "../lib/regions";
+interface Props { it: Indicator; values: number[] }
+const { it, values } = Astro.props;
+const W = 300, pad = 8;
+const x = (v: number) => pad + (it.max === it.min ? 0.5 : (v - it.min) / (it.max - it.min)) * (W - 2 * pad);
+---
+<svg class="strip" viewBox={`0 0 ${W} 30`} aria-hidden="true" preserveAspectRatio="none">
+  <line x1={pad} x2={W - pad} y1="15" y2="15" />
+  {values.map((v) => <circle class="o" cx={x(v)} cy="15" r="3.2" />)}
+  {it.comparable && it.italia !== null && <line class="it" x1={x(it.italia)} x2={x(it.italia)} y1="4" y2="26" />}
+  <circle class="me" cx={x(it.value)} cy="15" r="6.5" />
+</svg>

@@ -1,6 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Card from "../../components/Card.astro";
+import ShareBar from "../../components/ShareBar.astro";
 import { allThemes, categoryOf, latest } from "../../lib/data";
 import { fmtDate, fmtNum } from "../../lib/format";
 import { u } from "../../lib/url";
@@ -16,12 +17,13 @@ const c0 = theme.cards[0];
 const src = c0.source;
 const desc = `${theme.title}: ${c0.title}. ${theme.cards.length} grafici sui dati ISTAT (dataflow ${src.dataflow}).`;
 ---
-<Base title={`${theme.title} — Temi`} description={desc} current="temi">
+<Base title={`${theme.title} — Temi`} description={desc} current="temi" ogImage={`og/temi/${theme.id}.png`}>
   <section class="hero hero-sm" style={`--accent:var(--s${theme.color})`}>
     <div class="wrap">
       <p class="mono"><a href={u("/temi/")}>Temi</a> · <a href={u(`/temi/#area-${cat?.id ?? ""}`)}>{theme.category}</a></p>
       <h1>{theme.title}</h1>
-      <p class="hero-lede">{c0.title}: <strong>{fmtNum(c0.value, c0.valueFmt)}</strong>. Fonte ISTAT, <a href={src.url} rel="noopener">{src.name}</a> (<code>{src.dataflow}</code>), ultimo periodo {src.last_period ?? c0.period}, scaricato il {fmtDate(src.fetched)}.</p>
+      <p class="hero-lede">{theme.cards.length} grafici: {theme.cards.map((c) => c.perspectiveLabel.toLowerCase()).join(", ")}. Fonte ISTAT, <a href={src.url} rel="noopener">{src.name}</a> (<code>{src.dataflow}</code>), ultimo periodo {src.last_period ?? c0.period}, scaricato il {fmtDate(src.fetched)}.</p>
+      <ShareBar title={`${theme.title} — Istante`} text={theme.cards.map((c) => `• ${c.title}`).join("\n")} />
     </div>
   </section>
   <section class="theme" aria-label={`Grafici: ${theme.title}`}>
@@ -50,4 +52,5 @@ const desc = `${theme.title}: ${c0.title}. ${theme.cards.length} grafici sui dat
 </Base>
 <script>
   import "../../scripts/cards";
+  import "../../scripts/share";
 </script>

@@ -107,6 +107,15 @@ export interface LorenzViz {
 
 export type Viz = LineViz | BarsViz | MapViz | RaceViz | WaffleViz | PyramidViz | DumbbellViz | ScatterViz | LorenzViz;
 
+export interface RegionalBlock {
+  label: string;
+  period: string;
+  fmt: NumFmt;
+  /** id regione (svg-maps) -> valore */
+  values: Record<string, number>;
+  italia: number | null;
+}
+
 export interface Card {
   id: string;
   theme: string;
@@ -124,6 +133,8 @@ export interface Card {
   method: string;
   caution?: string;
   period: string;
+  /** valori regionali strutturati (solo card territoriali: mappa e classifica) */
+  regional?: RegionalBlock;
   source: {
     dataflow: string;
     name: string;

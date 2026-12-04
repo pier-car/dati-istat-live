@@ -85,7 +85,6 @@ await Promise.all(Array.from({ length: Math.min(PARALLEL, queue.length) }, async
 }));
 await browser.close();
 
-if (ids.length) fs.copyFileSync(path.join(mediaDir, `${ids[0]}-og.png`), path.join(OUT, "og-default.png"));
 fs.writeFileSync(path.join(mediaDir, "manifest.json"), JSON.stringify({ date, fps: FPS, seconds: D, width: W, height: H, stories: ids }, null, 1));
 if (errors.length) {
   console.error("Errori nella pagina di render:\n" + errors.join("\n"));
