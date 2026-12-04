@@ -3,7 +3,7 @@ import Base from "../../layouts/Base.astro";
 import Card from "../../components/Card.astro";
 import ShareBar from "../../components/ShareBar.astro";
 import { allThemes, categoryOf, latest } from "../../lib/data";
-import { fmtDate, fmtNum } from "../../lib/format";
+import { fmtDate, fmtNum, fmtPeriod } from "../../lib/format";
 import { u } from "../../lib/url";
 
 export function getStaticPaths() {
@@ -15,9 +15,24 @@ const date = latest()?.date ?? new Date().toISOString().slice(0, 10);
 const cat = categoryOf(theme.category);
 const c0 = theme.cards[0];
 const src = c0.source;
-const desc = `${theme.title}: ${c0.title}. ${theme.cards.length} grafici sui dati ISTAT (dataflow ${src.dataflow}).`;
+const last = src.last_period ?? c0.period;
+const desc = `${theme.title}: ${c0.title}. Ultimi dati ISTAT (${fmtPeriod(last)}) in ${theme.cards.length} grafici: nel tempo, sul territorio e fra le persone, con fonte e tabella dei dati.`;
+const pageTitle = `${theme.title}: ultimi dati ISTAT (${fmtPeriod(last)})`;
+const ld = [{
+  "@context": "https://schema.org", "@type": "Dataset",
+  name: `${theme.title} in Italia — elaborazione dei dati ISTAT`,
+  description: `${desc} Fonte: ISTAT, ${src.name} (dataflow ${src.dataflow}). Elaborazione indipendente di Istante, non affiliata a ISTAT.`,
+  url: Astro.url.href, inLanguage: "it-IT", isAccessibleForFree: true,
+  license: "https://creativecommons.org/licenses/by/4.0/",
+  creator: { "@type": "Organization", name: "Istante" },
+  isBasedOn: { "@type": "Dataset", name: src.name, url: src.url, publisher: { "@type": "Organization", name: "Istituto nazionale di statistica (ISTAT)", url: "https://www.istat.it/" } },
+  spatialCoverage: { "@type": "Place", name: "Italia" },
+  dateModified: src.fetched,
+  keywords: [theme.title, theme.category, "ISTAT", "dati", "Italia", "regioni"].filter(Boolean),
+  variableMeasured: theme.cards.map((c) => c.title),
+}];
 ---
-<Base title={`${theme.title} — Temi`} description={desc} current="temi" ogImage={`og/temi/${theme.id}.png`}>
+<Base title={pageTitle} description={desc} current="temi" ogImage={`og/temi/${theme.id}.png`} jsonld={ld} crumbs={[["Temi", "/temi/"], [theme.title, `/temi/${theme.id}/`]]}>
   <section class="hero hero-sm" style={`--accent:var(--s${theme.color})`}>
     <div class="wrap">
       <p class="mono"><a href={u("/temi/")}>Temi</a> · <a href={u(`/temi/#area-${cat?.id ?? ""}`)}>{theme.category}</a></p>
@@ -26,8 +41,9 @@ const desc = `${theme.title}: ${c0.title}. ${theme.cards.length} grafici sui dat
       <ShareBar title={`${theme.title} — Istante`} text={theme.cards.map((c) => `• ${c.title}`).join("\n")} />
     </div>
   </section>
-  <section class="theme" aria-label={`Grafici: ${theme.title}`}>
+  <section class="theme" aria-labelledby="graf-h">
     <div class="wrap">
+      <h2 id="graf-h" class="sr-only">Grafici: {theme.title}</h2>
       <div class="cards">
         {theme.cards.map((c) => <Card card={c} date={date} color={theme.color} />)}
       </div>

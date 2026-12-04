@@ -1,0 +1,29 @@
+---
+import Base from "../layouts/Base.astro";
+import { latest } from "../lib/data";
+import { fmtNum } from "../lib/format";
+import { u } from "../lib/url";
+
+const pkg = latest();
+---
+<Base title="Pagina non trovata" description="La pagina che cercavi non esiste o è stata spostata." noindex>
+  <section class="wrap page">
+    <p class="mono">Errore 404</p>
+    <h1>Questa pagina non c'è</h1>
+    <p class="prose">Forse il link è vecchio o incompleto. Intanto, i numeri di oggi:</p>
+    {pkg && (
+      <ul class="related-list" style="margin-top:20px">
+        {pkg.themes.map((t) => (
+          <li style={`--accent:var(--s${t.color})`}>
+            <a href={u(`/temi/${t.id}/`)}>
+              <span class="mono">{t.title}</span>
+              <span class="n">{fmtNum(t.cards[0].value, t.cards[0].valueFmt)}</span>
+              <span class="lbl">{t.cards[0].title}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )}
+    <p style="margin-top:24px"><a class="btn icon" href={u("/")}>Torna all'edizione di oggi</a> <a class="btn icon" href={u("/regioni/")}>La tua regione</a></p>
+  </section>
+</Base>

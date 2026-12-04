@@ -8,6 +8,10 @@ const { card, date, color } = Astro.props;
 const json = JSON.stringify({ card, date, color }).replace(/</g, "\\u003c");
 const tall = ["map", "pyramid", "race", "waffle", "lorenz"].includes(card.viz.type) || (card.viz.type === "bars" && (card.viz as { items: unknown[] }).items.length > 10);
 const accent = `var(--s${color})`;
+// serie lunghe: nella pagina gli ultimi periodi, tutto nel CSV
+const MAX_ROWS = 24;
+const rows = card.table.rows.length > MAX_ROWS + 6 ? card.table.rows.slice(-MAX_ROWS) : card.table.rows;
+const cut = card.table.rows.length - rows.length;
 ---
 <article class="card" id={card.id} style={`--accent:${accent}`} data-card aria-labelledby={`${card.id}-t`}>
   <p class="kicker mono"><i aria-hidden="true"></i>{card.perspectiveLabel} · dati {fmtPeriod(card.period)}</p>
@@ -40,9 +44,13 @@ const accent = `var(--s${color})`;
       <table>
         <caption class="sr-only">Dati del grafico: {card.title}</caption>
         <thead><tr>{card.table.head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
-        <tbody>{card.table.rows.map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+        <tbody>{rows.map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
       </table>
     </div>
+    <p class="csv-row">
+      {cut > 0 && <span>Ultimi {rows.length} periodi su {card.table.rows.length}. </span>}
+      <button class="linkbtn" type="button" data-csv>Scarica i dati (CSV)</button>
+    </p>
   </details>
   <div class="actions">
     <button class="btn" type="button" data-story-download aria-label={`Scarica la story: ${card.title}`}>

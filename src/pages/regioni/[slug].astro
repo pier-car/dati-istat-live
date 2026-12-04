@@ -20,7 +20,17 @@ const head = `${theRegion(region)} in ${items.length} numeri`;
 const desc = `${head}: ` + items.slice(0, 3).map((i) => `${i.themeTitle.toLowerCase()} ${fmtNum(i.value, i.fmt)}`).join(", ") + ` e altri indicatori, confrontati con l'Italia. Dati ISTAT.`;
 const shareText = `${head} (dati ISTAT):\n` + items.map((i) => `• ${i.themeTitle}: ${fmtNum(i.value, i.fmt)}${i.comparable && i.italia !== null ? ` (Italia ${fmtNum(i.italia, i.fmt)})` : ""}`).join("\n");
 ---
-<Base title={head} description={desc} current="regioni" ogImage={`og/regioni/${region.slug}.png`}>
+<Base title={`${region.name}: ${items.length} indicatori ISTAT a confronto con l'Italia`} description={desc} current="regioni" ogImage={`og/regioni/${region.slug}.png`}
+  crumbs={[["Regioni", "/regioni/"], [region.name, `/regioni/${region.slug}/`]]}
+  jsonld={[{
+    "@context": "https://schema.org", "@type": "Dataset", name: `${region.name}: indicatori ISTAT a confronto con l'Italia`,
+    description: `${desc} Valori dell'ultimo periodo disponibile per ogni indicatore, posizione fra le 20 regioni e dato nazionale. Elaborazione indipendente di Istante, non affiliata a ISTAT.`,
+    url: Astro.url.href, inLanguage: "it-IT", isAccessibleForFree: true, license: "https://creativecommons.org/licenses/by/4.0/",
+    creator: { "@type": "Organization", name: "Istante" },
+    isBasedOn: { "@type": "Organization", name: "Istituto nazionale di statistica (ISTAT)", url: "https://www.istat.it/" },
+    spatialCoverage: { "@type": "Place", name: region.name, containedInPlace: { "@type": "Country", name: "Italia" } },
+    variableMeasured: items.map((i) => i.label),
+  }]}>
   <section class="hero hero-sm">
     <div class="wrap">
       <p class="mono"><a href={u("/regioni/")}>Regioni</a>{date && ` · dati aggiornati al ${fmtDate(date)}`}</p>
@@ -46,7 +56,7 @@ const shareText = `${head} (dati ISTAT):\n` + items.map((i) => `• ${i.themeTit
           return (
             <li class="ind">
               <p class="mono">{it.themeTitle} · {fmtPeriod(it.period)}</p>
-              <h3>{it.label}</h3>
+              <h3>{it.label} {inRegion(region)}</h3>
               <p class="ind-num">{fmtNum(it.value, it.fmt)}</p>
               <p class="ind-cmp">
                 {it.comparable && it.italia !== null ? <>Italia <strong>{fmtNum(it.italia, it.fmt)}</strong>{diff && <> · {diff}</>}</> : <>Totale Italia {it.italia !== null ? fmtNum(it.italia, it.fmt) : "n.d."}</>}
