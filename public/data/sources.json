@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04",
- "requests": 14,
+ "requests": 0,
  "istat_unavailable": null,
  "sources": [
   {
@@ -60,13 +60,13 @@
    "dataflow": "30_264",
    "name": "Fiducia dei consumatori",
    "frequency": "mensile",
-   "dimensions": "età, dati grezzi/destagionalizzati",
+   "dimensions": "dati grezzi (serie destagionalizzata e per età non disponibili per la base 2021)",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,30_264,1.0",
    "updated": "2026-11",
    "fetched": "2026-12-04",
    "new_data_seen": null,
-   "status": "error",
-   "error": "solo 1 card valide",
+   "status": "ok",
+   "error": null,
    "provisional": false,
    "estimated": false,
    "obs_status": [],
