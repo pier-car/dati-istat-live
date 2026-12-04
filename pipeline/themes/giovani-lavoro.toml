@@ -2,20 +2,20 @@ title = "Giovani e lavoro"
 dataflow = "151_874"
 name = "Tasso di disoccupazione - dati mensili"
 frequency = "mensile (Italia), annuale (regioni)"
-dimensions = "territorio, sesso, età 15-24"
+dimensions = "territorio, età 15-24"
 soggetto = "la disoccupazione giovanile (15-24 anni)"
 freq = "M"
 fmt = { d = 1, u = "%" }
 
 [queries.italia]
-filters = { FREQ = "M", REF_AREA = "IT", DATA_TYPE = "UNEM_R", ADJUSTMENT = "Y", SEX = ["1", "2", "9"], AGE = "Y15-24" }
+filters = { FREQ = "M", REF_AREA = "IT", DATA_TYPE = "UNEM_R", ADJUSTMENT = "Y", SEX = "9", AGE = "Y15-24" }
 latest = ["EDITION"]
 start = "2004-01"
 
 [queries.regioni]
 dataflow = "151_914"
 filters = { FREQ = "A", REF_AREA = "@regioni", DATA_TYPE = "UNEM_R", SEX = "9", AGE = "Y15-24", EDU_LEV_HIGHEST = "99", CITIZENSHIP = "TOTAL", DURATION_UNEMPLOYMENT = "TOTAL" }
-start = "2014"
+start = "2018"
 
 [[cards]]
 kind = "trend"
@@ -30,17 +30,12 @@ perspective = "territorio"
 query = "regioni"
 
 [[cards]]
-kind = "split"
-perspective = "persone"
-query = "italia"
-split_dim = "SEX"
-a = "1"
-a_label = "Ragazzi"
-b = "2"
-b_label = "Ragazze"
+kind = "ranking"
+perspective = "disuguaglianza"
+query = "regioni"
 
 [[cards]]
 kind = "change"
-perspective = "disuguaglianza"
+perspective = "persone"
 query = "regioni"
-years_back = 10
+years_back = 7

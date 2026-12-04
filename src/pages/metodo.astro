@@ -51,6 +51,7 @@ const src = sources();
                     : s.status === "error" ? <span class="badge err">errore</span>
                     : <span class="badge">non disponibile</span>}
                   {s.provisional && <><br /><span class="badge">provvisorio</span></>}
+                  {s.estimated && <><br /><span class="badge">stima</span></>}
                   {s.error && s.status !== "ok" && <><br /><small>{s.error}</small></>}
                 </td>
               </tr>

@@ -26,6 +26,7 @@ export interface SourceInfo {
   status: "ok" | "stale" | "old" | "missing" | "error";
   error?: string | null;
   provisional?: boolean;
+  estimated?: boolean;
   unit?: string | null;
 }
 

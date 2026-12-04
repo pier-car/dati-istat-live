@@ -207,6 +207,7 @@ def fetch_theme(client: IstatClient, meta: MetadataStore, ds: DataStore, cfg: di
         # provvisorio: codici OBS_STATUS la cui descrizione ISTAT (CL_FLAG) contiene "provvisorio"
         "provisional": any("provvisori" in flags.get(c, "").lower() for c in obs_last),
         "obs_status": [{"code": c, "label": flags.get(c)} for c in obs_last],
+        "estimated": any("stimat" in flags.get(c, "").lower() for c in obs_last),
         "unit_measure": main_rec["summary"].get("unit_measure", []),
         "unit_mult": main_rec["summary"].get("unit_mult", []),
         "provenance": [dict(x["provenance"], query=q, rows=x["summary"]["rows"], hash=x["hash"], fetched_at=x["fetched_at"])
@@ -270,6 +271,7 @@ def main() -> int:
             "status": st["status"],
             "last_period": st.get("last_period"),
             "provisional": st.get("provisional", False),
+            "estimated": st.get("estimated", False),
             "unit": unit_label(meta, cfg["dataflow"], st.get("unit_measure", [])),
         }
         try:
@@ -303,6 +305,7 @@ def main() -> int:
             "url": databrowser_url(cfg["dataflow"]),
             "updated": st.get("last_period"), "fetched": st.get("fetched"), "new_data_seen": st.get("updated"),
             "status": st["status"], "error": st.get("error"), "provisional": st.get("provisional", False),
+            "estimated": st.get("estimated", False),
             "obs_status": st.get("obs_status", []), "unit": unit_label(meta, cfg["dataflow"], st.get("unit_measure", [])),
             "unit_mult": st.get("unit_mult", []), "provenance": st.get("provenance", []),
         })
