@@ -1,0 +1,802 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:14:15Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_LABWAGES_NOTE/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Lavoro e retribuzioni - Note",
+ "codes": {
+  "TIME__2017_N1": {
+   "name": "Dal 2017 i dati tengono conto del nuovo assetto degli enti territoriali della Sardegna (Legge regionale n. 2/2016 e successiva delibera della Giunta regionale n. 23/5 del 20 aprile 2016), che prevede la soppressione delle province di Olbia–Tempio, Ogliastra, Medio Campidano, Carbonia Iglesias e Cagliari, la modifica delle province di Sassari, Nuoro e Oristano e l'istituzione della nuova provincia Sud Sardegna e della Città metropolitana di Cagliari, formata da 17 comuni della originaria provincia. Per i dettagli si veda:Riferimenti alle variazioni territoriali[http://www.istat.it/it/archivio/6789]"
+  },
+  "ATECO_2007__0010_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative ai settori di attività economica fanno riferimento alla nuova classificazione ATECO2007, entrata a regime dopo un periodo di sovrapposizione di tre anni con la precedente ATECO2002. Tale sovrapposizione consente di ricostruire i dati per il periodo 2008–2010."
+  },
+  "ITTER107__ITC11_N1": {
+   "name": "A partire dal 2015 è stato avviato il processo di costituzione delle Città metropolitane che hanno sostituito le omonime provincie di Bari, Bologna, Cagliari, Catania, Firenze, Genova, Messina, Milano, Napoli, Palermo, Reggio di Calabria, Roma, Torino, Venezia. In generale ciò non ha comportato cambiamenti nei confini territoriali, ad eccezione della Città metropolitana di Cagliari istituita nel 2017 che comprende soltanto 17 comuni della provincia originaria."
+  },
+  "ITTER107__ITC33_N1": {
+   "name": "A partire dal 2015 è stato avviato il processo di costituzione delle Città metropolitane che hanno sostituito le omonime provincie di Bari, Bologna, Cagliari, Catania, Firenze, Genova, Messina, Milano, Napoli, Palermo, Reggio di Calabria, Roma, Torino, Venezia. In generale ciò non ha comportato cambiamenti nei confini territoriali, ad eccezione della Città metropolitana di Cagliari istituita nel 2017 che comprende soltanto 17 comuni della provincia originaria."
+  },
+  "ITTER107__ITC45_N1": {
+   "name": "A partire dal 2015 è stato avviato il processo di costituzione delle Città metropolitane che hanno sostituito le omonime provincie di Bari, Bologna, Cagliari, Catania, Firenze, Genova, Messina, Milano, Napoli, Palermo, Reggio di Calabria, Roma, Torino, Venezia. In generale ciò non ha comportato cambiamenti nei confini territoriali, ad eccezione della Città metropolitana di Cagliari istituita nel 2017 che comprende soltanto 17 comuni della provincia originaria."
+  },
+  "ITTER107__ITD35_N1": {
+   "name": "A partire dal 2015 è stato avviato il processo di costituzione delle Città metropolitane che hanno sostituito le omonime provincie di Bari, Bologna, Cagliari, Catania, Firenze, Genova, Messina, Milano, Napoli, Palermo, Reggio di Calabria, Roma, Torino, Venezia. In generale ciò non ha comportato cambiamenti nei confini territoriali, ad eccezione della Città metropolitana di Cagliari istituita nel 2017 che comprende soltanto 17 comuni della provincia originaria."
+  },
+  "ITTER107__ITD55_N1": {
+   "name": "A partire dal 2015 è stato avviato il processo di costituzione delle Città metropolitane che hanno sostituito le omonime provincie di Bari, Bologna, Cagliari, Catania, Firenze, Genova, Messina, Milano, Napoli, Palermo, Reggio di Calabria, Roma, Torino, Venezia. In generale ciò non ha comportato cambiamenti nei confini territoriali, ad eccezione della Città metropolitana di Cagliari istituita nel 2017 che comprende soltanto 17 comuni della provincia originaria."
+  },
+  "ITTER107__ITE14_N1": {
+   "name": "A partire dal 2015 è stato avviato il processo di costituzione delle Città metropolitane che hanno sostituito le omonime provincie di Bari, Bologna, Cagliari, Catania, Firenze, Genova, Messina, Milano, Napoli, Palermo, Reggio di Calabria, Roma, Torino, Venezia. In generale ciò non ha comportato cambiamenti nei confini territoriali, ad eccezione della Città metropolitana di Cagliari istituita nel 2017 che comprende soltanto 17 comuni della provincia originaria."
+  },
+  "ITTER107__ITE43_N1": {
+   "name": "A partire dal 2015 è stato avviato il processo di costituzione delle Città metropolitane che hanno sostituito le omonime provincie di Bari, Bologna, Cagliari, Catania, Firenze, Genova, Messina, Milano, Napoli, Palermo, Reggio di Calabria, Roma, Torino, Venezia. In generale ciò non ha comportato cambiamenti nei confini territoriali, ad eccezione della Città metropolitana di Cagliari istituita nel 2017 che comprende soltanto 17 comuni della provincia originaria."
+  },
+  "ITTER107__ITF33_N1": {
+   "name": "A partire dal 2015 è stato avviato il processo di costituzione delle Città metropolitane che hanno sostituito le omonime provincie di Bari, Bologna, Cagliari, Catania, Firenze, Genova, Messina, Milano, Napoli, Palermo, Reggio di Calabria, Roma, Torino, Venezia. In generale ciò non ha comportato cambiamenti nei confini territoriali, ad eccezione della Città metropolitana di Cagliari istituita nel 2017 che comprende soltanto 17 comuni della provincia originaria."
+  },
+  "ITTER107__ITF42_N1": {
+   "name": "A partire dal 2015 è stato avviato il processo di costituzione delle Città metropolitane che hanno sostituito le omonime provincie di Bari, Bologna, Cagliari, Catania, Firenze, Genova, Messina, Milano, Napoli, Palermo, Reggio di Calabria, Roma, Torino, Venezia. In generale ciò non ha comportato cambiamenti nei confini territoriali, ad eccezione della Città metropolitana di Cagliari istituita nel 2017 che comprende soltanto 17 comuni della provincia originaria."
+  },
+  "ITTER107__ITF65_N1": {
+   "name": "A partire dal 2015 è stato avviato il processo di costituzione delle Città metropolitane che hanno sostituito le omonime provincie di Bari, Bologna, Cagliari, Catania, Firenze, Genova, Messina, Milano, Napoli, Palermo, Reggio di Calabria, Roma, Torino, Venezia. In generale ciò non ha comportato cambiamenti nei confini territoriali, ad eccezione della Città metropolitana di Cagliari istituita nel 2017 che comprende soltanto 17 comuni della provincia originaria."
+  },
+  "ITTER107__ITG12_N1": {
+   "name": "A partire dal 2015 è stato avviato il processo di costituzione delle Città metropolitane che hanno sostituito le omonime provincie di Bari, Bologna, Cagliari, Catania, Firenze, Genova, Messina, Milano, Napoli, Palermo, Reggio di Calabria, Roma, Torino, Venezia. In generale ciò non ha comportato cambiamenti nei confini territoriali, ad eccezione della Città metropolitana di Cagliari istituita nel 2017 che comprende soltanto 17 comuni della provincia originaria."
+  },
+  "ITTER107__ITG13_N1": {
+   "name": "A partire dal 2015 è stato avviato il processo di costituzione delle Città metropolitane che hanno sostituito le omonime provincie di Bari, Bologna, Cagliari, Catania, Firenze, Genova, Messina, Milano, Napoli, Palermo, Reggio di Calabria, Roma, Torino, Venezia. In generale ciò non ha comportato cambiamenti nei confini territoriali, ad eccezione della Città metropolitana di Cagliari istituita nel 2017 che comprende soltanto 17 comuni della provincia originaria."
+  },
+  "ITTER107__ITG17_N1": {
+   "name": "A partire dal 2015 è stato avviato il processo di costituzione delle Città metropolitane che hanno sostituito le omonime provincie di Bari, Bologna, Cagliari, Catania, Firenze, Genova, Messina, Milano, Napoli, Palermo, Reggio di Calabria, Roma, Torino, Venezia. In generale ciò non ha comportato cambiamenti nei confini territoriali, ad eccezione della Città metropolitana di Cagliari istituita nel 2017 che comprende soltanto 17 comuni della provincia originaria."
+  },
+  "ITTER107__ITG27_N1": {
+   "name": "A partire dal 2015 è stato avviato il processo di costituzione delle Città metropolitane che hanno sostituito le omonime provincie di Bari, Bologna, Cagliari, Catania, Firenze, Genova, Messina, Milano, Napoli, Palermo, Reggio di Calabria, Roma, Torino, Venezia. In generale ciò non ha comportato cambiamenti nei confini territoriali, ad eccezione della Città metropolitana di Cagliari istituita nel 2017 che comprende soltanto 17 comuni della provincia originaria."
+  },
+  "ATECO_2007__0011_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative ai settori di attività economica fanno riferimento alla nuova classificazione ATECO2007, entrata a regime dopo un periodo di sovrapposizione di tre anni con la precedente ATECO2002. Tale sovrapposizione consente di ricostruire i dati per il periodo 2008–2010."
+  },
+  "ATECO_2007__0011_N2": {
+   "name": "La voce di TOTALE comprende anche: B – Estrazione di minerali da cave e miniere. La sezione non è pubblicata per motivi di privacy"
+  },
+  "ATECO_2007__0012_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative ai settori di attività economica fanno riferimento alla nuova classificazione ATECO2007, entrata a regime dopo un periodo di sovrapposizione di tre anni con la precedente ATECO2002. Tale sovrapposizione consente di ricostruire i dati per il periodo 2008–2010."
+  },
+  "ATECO_2007__0013_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative ai settori di attività economica fanno riferimento alla nuova classificazione ATECO2007, entrata a regime dopo un periodo di sovrapposizione di tre anni con la precedente ATECO2002. Tale sovrapposizione consente di ricostruire i dati per il periodo 2008–2010."
+  },
+  "ATECO_2007__0015_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative ai settori di attività economica fanno riferimento alla nuova classificazione ATECO2007, entrata a regime dopo un periodo di sovrapposizione di tre anni con la precedente ATECO2002. Tale sovrapposizione consente di ricostruire i dati per il periodo 2008–2010."
+  },
+  "ATECO_2007__0015_N2": {
+   "name": "La voce di TOTALE comprende anche: B – Estrazione di minerali da cave e miniere. La sezione non è pubblicata per motivi di privacy"
+  },
+  "ATECO_2007__0016_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative ai settori di attività economica fanno riferimento alla nuova classificazione ATECO2007, entrata a regime dopo un periodo di sovrapposizione di tre anni con la precedente ATECO2002. Tale sovrapposizione consente di ricostruire i dati per il periodo 2008–2010."
+  },
+  "ATECO_2007__0017_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative ai settori di attività economica fanno riferimento alla nuova classificazione ATECO2007, entrata a regime dopo un periodo di sovrapposizione di tre anni con la precedente ATECO2002. Tale sovrapposizione consente di ricostruire i dati per il periodo 2008–2010."
+  },
+  "ATECO_2007__0018_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative ai settori di attività economica fanno riferimento alla nuova classificazione ATECO2007, entrata a regime dopo un periodo di sovrapposizione di tre anni con la precedente ATECO2002. Tale sovrapposizione consente di ricostruire i dati per il periodo 2008–2010."
+  },
+  "ATECO_2007__0020_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative ai settori di attività economica fanno riferimento alla nuova classificazione ATECO2007, entrata a regime dopo un periodo di sovrapposizione di tre anni con la precedente ATECO2002. Tale sovrapposizione consente di ricostruire i dati per il periodo 2008–2010."
+  },
+  "ATECO_2007__0020_N2": {
+   "name": "La voce di TOTALE comprende anche: B – Estrazione di minerali da cave e miniere. La sezione non è pubblicata per motivi di privacy"
+  },
+  "ATECO_2007__1JAN2011NACE2007_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative ai settori di attività economica fanno riferimento alla nuova classificazione ATECO2007, entrata a regime dopo un periodo di sovrapposizione di tre anni con la precedente ATECO2002. Tale sovrapposizione consente di ricostruire i dati per il periodo 2008–2010."
+  },
+  "CARATT_OCC__1_N1": {
+   "name": "A partire dall'edizione del 30 novembre 2017 sono disponibili i dati per carattere dell'occupazione."
+  },
+  "CARATT_OCC__1_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per carattere dell'occupazione."
+  },
+  "CARATT_OCC__2_N1": {
+   "name": "A partire dall'edizione del 30 novembre 2017 sono disponibili i dati per carattere dell'occupazione."
+  },
+  "CARATT_OCC__2_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per carattere dell'occupazione."
+  },
+  "CARATT_OCC__9_N1": {
+   "name": "A partire dall'edizione del 30 novembre 2017 sono disponibili i dati per carattere dell'occupazione."
+  },
+  "CARATT_OCC__9_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per carattere dell'occupazione."
+  },
+  "CONDIZIONE_PROF_EU__TOT_N1": {
+   "name": "La variabile armonizzata a livello europeo prevede una diversa classificazione degli inattivi rispetto alla variabile \"condizione professionale\" ed estende la classe di età a 15–74 anni anziché 15–64 anni"
+  },
+  "DURATA__D_GE91_N1": {
+   "name": "i lavorative con numero di giornate retribuite nell'anno superiore a 90 giorni o con anzianità nella posizione superiore a due anni; sono escluse le posizioni lavorative con contratto di lavoro \"a chiamata\"."
+  },
+  "DURATA__D_UN90_N1": {
+   "name": "Posizioni lavorative con numero di giornate retribuite nell'anno inferiore a 90 giorni e con anzianità nella posizione inferiore a due anni e tutte le posizioni lavorative con contratto di lavoro \"a chiamata\"."
+  },
+  "DURATA__TOTAL_N1": {
+   "name": "Include i casi in cui l'orario non è stato indicato"
+  },
+  "ETA1__Y_GE15_N1": {
+   "name": "A partire dall'edizione del 30 novembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y_GE15_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y_GE15_N3": {
+   "name": "I dati precedenti al 2004 sono il risultato di ricostruzioni effettuate con modelli statistici al fine di eliminare i break nelle serie storiche determinati dalle modifiche intervenute nella Rilevazione sulle forze di lavoro nel corso degli anni"
+  },
+  "ETA1__Y_GE50_N1": {
+   "name": "A partire dall'edizione del 30 novembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y_GE50_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y15-24_N1": {
+   "name": "A partire dall'edizione del 30 novembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y15-24_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y15-34_N1": {
+   "name": "A partire dall'edizione del 30 novembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y15-34_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y15-64_N1": {
+   "name": "A partire dall'edizione del 30 novembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y15-64_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y25-34_N1": {
+   "name": "A partire dall'edizione del 30 novembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y25-34_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y35-49_N1": {
+   "name": "A partire dall'edizione del 30 novembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y35-49_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y50-64_N1": {
+   "name": "A partire dall'edizione del 30 novembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ETA1__Y50-64_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "ITTER107__IT_N1": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per le ripartizioni geografiche."
+  },
+  "ITTER107__ITCD_N1": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per le ripartizioni geografiche."
+  },
+  "ITTER107__ITE_N1": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per le ripartizioni geografiche."
+  },
+  "ITTER107__ITFG_N1": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per le ripartizioni geografiche."
+  },
+  "POSIZPROF__1_N1": {
+   "name": "A partire dall'edizione del 30 novembre 2017 sono disponibili i dati per posizione professionale."
+  },
+  "POSIZPROF__1_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per posizione professionale."
+  },
+  "POSIZPROF__2_N1": {
+   "name": "A partire dall'edizione del 30 novembre 2017 sono disponibili i dati per posizione professionale."
+  },
+  "POSIZPROF__2_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per posizione professionale."
+  },
+  "POSIZPROF__9_N1": {
+   "name": "A partire dall'edizione del 30 novembre 2017 sono disponibili i dati per posizione professionale."
+  },
+  "POSIZPROF__9_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per posizione professionale."
+  },
+  "PROFESSIONE1__10_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative alle professioni fanno riferimento alla nuova classificazione CP2011, frutto di un lavoro di aggiornamento della precedente versione (CP2001) e di adattamento alle novità introdotte dalla Isco08."
+  },
+  "PROFESSIONE1__101_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative alle professioni fanno riferimento alla nuova classificazione CP2011, frutto di un lavoro di aggiornamento della precedente versione (CP2001) e di adattamento alle novità introdotte dalla Isco08."
+  },
+  "PROFESSIONE1__102_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative alle professioni fanno riferimento alla nuova classificazione CP2011, frutto di un lavoro di aggiornamento della precedente versione (CP2001) e di adattamento alle novità introdotte dalla Isco08."
+  },
+  "PROFESSIONE1__103_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative alle professioni fanno riferimento alla nuova classificazione CP2011, frutto di un lavoro di aggiornamento della precedente versione (CP2001) e di adattamento alle novità introdotte dalla Isco08."
+  },
+  "PROFESSIONE1__20_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative alle professioni fanno riferimento alla nuova classificazione CP2011, frutto di un lavoro di aggiornamento della precedente versione (CP2001) e di adattamento alle novità introdotte dalla Isco08."
+  },
+  "PROFESSIONE1__201_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative alle professioni fanno riferimento alla nuova classificazione CP2011, frutto di un lavoro di aggiornamento della precedente versione (CP2001) e di adattamento alle novità introdotte dalla Isco08."
+  },
+  "PROFESSIONE1__202_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative alle professioni fanno riferimento alla nuova classificazione CP2011, frutto di un lavoro di aggiornamento della precedente versione (CP2001) e di adattamento alle novità introdotte dalla Isco08."
+  },
+  "PROFESSIONE1__30_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative alle professioni fanno riferimento alla nuova classificazione CP2011, frutto di un lavoro di aggiornamento della precedente versione (CP2001) e di adattamento alle novità introdotte dalla Isco08."
+  },
+  "PROFESSIONE1__301_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative alle professioni fanno riferimento alla nuova classificazione CP2011, frutto di un lavoro di aggiornamento della precedente versione (CP2001) e di adattamento alle novità introdotte dalla Isco08."
+  },
+  "PROFESSIONE1__302_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative alle professioni fanno riferimento alla nuova classificazione CP2011, frutto di un lavoro di aggiornamento della precedente versione (CP2001) e di adattamento alle novità introdotte dalla Isco08."
+  },
+  "PROFESSIONE1__40_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative alle professioni fanno riferimento alla nuova classificazione CP2011, frutto di un lavoro di aggiornamento della precedente versione (CP2001) e di adattamento alle novità introdotte dalla Isco08."
+  },
+  "PROFESSIONE1__50_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative alle professioni fanno riferimento alla nuova classificazione CP2011, frutto di un lavoro di aggiornamento della precedente versione (CP2001) e di adattamento alle novità introdotte dalla Isco08."
+  },
+  "PROFESSIONE1__99_N1": {
+   "name": "A partire dal 1° gennaio 2011 le stime relative alle professioni fanno riferimento alla nuova classificazione CP2011, frutto di un lavoro di aggiornamento della precedente versione (CP2001) e di adattamento alle novità introdotte dalla Isco08."
+  },
+  "T_BIS__2015M12G11_N1": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per carattere dell'occupazione."
+  },
+  "T_BIS__2015M12G11_N2": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "T_BIS__2016M6G9_N1": {
+   "name": "A partire dall'edizione del 7 dicembre 2017 sono disponibili i dati per le classi di età 15–24, 25–34, 15–34, 35–49, 50–64, 50 e oltre, 15–64 e 15 e oltre."
+  },
+  "T_BIS__2020M4G30_N1": {
+   "name": "Per l'edizione del 30 aprile, l'indagine ha risentito degli ostacoli che l'emergenza sanitaria in corso pone alla raccolta dei dati di base. La ridotta numerosità del campione non ha consentito di diffondere i dati con il consueto livello di disaggregazione; in particolare non vengono diffuse le stime per classe d'età e per posizione professionale e carattere dell’occupazione."
+  },
+  "TIME__2010_N1": {
+   "name": "Aggiornamento dei dati dovuto al passaggio di sette comuni (Casteldelci, Maiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria e Talamello) dalla provincia di Pesaro a quella di Rimini."
+  },
+  "TIME__2010_N2": {
+   "name": "Aggiornamento dei dati dovuto all'introduzione di tre nuove province (Monza e della Brianza, Fermo e Barletta–Andria–Trani) e al passaggio di sette comuni (Casteldelci, Maiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria e Talamello) dalla provincia di Pesaro a quella di Rimini."
+  },
+  "TIME__2010-Q1_N1": {
+   "name": "Aggiornamento dei dati dovuto all'introduzione di tre nuove province (Monza e della Brianza, Fermo e Barletta–Andria–Trani) e al passaggio di sette comuni (Casteldelci, Maiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria e Talamello) dalla provincia di Pesaro a quella di Rimini."
+  },
+  "TIME__2010-Q2_N1": {
+   "name": "Aggiornamento dei dati dovuto all'introduzione di tre nuove province (Monza e della Brianza, Fermo e Barletta–Andria–Trani) e al passaggio di sette comuni (Casteldelci, Maiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria e Talamello) dalla provincia di Pesaro a quella di Rimini."
+  },
+  "TIME__2010-Q3_N1": {
+   "name": "Aggiornamento dei dati dovuto all'introduzione di tre nuove province (Monza e della Brianza, Fermo e Barletta–Andria–Trani) e al passaggio di sette comuni (Casteldelci, Maiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria e Talamello) dalla provincia di Pesaro a quella di Rimini."
+  },
+  "TIME__2010-Q4_N1": {
+   "name": "Aggiornamento dei dati dovuto all'introduzione di tre nuove province (Monza e della Brianza, Fermo e Barletta–Andria–Trani) e al passaggio di sette comuni (Casteldelci, Maiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria e Talamello) dalla provincia di Pesaro a quella di Rimini."
+  },
+  "TIME__2011_N1": {
+   "name": "Aggiornamento dei dati dovuto al passaggio di sette comuni (Casteldelci, Maiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria e Talamello) dalla provincia di Pesaro a quella di Rimini."
+  },
+  "TIME__2011_N2": {
+   "name": "Aggiornamento dei dati dovuto all'introduzione di tre nuove province (Monza e della Brianza, Fermo e Barletta–Andria–Trani) e al passaggio di sette comuni (Casteldelci, Maiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria e Talamello) dalla provincia di Pesaro a quella di Rimini."
+  },
+  "TIME__2011-Q1_N1": {
+   "name": "Aggiornamento dei dati dovuto all'introduzione di tre nuove province (Monza e della Brianza, Fermo e Barletta–Andria–Trani) e al passaggio di sette comuni (Casteldelci, Maiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria e Talamello) dalla provincia di Pesaro a quella di Rimini."
+  },
+  "TIME__2011-Q2_N1": {
+   "name": "Aggiornamento dei dati dovuto all'introduzione di tre nuove province (Monza e della Brianza, Fermo e Barletta–Andria–Trani) e al passaggio di sette comuni (Casteldelci, Maiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria e Talamello) dalla provincia di Pesaro a quella di Rimini."
+  },
+  "TIME__2011-Q3_N1": {
+   "name": "Aggiornamento dei dati dovuto all'introduzione di tre nuove province (Monza e della Brianza, Fermo e Barletta–Andria–Trani) e al passaggio di sette comuni (Casteldelci, Maiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria e Talamello) dalla provincia di Pesaro a quella di Rimini."
+  },
+  "TIME__2011-Q4_N1": {
+   "name": "Aggiornamento dei dati dovuto all'introduzione di tre nuove province (Monza e della Brianza, Fermo e Barletta–Andria–Trani) e al passaggio di sette comuni (Casteldelci, Maiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria e Talamello) dalla provincia di Pesaro a quella di Rimini."
+  },
+  "TIME__UNT2004RECALBREAK_N1": {
+   "name": "I dati precedenti al 2004 sono il risultato di ricostruzioni effettuate con modelli statistici al fine di eliminare i break nelle serie storiche determinati dalle modifiche intervenute nella Rilevazione sulle forze di lavoro nel corso degli anni"
+  },
+  "TIPO_DATO_FOL__EMP_N1": {
+   "name": "Per definizione gli occupati sono rilevati fino agli 89 anni"
+  },
+  "TIPO_DATO_FOL__FOR_N1": {
+   "name": "Per definizione gli attivi sono rilevati fino agli 89 anni"
+  },
+  "TIPO_DATO_FOL__UNEMP_N1": {
+   "name": "Per definizione i disoccupati sono rilevati fino a 74 anni"
+  },
+  "TIPO_DATO7__DIP_ATT_1_N1": {
+   "name": "dipendenti in attesa di rinnovo sul totale dei dipendenti – quota percentuale: numero dei dipendenti in attesa di rinnovo rapportato al totale dei dipendenti appartenenti al settore di riferimento – base dicembre 2010 = 100"
+  },
+  "TIPO_DATO7__DIP_ATT_2_N1": {
+   "name": "dipendenti in attesa di rinnovo sul totale dei dipendenti – quota percentuale – base dicembre 2015 = 100: numero dei dipendenti in attesa di rinnovo rapportato al totale dei dipendenti appartenenti al settore di riferimento"
+  },
+  "TIPO_DATO7__DIP_ATT_N1": {
+   "name": "dipendenti in attesa di rinnovo sul totale dei dipendenti – quota percentuale: numero dei dipendenti in attesa di rinnovo rapportato al totale dei dipendenti appartenenti al settore di riferimento"
+  },
+  "TIPO_DATO7__EMP_LC_GI_1_N1": {
+   "name": "indice dell'occupazione (al lordo della Cig) – base 2010=100: numero delle posizioni lavorative, comprese quelle dei dirigenti, caratterizzate da un rapporto di lavoro diretto in imprese con almeno 500 dipendenti al termine del mese di riferimento"
+  },
+  "TIPO_DATO7__EMP_LC_GI_2_N1": {
+   "name": "indice dell'occupazione (al lordo della Cig) – base 2015=100: numero delle posizioni lavorative, comprese quelle dei dirigenti, caratterizzate da un rapporto di lavoro diretto in imprese con almeno 500 dipendenti al termine del mese di riferimento"
+  },
+  "TIPO_DATO7__EMP_LC_GI_N1": {
+   "name": "indice dell'occupazione (al lordo della Cig) – base 2005=100: numero delle posizioni lavorative, comprese quelle dei dirigenti, caratterizzate da un rapporto di lavoro diretto in imprese con almeno 500 dipendenti al termine del mese di riferimento"
+  },
+  "TIPO_DATO7__EMP_NC_GI_1_N1": {
+   "name": "indice dell'occupazione (al netto della Cig) – base 2010=100: numero delle posizioni lavorative alle dipendenze, comprese quelle dei dirigenti, caratterizzate da un rapporto di lavoro diretto in imprese con almeno 500 addetti, al termine del mese di riferimento, al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. L'indicatore indica l'effettiva quantità di inpunt di lavoro utilizzato nel processo di produzione."
+  },
+  "TIPO_DATO7__EMP_NC_GI_2_N1": {
+   "name": "indice dell'occupazione (al netto della Cig) – base 2015=100: numero delle posizioni lavorative alle dipendenze, comprese quelle dei dirigenti, caratterizzate da un rapporto di lavoro diretto in imprese con almeno 500 addetti, al termine del mese di riferimento, al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. L'indicatore indica l'effettiva quantità di inpunt di lavoro utilizzato nel processo di produzione."
+  },
+  "TIPO_DATO7__EMP_NC_GI_N1": {
+   "name": "indice dell'occupazione (al netto della Cig) – base 2005=100: numero delle posizioni lavorative alle dipendenze, comprese quelle dei dirigenti, caratterizzate da un rapporto di lavoro diretto in imprese con almeno 500 addetti, al termine del mese di riferimento, al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. L'indicatore indica l'effettiva quantità di inpunt di lavoro utilizzato nel processo di produzione."
+  },
+  "TIPO_DATO7__EMP_PT_GI_1_N1": {
+   "name": "quota dipendenti in part–time: quota percentuale delle posizioni lavorative alle dipendenze caratterizzate da un rapporto di lavoro part–time, rispetto all'occupazione media (compresi i dirigenti) del mese di riferimento, nelle imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__EMP_PT_GI_2_N1": {
+   "name": "quota dipendenti in part–time: quota percentuale delle posizioni lavorative alle dipendenze caratterizzate da un rapporto di lavoro part–time, rispetto all'occupazione media (compresi i dirigenti) del mese di riferimento, nelle imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__EMP_PT_GI_N1": {
+   "name": "quota dipendenti in part–time: quota percentuale delle posizioni lavorative alle dipendenze caratterizzate da un rapporto di lavoro part–time, rispetto all'occupazione media (compresi i dirigenti) del mese di riferimento, nelle imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__FT_EMPL_1_N1": {
+   "name": "Indice delle posizioni lavorative alle dipendenze in regime orario di tempo pieno (full time) – base 2015=100. Misura le variazioni nel tempo del numero di posti di lavoro occupati da lavoratori alle dipendenze in regime orario di tempo pieno, ossia il cui regolare orario di lavoro è quello stabilito dai contratti collettivi o da accordi aziendali, indipendentemente dalla durata del contratto (a tempo determinato/indeterminato). In accordo con la legislazione vigente, le posizioni intermittenti (posizioni lavorative a chiamata) non possono essere a tempo parziale e, pertanto, sono classificate come full time."
+  },
+  "TIPO_DATO7__H_AV_HLD_N1": {
+   "name": "Ore di ferie e di permesso retribuito a compenso delle giornate festive soppresse dalla legge n. 54/1977 (RFS)."
+  },
+  "TIPO_DATO7__H_RDCT_N1": {
+   "name": "Ore di permesso retribuito, a seguito degli accordi che riducono la durata del lavoro, ore di assemblea e permessi per diritto allo studio."
+  },
+  "TIPO_DATO7__HCIG_GI_1_N1": {
+   "name": "ore di Cig per 1000 ore lavorate: Le ore di Cassa integrazione guadagni vengono misurate come ore complessive di Cig ordinaria e straordinaria utilizzate nel trimestre di riferimento ogni mille ore lavorate dai dipendenti, con l'esclusione dei dirigenti. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HCIG_GI_2_N1": {
+   "name": "ore di Cig per 1000 ore lavorate: Le ore di Cassa integrazione guadagni vengono misurate come ore complessive di Cig ordinaria e straordinaria utilizzate nel trimestre di riferimento ogni mille ore lavorate dai dipendenti, con l'esclusione dei dirigenti. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HCIG_GI_N1": {
+   "name": "ore di Cig per 1000 ore lavorate: Le ore di Cassa integrazione guadagni vengono misurate come ore complessive di Cig ordinaria e straordinaria utilizzate nel trimestre di riferimento ogni mille ore lavorate dai dipendenti, con l'esclusione dei dirigenti. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HCIG_JV_N1": {
+   "name": "ore di Cig per 1000 ore lavorate: Le ore di Cassa integrazione guadagni vengono misurate come ore complessive di Cig ordinaria e straordinaria utilizzate nel trimestre di riferimento ogni mille ore lavorate dai dipendenti, con l'esclusione dei dirigenti. È misurato per le imprese con almeno 10 dipendenti."
+  },
+  "TIPO_DATO7__HOUR_GI_1_N1": {
+   "name": "indice delle ore lavorate per dipendente (al netto dei dipendenti in Cig) – base 2010=100: numero medio delle ore di lavoro ordinario e straordinario effettivamente prestate dai dipendenti, con l'esclusione dei dirigenti. I dipendenti sono considerati al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. L'indicatore consente di misurare la dinamica dell’input di lavoro fornito in media da ogni posizione lavorativa dipendente (ad esclusione dei dirigenti e al netto degli occupati in cig). Esso è determinato, oltre che da cambiamenti dell’orario di lavoro anche dalle modifiche della composizione della forza lavoro per tipi di orario (ad esempio, incidenza del part–time o del lavoro a chiamata). È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HOUR_GI_2_N1": {
+   "name": "indice delle ore lavorate per dipendente (al netto dei dipendenti in Cig) – base 2015=100: numero medio delle ore di lavoro ordinario e straordinario effettivamente prestate dai dipendenti, con l'esclusione dei dirigenti. I dipendenti sono considerati al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. L'indicatore consente di misurare la dinamica dell’input di lavoro fornito in media da ogni posizione lavorativa dipendente (ad esclusione dei dirigenti e al netto degli occupati in cig). Esso è determinato, oltre che da cambiamenti dell’orario di lavoro anche dalle modifiche della composizione della forza lavoro per tipi di orario (ad esempio, incidenza del part–time o del lavoro a chiamata). È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HOUR_GI_N1": {
+   "name": "indice delle ore lavorate per dipendente (al netto dei dipendenti in Cig) – base 2005=100: numero medio delle ore di lavoro ordinario e straordinario effettivamente prestate dai dipendenti, con l'esclusione dei dirigenti. I dipendenti sono considerati al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. L'indicatore consente di misurare la dinamica dell’input di lavoro fornito in media da ogni posizione lavorativa dipendente (ad esclusione dei dirigenti e al netto degli occupati in cig). Esso è determinato, oltre che da cambiamenti dell’orario di lavoro anche dalle modifiche della composizione della forza lavoro per tipi di orario (ad esempio, incidenza del part–time o del lavoro a chiamata). È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HOUR_JV_1_N1": {
+   "name": "indice delle ore lavorate per dipendente – base 2010=100: L'indice delle ore lavorate per dipendente consente di misurare la dinamica dell'input di lavoro fornito in media da ogni posizione lavorativa dipendente (ad esclusione dei dirigenti). Essa è determinata, oltre che da cambiamenti dell'orario contrattuale, dall'utilizzo di componenti variabili del tempo di lavoro (quali lo straordinario e le assenze per ferie, malattie, permessi, eccetera), dall'utilizzo di ore di cassa integrazione e dalle modifiche della composizione della forza lavoro per tipi di orario (ad esempio, incidenza del part–time o del lavoro a chiamata). È misurato per le imprese con almeno 10 dipendenti."
+  },
+  "TIPO_DATO7__HOUR_JV_2_N1": {
+   "name": "Indice delle ore lavorate per dipendente – base 2015=100: L’indice delle ore lavorate per dipendente consente di misurare la dinamica dell’input di lavoro fornito in media da ogni posizione lavorativa dipendente (ad esclusione dei dirigenti). Essa è determinata, oltre che da cambiamenti dell’orario contrattuale, dall’utilizzo di componenti variabili del tempo di lavoro (quali lo straordinario e le assenze per ferie, malattie, permessi, eccetera), dall'utilizzo di ore di cassa integrazione e dalle modifiche della composizione della forza lavoro per tipi di orario (ad esempio, incidenza del part–time o del lavoro a chiamata). E' misurato per le imprese con almeno 10 dipendenti."
+  },
+  "TIPO_DATO7__HOUR_JV_N1": {
+   "name": "indice delle ore lavorate per dipendente – base 2005=100: L'indice delle ore lavorate per dipendente consente di misurare la dinamica dell'input di lavoro fornito in media da ogni posizione lavorativa dipendente (ad esclusione dei dirigenti). Essa è determinata, oltre che da cambiamenti dell'orario contrattuale, dall'utilizzo di componenti variabili del tempo di lavoro (quali lo straordinario e le assenze per ferie, malattie, permessi, eccetera), dall'utilizzo di ore di cassa integrazione e dalle modifiche della composizione della forza lavoro per tipi di orario (ad esempio, incidenza del part–time o del lavoro a chiamata). È misurato per le imprese con almeno 10 dipendenti."
+  },
+  "TIPO_DATO7__HOUWAG_ENTEMP_AV_MI_N1": {
+   "name": "Media aritmetica semplice della retribuzione oraria calcolata a livello di singola posizione lavorativa. La retribuzione oraria della singola posizione lavorativa dipendente delle imprese è ottenuta come rapporto fra la retribuzione lorda imponibile a fini contributivi a carico del datore di lavoro e le ore retribuite stimate sempre a carico del datore di lavoro."
+  },
+  "TIPO_DATO7__HOUWAG_ENTEMP_FIRD_MI_N1": {
+   "name": "Primo decile della distribuzione della retribuzione oraria della singola posizione lavorativa dipendente delle imprese ottenuta come rapporto fra la retribuzione lorda imponibile a fini contributivi a carico del datore di lavoro e le ore retribuite stimate sempre a carico del datore di lavoro."
+  },
+  "TIPO_DATO7__HOUWAG_ENTEMP_MED_MI_N1": {
+   "name": "Valore mediano della distribuzione della retribuzione oraria della singola posizione lavorativa dipendente delle imprese ottenuta come rapporto fra la retribuzione lorda imponibile a fini contributivi a carico del datore di lavoro e le ore retribuite stimate sempre a carico del datore di lavoro."
+  },
+  "TIPO_DATO7__HOUWAG_ENTEMP_NIND_MI_N1": {
+   "name": "Nono decile della distribuzione della retribuzione oraria della singola posizione lavorativa dipendente delle imprese ottenuta come rapporto fra la retribuzione lorda imponibile a fini contributivi a carico del datore di lavoro e le ore retribuite stimate sempre a carico del datore di lavoro."
+  },
+  "TIPO_DATO7__HSCI_GI_1_N1": {
+   "name": "ore di sciopero per 1000 ore lavorate: Ore di sciopero effettuate nelle imprese per mille ore effettivamente lavorate dai dipendenti, con l’esclusione dei dirigenti. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HSCI_GI_2_N1": {
+   "name": "ore di sciopero per 1000 ore lavorate: Ore di sciopero effettuate nelle imprese per mille ore effettivamente lavorate dai dipendenti, con l’esclusione dei dirigenti. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HSCI_GI_N1": {
+   "name": "ore di sciopero per 1000 ore lavorate: Ore di sciopero effettuate nelle imprese per mille ore effettivamente lavorate dai dipendenti, con l’esclusione dei dirigenti. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HSTR_GI_1_N1": {
+   "name": "ore di straordinario per 100 ore ordinarie: incidenza percentuale delle ore di straordinario rispetto alle ore ordinarie lavorate dai dipendenti (esclusi i dirigenti). Il rapporto è misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HSTR_GI_2_N1": {
+   "name": "ore di straordinario per 100 ore ordinarie: incidenza percentuale delle ore di straordinario rispetto alle ore ordinarie lavorate dai dipendenti (esclusi i dirigenti). Il rapporto è misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HSTR_GI_N1": {
+   "name": "ore di straordinario per 100 ore ordinarie: incidenza percentuale delle ore di straordinario rispetto alle ore ordinarie lavorate dai dipendenti (esclusi i dirigenti). Il rapporto è misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HSTR_JV_N1": {
+   "name": "ore di straordinario per 100 ore lavorate: Definisce l'incidenza delle ore di straordinario rispetto al totale delle ore lavorate dai dipendenti (esclusi i dirigenti), sia ordinarie che straordinarie; il rapporto è espresso per cento ore lavorate. È misurato per le imprese con almeno 10 dipendenti."
+  },
+  "TIPO_DATO7__IN_GI_1_N1": {
+   "name": "tasso di ingresso: il tasso di ingresso esprime le assunzioni (sia a tempo indeterminato, sia a termine) nelle imprese con almeno 500 dipendenti ogni mille posizioni lavorative presenti all’inizio del mese di riferimento. Sono esclusi i lavoratori atipici e gli interinali"
+  },
+  "TIPO_DATO7__IN_GI_N1": {
+   "name": "tasso di ingresso: il tasso di ingresso esprime le assunzioni (sia a tempo indeterminato, sia a termine) nelle imprese con almeno 500 dipendenti ogni mille posizioni lavorative presenti all’inizio del mese di riferimento. Sono esclusi i lavoratori atipici e gli interinali"
+  },
+  "TIPO_DATO7__JVC_N1": {
+   "name": "tasso di posti vacanti – dati trimestrali: Il tasso di posti vacanti misura la quota percentuale, riferita all'ultimo giorno del trimestre di riferimento, del numero dei posti vacanti sulla somma di posizioni lavorative occupate e posti vacanti. I posti vacanti sono definiti come quei posti di lavoro retribuiti che siano nuovi, liberi o in procinto di diventarlo, per i quali il datore di lavoro cerchi attivamente un candidato idoneo al di fuori dell'impresa e sia disposto a fare sforzi ulteriori per trovarlo."
+  },
+  "TIPO_DATO7__LCD_GI_1_N1": {
+   "name": "indice del costo del lavoro per dipendente (al netto della Cig)– base 2010=100: Costo del lavoro per dipendente è la somma delle retribuzioni lorde, dei contributi sociali (obbligatori e volontari), delle provvidenze al personale e dei versamenti per il trattamento di fine rapporto, espressa in rapporto all’occupazione dipendente (esclusi i dirigenti). L'occupazione è considerata al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__LCD_GI_2_N1": {
+   "name": "indice del costo del lavoro per dipendente (al netto della Cig)– base 2015=100: Costo del lavoro per dipendente è la somma delle retribuzioni lorde, dei contributi sociali (obbligatori e volontari), delle provvidenze al personale e dei versamenti per il trattamento di fine rapporto, espressa in rapporto all’occupazione dipendente (esclusi i dirigenti). L'occupazione è considerata al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__LCD_GI_N1": {
+   "name": "indice del costo del lavoro per dipendente (al netto della Cig) – base 2005=100: Costo del lavoro per dipendente è la somma delle retribuzioni lorde, dei contributi sociali (obbligatori e volontari), delle provvidenze al personale e dei versamenti per il trattamento di fine rapporto, espressa in rapporto all’occupazione dipendente (esclusi i dirigenti). L'occupazione è considerata al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__LCH_GI_1_N1": {
+   "name": "indice del costo del lavoro medio per ora lavorata – base 2010=100: Costo del lavoro medio per ora lavorata è la somma delle retribuzioni lorde, dei contributi sociali (obbligatori e volontari), delle provvidenze al personale e dei versamenti per il trattamento di fine rapporto, espressa in rapporto al monte delle ore effettivamente lavorate. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__LCH_GI_2_N1": {
+   "name": "indice del costo del lavoro medio per ora lavorata – base 2015=100: Costo del lavoro medio per ora lavorata è la somma delle retribuzioni lorde, dei contributi sociali (obbligatori e volontari), delle provvidenze al personale e dei versamenti per il trattamento di fine rapporto, espressa in rapporto al monte delle ore effettivamente lavorate. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__LCH_GI_N1": {
+   "name": "indice del costo del lavoro medio per ora lavorata – base 2005=100: Costo del lavoro medio per ora lavorata è la somma delle retribuzioni lorde, dei contributi sociali (obbligatori e volontari), delle provvidenze al personale e dei versamenti per il trattamento di fine rapporto, espressa in rapporto al monte delle ore effettivamente lavorate. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__MES_ATT_1_N1": {
+   "name": "durata media in mesi della vacanza contrattuale per i dipendenti in attesa di rinnovo: numero medio di mesi di attesa per dipendente in attesa – base dicembre 2010 = 100"
+  },
+  "TIPO_DATO7__MES_ATT_2_N1": {
+   "name": "durata media in mesi della vacanza contrattuale per i dipendenti in attesa di rinnovo – base dicembre 2015 = 100: numero medio di mesi di attesa per dipendente in attesa"
+  },
+  "TIPO_DATO7__MES_ATT_N1": {
+   "name": "durata media in mesi della vacanza contrattuale per i dipendenti in attesa di rinnovo: numero medio di mesi di attesa per dipendente in attesa"
+  },
+  "TIPO_DATO7__MES_TOT_1_N1": {
+   "name": "durata media in mesi della vacanza contrattuale per il totale dei dipendenti: numero medio di mesi di attesa per dipendente – base dicembre 2010 = 100"
+  },
+  "TIPO_DATO7__MES_TOT_2_N1": {
+   "name": "durata media in mesi della vacanza contrattuale per il totale dei dipendenti – base dicembre 2015 = 100: numero medio di mesi di attesa per dipendente"
+  },
+  "TIPO_DATO7__MES_TOT_N1": {
+   "name": "durata media in mesi della vacanza contrattuale per il totale dei dipendenti: numero medio di mesi di attesa per dipendente"
+  },
+  "TIPO_DATO7__MHOUR_JV_1_N1": {
+   "name": "Indice del monte ore lavorate – base 2010=100: L'indice del monte ore lavorate consente di misurare la dinamica del volume totale dell'input di lavoro fornito dai lavoratori dipendenti (ad esclusione dei dirigenti). Essa è determinata da cambiamenti nel numero di posizioni lavorative e dell'orario contrattuale, dall'utilizzo di componenti variabili del tempo di lavoro (quali lo straordinario e le assenze per ferie, malattie, permessi, eccetera) e di ore di cassa integrazione e dalle modifiche della composizione della forza lavoro per tipi di orario (ad esempio, incidenza del part–time o del lavoro a chiamata). È misurato per le imprese con almeno 10 dipendenti. Nella serie della sezione S (altre attività di servizi) è presente un break strutturale dal I trimestre 2013, dovuto ad una riclassificazione di attività economica nella popolazione di riferimento."
+  },
+  "TIPO_DATO7__MHOUR_JV_2_N1": {
+   "name": "Indice del monte ore lavorate – base 2015=100: L’indice del monte ore lavorate consente di misurare la dinamica del volume totale dell’input di lavoro fornito dai lavoratori dipendenti (ad esclusione dei dirigenti). Essa è determinata da cambiamenti nel numero di posizioni lavorative e dell’orario contrattuale, dall’utilizzo di componenti variabili del tempo di lavoro (quali lo straordinario e le assenze per ferie, malattie, permessi, eccetera) e di ore di cassa integrazione e dalle modifiche della composizione della forza lavoro per tipi di orario (ad esempio, incidenza del part–time o del lavoro a chiamata). E' misurato per le imprese con almeno 10 dipendenti. Nella serie della sezione S (altre attività di servizi) è presente un break strutturale dal I trimestre 2013, dovuto ad una riclassificazione di attività economica nella popolazione di riferimento."
+  },
+  "TIPO_DATO7__OLC_FTE_1_N1": {
+   "name": "indice degli oneri sociali per Ula – base 2010=100: Misura le variazioni nel tempo degli oneri sociali versati per unità di lavoro dipendente equivalente a tempo pieno (Ula). Gli oneri sociali sono definiti come complesso dei contributi a carico del datore di lavoro, che devono essere versati agli enti di previdenza ed assistenza sociale, e degli accantonamenti di fine rapporto. L'Ula misura il volume di lavoro prestato nelle posizioni lavorative, calcolato riducendo il valore unitario delle posizioni lavorative a tempo parziale, di quelle dei lavoratori a chiamata e dei lavoratori interinali in equivalenti a tempo pieno."
+  },
+  "TIPO_DATO7__OLC_FTE_2_N1": {
+   "name": "indice degli oneri sociali per Ula – base 2015=100: Misura le variazioni nel tempo degli oneri sociali versati per unità di lavoro dipendente equivalente a tempo pieno (Ula). Gli oneri sociali sono definiti come complesso dei contributi a carico del datore di lavoro, che devono essere versati agli enti di previdenza ed assistenza sociale, e degli accantonamenti di fine rapporto. L'Ula misura il volume di lavoro prestato nelle posizioni lavorative, calcolato riducendo il valore unitario delle posizioni lavorative a tempo parziale, di quelle dei lavoratori a chiamata e dei lavoratori interinali in equivalenti a tempo pieno."
+  },
+  "TIPO_DATO7__OLC_FTE_N1": {
+   "name": "indice degli oneri sociali per Ula – base 2005=100: Misura le variazioni nel tempo degli oneri sociali versati per unità di lavoro dipendente equivalente a tempo pieno (Ula). Gli oneri sociali sono definiti come complesso dei contributi a carico del datore di lavoro, che devono essere versati agli enti di previdenza ed assistenza sociale, e degli accantonamenti di fine rapporto. L'Ula misura il volume di lavoro prestato nelle posizioni lavorative, calcolato riducendo il valore unitario delle posizioni lavorative a tempo parziale, di quelle dei lavoratori a chiamata e dei lavoratori interinali in equivalenti a tempo pieno."
+  },
+  "TIPO_DATO7__OUT_GI_1_N1": {
+   "name": "tasso di uscita: il tasso di ingresso esprime le assunzioni (sia a tempo indeterminato, sia a termine) nelle imprese con almeno 500 dipendenti ogni mille posizioni lavorative presenti all’inizio del mese di riferimento. Sono esclusi i lavoratori atipici e gli interinali"
+  },
+  "TIPO_DATO7__OUT_GI_N1": {
+   "name": "tasso di uscita: il tasso di ingresso esprime le assunzioni (sia a tempo indeterminato, sia a termine) nelle imprese con almeno 500 dipendenti ogni mille posizioni lavorative presenti all’inizio del mese di riferimento. Sono esclusi i lavoratori atipici e gli interinali"
+  },
+  "TIPO_DATO7__PT_EMPL_1_N1": {
+   "name": "Indice delle posizioni lavorative alle dipendenze in regime orario di tempo parziale (part time) – base 2015=100. Misura le variazioni nel tempo del numero di posti di lavoro occupati da lavoratori alle dipendenze in regime orario di tempo parziale ossia il cui regolare orario di lavoro, definito da un contratto individuale, è inferiore all'orario \"normale\" stabilito dal contratto collettivo, indipendentemente dalla durata del contratto (a tempo determinato/indeterminato). Sono inclusi i dipendenti con orario part time orizzontale, verticale e misto."
+  },
+  "TIPO_DATO7__STR_CLV_01_N1": {
+   "name": "addetti: Persone occupate in un'unità giuridico–economica (impresa, istituzione), con una posizione di lavoro indipendente o dipendente (a tempo pieno o a tempo parziale o con contratto di formazione lavoro, anche se temporaneamente assente (per servizio, ferie, malattia, sospensione dal lavoro, cassa integrazione guadagni, eccetera)."
+  },
+  "TIPO_DATO7__STR_CLV_02_N1": {
+   "name": "dipendenti: Per dipendenti si intendono tutte le persone, a prescindere dalla loro nazionalità o dalla durata del loro rapporto di lavoro nel paese in questione, che possiedono un contratto di occupazione diretta con l'impresa o unità locale (è indifferente se si tratta di un accordo formale o informale) e ricevono una retribuzione, a prescindere dal tipo di lavoro svolto, dal numero di ore lavorate (tempo pieno o tempo parziale) e dalla durata del contratto (tempo determinato o indeterminato). La retribuzione dei lavoratori può assumere la forma di retribuzioni comprensive di premi, pagamenti a cottimo o indennità di turno, abbuoni, onorari, mance e gratifiche, commissioni o remunerazioni in natura."
+  },
+  "TIPO_DATO7__STR_CLV_03_N1": {
+   "name": "dipendenti full–time: Comprende il personale (apprendisti esclusi) il cui orario lavorativo regolare è lo stesso di quello contrattuale o abituale nell'impresa, anche se il contratto ha una durata inferiore ad un anno. Il numero di dipendenti richiesto corrisponde al numero medio mensile di dipendenti a tempo pieno occupati nell'unità statistica durante l'anno di riferimento."
+  },
+  "TIPO_DATO7__STR_CLV_04_N1": {
+   "name": "dipendenti part–time: Comprende il personale (apprendisti esclusi) il cui orario lavorativo regolare è inferiore a quello contrattuale o abituale nell'impresa, sia esso su base giornaliera, settimanale o mensile (mezza giornata, tre quarti dell'orario, quattro quinti dell'orario, ecc.). Il numero di dipendenti richiesto corrisponde al numero medio mensile di dipendenti a tempo parziale occupati nell'unità statistica durante l'anno di riferimento."
+  },
+  "TIPO_DATO7__STR_CLV_05_N1": {
+   "name": "numero di imprese/unità locali: Unità giuridico–economica che produce beni e servizi destinabili alla vendita e che, in base alle leggi vigenti o a proprie norme statutarie, ha facoltà di distribuire i profitti realizzati ai soggetti proprietari, siano essi privati o pubblici. Tra le imprese sono comprese: le imprese individuali, le società di persone, le società di capitali, le società cooperative, le aziende speciali di comuni o province o regioni. Sono considerate imprese anche i lavoratori autonomi e i liberi professionisti."
+  },
+  "TIPO_DATO7__STR_CLV_06_N1": {
+   "name": "ore retribuite (dipendenti nel complesso):– le ore di lavoro normale e di straordinario, retribuite durante l'anno;– tutte le ore per le quali il lavoratore dipendente è stato retribuito a tassi ridotti, anche se la differenza è stata compensata da versamenti effettuati dagli enti di previdenza e di assistenza sociale;– le ore di lavoro non prestate durante il periodo di riferimento ma nondimeno retribuite (ferie annuali, congedo di malattia, giorni festivi e altre ore retribuite, ad esempio per visita medica, parti, matrimoni, funerali, traslochi, ecc.)."
+  },
+  "TIPO_DATO7__STR_CLV_07_N1": {
+   "name": "ore retribuite (dipendenti full–time):– le ore di lavoro normale e di straordinario, retribuite durante l'anno;– tutte le ore per le quali il lavoratore dipendente è stato retribuito a tassi ridotti, anche se la differenza è stata compensata da versamenti effettuati dagli enti di previdenza e di assistenza sociale;– le ore di lavoro non prestate durante il periodo di riferimento ma nondimeno retribuite (ferie annuali, congedo di malattia, giorni festivi e altre ore retribuite, ad esempio per visita medica, parti, matrimoni, funerali, traslochi, ecc.)."
+  },
+  "TIPO_DATO7__STR_CLV_08_N1": {
+   "name": "ore retribuite (dipendenti part–time): In riferimento al dipendente a tempo parziale, comprendono oltre alle ore effettivamente lavorate anche le ore non lavorate ma retribuite dal datore di lavoro e/o dagli Enti di previdenza e assistenza, come ferie annuali, giorni festivi, congedi per malattia, trasloco, matrimonio per il lavoratore dipendente, etc."
+  },
+  "TIPO_DATO7__STR_CLV_09_N1": {
+   "name": "ore effettivamente lavorate (dipendenti nel complesso): Le ore effettivamente prestate comprendono:le ore prestate durante il normale orario di lavoro, – i periodi di straordinari retribuiti, le ore di lavoro prestate in aggiunta a quelle dell'orario normale, indipendentemente dalla tariffa oraria applicata (ad esempio, un'ora di lavoro retribuita a tariffa doppia rispetto alla tariffa oraria normale andrebbe conteggiata come un'ora),– periodi di straordinari non retribuiti [5], – il tempo dedicato alla preparazione del lavoro, ai lavori di allestimento, manutenzione e pulitura di utensili e macchinari, alla redazione di fatture e ricevute nonché alla redazione di moduli e rapporti di lavoro,– il tempo trascorso sul posto di lavoro durante tempi morti a motivo, ad esempio, dell'arresto di macchinari, di infortuni o di mancanza occasionale di lavoro ma per il quale, in base alle disposizioni contrattuali, viene effettuato un pagamento,– brevi periodi di riposo sul posto di lavoro, comprese le pause per il tè e il caffè,– il tempo trascorso in formazione presso la ditta/unità locale o un istituto scolastico (quest'ultima voce non si applica agli apprendisti).In ogni caso le ore effettivamente prestate non comprendono:– le ore di lavoro retribuite ma non prestate, ad esempio ferie pagate, giorni festivi, congedi per malattia, maternità, ecc.,– le ore di lavoro non prestate e non retribuite, ad esempio congedi per malattia, maternità, ecc.,– le ore di lavoro non prestate (retribuite o meno) durante i congedi speciali per esami medici, matrimonio, funerali, traslochi, in seguito a un incidente, ecc.,– le principali pause per i pasti (ovvero non i brevi periodi di pausa o le pause caffè),– le ore di lavoro non prestate (retribuite o meno) durante lavoro a tempo ridotto, conflitti di lavoro, serrate, ecc.,– il tempo trascorso nel tragitto casa–posto di lavoro,– il tempo trascorso dagli apprendisti in formazione presso la ditta/unità locale o un istituto scolastico."
+  },
+  "TIPO_DATO7__STR_CLV_10_N1": {
+   "name": "ore effettivamente lavorate (dipendenti full–time): Durata, espressa in ore, del lavoro dei soli occupati dipendenti a tempo pieno, con esclusione delle ore di cassa integrazione guadagni, delle ore di sciopero, delle ore non lavorate relative ad assenze per ferie, festività, permessi personali e in genere delle ore non lavorate anche se per esse è stata corrisposta una retribuzione. Tra le ore effettivamente lavorate si distinguono le ore ordinarie da quelle straordinarie, quelle cioè al di fuori dell'ordinario orario di lavoro stabilito dai contratti collettivi di lavoro."
+  },
+  "TIPO_DATO7__STR_CLV_11_N1": {
+   "name": "ore effettivamente lavorate (dipendenti part–time): Durata, espressa in ore, del lavoro dei soli occupati dipendenti a tempo parziale, con esclusione delle ore di cassa integrazione guadagni, delle ore di sciopero, delle ore non lavorate relative ad assenze per ferie, festività, permessi personali e in genere delle ore non lavorate anche se per esse è stata corrisposta una retribuzione. Tra le ore effettivamente lavorate si distinguono le ore ordinarie da quelle straordinarie, quelle cioè al di fuori dell'ordinario orario di lavoro stabilito dai contratti collettivi di lavoro."
+  },
+  "TIPO_DATO7__STR_CLV_12_N1": {
+   "name": "ore di straordinario (dipendenti nel complesso): Si intendono le ore prestate al di fuori dell'orario ordinario di lavoro. Le ore di lavoro domenicale, festivo e notturno sono comprese nello straordinario solo se esse non rientrano nell'orario normale dei turni di lavoro continui o avvicendati."
+  },
+  "TIPO_DATO7__STR_CLV_13_N1": {
+   "name": "retribuzioni in denaro totali (esclusi apprendisti): Si tratta della retribuzione in denaro pagata regolarmente ad ogni periodo di paga durante l'anno. Per la maggior parte dei dipendenti il periodo di paga è settimanale o mensile. Tuttavia i pagamenti riscossi meno frequentemente (mensilmente in caso di pagamenti regolari su base settimanale, trimestrali, semestrali, annuali) o su base ad hoc non devono essere inseriti in questa voce.In particolare, la variabile è riferita a: – retribuzioni di base, – retribuzioni dirette in base al tempo di lavoro prestato, al rendimento o al lavoro a cottimo corrisposte ai lavoratori dipendenti per le ore di lavoro prestate,– retribuzioni e pagamenti supplementari per ore di straordinario, lavoro notturno, lavoro domenicale e in giorni festivi e lavoro a turni,– gratifiche e indennità versate regolarmente ad ogni periodo di paga, tra cui: – premi collegati al posto di lavoro: rumore, rischi, lavoro difficile, lavoro a turni o continuato, lavoro notturno, lavoro domenicale e in giorni festivi,– gratifiche individuali per rendimento, produzione, produttività, responsabilità, assiduità, puntualità, gratifiche per anzianità di servizio pagate su base regolare, qualifiche e conoscenze speciali."
+  },
+  "TIPO_DATO7__STR_CLV_14_N1": {
+   "name": "retribuzione garantita in caso di malattia: Questa variabile comporta gli importi versati direttamente dal datore di lavoro ai lavoratori dipendenti per il mantenimento della retribuzione in caso di malattia, maternità o infortunio sul lavoro per compensare la perdita di guadagno, meno eventuali rimborsi versati dagli enti di previdenza e di assistenza sociale."
+  },
+  "TIPO_DATO7__STR_CLV_15_N1": {
+   "name": "retribuzioni in natura (esclusi apprendisti): Questa variabile si riferisce a una stima del valore di tutti i beni e servizi resi disponibili ai dipendenti attraverso l'impresa o unità locale. Comprende prodotti della società, vetture aziendali, diritti di opzione e regimi che prevedono l'acquisto di azioni."
+  },
+  "TIPO_DATO7__STR_CLV_16_N1": {
+   "name": "retribuzioni totali (inclusi apprendisti): I salari e gli stipendi comprendono premi, pagamenti a cottimo o indennità di turno, abbuoni, onorari, mance e gratifiche, commissioni o remunerazioni in natura. Le retribuzioni lorde sono registrate nel periodo durante il quale il lavoro è effettuato. Tuttavia i premi ad hoc o altri pagamenti eccezionali (tredicesima, arretrati postdatati, ecc.) sono registrati nel momento in cui sono dovuti."
+  },
+  "TIPO_DATO7__STR_CLV_17_N1": {
+   "name": "contributi obbligatori (esclusi apprendisti): Contributi versati dal datore di lavoro ad enti di previdenza e di assistenza sociale, obbligatori per legge. Gli importi di tali contributi vanno registrati al netto di eventuali sovvenzioni. Essi comprendono:– contributi a regimi assicurativi di pensione di anzianità, malattia, maternità e invalidità,– contributi obbligatori a regimi di assicurazione contro la disoccupazione,– contributi obbligatori a regimi di assicurazione per infortuni sul lavoro e malattie professionali,– contributi obbligatori a regimi di prestazioni familiari,– tutti gli altri contributi obbligatori non menzionati altrove."
+  },
+  "TIPO_DATO7__STR_CLV_18_N1": {
+   "name": "contributi volontari (esclusi apprendisti): Si tratta di tutti i contributi versati dal datore di lavoro a regimi di previdenza e di assistenza sociale complementari a quelli obbligatori per legge. Si tiene conto di esenzioni fiscali eventualmente applicabili. Essi comprendono:– regimi complementari di pensionamento, regimi occupazionali di pensionamento (piani di pensionamento finanziati attraverso assicurazione, fondi autogestiti, riserve contabili, tutte le altre spese destinate a finanziare regimi complementari di pensionamento),– regimi complementari di assicurazione contro le malattie,– regimi complementari di assicurazione contro la disoccupazione,– tutti gli altri regimi complementari non obbligatori di previdenza e di assistenza sociale non menzionati altrove."
+  },
+  "TIPO_DATO7__STR_CLV_19_N1": {
+   "name": "tfr (esclusi apprendisti): Il trattamento di fine rapporto (TFR) chiamato anche liquidazione, o buonuscita, si intende una porzione di retribuzione al lavoratore subordinato differita alla cessazione del rapporto di lavoro, effettuata da parte del datore di lavoro. La SES rileva la quota accantonata mensilmente dal datore di lavoro."
+  },
+  "TIPO_DATO7__STR_CLV_20_N1": {
+   "name": "totale contributi sociali (esclusi apprendisti): Sono costituiti dai versamenti che i datori di lavoro effettuano a beneficio dei propri dipendenti agli enti assicuratori (enti di previdenza e di assistenza sociale e sistemi privati con costituzione di riserve come regimi occupazionali pensionistici). Tali versamenti abbracciano tutti i contributi obbligatori, contrattuali e volontari relativi all'assicurazione contro i rischi o i bisogni sociali. I contributi sociali effettivi a carico dei datori di lavoro sono registrati nel periodo durante il quale il lavoro è effettuato."
+  },
+  "TIPO_DATO7__STR_CLV_21_N1": {
+   "name": "oneri di utilità sociale (art. 65 tuir), sussidi occasionali e altre erogazioni in natura di carattere non retributivo (esclusi apprendisti): Questa voce si riferisce a tutti gli altri contributi sociali figurativi del datore di lavoro non menzionati altrove, quali le borse di studio per i dipendenti e le loro famiglie, o la retribuzione garantita in caso di riduzione d'orario. Quest'ultima consiste nei pagamenti diretti versati dal datore di lavoro ai dipendenti al fine di mantenere la retribuzione in caso di riduzione, meno eventuali rimborsi versati dagli enti di previdenza e di assistenza sociale."
+  },
+  "TIPO_DATO7__STR_CLV_22_N1": {
+   "name": "indennità di licenziamento e indennità compensative in sostituzione del preavviso di licenziamento (esclusi apprendisti): Questa componente rappresenta gli importi effettivamente versati ai lavoratori dipendenti licenziati (indennità di licenziamento e indennità compensative in sostituzione del preavviso di licenziamento) se tali pagamenti sono legati a un contratto collettivo o se l'esistenza di un simile collegamento è sconosciuta."
+  },
+  "TIPO_DATO7__STR_CLV_23_N1": {
+   "name": "reddito da lavoro dipendente (esclusi apprendisti): I redditi da lavoro dipendente sono definiti come il compenso complessivo, in denaro o in natura, riconosciuto da un datore di lavoro a un lavoratore dipendente quale corrispettivo per il lavoro svolto da quest'ultimo durante il periodo di riferimento. Esso si suddivide in:– retribuzioni lorde, composte principalmente da salari e stipendi (esclusi gli apprendisti) e da retribuzioni di apprendisti,– contributi sociali a carico dei datori di lavoro, composti dai contributi sociali effettivi a carico dei datori di lavoro (esclusi gli apprendisti) , dai contributi sociali figurativi a carico dei datori di lavoro (esclusi gli apprendisti) e dai contributi sociali a carico dei datori di lavoro per gli apprendisti."
+  },
+  "TIPO_DATO7__STR_CLV_24_N1": {
+   "name": "spese di formazione (esclusi apprendisti): Esse comprendono: spese per servizi e attrezzature di formazione professionale, ammortamenti, piccole riparazioni e manutenzione degli edifici e degli impianti, escluse le spese per il personale; spese di partecipazione ai corsi; remunerazione degli istruttori esterni all'impresa; spese per materiale didattico e strumenti utilizzati per la formazione; importi versati dall'impresa a organizzazioni di formazione professionale, ecc. Sono dedotti i contributi connessi con la formazione professionale."
+  },
+  "TIPO_DATO7__STR_CLV_25_N1": {
+   "name": "costo del lavoro degli apprendisti: Comprende i redditi da lavoro dipendente, con retribuzioni in denaro e in natura, i contributi sociali a carico dei datori di lavoro. Si riferisce esclusivamente agli apprendisti"
+  },
+  "TIPO_DATO7__STR_CLV_26_N1": {
+   "name": "costo del lavoro in senso stretto: comprende i redditi da lavoro dipendente, con retribuzioni in denaro e in natura, i contributi sociali a carico dei datori di lavoro e le spese di formazione professionale"
+  },
+  "TIPO_DATO7__STR_CLV_27_N1": {
+   "name": "costi intermedi connessi all'attività produttiva: Comprende in particolare:– spese di assunzione (si tratta degli importi versati ad agenzie di assunzione del personale, spese per annunci di offerte di lavoro nella stampa, spese di viaggio pagate ai candidati chiamati per il colloquio, indennità di insediamento versate al personale di recente assunzione, ecc. Non sono incluse le spese correnti di gestione amministrativa (spese d'ufficio, retribuzione del personale, ecc.),– gli indumenti da lavoro forniti dal datore di lavoro."
+  },
+  "TIPO_DATO7__STR_CLV_28_N1": {
+   "name": "costo del lavoro in senso ampio: Il costo del lavoro comprende i redditi da lavoro dipendente, con retribuzioni in denaro e in natura, i contributi sociali a carico dei datori di lavoro le spese di formazione professionale, altre spese, imposte inerenti all'occupazione e considerate come costo del lavoro, meno contributi percepiti."
+  },
+  "TIPO_DATO7__STR_CLV_29_N1": {
+   "name": "apprendisti: Riguarda tutti i lavoratori dipendenti – a tempo pieno o parziale – che non partecipano ancora pienamente al processo produttivo e prestano il proprio lavoro sia sotto un contratto di apprendistato oppure in una situazione in cui la formazione professionale predomina sulla produttività."
+  },
+  "TIPO_DATO7__STR_CLV_30_N1": {
+   "name": "dipendenti (esclusi apprendisti): Comprende il personale (apprendisti esclusi) il cui orario lavorativo regolare è lo stesso di quello contrattuale o abituale nell'impresa, anche se il contratto ha una durata inferiore ad un anno, e il personale (apprendisti esclusi) il cui orario lavorativo regolare è inferiore a quello contrattuale o abituale nell'impresa, sia esso su base giornaliera, settimanale o mensile (mezza giornata, tre quarti dell'orario, quattro quinti dell'orario, ecc.)."
+  },
+  "TIPO_DATO7__STR_CLV_31_N1": {
+   "name": "contributi sociali degli apprendisti: Sono costituiti dai versamenti che i datori di lavoro effettuano a beneficio dei propri dipendenti agli enti assicuratori (enti di previdenza e di assistenza sociale e sistemi privati con costituzione di riserve come regimi occupazionali pensionistici). Tali versamenti abbracciano tutti i contributi obbligatori, contrattuali e volontari relativi all'assicurazione contro i rischi o i bisogni sociali. I contributi sociali effettivi a carico dei datori di lavoro sono registrati nel periodo durante il quale il lavoro è effettuato, esclusivamente per gli apprendisti"
+  },
+  "TIPO_DATO7__TLC_FTE_1_N1": {
+   "name": "indice del costo del lavoro per Ula – base 2010=100: Misura le variazioni nel tempo del costo del lavoro per unità di lavoro dipendente equivalente a tempo pieno (Ula). Il costo del lavoro è ottenuto come somma delle retribuzioni lorde e degli oneri sociali. L'Ula misura il volume di lavoro prestato nelle posizioni lavorative, calcolato riducendo il valore unitario delle posizioni lavorative a tempo parziale, di quelle dei lavoratori a chiamata e dei lavoratori interinali in equivalenti a tempo pieno."
+  },
+  "TIPO_DATO7__TLC_FTE_2_N1": {
+   "name": "indice del costo del lavoro per Ula – base 2015=100: Misura le variazioni nel tempo del costo del lavoro per unità di lavoro dipendente equivalente a tempo pieno (Ula). Il costo del lavoro è ottenuto come somma delle retribuzioni lorde e degli oneri sociali. L'Ula misura il volume di lavoro prestato nelle posizioni lavorative, calcolato riducendo il valore unitario delle posizioni lavorative a tempo parziale, di quelle dei lavoratori a chiamata e dei lavoratori interinali in equivalenti a tempo pieno."
+  },
+  "TIPO_DATO7__TLC_FTE_N1": {
+   "name": "indice del costo del lavoro per Ula – base 2005=100: Misura le variazioni nel tempo del costo del lavoro per unità di lavoro dipendente equivalente a tempo pieno (Ula). Il costo del lavoro è ottenuto come somma delle retribuzioni lorde e degli oneri sociali. L'Ula misura il volume di lavoro prestato nelle posizioni lavorative, calcolato riducendo il valore unitario delle posizioni lavorative a tempo parziale, di quelle dei lavoratori a chiamata e dei lavoratori interinali in equivalenti a tempo pieno."
+  },
+  "TIPO_DATO7__TOT_EMPL_1_N1": {
+   "name": "Indice delle posizioni lavorative alle dipendenze totali – base 2015=100: Misura le variazioni nel tempo del numero di posizioni lavorative alle dipendenze. Una posizione lavorativa alle dipendenze equivale a un contratto di lavoro tra una persona fisica e un'unità produttiva (impresa o istituzione privata) che prevede lo svolgimento di un’attività lavorativa a fronte di un compenso (retribuzione). Le posizioni lavorative rappresentano, quindi, il numero di posti di lavoro occupati da lavoratori dipendenti, indipendentemente dalle ore lavorate (a tempo pieno/tempo parziale) e dalla durata del contratto (a tempo determinato/indeterminato). Sono inclusi anche i lavoratori che, legati all’unità produttiva da regolare contratto di lavoro, sono temporaneamente assenti per diverse cause: ferie, permessi, maternità, cassa integrazione guadagni, eccetera. I lavoratori con contratto di somministrazione vengono conteggiati tra i lavoratori dipendenti delle agenzie di somministrazione di lavoro e non delle unità in cui vengono utilizzati."
+  },
+  "TIPO_DATO7__TOT_EMPL_N1": {
+   "name": "Indice delle posizioni lavorative alle dipendenze – base 2010=100: Misura le variazioni nel tempo delle posizioni lavorative alle dipendenze. Una posizione lavorativa alle dipendenze equivale a un contratto di lavoro tra una persona fisica e una unità produttiva (impresa o istituzione privata) che prevede lo svolgimento di un’attività lavorativa a fronte di un compenso (retribuzione). Le posizioni lavorative rappresentano, quindi, il numero di posti di lavoro occupati da lavoratori dipendenti (a tempo pieno e a tempo parziale), indipendentemente dalle ore lavorate. Sono inclusi anche i lavoratori che, legati all’unità produttiva da regolare contratto di lavoro, sono temporaneamente assenti per cause varie quali: ferie, permessi, maternità, cassa integrazione guadagni, eccetera. I lavoratori con contratto di somministrazione vengono conteggiati tra i lavoratori dipendenti delle agenzie di somministrazione di lavoro e non nelle unità in cui vengono utilizzati."
+  },
+  "TIPO_DATO7__WAGE_C_GI_1_N1": {
+   "name": "indice della retribuzione lorda continuativa per dipendente (al netto della Cig ) – base 2010=100: la retribuzione continuativa media per dipendente è rappresentata dai compensi corrisposti ogni mese per lavoro ordinario in rapporto all’occupazione dipendente (esclusi i dirigenti). L'occupazione è considerata al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. È misurata per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__WAGE_C_GI_2_N1": {
+   "name": "indice della retribuzione lorda continuativa per dipendente (al netto della Cig ) – base 2015=100: la retribuzione continuativa media per dipendente è rappresentata dai compensi corrisposti ogni mese per lavoro ordinario in rapporto all’occupazione dipendente (esclusi i dirigenti). L'occupazione è considerata al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. È misurata per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__WAGE_C_GI_N1": {
+   "name": "indice della retribuzione lorda continuativa per dipendente (al netto della Cig ) – base 2005=100: la retribuzione continuativa media per dipendente è rappresentata dai compensi corrisposti ogni mese per lavoro ordinario in rapporto all’occupazione dipendente (esclusi i dirigenti). L'occupazione è considerata al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. È misurata per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__WAGE_E_1_N1": {
+   "name": "indice della retribuzione contrattuale per dipendente – base dicembre 2010=100: L'indice delle retribuzioni contrattuali per dipendente fornisce una misura delle variazioni dei compensi che spetterebbero al lavoratore dipendente sulla base dei contenuti dei contratti nazionali di lavoro e della normativa in vigore. La retribuzione viene espressa in forma \"mensilizzata\", cioè calcolata come dodicesimo della retribuzione spettante, nell'arco di un anno. Gli indici si riferiscono alle unità di lavoro equivalente (Ula), senza considerare alcuna detrazione per eventuali periodi di assenza. Sono pubblicati sia dati mensili sia valori annuali: questi ultimi ottenuti come media dei valori mensili"
+  },
+  "TIPO_DATO7__WAGE_E_2_N1": {
+   "name": "indice della retribuzione contrattuale per dipendente – base dicembre 2015=100: L'indice delle retribuzioni contrattuali per dipendente fornisce una misura delle variazioni dei compensi che spetterebbero al lavoratore dipendente sulla base dei contenuti dei contratti nazionali di lavoro e della normativa in vigore. La retribuzione viene espressa in forma \"mensilizzata\", cioè calcolata come dodicesimo della retribuzione spettante, nell'arco di un anno. Gli indici si riferiscono alle unità di lavoro equivalente (Ula), senza considerare alcuna detrazione per eventuali periodi di assenza. Sono pubblicati sia dati mensili sia valori annuali: questi ultimi ottenuti come media dei valori mensili"
+  },
+  "TIPO_DATO7__WAGE_E_CASH_N1": {
+   "name": "retribuzione contrattuale di cassa per dipendente: Valore della retribuzione annua per dipendente che considera la retribuzione secondo le misure tabellari \"di cassa\" che assegna tali importi al periodo in cui sono erogati. I valori di cassa sono determinati per ciascun livello di inquadramento previsto in occasione della definizione della base (che è la stessa degli indici delle retribuzioni contrattuali), e sono quindi aggregati ogni anno secondo una struttura occupazionale costante."
+  },
+  "TIPO_DATO7__WAGE_E_COMP_N1": {
+   "name": "retribuzione contrattuale di competenza per dipendente: Valore della retribuzione annua per dipendente che considera la retribuzione secondo le misure tabellari \"di competenza\" dell'anno stesso e assegna arretrati e una tantum, stabiliti a copertura di periodi di vacanza contrattuali pregressa, al periodo a cui si riferivano. Gli importi delle retribuzioni annue di competenza sono soggetti annualmente a revisioni, dovute alla stipula di contratti che prevedono arretrati o una tantum di competenza degli anni precedenti I valori di competenza sono determinati per ciascun livello di inquadramento previsto in occasione della definizione della base (che è la stessa degli indici delle retribuzioni contrattuali), e sono quindi aggregati ogni anno secondo una struttura occupazionale costante."
+  },
+  "TIPO_DATO7__WAGE_E_GI_1_N1": {
+   "name": "indice della retribuzione lorda per dipendente (al netto della Cig ) – base 2010=100: La retribuzione lorda per dipendente è la somma della componente continuativa e della componente saltuaria od occasionale delle retribuzioni (straordinario, mensilità aggiuntive, incentivi all’esodo, arretrati, premi, gratifiche, ecc.), in rapporto all’occupazione dipendente (esclusi i dirigenti). L'occupazione è considerata al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. È misurata per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__WAGE_E_GI_2_N1": {
+   "name": "indice della retribuzione lorda per dipendente (al netto della Cig ) – base 2015=100: La retribuzione lorda per dipendente è la somma della componente continuativa e della componente saltuaria od occasionale delle retribuzioni (straordinario, mensilità aggiuntive, incentivi all’esodo, arretrati, premi, gratifiche, ecc.), in rapporto all’occupazione dipendente (esclusi i dirigenti). L'occupazione è considerata al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. È misurata per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__WAGE_E_GI_N1": {
+   "name": "indice della retribuzione lorda per dipendente (al netto della Cig ) – base 2005=100: La retribuzione lorda per dipendente è la somma della componente continuativa e della componente saltuaria od occasionale delle retribuzioni (straordinario, mensilità aggiuntive, incentivi all’esodo, arretrati, premi, gratifiche, ecc.), in rapporto all’occupazione dipendente (esclusi i dirigenti). L'occupazione è considerata al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. È misurata per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__WAGE_E_N1": {
+   "name": "indice della retribuzione contrattuale per dipendente – base dicembre 2005=100: L'indice delle retribuzioni contrattuali per dipendente fornisce una misura delle variazioni dei compensi che spetterebbero al lavoratore dipendente sulla base dei contenuti dei contratti nazionali di lavoro e della normativa in vigore. La retribuzione viene espressa in forma \"mensilizzata\", cioè calcolata come dodicesimo della retribuzione spettante, nell'arco di un anno. Gli indici si riferiscono alle unità di lavoro equivalente (Ula), senza considerare alcuna detrazione per eventuali periodi di assenza. Sono pubblicati sia dati mensili sia valori annuali: questi ultimi ottenuti come media dei valori mensili"
+  },
+  "TIPO_DATO7__WAGE_FTE_1_N1": {
+   "name": "Indice delle retribuzioni lorde per Ula – dati trimestrali – base 2010=100: Misura le variazioni nel tempo delle retribuzioni lorde “di fatto” per unità di lavoro equivalente a tempo pieno (Ula). Le retribuzioni lorde di fatto comprendono salari, stipendi e competenze accessorie in denaro, al lordo delle trattenute fiscali e previdenziali, corrisposte ai lavoratori dipendenti direttamente e con carattere di periodicità, secondo quanto stabilito dai contratti, dagli accordi aziendali e individuali, e dalle norme in vigore. Sono escluse le retribuzioni in natura e le provvidenze al personale. L'Ula misura il volume di lavoro prestato nelle posizioni lavorative, calcolato riducendo il valore unitario delle posizioni lavorative a tempo parziale, di quelle dei lavoratori a chiamata e dei lavoratori interinali in equivalenti a tempo pieno."
+  },
+  "TIPO_DATO7__WAGE_FTE_2_N1": {
+   "name": "Indice delle retribuzioni lorde per Ula – dati trimestrali – base 2015=100: Misura le variazioni nel tempo delle retribuzioni lorde “di fatto” per unità di lavoro equivalente a tempo pieno (Ula). Le retribuzioni lorde di fatto comprendono salari, stipendi e competenze accessorie in denaro, al lordo delle trattenute fiscali e previdenziali, corrisposte ai lavoratori dipendenti direttamente e con carattere di periodicità, secondo quanto stabilito dai contratti, dagli accordi aziendali e individuali, e dalle norme in vigore. Sono escluse le retribuzioni in natura e le provvidenze al personale. L'Ula misura il volume di lavoro prestato nelle posizioni lavorative, calcolato riducendo il valore unitario delle posizioni lavorative a tempo parziale, di quelle dei lavoratori a chiamata e dei lavoratori interinali in equivalenti a tempo pieno."
+  },
+  "TIPO_DATO7__WAGE_FTE_N1": {
+   "name": "Indice delle retribuzioni lorde per Ula – dati trimestrali – base 2005=100: Misura le variazioni nel tempo delle retribuzioni lorde “di fatto” per unità di lavoro equivalente a tempo pieno (Ula). Le retribuzioni lorde di fatto comprendono salari, stipendi e competenze accessorie in denaro, al lordo delle trattenute fiscali e previdenziali, corrisposte ai lavoratori dipendenti direttamente e con carattere di periodicità, secondo quanto stabilito dai contratti, dagli accordi aziendali e individuali, e dalle norme in vigore. Sono escluse le retribuzioni in natura e le provvidenze al personale. L'Ula misura il volume di lavoro prestato nelle posizioni lavorative, calcolato riducendo il valore unitario delle posizioni lavorative a tempo parziale, di quelle dei lavoratori a chiamata e dei lavoratori interinali in equivalenti a tempo pieno."
+  },
+  "TIPO_DATO7__WAGE_H_1_N1": {
+   "name": "indice della retribuzione contrattuale oraria – base dicembre 2010=100: L'indice delle retribuzioni orarie contrattuali misura la variazione mensile della retribuzione contrattuale da corrispondere ai lavoratori dipendenti per ciascuna unità di tempo nella quale il lavoro deve essere contrattualmente prestato; è ottenuto come rapporto tra l'indice elementare delle retribuzioni e l'indice della durata contrattuale. Sono pubblicati sia dati mensili sia valori annuali: questi ultimi ottenuti come media dei valori mensili"
+  },
+  "TIPO_DATO7__WAGE_H_2_N1": {
+   "name": "indice della retribuzione contrattuale oraria – base dicembre 2015=100: L'indice delle retribuzioni orarie contrattuali misura la variazione mensile della retribuzione contrattuale da corrispondere ai lavoratori dipendenti per ciascuna unità di tempo nella quale il lavoro deve essere contrattualmente prestato; è ottenuto come rapporto tra l'indice elementare delle retribuzioni e l'indice della durata contrattuale. Sono pubblicati sia dati mensili sia valori annuali: questi ultimi ottenuti come media dei valori mensili"
+  },
+  "TIPO_DATO7__WAGE_H_GI_1_N1": {
+   "name": "indice della retribuzione lorda media per ora lavorata – base 2010=100: La retribuzione lorda per ora lavorata è la somma della componente continuativa e della componente saltuaria od occasionale delle retribuzioni (straordinario, mensilità aggiuntive, incentivi all’esodo, arretrati, premi, gratifiche, ecc.) effettivamente erogata nel mese di riferimento, in rapporto alle ore lavorate (ordinarie e straordinarie) dai dipendenti (esclusi dirigenti). È misurata per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__WAGE_H_GI_2_N1": {
+   "name": "indice della retribuzione lorda media per ora lavorata – base 2015=100: La retribuzione lorda per ora lavorata è la somma della componente continuativa e della componente saltuaria od occasionale delle retribuzioni (straordinario, mensilità aggiuntive, incentivi all’esodo, arretrati, premi, gratifiche, ecc.) effettivamente erogata nel mese di riferimento, in rapporto alle ore lavorate (ordinarie e straordinarie) dai dipendenti (esclusi dirigenti). È misurata per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__WAGE_H_GI_N1": {
+   "name": "indice della retribuzione lorda media per ora lavorata – base 2005=100: La retribuzione lorda per ora lavorata è la somma della componente continuativa e della componente saltuaria od occasionale delle retribuzioni (straordinario, mensilità aggiuntive, incentivi all’esodo, arretrati, premi, gratifiche, ecc.) effettivamente erogata nel mese di riferimento, in rapporto alle ore lavorate (ordinarie e straordinarie) dai dipendenti (esclusi dirigenti). È misurata per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__WAGE_H_N1": {
+   "name": "indice della retribuzione contrattuale oraria – base dicembre 2005=100: L'indice delle retribuzioni orarie contrattuali misura la variazione mensile della retribuzione contrattuale da corrispondere ai lavoratori dipendenti per ciascuna unità di tempo nella quale il lavoro deve essere contrattualmente prestato; è ottenuto come rapporto tra l'indice elementare delle retribuzioni e l'indice della durata contrattuale. Sono pubblicati sia dati mensili sia valori annuali: questi ultimi ottenuti come media dei valori mensili"
+  },
+  "TITOLO_STUDIO__99_N1": {
+   "name": "Il totale delle posizioni lavorative è comprensivo anche di quelle per cui non è noto il titolo di studio (l'incidenza dei valori mancanti è pari a circa il 5% delle posizioni lavorative totali)."
+  },
+  "TIPO_CONTRATTO_Z2480_N1": {
+   "name": "Dalla base 2021 i contratti monitorati sono quelli sottoscitti da Confocooperative e Uneba"
+  },
+  "TIPO_DATO7__FT_EMPL_2_N1": {
+   "name": "Indice delle posizioni lavorative alle dipendenze in regime orario di tempo pieno (full time) - base 2021=100: Misura le variazioni nel tempo del numero di posti di lavoro occupati da lavoratori alle dipendenze in regime orario di tempo pieno, ossia il cui regolare orario di lavoro è quello stabilito dai contratti collettivi o da accordi aziendali, indipendentemente dalla durata del contratto (a tempo determinato/indeterminato). In accordo con la legislazione vigente, le posizioni intermittenti (posizioni lavorative a chiamata) sono considerate tutte full time."
+  },
+  "TIPO_DATO7__PT_EMPL_2_N1": {
+   "name": "Indice delle posizioni lavorative alle dipendenze in regime orario di tempo parziale (part time) - base 2021=100: Misura le variazioni nel tempo del numero di posti di lavoro occupati da lavoratori alle dipendenze in regime orario di tempo parziale ossia il cui regolare orario di lavoro, definito da un contratto individuale, è inferiore all'orario \"normale\" stabilito dal contratto collettivo, indipendentemente dalla durata del contratto (a tempo determinato/indeterminato). Sono inclusi i dipendenti con orario part time orizzontale, verticale e misto."
+  },
+  "TIPO_DATO7__TOT_EMPL_2_N1": {
+   "name": "Indice delle posizioni lavorative alle dipendenze totali - base 2021=100: Misura le variazioni nel tempo del numero di posizioni lavorative alle dipendenze. Una posizione lavorativa alle dipendenze equivale a un contratto di lavoro tra una persona fisica e un'unità produttiva (impresa o istituzione privata) che prevede lo svolgimento di un’attività lavorativa a fronte di un compenso (retribuzione). Le posizioni lavorative rappresentano, quindi, il numero di posti di lavoro occupati da lavoratori dipendenti, indipendentemente dalle ore lavorate (a tempo pieno/tempo parziale) e dalla durata del contratto (a tempo determinato/indeterminato). Sono inclusi anche i lavoratori che, legati all’unità produttiva da regolare contratto di lavoro, sono temporaneamente assenti per diverse cause: ferie, permessi, maternità, cassa integrazione guadagni, eccetera. I lavoratori con contratto di somministrazione vengono conteggiati tra i lavoratori dipendenti delle agenzie di somministrazione di lavoro e non delle unità in cui vengono utilizzati."
+  },
+  "TIPO_DATO7__JC_FTE_EMPL_2_N1": {
+   "name": "Intensità lavorativa delle posizioni intermittenti: Definita come il rapporto percentuale tra il numero di unità equivalenti a tempo pieno (Ula) e il relativo numero di posizioni lavorative dipendenti intermittenti. Esprime il contributo, in termini di tempo di lavoro, di ciascuna posizione lavorativa intermittente rispetto ad una  posizione standard a tempo pieno intermittente."
+  },
+  "TIPO_DATO7__JC_EMPL_2_N1": {
+   "name": "Indice delle posizioni lavorative intermittenti - base 2021=100: Misura le variazioni nel tempo del numero di posizioni lavorative con contratto di lavoro subordinato intermittente. Tale tipologia contrattuale pone il lavoratore a disposizione di un datore di lavoro che ne può utilizzare la prestazione lavorativa nei limiti individuati dai contratti collettivi di lavoro, per periodi temporali predeterminati e tenendo conto dei limiti di età del lavoratore. Include anche i lavoratori che, pur non prestando attività lavorativa, si obbligano a restare a disposizione del datore quando lo stesso lo richieda, ricevendo un'indennità di chiamata."
+  },
+  "TIPO_DATO7__WAGE_FTE_3_N1": {
+   "name": "Indice delle retribuzioni lorde per Ula - dati trimestrali - base 2021=100: Misura le variazioni nel tempo delle retribuzioni lorde “di fatto” per unità di lavoro equivalente a tempo pieno (Ula). Le retribuzioni lorde di fatto comprendono salari, stipendi e competenze accessorie in denaro, al lordo delle trattenute fiscali e previdenziali, corrisposte ai lavoratori dipendenti direttamente e con carattere di periodicità, secondo quanto stabilito dai contratti, dagli accordi aziendali e individuali, e dalle norme in vigore. Le Ula forniscono una misura dell'input di lavoro retribuito dall’impresa e sono calcolate come quoziente tra il totale delle ore retribuite ed il numero standard di ore lavorate in media da una posizione a tempo pieno, come previsto dalla contrattazione nazionale."
+  },
+  "TIPO_DATO7__OLC_FTE_3_N1": {
+   "name": "Indice dei contributi sociali per Ula - base 2021=100: Misura le variazioni nel tempo dei contributi sociali versati per unità di lavoro dipendente equivalente a tempo pieno (Ula). I contributi sociali sono definiti come complesso dei contributi a carico del datore di lavoro, che devono essere versati agli enti di previdenza ed assistenza sociale, e degli accantonamenti di fine rapporto. Le Ula forniscono una misura dell'input di lavoro retribuito dall’impresa e sono calcolate come quoziente tra il totale delle ore retribuite ed il numero standard di ore lavorate in media da una posizione a tempo pieno, come previsto dalla contrattazione nazionale."
+  },
+  "TIPO_DATO7__TLC_FTE_3_N1": {
+   "name": "Indice del costo del lavoro per Ula - base 2021=100: Misura le variazioni nel tempo del costo del lavoro per unità di lavoro dipendente equivalente a tempo pieno (Ula). Il costo del lavoro è ottenuto come somma delle retribuzioni lorde e dei contributi sociali. Le Ula forniscono una misura dell'input di lavoro retribuito dall’impresa e sono calcolate come quoziente tra il totale delle ore retribuite ed il numero standard di ore lavorate in media da una posizione a tempo pieno, come previsto dalla contrattazione nazionale."
+  },
+  "TIPO_DATO7__QPT_EMPL_2_N1": {
+   "name": "NON IN USO - Quota part time delle posizioni lavorative totali: Definita come il rapporto percentuale tra il numero di posizioni lavorative alle dipendenze in regime orario di tempo parziale (part time) e il numero di posizioni lavorative alle dipendenze totali."
+  },
+  "TIPO_DATO7__QPT_EMP_2_N1": {
+   "name": "Quota part time delle posizioni lavorative totali: Definita come il rapporto percentuale tra il numero di posizioni lavorative alle dipendenze in regime orario di tempo parziale (part time) e il numero di posizioni lavorative alle dipendenze totali."
+  },
+  "TIPO_DATO7__LCH_GI_21_N1": {
+   "name": "indice del costo del lavoro medio per ora lavorata - base 2021=100: Costo del lavoro medio per ora lavorata è la somma delle retribuzioni lorde, dei contributi sociali (obbligatori e volontari), delle provvidenze al personale e dei versamenti per il trattamento di fine rapporto, espressa in rapporto al monte delle ore effettivamente lavorate. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__LCD_GI_21_N1": {
+   "name": "indice del costo del lavoro per dipendente (al netto della Cig) - base 2021=100: Costo del lavoro per dipendente è la somma delle retribuzioni lorde, dei contributi sociali (obbligatori e volontari), delle provvidenze al personale e dei versamenti per il trattamento di fine rapporto, espressa in rapporto all’occupazione dipendente (esclusi i dirigenti). L'occupazione è considerata al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__EMP_LC_GI_21_N1": {
+   "name": "indice dell'occupazione (al lordo della  Cig) - base 2021=100: numero delle posizioni lavorative, comprese quelle dei dirigenti, caratterizzate da un rapporto di lavoro diretto in imprese con almeno 500 dipendenti al termine del mese di riferimento"
+  },
+  "TIPO_DATO7__EMP_NC_GI_21_N1": {
+   "name": "indice dell'occupazione (al netto della  Cig) -  base 2021=100: numero delle posizioni lavorative alle dipendenze, comprese quelle dei dirigenti, caratterizzate da un rapporto di lavoro diretto in imprese con almeno 500 addetti, al termine del mese di riferimento, al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. L'indicatore indica l'effettiva quantità di inpunt di lavoro utilizzato nel processo di produzione."
+  },
+  "TIPO_DATO7__EMP_PT_GI_21_N1": {
+   "name": "quota dipendenti in part-time: quota percentuale delle posizioni lavorative alle dipendenze caratterizzate da un rapporto di lavoro part-time, rispetto all'occupazione media (compresi i dirigenti) del mese di riferimento, nelle imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__IN_GI_21_N1": {
+   "name": "tasso di ingresso: il tasso di ingresso esprime le assunzioni (sia a tempo indeterminato, sia a termine) nelle imprese con almeno 500 dipendenti ogni mille posizioni lavorative presenti all’inizio del mese di riferimento. Sono esclusi i lavoratori atipici e gli interinali"
+  },
+  "TIPO_DATO7__OUT_GI_21_N1": {
+   "name": "tasso di uscita: il tasso di ingresso esprime le assunzioni (sia a tempo indeterminato, sia a termine) nelle imprese con almeno 500 dipendenti ogni mille posizioni lavorative presenti all’inizio del mese di riferimento. Sono esclusi i lavoratori atipici e gli interinali"
+  },
+  "TIPO_DATO7__HOUR_GI_21_N1": {
+   "name": "indice delle ore lavorate per dipendente (al netto dei dipendenti in Cig) - base 2021=100: numero medio delle ore di lavoro ordinario e straordinario effettivamente prestate dai dipendenti, con l'esclusione dei dirigenti. I dipendenti sono considerati al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. L'indicatore consente di misurare la dinamica dell’input di lavoro fornito in media da ogni posizione lavorativa dipendente (ad esclusione dei dirigenti e al netto degli occupati in cig). Esso è determinato, oltre che da cambiamenti dell’orario di lavoro anche dalle modifiche della composizione della forza lavoro per tipi di orario (ad esempio, incidenza del part-time o del lavoro a chiamata). È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HSTR_GI_21_N1": {
+   "name": "ore di straordinario per 100 ore ordinarie: incidenza percentuale delle ore di straordinario rispetto alle ore ordinarie lavorate dai dipendenti (esclusi i dirigenti). Il rapporto è misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HCIG_GI_21_N1": {
+   "name": "ore di Cig per 1000 ore lavorate: Le ore di Cassa integrazione guadagni vengono misurate come ore complessive di Cig ordinaria e straordinaria utilizzate nel trimestre di riferimento ogni mille ore lavorate dai dipendenti, con l'esclusione dei dirigenti. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__HSCI_GI_21_N1": {
+   "name": "ore di sciopero per 1000 ore lavorate: Ore di sciopero effettuate nelle imprese per mille ore effettivamente lavorate dai dipendenti, con l’esclusione dei dirigenti. È misurato per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__WAGE_H_GI_21_N1": {
+   "name": "indice della retribuzione lorda media per ora lavorata - base 2021=100: La retribuzione lorda per ora lavorata è la somma della componente continuativa e della componente saltuaria od occasionale delle retribuzioni (straordinario, mensilità aggiuntive, incentivi all’esodo, arretrati, premi, gratifiche, ecc.) effettivamente erogata nel mese di riferimento, in rapporto alle ore lavorate (ordinarie e straordinarie) dai dipendenti (esclusi dirigenti). È misurata per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__WAGE_E_GI_21_N1": {
+   "name": "indice della retribuzione lorda per dipendente (al netto della Cig ) - base 2021=100: La retribuzione lorda per dipendente è la somma della componente continuativa e della componente saltuaria od occasionale delle retribuzioni (straordinario, mensilità aggiuntive, incentivi all’esodo, arretrati, premi, gratifiche, ecc.), in rapporto all’occupazione dipendente (esclusi i dirigenti). L'occupazione è considerata al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. È misurata per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__WAGE_C_GI_21_N1": {
+   "name": "indice della retribuzione lorda continuativa per dipendente (al netto della Cig ) - base 2021=100: la retribuzione continuativa media per dipendente è rappresentata dai compensi corrisposti ogni mese per lavoro ordinario in rapporto all’occupazione dipendente (esclusi i dirigenti). L'occupazione è considerata al netto di una stima dei \"cassaintegrati equivalenti a zero ore\" calcolata sulla base delle ore di Cig (ordinaria e straordinaria) utilizzate nel mese. È misurata per le imprese con almeno 500 dipendenti."
+  },
+  "TIPO_DATO7__STR_CLV_02_N2": {
+   "name": "numero di dipendenti totale: Per dipendenti si intendono tutte le persone, a prescindere dalla loro nazionalità o dalla durata del loro rapporto di lavoro nel paese in questione, che possiedono un contratto di occupazione diretta con l’uinità giuridico-economica (istituzione, impresa o unità locale) sulla base della quale percepiscono una retribuzione. Questo a prescindere dal tipo di lavoro svolto, dal numero di ore lavorate (tempo pieno o tempo parziale) e dalla durata del contratto (tempo determinato o indeterminato). Sono da considerarsi dipendenti: i dirigenti, i quadri, gli impiegati, gli operai; gli apprendisti; i lavoratori a tempo parziale; i soci (anche di cooperative) per i quali sono versati contributi previdenziali come lavoratori dipendenti; i lavoratori a domicilio iscritti nel libro unico del lavoro; i lavoratori stagionali; i lavoratori con contratto di inserimento; i lavoratori con contratto a termine. Nel numero dei lavoratori dipendenti è compreso anche il personale temporaneamente assente per cause varie quali: ferie, permessi, maternità, cassa integrazione guadagni."
+  },
+  "TIPO_DATO7__STR_CLV_03_N2": {
+   "name": "dipendenti a tempo pieno: Comprende i dipendenti il cui orario lavorativo regolare è lo stesso di quello contrattuale o abituale nell'impresa, anche se il contratto ha una durata inferiore ad un anno. Il numero di dipendenti richiesto corrisponde al numero medio mensile di dipendenti a tempo pieno occupati nell’unità statistica durante l’anno di riferimento."
+  },
+  "TIPO_DATO7__STR_CLV_04_N2": {
+   "name": "dipendenti a tempo parziale: Comprende il personale il cui orario lavorativo regolare è inferiore a quello contrattuale o abituale nell'impresa, sia esso su base giornaliera, settimanale o mensile (mezza giornata, tre quarti dell'orario, quattro quinti dell'orario, ecc.). Il numero di dipendenti richiesto corrisponde al numero medio mensile di dipendenti a tempo parziale occupati nell’unità statistica durante l’anno di riferimento."
+  },
+  "TIPO_DATO7__STR_CLV_06_N2": {
+   "name": "ore retribuite (dipendenti nel complesso). Il numero di ore retribuite  annue è definito da: - le ore di lavoro normale e di straordinario, retribuite durante l'anno; - tutte le ore per le quali il lavoratore dipendente è stato retribuito a tassi ridotti, anche se la differenza è stata compensata da versamenti effettuati dagli enti di previdenza e di assistenza sociale; - le ore di lavoro non prestate durante il periodo di riferimento ma nondimeno retribuite (ferie annuali, congedo di malattia, giorni festivi e altre ore retribuite, ad esempio per visita medica, parti, matrimoni, funerali, traslochi, ecc.).In tutti i casi si considerano le ore retribuite a carico parziale o totale del datore di lavoro."
+  },
+  "TIPO_DATO7__STR_CLV_07_N2": {
+   "name": "ore retribuite per i dipendenti a tempo pieno."
+  },
+  "TIPO_DATO7__STR_CLV_08_N2": {
+   "name": "ore retribuite per i dipendenti a tempo parziale."
+  },
+  "TIPO_DATO7__STR_CLV_09_N2": {
+   "name": "ore effettivamente lavorate (dipendenti nel complesso). Corrisponde al numero totale delle ore lavorate durante l'anno e comprende: -  le ore prestate durante il normale orario di lavoro, -  le ore di lavoro prestate in aggiunta a quelle dell'orario normale (straordinario), siano retribuite con maggiorazione o meno, - il tempo dedicato alla preparazione del lavoro, o alla rendicontazione dello stesso, -  il tempo trascorso sul posto di lavoro durante tempi morti, per il quale, in base alle disposizioni contrattuali, viene effettuato un pagamento, e i  brevi periodi di riposo sul posto di lavoro, - il tempo trascorso in formazione presso la ditta/unità locale o un istituto scolastico (quest’ultima voce non si applica agli apprendisti)."
+  },
+  "TIPO_DATO7__STR_CLV_10_N2": {
+   "name": "ore effettivamente lavorate dai dipendenti a tempo pieno."
+  },
+  "TIPO_DATO7__STR_CLV_11_N2": {
+   "name": "ore effettivamente lavorate dai dipendenti a tempo parziale."
+  },
+  "TIPO_DATO7__STR_CLV_12_N2": {
+   "name": "ore di straordinario (dipendenti nel complesso). Ore prestate al di fuori dell'orario contrattuale di lavoro, a prescindere dalla retribuzione oraria riconosciuta. Le ore di lavoro domenicale, festivo e notturno sono comprese nello straordinario solo se esse non rientrano nell'orario normale dei turni di lavoro continui o avvicendati."
+  },
+  "TIPO_DATO7__OVTIME_WFULL_N1": {
+   "name": "ore di straordinario dei dipendenti a tempo pieno."
+  },
+  "TIPO_DATO7__OVTIME_WPART_N1": {
+   "name": "ore di straordinario dei dipendenti a tempo parziale."
+  },
+  "TIPO_DATO7__DIRECT_REM_N1": {
+   "name": "retribuzioni in denaro totali: Comprendono tutti i compensi versati in denaro e sono pari alla somma delle retribuzioni erogabili in ogni periodo di paga, non erogabili in ogni periodo di paga, dei piani di risparmio dei dipendenti e delle retribuzioni per giorni non lavorati."
+  },
+  "TIPO_DATO7__WSKIND_N1": {
+   "name": "retribuzioni in natura. Questa variabile si riferisce a una stima del valore di tutti i beni e servizi resi disponibili ai dipendenti attraverso l’impresa o unità locale. Comprende prodotti della società, vetture aziendali, diritti di opzione e regimi che prevedono l’acquisto di azioni."
+  },
+  "TIPO_DATO7__WS_N1": {
+   "name": "retribuzioni totali. Le retribuzioni comprendono premi, pagamenti a cottimo o indennità di turno, abbuoni, onorari, mance e gratifiche, commissioni o remunerazioni in natura. Le retribuzioni lorde sono registrate nel periodo durante il quale il lavoro è effettuato. Tuttavia i premi ad hoc o altri pagamenti eccezionali (tredicesima, arretrati postdatati, ecc.) sono registrati nel momento in cui sono dovuti."
+  },
+  "TIPO_DATO7__STATCONTR_N1": {
+   "name": "contributi obbligatori. Contributi versati dal datore di lavoro ad enti di previdenza e di assistenza sociale, obbligatori per legge. Gli importi di tali contributi vanno registrati al netto di eventuali sovvenzioni. Essi comprendono:- contributi a regimi assicurativi di pensione di anzianità, malattia, maternità e invalidità, - contributi obbligatori a regimi di assicurazione contro la disoccupazione,- contributi obbligatori a regimi di assicurazione per infortuni sul lavoro e malattie professionali, - contributi obbligatori a regimi di prestazioni familiari,- tutti gli altri contributi obbligatori non menzionati altrove."
+  },
+  "TIPO_DATO7__CONTRVOL_N1": {
+   "name": "contributi volontari. Si tratta di tutti i contributi versati dal datore di lavoro a regimi di previdenza e di assistenza sociale complementari a quelli obbligatori per legge. Si tiene conto di esenzioni fiscali eventualmente applicabili. Essi comprendono: - regimi complementari di pensionamento, regimi occupazionali di pensionamento (piani di pensionamento finanziati attraverso assicurazione, fondi autogestiti, riserve contabili, tutte le altre spese destinate a finanziare regimi complementari di pensionamento), - regimi complementari di assicurazione contro le malattie, - regimi complementari di assicurazione contro la disoccupazione, - tutti gli altri regimi complementari non obbligatori di previdenza e di assistenza sociale non menzionati altrove."
+  },
+  "TIPO_DATO7__IMP_SCONT_N1": {
+   "name": "contributi sociali figurativi. Si tratta di costi sostenuti dal datore di lavoro per prestazioni o benefici sociali a favore dei dipendenti  che non corrispondono a contributi sociali effettivamente versati a un ente di previdenza o assistenza, ma che sono considerati, ai fini della rilevazione dei costi del lavoro, come contributi sociali a carico del datore di lavoro."
+  },
+  "TIPO_DATO7__SEVIND_N1": {
+   "name": "TFR. Il trattamento di fine rapporto (TFR) è, da un punto di vista normativo, un elemento della retribuzione la cui erogazione è differita al momento della cessazione del rapporto di lavoro. Quello misurato riguarda gli accantonamenti annuali nonché i versamenti ai fondi di previdenza complementare relativi esclusivamente all’anno di riferimento. Ai fini della presente statistica, per analogia a quanto previsto dal Regolamento, esso viene incluso nella classificazione dei contributi sociali."
+  },
+  "TIPO_DATO7__ACT_SCONT_N1": {
+   "name": "totale contributi sociali. Sono costituiti dai versamenti che i datori di lavoro effettuano a beneficio dei propri dipendenti agli enti assicuratori (enti di previdenza e di assistenza sociale e sistemi privati con costituzione di riserve come regimi occupazionali pensionistici). Tali versamenti abbracciano tutti i contributi obbligatori, contrattuali e volontari relativi all'assicurazione contro i rischi o i bisogni sociali. I contributi sociali effettivi a carico dei datori di lavoro sono registrati nel periodo durante il quale il lavoro è effettuato."
+  },
+  "TIPO_DATO7__COMP_EMP_N1": {
+   "name": "costo del lavoro in senso stretto/remunerazione da lavoro dipendente. La remunerazione da lavoro dipendente è definita come il compenso complessivo, in denaro o in natura, riconosciuto da un datore di lavoro a un lavoratore dipendente quale corrispettivo per il lavoro svolto da quest'ultimo durante il periodo di riferimento. Si suddivide in retribuzioni lorde e in contributi sociali."
+  },
+  "TIPO_DATO7__VOC_TCOST_N1": {
+   "name": "spese di formazione. Esse comprendono: spese per servizi e attrezzature di formazione professionale, ammortamenti, piccole riparazioni e manutenzione degli edifici e degli impianti, escluse le spese per il personale; spese di partecipazione ai corsi; remunerazione degli istruttori esterni all'impresa; spese per materiale didattico e strumenti utilizzati per la formazione; importi versati dall'impresa a organizzazioni di formazione professionale, ecc. Sono dedotti i contributi connessi con la formazione professionale."
+  },
+  "TIPO_DATO7__INT_EXP_N1": {
+   "name": "costi intermedi connessi al lavoro. Comprendono, oltre alle spese di formazione professionale, quelli di reclutamento del personale escludendo le spese correnti di gestione amministrativa, nonché le spese per l'acquisto di indumenti di lavoro per il personale dipendente. Sono incluse inoltre le eventuali sanzioni a carico del datore di lavoro per violazione di norme concernenti i rapporti di lavoro e sono dedotti eventuali sussidi ricevuti."
+  },
+  "TIPO_DATO7__STR_CLV_28_N2": {
+   "name": "costo del lavoro in senso ampio: Il costo del lavoro comprende l'insieme delle spese sostenute dai datori di lavoro per l’attività lavorativa dei dipendenti. Comprende le remunerazioni da lavoro dipendente (costo del lavoro in senso stretto) e i relativi costi intermedi connessi al lavoro."
+  }
+ }
+}
