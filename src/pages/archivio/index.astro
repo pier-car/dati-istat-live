@@ -1,0 +1,20 @@
+---
+import Base from "../../layouts/Base.astro";
+import { archive } from "../../lib/data";
+import { fmtDate } from "../../lib/format";
+import { u } from "../../lib/url";
+const days = archive();
+---
+<Base title="Archivio" description="Tutte le edizioni di Istante, giorno per giorno: i temi, i numeri e le story di ogni giornata." current="archivio">
+  <section class="wrap page">
+    <p class="mono">Archivio</p>
+    <h1>Ogni giorno, tre temi</h1>
+    {days.length === 0 ? <p>Nessuna edizione archiviata per ora.</p> : (
+      <ul class="archive-list">
+        {days.map((d) => (
+          <li><a href={u(`/archivio/${d.date}/`)}><span class="d">{fmtDate(d.date)}</span><span class="mono">{d.themes.join(" · ")}</span><br />{d.headline}</a></li>
+        ))}
+      </ul>
+    )}
+  </section>
+</Base>

@@ -1,0 +1,52 @@
+---
+import type { Card } from "../lib/types";
+import { fmtDate, fmtNum, fmtPeriod } from "../lib/format";
+
+interface Props { card: Card; date: string; color: number; headingLevel?: 3 | 2 }
+const { card, date, color } = Astro.props;
+const json = JSON.stringify({ card, date, color }).replace(/</g, "\\u003c");
+const tall = ["map", "pyramid", "race", "waffle", "lorenz"].includes(card.viz.type) || (card.viz.type === "bars" && (card.viz as { items: unknown[] }).items.length > 10);
+const accent = `var(--s${color})`;
+---
+<article class="card" id={card.id} style={`--accent:${accent}`} data-card aria-labelledby={`${card.id}-t`}>
+  <p class="kicker mono"><i aria-hidden="true"></i>{card.perspectiveLabel} · dati {fmtPeriod(card.period)}</p>
+  <h3 id={`${card.id}-t`}>{card.title}</h3>
+  <p class="big">
+    <span class="num" data-num>{fmtNum(card.value, card.valueFmt)}</span>
+    {card.valueNote && <span class="note">{card.valueNote}</span>}
+  </p>
+  <p class="reading">{card.reading}</p>
+  <div class:list={["viz", { tall }]}>
+    <canvas role="img" aria-label={card.alt}></canvas>
+    <div class="tip" hidden role="status"></div>
+  </div>
+  {card.caution && <p class="caution"><strong>Attenzione:</strong> {card.caution}</p>}
+  <details>
+    <summary>Fonte, metodo e dati</summary>
+    <dl>
+      <dt>Fonte</dt><dd>ISTAT — <a href={card.source.url} rel="noopener">{card.source.name}</a></dd>
+      <dt>Dataflow</dt><dd><code>{card.source.dataflow}</code></dd>
+      <dt>Aggiornato</dt><dd>{card.source.updated ? fmtDate(card.source.updated) : "n.d."} (scaricato il {fmtDate(card.source.fetched)})</dd>
+      <dt>Metodo</dt><dd>{card.method}</dd>
+    </dl>
+    {card.source.stale && <p><span class="badge stale">dato in cache</span> L'ultimo download non è riuscito: mostriamo l'ultimo dato valido.</p>}
+    <div class="table-scroll">
+      <table>
+        <caption class="sr-only">Dati del grafico: {card.title}</caption>
+        <thead><tr>{card.table.head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+        <tbody>{card.table.rows.map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+      </table>
+    </div>
+  </details>
+  <div class="actions">
+    <button class="btn" type="button" data-story-download aria-label={`Scarica la story: ${card.title}`}>
+      <span class="thumb" aria-hidden="true"><canvas width="108" height="192" data-thumb></canvas></span>
+      <span data-label>Scarica story</span>
+    </button>
+    <button class="btn icon" type="button" data-story-share aria-label={`Condividi: ${card.title}`}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" /></svg>
+      Condividi
+    </button>
+  </div>
+  <script type="application/json" data-card-json set:html={json}></script>
+</article>

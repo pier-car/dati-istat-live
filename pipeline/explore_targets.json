@@ -1,0 +1,25 @@
+{
+  "per_keyword": 2,
+  "max_flows": 40,
+  "ids": [],
+  "keywords": [
+    "popolazione residente.*gennaio",
+    "bilancio demografico",
+    "fecondit",
+    "prezzi al consumo.*intera collettivit",
+    "armonizzat",
+    "disoccupa",
+    "tasso di occupazione",
+    "esercizi ricettivi",
+    "incidenti stradali",
+    "produzione industriale",
+    "commercio estero|esportazion",
+    "reddit",
+    "povert",
+    "abbandon|laureat|livello di istruzione",
+    "energia elettrica|consumi di energia",
+    "rifiuti|emission",
+    "fiducia",
+    "decessi|mortalit"
+  ]
+}

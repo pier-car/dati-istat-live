@@ -1,0 +1,96 @@
+---
+import "../styles/global.css";
+import { u } from "../lib/url";
+
+interface Props {
+  title: string;
+  description: string;
+  ogImage?: string;
+  current?: "oggi" | "story" | "archivio" | "metodo" | "guida";
+  noindex?: boolean;
+}
+const { title, description, ogImage, current, noindex = false } = Astro.props;
+const site = Astro.site ? new URL(import.meta.env.BASE_URL, Astro.site) : null;
+const canonical = site ? new URL(Astro.url.pathname.replace(import.meta.env.BASE_URL, ""), site).href : undefined;
+const og = ogImage && site ? new URL(ogImage.replace(/^\//, ""), site).href : site ? new URL("og-default.png", site).href : undefined;
+const fullTitle = title === "Istante" ? "Istante — l'Italia nei dati ISTAT, ogni giorno" : `${title} · Istante`;
+const nav = [
+  { id: "oggi", href: "/", label: "Oggi" },
+  { id: "story", href: "/stories/", label: "Story" },
+  { id: "archivio", href: "/archivio/", label: "Archivio" },
+  { id: "metodo", href: "/metodo/", label: "Metodo e fonti" },
+  { id: "guida", href: "/come-usare-le-story/", label: "Come usare le story" },
+];
+---
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="theme-color" content="#f4efe6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#12110f" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href={u("/favicon.svg")} type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:site_name" content="Istante" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    {canonical && <meta property="og:url" content={canonical} />}
+    {og && <meta property="og:image" content={og} />}
+    {og && <meta property="og:image:width" content="1200" />}
+    {og && <meta property="og:image:height" content="630" />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <script is:inline>
+      (function () {
+        try {
+          const t = localStorage.getItem("tema");
+          if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+        } catch { /* storage non disponibile */ }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#contenuto">Vai al contenuto</a>
+    <header class="masthead">
+      <div class="wrap">
+        <a class="logo" href={u("/")} aria-label="Istante, pagina iniziale">
+          <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span>Istante
+        </a>
+        <nav class="nav" aria-label="Sezioni">
+          {nav.map((n) => (
+            <a href={u(n.href)} aria-current={current === n.id ? "page" : undefined}>{n.label}</a>
+          ))}
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Cambia tema chiaro/scuro" data-theme-toggle>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" /></svg>
+        </button>
+      </div>
+    </header>
+    <main id="contenuto">
+      <slot />
+    </main>
+    <footer class="site">
+      <div class="wrap">
+        <p>
+          <strong>Istante</strong> rielabora ogni giorno dati pubblici dell'Istituto nazionale di statistica (ISTAT), scaricati dall'API SDMX ufficiale.
+          È un progetto indipendente, non affiliato a ISTAT. I dati sono rilasciati da ISTAT con licenza CC BY 4.0; le elaborazioni sono nostre.
+        </p>
+        <p>Confini regionali: <a href="https://github.com/VictorCazanave/svg-maps">svg-maps</a> (CC BY 4.0). <a href={u("/metodo/")}>Metodo e fonti</a>.</p>
+      </div>
+    </footer>
+    <script>
+      const btn = document.querySelector<HTMLButtonElement>("[data-theme-toggle]");
+      btn?.addEventListener("click", () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        root.dataset.theme = dark ? "light" : "dark";
+        try { localStorage.setItem("tema", root.dataset.theme); } catch { /* privato */ }
+        window.dispatchEvent(new CustomEvent("themechange"));
+      });
+    </script>
+  </body>
+</html>

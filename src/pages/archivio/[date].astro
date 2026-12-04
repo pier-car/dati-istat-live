@@ -1,0 +1,15 @@
+---
+import Base from "../../layouts/Base.astro";
+import DayView from "../../components/DayView.astro";
+import { archive, day } from "../../lib/data";
+import { fmtDate } from "../../lib/format";
+import type { DayPackage } from "../../lib/types";
+
+export function getStaticPaths() {
+  return archive().map((d) => ({ params: { date: d.date }, props: { pkg: day(d.date) } }));
+}
+const { pkg } = Astro.props as { pkg: DayPackage };
+---
+<Base title={`Edizione del ${fmtDate(pkg.date)}`} description={`Istante del ${fmtDate(pkg.date)}: ${pkg.themes.map((t) => t.title).join(", ")}.`} current="archivio" ogImage={`stories/media/${pkg.date}/${pkg.themes[0].cards[0].id}-og.png`}>
+  <DayView pkg={pkg} archived />
+</Base>

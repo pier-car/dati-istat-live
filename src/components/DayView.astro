@@ -1,0 +1,53 @@
+---
+import Card from "./Card.astro";
+import type { DayPackage } from "../lib/types";
+import { fmtDate, fmtNum } from "../lib/format";
+
+interface Props { pkg: DayPackage; archived?: boolean }
+const { pkg, archived = false } = Astro.props;
+const giorni = ["domenica", "lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato"];
+const [y, m, d] = pkg.date.split("-").map(Number);
+const weekday = giorni[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
+---
+<section class="hero">
+  <div class="wrap">
+    <p class="mono">{weekday} {fmtDate(pkg.date)}{archived ? " · edizione d'archivio" : " · edizione di oggi"}</p>
+    <h1>Oggi in Italia <em>in 3 numeri</em></h1>
+    <p class="hero-lede">Tre temi scelti dai dati ISTAT più freschi, ognuno raccontato da tre punti di vista: nel tempo, sul territorio, fra le persone. Ogni grafico diventa una story da scaricare.</p>
+    <div class="three">
+      {pkg.themes.map((t) => {
+        const c = t.cards[0];
+        return (
+          <a href={`#${t.id}`} style={`--accent:var(--s${t.color})`}>
+            <span class="bar" style={`background:var(--s${t.color})`} aria-hidden="true"></span>
+            <span class="mono">{t.title}</span>
+            <span class="n">{fmtNum(c.value, c.valueFmt)}</span>
+            <span class="lbl">{c.title}</span>
+          </a>
+        );
+      })}
+    </div>
+  </div>
+</section>
+{pkg.themes.map((t, i) => (
+  <section class="theme" id={t.id} aria-labelledby={`${t.id}-h`}>
+    <div class="wrap">
+      <div class="theme-head">
+        <span class="idx">0{i + 1}</span>
+        <h2 id={`${t.id}-h`}>{t.title}</h2>
+        <span class="upd mono">aggiornato {fmtDate(t.cards[0].source.updated || t.cards[0].source.fetched)}</span>
+      </div>
+      <div class="cards">
+        {t.cards.map((c) => <Card card={c} date={pkg.date} color={t.color} />)}
+      </div>
+    </div>
+  </section>
+))}
+{pkg.notes.length > 0 && (
+  <section class="wrap" style="padding-top:24px">
+    {pkg.notes.map((n) => <p class="mono" style="text-transform:none">{n}</p>)}
+  </section>
+)}
+<script>
+  import "../scripts/cards";
+</script>

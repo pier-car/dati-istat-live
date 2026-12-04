@@ -1,0 +1,48 @@
+---
+// Pagina tecnica (non indicizzata) usata da Playwright per generare video e immagini.
+---
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>render</title>
+    <style>
+      html, body { margin: 0; background: #000; }
+      canvas { display: block; }
+    </style>
+  </head>
+  <body>
+    <canvas id="stage"></canvas>
+    <script>
+      import "../styles/global.css";
+      import type { Card, DayPackage } from "../lib/types";
+      import { drawOG, drawStory, OG, STORY } from "../viz/scene";
+      import { baseUrl, loadFonts, themeFor } from "../scripts/runtime";
+
+      const q = new URLSearchParams(location.search);
+      const mode = q.get("mode") === "og" ? "og" : "story";
+      const themeMode = q.get("theme") === "light" ? "light" : "dark";
+      const c = document.getElementById("stage") as HTMLCanvasElement;
+      const W = mode === "og" ? OG.W : STORY.W;
+      const H = mode === "og" ? OG.H : STORY.H;
+      c.width = W;
+      c.height = H;
+      const ctx = c.getContext("2d")!;
+      const w = window as unknown as { __ready: Promise<string[]>; __frame: (t: number) => void; __cards: string[] };
+      w.__ready = (async () => {
+        await loadFonts();
+        const date = q.get("date");
+        const res = await fetch(baseUrl(date ? `/data/archive/${date}.json` : "/data/latest.json"));
+        const pkg = (await res.json()) as DayPackage;
+        const list: { card: Card; color: number }[] = pkg.themes.flatMap((t) => t.cards.map((card) => ({ card, color: t.color })));
+        const id = q.get("card") ?? list[0].card.id;
+        const it = list.find((x) => x.card.id === id) ?? list[0];
+        const th = themeFor(it.color, themeMode);
+        w.__frame = (t: number) => (mode === "og" ? drawOG(ctx, it.card, th, pkg.date) : drawStory(ctx, it.card, t, th, pkg.date));
+        w.__frame(mode === "og" ? 0 : STORY.FINAL);
+        return list.map((x) => x.card.id);
+      })();
+    </script>
+  </body>
+</html>
