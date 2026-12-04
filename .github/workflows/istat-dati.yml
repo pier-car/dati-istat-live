@@ -1,11 +1,12 @@
 name: ISTAT · dati e pacchetto del giorno
 
 # Scarica solo i dati necessari ai temi (pipeline/themes/*.toml), conserva l'ultimo
-# dato valido, ricalcola le card e verifica che il sito compili.
-# NON pubblica in produzione: i dati vengono committati
-#   - sul branch stesso, se il run parte da un branch di sviluppo;
-#   - sul branch "dati-istat-aggiornamento", se parte da main (Vercel ne crea solo
-#     un'anteprima: si porta in produzione con una PR/merge manuale).
+# dato valido, ricalcola le card e verifica che il sito compili con i nuovi dati.
+# I dati vengono committati sul branch da cui parte il run: ogni mattina su main,
+# quindi Vercel pubblica da solo l'edizione del giorno.
+# public/data (ciò che il sito mostra) si committa SOLO se lint, tipi, test e build
+# passano; altrimenti resta pubblicata l'edizione precedente e si salvano solo
+# store e metadati (l'ultimo dato valido acquisito).
 on:
   schedule:
     - cron: "20 5 * * *"   # 06:20 ora italiana d'inverno, 07:20 d'estate (GitHub lo attiva solo sul branch di default)
@@ -30,7 +31,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  DATA_BRANCH: ${{ github.ref_name == github.event.repository.default_branch && 'dati-istat-aggiornamento' || github.ref_name }}
+  DATA_BRANCH: ${{ github.ref_name }}
 
 jobs:
   dati:
@@ -80,9 +81,23 @@ jobs:
           ISTAT_MIN_INTERVAL: "20"
           ISTAT_MAX_REQUESTS: "120"
         run: python -u build.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Verifica del sito con i nuovi dati (lint, tipi, test, build)
+        id: sito
+        run: npm ci && npm run lint && npm run check && npm test && npm run build
       - name: Salva dati, store e metadati (anche se l'acquisizione è parziale)
         if: always()
+        env:
+          SITO_OK: ${{ steps.sito.outcome == 'success' }}
         run: |
+          if [ "$SITO_OK" != "true" ]; then
+            echo "::warning::verifica del sito non superata: public/data non viene aggiornato"
+            git checkout -- public/data 2>/dev/null || true
+            git clean -fdq public/data 2>/dev/null || true
+          fi
           git add public/data pipeline/store pipeline/meta || true
           git diff --cached --quiet && { echo "nessuna modifica"; exit 0; }
           git commit -m "dati: aggiornamento ISTAT $(TZ=Europe/Rome date +%F)"
@@ -106,27 +121,9 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
 
-  build:
-    name: Verifica build del sito con i nuovi dati
-    needs: dati
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          name: dati-istat
-          path: public/data
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - run: npm run lint && npm run check && npm test
-      - run: npm run build
-
   stories:
     name: Video delle story (artifact, facoltativo)
-    needs: build
+    needs: dati
     if: inputs.stories == true
     runs-on: ubuntu-latest
     timeout-minutes: 40
