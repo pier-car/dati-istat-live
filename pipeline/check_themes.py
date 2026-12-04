@@ -19,7 +19,7 @@ def main() -> int:
     bad = 0
     for cfg in load_themes():
         errs = []
-        for k in ("title", "dataflow", "name", "soggetto", "queries", "cards"):
+        for k in ("title", "categoria", "dataflow", "name", "soggetto", "queries", "cards"):
             if k not in cfg:
                 errs.append(f"campo mancante: {k}")
         for qname, q in cfg.get("queries", {}).items():
@@ -35,6 +35,10 @@ def main() -> int:
                 errs.append(f"card {i}: prospettiva sconosciuta {c.get('perspective')}")
             if c.get("query", next(iter(cfg.get("queries", {"": 0})))) not in cfg.get("queries", {}):
                 errs.append(f"card {i}: query inesistente {c.get('query')}")
+        if cfg.get("categoria") not in ("Lavoro", "Economia", "Popolazione", "Benessere"):
+            errs.append(f"categoria sconosciuta: {cfg.get('categoria')}")
+        if cfg.get("genere", "m") not in ("m", "f"):
+            errs.append("genere deve essere m o f")
         if len(cfg.get("cards", [])) < 3:
             errs.append("meno di 3 card")
         print(f"{'OK ' if not errs else 'ERR'} {cfg['id']}" + "".join(f"\n    - {e}" for e in errs))

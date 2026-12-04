@@ -1,6 +1,7 @@
 {
  "id": "inflazione",
  "title": "Prezzi",
+ "category": "Economia",
  "cards": [
   {
    "id": "inflazione-tempo",
@@ -3002,8 +3003,8 @@
     "u": " punti"
    },
    "valueNote": "di distanza fra alimentari e casa ed energia",
-   "title": "Alimentari e Casa ed energia: la distanza non si chiude",
-   "reading": "L'inflazione: alimentari 3,1%, casa ed energia 21,4% (novembre 2026). Nel gennaio 2016 la distanza era 0,8 punti, oggi è 18,3 punti.",
+   "title": "Alimentari 3,1%, casa ed energia 21,4%: il sorpasso rispetto al gennaio 2016",
+   "reading": "L'inflazione nel novembre 2026: alimentari 3,1%, casa ed energia 21,4%. Nel gennaio 2016 l'ordine era opposto, con 0,8 punti di differenza.",
    "viz": {
     "type": "line",
     "periods": [
@@ -4899,8 +4900,8 @@
     "u": " punti"
    },
    "valueNote": "di distanza fra trasporti e ristoranti e alloggi",
-   "title": "Trasporti e Ristoranti e alloggi: la distanza non si chiude",
-   "reading": "L'inflazione: trasporti 8,2%, ristoranti e alloggi 2,2% (novembre 2026). Nel gennaio 2016 la distanza era 2,1 punti, oggi è 6,0 punti.",
+   "title": "Trasporti 8,2%, ristoranti e alloggi 2,2%: il sorpasso rispetto al gennaio 2016",
+   "reading": "L'inflazione nel novembre 2026: trasporti 8,2%, ristoranti e alloggi 2,2%. Nel gennaio 2016 l'ordine era opposto, con 2,1 punti di differenza.",
    "viz": {
     "type": "line",
     "periods": [

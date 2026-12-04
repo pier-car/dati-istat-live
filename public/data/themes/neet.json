@@ -1,6 +1,7 @@
 {
  "id": "neet",
  "title": "Né studio né lavoro",
+ "category": "Lavoro",
  "cards": [
   {
    "id": "neet-territorio",
@@ -26,9 +27,9 @@
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "Sicilia su Trentino-Alto Adige",
-   "title": "Sicilia contro Trentino-Alto Adige: 3,6 volte tanto",
-   "reading": "La quota di giovani NEET (15-34 anni) va da 7,7% in Trentino-Alto Adige a 27,5% in Sicilia (2025). Media italiana: 15,6%.",
+   "valueNote": "Sicilia rispetto a Trentino-Alto Adige",
+   "title": "In Sicilia la quota di NEET è 3,6 volte quella in Trentino-Alto Adige",
+   "reading": "La quota di giovani NEET (15-34 anni), 2025: massimo in Sicilia (27,5%), minimo in Trentino-Alto Adige (7,7%). Il dato nazionale è 15,6%: 9 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -206,8 +207,8 @@
     "u": " punti"
    },
    "valueNote": "di distanza fra ragazzi e ragazze",
-   "title": "Ragazzi e Ragazze: la distanza si accorcia",
-   "reading": "La quota di giovani NEET (15-34 anni): ragazzi 12,3%, ragazze 19,1% (2025). Nel 2018 la distanza era 7,8 punti, oggi è 6,7 punti.",
+   "title": "Ragazzi 12,3%, ragazze 19,1%: divario ridotto del 14% dal 2018",
+   "reading": "La quota di giovani NEET (15-34 anni) nel 2025: ragazzi 12,3%, ragazze 19,1%. Ragazze restano sopra di 6,7 punti; nel 2018 la differenza era 7,8 punti.",
    "viz": {
     "type": "line",
     "periods": [

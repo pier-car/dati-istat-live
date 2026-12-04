@@ -13,7 +13,7 @@ const src = sources();
       <h2>Regole che seguiamo</h2>
       <ul>
         <li><strong>Mai numeri inventati.</strong> Se un dataset non risponde, usiamo l'ultimo dato valido salvato e lo segnaliamo come "dato in cache" con la data dell'ultimo download riuscito. Se non c'è nessun dato valido, il tema non viene mostrato.</li>
-        <li><strong>Poche richieste.</strong> L'API ISTAT accetta circa 5 richieste al minuto per indirizzo IP: la pipeline ne fa al massimo una ogni 13 secondi, ritenta con attesa crescente e conserva una cache su disco.</li>
+        <li><strong>Poche richieste.</strong> L'API ISTAT accetta circa 5 richieste al minuto per indirizzo IP: la pipeline ne fa al massimo una ogni 20 secondi, mai in parallelo, ritenta con attesa crescente, si ferma se ISTAT segnala troppe richieste e non riscarica i dati ancora freschi.</li>
         <li><strong>Calcoli dichiarati.</strong> Ogni card riporta il codice del dataflow, la data di aggiornamento e cosa abbiamo calcolato. Ogni funzione di calcolo ha test con valori noti.</li>
         <li><strong>Proiezioni con cautela.</strong> Le proiezioni sono semplici trend lineari con intervallo di previsione al 90%: dicono dove porterebbe la tendenza recente se continuasse, non cosa succederà.</li>
       </ul>

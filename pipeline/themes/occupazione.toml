@@ -1,9 +1,12 @@
 title = "Occupazione"
+categoria = "Lavoro"
 dataflow = "150_872"
 name = "Tasso di occupazione - dati mensili"
 frequency = "mensile"
 dimensions = "sesso, età, dati grezzi/destagionalizzati"
 soggetto = "il tasso di occupazione 15-64 anni"
+breve = "l'occupazione"
+genere = "f"
 freq = "M"
 fmt = { d = 1, u = "%" }
 

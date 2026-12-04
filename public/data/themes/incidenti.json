@@ -1,6 +1,7 @@
 {
  "id": "incidenti",
  "title": "Strade",
+ "category": "Benessere",
  "cards": [
   {
    "id": "incidenti-tempo",
@@ -312,9 +313,9 @@
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "Basilicata su Liguria",
-   "title": "Basilicata contro Liguria: 4,3 volte tanto",
-   "reading": "L'indice di mortalità stradale (morti ogni 100 incidenti) va da 0,91 in Liguria a 3,91 in Basilicata (2025). Media italiana: 1,62.",
+   "valueNote": "Basilicata rispetto a Liguria",
+   "title": "In Basilicata la mortalità stradale è 4,3 volte quella in Liguria",
+   "reading": "L'indice di mortalità stradale (morti ogni 100 incidenti), 2025: massimo in Basilicata (3,91), minimo in Liguria (0,91). Il dato nazionale è 1,62: 14 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -490,8 +491,8 @@
     "d": 2
    },
    "valueNote": "di distanza fra strade urbane e strade extraurbane",
-   "title": "Strade urbane e Strade extraurbane: la distanza si accorcia",
-   "reading": "L'indice di mortalità stradale (morti ogni 100 incidenti): strade urbane 0,94, strade extraurbane 3,61 (2025). Nel 2001 la distanza era 5,25, oggi è 2,67.",
+   "title": "Strade urbane 0,94, strade extraurbane 3,61: divario dimezzato dal 2001",
+   "reading": "L'indice di mortalità stradale (morti ogni 100 incidenti) nel 2025: strade urbane 0,94, strade extraurbane 3,61. Strade extraurbane restano sopra di 2,67; nel 2001 la differenza era 5,25.",
    "viz": {
     "type": "line",
     "periods": [

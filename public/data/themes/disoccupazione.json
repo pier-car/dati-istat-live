@@ -1,6 +1,7 @@
 {
  "id": "disoccupazione",
  "title": "Disoccupazione",
+ "category": "Lavoro",
  "cards": [
   {
    "id": "disoccupazione-tempo",
@@ -2562,8 +2563,8 @@
     "sign": true
    },
    "valueNote": "Nord meno Mezzogiorno",
-   "title": "Nord 3,8%, Mezzogiorno 11,2%: la classifica regione per regione",
-   "reading": "In testa Campania, in fondo Trentino-Alto Adige. Fra Nord e Mezzogiorno ci sono 7,3 punti di differenza (2025).",
+   "title": "La disoccupazione: più alta in Campania, più bassa in Trentino-Alto Adige",
+   "reading": "Nord 3,8%, Mezzogiorno 11,2% (2025): 7,3 punti di differenza, con il Mezzogiorno sopra. Italia: 6,1%.",
    "viz": {
     "type": "bars",
     "fmt": {
@@ -2798,8 +2799,8 @@
     "u": " punti"
    },
    "valueNote": "di distanza fra uomini e donne",
-   "title": "Uomini e Donne: la distanza si accorcia",
-   "reading": "Il tasso di disoccupazione: uomini 5,9%, donne 7,2% (ottobre 2026). Nel gennaio 2004 la distanza era 4,8 punti, oggi è 1,4 punti.",
+   "title": "Uomini 5,9%, donne 7,2%: divario ridotto del 71% dal gennaio 2004",
+   "reading": "Il tasso di disoccupazione nell'ottobre 2026: uomini 5,9%, donne 7,2%. Donne restano sopra di 1,4 punti; nel gennaio 2004 la differenza era 4,8 punti.",
    "viz": {
     "type": "line",
     "periods": [

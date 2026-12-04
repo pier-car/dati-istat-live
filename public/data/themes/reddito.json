@@ -1,6 +1,7 @@
 {
  "id": "reddito",
  "title": "Reddito",
+ "category": "Economia",
  "cards": [
   {
    "id": "reddito-territorio",
@@ -26,9 +27,9 @@
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "Trentino-Alto Adige su Calabria",
-   "title": "Trentino-Alto Adige contro Calabria: 1,7 volte tanto",
-   "reading": "Il reddito medio disponibile pro capite va da 16.796 € in Calabria a 29.345 € in Trentino-Alto Adige (2024). Media italiana: 23.155 €.",
+   "valueNote": "Trentino-Alto Adige rispetto a Calabria",
+   "title": "In Trentino-Alto Adige il reddito pro capite è 1,7 volte quello in Calabria",
+   "reading": "Il reddito medio disponibile pro capite, 2024: massimo in Trentino-Alto Adige (29.345 €), minimo in Calabria (16.796 €). Il dato nazionale è 23.155 €: 10 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -420,8 +421,8 @@
     "u": " su 20"
    },
    "valueNote": "regioni in aumento",
-   "title": "2021–2024: chi è cambiato di più",
-   "reading": "Dal 2021 al 2024 il reddito medio disponibile pro capite è salito in 20 regioni su 20. Variazione massima: Trentino-Alto Adige (+4.382 €); minima: Basilicata (+2.243 €).",
+   "title": "Dal 2021 il reddito pro capite è salito in tutte le 20 regioni",
+   "reading": "Fra 2021 e 2024 la variazione più ampia è in Trentino-Alto Adige (+4.382 €), la più contenuta in Basilicata (+2.243 €).",
    "viz": {
     "type": "dumbbell",
     "aLabel": "2021",

@@ -2,6 +2,7 @@
 import Card from "./Card.astro";
 import type { DayPackage } from "../lib/types";
 import { fmtDate, fmtNum } from "../lib/format";
+import { u } from "../lib/url";
 
 interface Props { pkg: DayPackage; archived?: boolean }
 const { pkg, archived = false } = Astro.props;
@@ -35,7 +36,8 @@ const weekday = giorni[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
       <div class="theme-head">
         <span class="idx">0{i + 1}</span>
         <h2 id={`${t.id}-h`}>{t.title}</h2>
-        <span class="upd mono">aggiornato {fmtDate(t.cards[0].source.updated || t.cards[0].source.fetched)}</span>
+        {t.category && <a class="cat mono" href={u(`/temi/?area=${t.category.toLowerCase()}`)}>{t.category}</a>}
+        <span class="upd mono">aggiornato {fmtDate(t.cards[0].source.updated || t.cards[0].source.fetched)} · <a href={u(`/temi/${t.id}/`)}>tema →</a></span>
       </div>
       <div class="cards">
         {t.cards.map((c) => <Card card={c} date={pkg.date} color={t.color} />)}
@@ -43,6 +45,11 @@ const weekday = giorni[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
     </div>
   </section>
 ))}
+{!archived && (
+  <section class="wrap more-themes">
+    <a class="btn" href={u("/temi/")}>Esplora tutti i temi per area →</a>
+  </section>
+)}
 {pkg.notes.length > 0 && (
   <section class="wrap" style="padding-top:24px">
     {pkg.notes.map((n) => <p class="mono" style="text-transform:none">{n}</p>)}

@@ -1,9 +1,12 @@
 title = "Disoccupazione"
+categoria = "Lavoro"
 dataflow = "151_874"
 name = "Tasso di disoccupazione - dati mensili"
 frequency = "mensile (Italia), annuale (regioni)"
 dimensions = "territorio, sesso, età, dati grezzi/destagionalizzati"
 soggetto = "il tasso di disoccupazione"
+breve = "la disoccupazione"
+genere = "f"
 freq = "M"
 fmt = { d = 1, u = "%" }
 

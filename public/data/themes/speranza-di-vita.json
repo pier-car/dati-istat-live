@@ -1,6 +1,7 @@
 {
  "id": "speranza-di-vita",
  "title": "Speranza di vita",
+ "category": "Popolazione",
  "cards": [
   {
    "id": "speranza-di-vita-tempo",
@@ -306,8 +307,8 @@
     "u": " anni"
    },
    "valueNote": "di distanza fra uomini e donne",
-   "title": "Uomini e Donne: la distanza si accorcia",
-   "reading": "La speranza di vita alla nascita: uomini 81,7 anni, donne 85,7 anni (2025). Nel 2002 la distanza era 5,8 anni, oggi è 4,0 anni.",
+   "title": "Uomini 81,7 anni, donne 85,7 anni: divario ridotto del 31% dal 2002",
+   "reading": "La speranza di vita alla nascita nel 2025: uomini 81,7 anni, donne 85,7 anni. Donne restano sopra di 4,0 anni; nel 2002 la differenza era 5,8 anni.",
    "viz": {
     "type": "line",
     "periods": [
@@ -706,8 +707,8 @@
     "sign": true
    },
    "valueNote": "Nord meno Mezzogiorno",
-   "title": "Nord 84,2 anni, Mezzogiorno 82,8 anni: la classifica regione per regione",
-   "reading": "In testa Trentino-Alto Adige, in fondo Campania. Fra Nord e Mezzogiorno ci sono 1,4 anni di differenza (2025).",
+   "title": "La speranza di vita: più alta in Trentino-Alto Adige, più bassa in Campania",
+   "reading": "Nord 84,2 anni, Mezzogiorno 82,8 anni (2025): 1,4 anni di differenza, con il Nord sopra. Italia: 83,7 anni.",
    "viz": {
     "type": "bars",
     "fmt": {

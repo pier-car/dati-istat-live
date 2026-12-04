@@ -6,6 +6,7 @@
   {
    "theme": "disoccupazione",
    "title": "Disoccupazione",
+   "category": "Lavoro",
    "dataflow": "151_874",
    "name": "Tasso di disoccupazione - dati mensili",
    "frequency": "mensile (Italia), annuale (regioni)",
@@ -57,6 +58,7 @@
   {
    "theme": "fiducia",
    "title": "Fiducia",
+   "category": "Economia",
    "dataflow": "30_264",
    "name": "Fiducia dei consumatori",
    "frequency": "mensile",
@@ -93,6 +95,7 @@
   {
    "theme": "giovani-lavoro",
    "title": "Giovani e lavoro",
+   "category": "Lavoro",
    "dataflow": "151_874",
    "name": "Tasso di disoccupazione - dati mensili",
    "frequency": "mensile (Italia), annuale (regioni)",
@@ -144,6 +147,7 @@
   {
    "theme": "incidenti",
    "title": "Strade",
+   "category": "Benessere",
    "dataflow": "41_287",
    "name": "Indicatori di incidentalità stradale",
    "frequency": "annuale",
@@ -195,6 +199,7 @@
   {
    "theme": "inflazione",
    "title": "Prezzi",
+   "category": "Economia",
    "dataflow": "167_745",
    "name": "Nic - mensili dal 2026 (base 2025)",
    "frequency": "mensile",
@@ -251,6 +256,7 @@
   {
    "theme": "istruzione",
    "title": "Laureati",
+   "category": "Benessere",
    "dataflow": "DF_BES_TERRIT_2",
    "name": "BES dei territori - Istruzione e formazione",
    "frequency": "annuale",
@@ -287,6 +293,7 @@
   {
    "theme": "nascite",
    "title": "Nascite",
+   "category": "Popolazione",
    "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
    "name": "Indicatori demografici",
    "frequency": "annuale",
@@ -358,6 +365,7 @@
   {
    "theme": "neet",
    "title": "Né studio né lavoro",
+   "category": "Lavoro",
    "dataflow": "172_931",
    "name": "NEET (giovani non occupati e non in istruzione e formazione)",
    "frequency": "annuale",
@@ -409,6 +417,7 @@
   {
    "theme": "occupazione",
    "title": "Occupazione",
+   "category": "Lavoro",
    "dataflow": "150_872",
    "name": "Tasso di occupazione - dati mensili",
    "frequency": "mensile",
@@ -450,6 +459,7 @@
   {
    "theme": "popolazione",
    "title": "Popolazione",
+   "category": "Popolazione",
    "dataflow": "22_289",
    "name": "Popolazione residente al 1° gennaio",
    "frequency": "annuale",
@@ -506,6 +516,7 @@
   {
    "theme": "produzione-industriale",
    "title": "Industria",
+   "category": "Economia",
    "dataflow": "115_333",
    "name": "Indice della produzione industriale",
    "frequency": "mensile",
@@ -542,6 +553,7 @@
   {
    "theme": "reddito",
    "title": "Reddito",
+   "category": "Economia",
    "dataflow": "DF_BES_TERRIT_4",
    "name": "BES dei territori - Benessere economico",
    "frequency": "annuale",
@@ -578,6 +590,7 @@
   {
    "theme": "salute",
    "title": "Morti evitabili",
+   "category": "Benessere",
    "dataflow": "DF_BES_TERRIT_1",
    "name": "BES dei territori - Salute",
    "frequency": "annuale",
@@ -614,6 +627,7 @@
   {
    "theme": "speranza-di-vita",
    "title": "Speranza di vita",
+   "category": "Popolazione",
    "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
    "name": "Indicatori demografici",
    "frequency": "annuale",
@@ -670,6 +684,7 @@
   {
    "theme": "stranieri",
    "title": "Stranieri residenti",
+   "category": "Popolazione",
    "dataflow": "29_7",
    "name": "Stranieri residenti al 1° gennaio",
    "frequency": "annuale",
@@ -711,6 +726,7 @@
   {
    "theme": "vecchiaia",
    "title": "Un Paese che invecchia",
+   "category": "Popolazione",
    "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
    "name": "Indicatori demografici",
    "frequency": "annuale",

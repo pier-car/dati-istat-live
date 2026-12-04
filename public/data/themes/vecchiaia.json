@@ -1,6 +1,7 @@
 {
  "id": "vecchiaia",
  "title": "Un Paese che invecchia",
+ "category": "Popolazione",
  "cards": [
   {
    "id": "vecchiaia-tempo",
@@ -312,9 +313,9 @@
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "Sardegna su Trentino-Alto Adige",
-   "title": "Sardegna contro Trentino-Alto Adige: 1,8 volte tanto",
-   "reading": "L'indice di vecchiaia va da 168,5 in Trentino-Alto Adige a 299,7 in Sardegna (2026). Media italiana: 216,3.",
+   "valueNote": "Sardegna rispetto a Trentino-Alto Adige",
+   "title": "In Sardegna l'indice di vecchiaia è 1,8 volte quello in Trentino-Alto Adige",
+   "reading": "L'indice di vecchiaia, 2026: massimo in Sardegna (299,7), minimo in Trentino-Alto Adige (168,5). Il dato nazionale è 216,3: 14 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -491,8 +492,8 @@
     "u": " su 100"
    },
    "valueNote": "65 anni e più",
-   "title": "Se l'Italia fosse 100 persone, 25 sarebbero: 65 anni e più",
-   "reading": "12 under 15; 63 15-64 anni; 25 65 anni e più (2026).",
+   "title": "Su 100 residenti, 25 hanno 65 anni o più",
+   "reading": "Su 100: Under 15 12, 15-64 anni 63, 65 anni e più 25 (2026). Quote arrotondate in modo che la somma faccia 100.",
    "viz": {
     "type": "waffle",
     "unit": "persone",

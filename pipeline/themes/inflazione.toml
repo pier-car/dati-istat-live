@@ -1,9 +1,12 @@
 title = "Prezzi"
+categoria = "Economia"
 dataflow = "167_745"
 name = "Nic - mensili dal 2026 (base 2025)"
 frequency = "mensile"
 dimensions = "tipo di misura, divisione di spesa (ECOICOP)"
 soggetto = "l'inflazione"
+breve = "l'inflazione"
+genere = "f"
 freq = "M"
 fmt = { d = 1, u = "%" }
 

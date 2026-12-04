@@ -1,6 +1,7 @@
 {
  "id": "produzione-industriale",
  "title": "Industria",
+ "category": "Economia",
  "cards": [
   {
    "id": "produzione-industriale-tempo",
@@ -3847,8 +3848,8 @@
     "d": 1
    },
    "valueNote": "di distanza fra beni strumentali e beni di consumo",
-   "title": "Beni strumentali e Beni di consumo: la distanza si accorcia",
-   "reading": "La produzione industriale (indice 2021=100): beni strumentali 102,1, beni di consumo 91,9 (settembre 2026). Nel gennaio 2005 la distanza era 10,8, oggi è 10,2.",
+   "title": "Beni strumentali 102,1, beni di consumo 91,9: il sorpasso rispetto al gennaio 2005",
+   "reading": "La produzione industriale (indice 2021=100) nel settembre 2026: beni strumentali 102,1, beni di consumo 91,9. Nel gennaio 2005 l'ordine era opposto, con 10,8 di differenza.",
    "viz": {
     "type": "line",
     "periods": [

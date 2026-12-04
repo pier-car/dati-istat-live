@@ -1,6 +1,7 @@
 {
  "id": "salute",
  "title": "Morti evitabili",
+ "category": "Benessere",
  "cards": [
   {
    "id": "salute-territorio",
@@ -26,9 +27,9 @@
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "Campania su Veneto",
-   "title": "Campania contro Veneto: 1,5 volte tanto",
-   "reading": "La mortalità evitabile (0-74 anni) va da 13,3 in Veneto a 20,6 in Campania (2023). Media italiana: 16,0.",
+   "valueNote": "Campania rispetto a Veneto",
+   "title": "In Campania la mortalità evitabile è 1,5 volte quella in Veneto",
+   "reading": "La mortalità evitabile (0-74 anni), 2023: massimo in Campania (20,6), minimo in Veneto (13,3). Il dato nazionale è 16,0: 9 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -204,8 +205,8 @@
     "d": 1
    },
    "valueNote": "di distanza fra donne e uomini",
-   "title": "Donne e Uomini: la distanza si accorcia",
-   "reading": "La mortalità evitabile (0-74 anni): donne 11,4, uomini 20,9 (2023). Nel 2004 la distanza era 18,2, oggi è 9,5.",
+   "title": "Donne 11,4, uomini 20,9: divario dimezzato dal 2004",
+   "reading": "La mortalità evitabile (0-74 anni) nel 2023: donne 11,4, uomini 20,9. Uomini restano sopra di 9,5; nel 2004 la differenza era 18,2.",
    "viz": {
     "type": "line",
     "periods": [

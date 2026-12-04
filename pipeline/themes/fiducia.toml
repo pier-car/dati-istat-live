@@ -1,9 +1,12 @@
 title = "Fiducia"
+categoria = "Economia"
 dataflow = "30_264"
 name = "Fiducia dei consumatori"
 frequency = "mensile"
 dimensions = "dati grezzi (serie destagionalizzata e per età non disponibili per la base 2021)"
 soggetto = "il clima di fiducia dei consumatori (indice 2021=100)"
+breve = "la fiducia dei consumatori"
+genere = "f"
 freq = "M"
 fmt = { d = 1 }
 

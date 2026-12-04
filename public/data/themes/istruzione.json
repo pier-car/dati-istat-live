@@ -1,6 +1,7 @@
 {
  "id": "istruzione",
  "title": "Laureati",
+ "category": "Benessere",
  "cards": [
   {
    "id": "istruzione-territorio",
@@ -26,9 +27,9 @@
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "Emilia-Romagna su Sicilia",
-   "title": "Emilia-Romagna contro Sicilia: 1,6 volte tanto",
-   "reading": "La quota di laureati fra i 25 e i 39 anni va da 22,7% in Sicilia a 35,8% in Emilia-Romagna (2025). Media italiana: 30,3%.",
+   "valueNote": "Emilia-Romagna rispetto a Sicilia",
+   "title": "In Emilia-Romagna la quota di laureati è 1,6 volte quella in Sicilia",
+   "reading": "La quota di laureati fra i 25 e i 39 anni, 2025: massimo in Emilia-Romagna (35,8%), minimo in Sicilia (22,7%). Il dato nazionale è 30,3%: 9 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {

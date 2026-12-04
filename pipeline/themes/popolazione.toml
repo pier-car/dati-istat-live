@@ -1,10 +1,14 @@
 title = "Popolazione"
+categoria = "Popolazione"
 dataflow = "22_289"
 name = "Popolazione residente al 1° gennaio"
 frequency = "annuale"
 dimensions = "territorio"
 soggetto = "la popolazione residente"
+breve = "la popolazione"
+genere = "f"
 freq = "A"
+rate = false   # valori assoluti: niente confronti "sopra il dato nazionale"
 fmt = { d = 0 }
 pop_query = "regioni"
 
@@ -33,3 +37,4 @@ query = "ripartizioni"
 split_dim = "REF_AREA"
 categories = [["ITC", "Nord-ovest"], ["ITD", "Nord-est"], ["ITE", "Centro"], ["ITF", "Sud"], ["ITG", "Isole"]]
 unit = "residenti"
+title = "Su 100 residenti, {n} vivono nel Nord-ovest"

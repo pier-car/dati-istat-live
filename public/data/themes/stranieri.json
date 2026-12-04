@@ -1,6 +1,7 @@
 {
  "id": "stranieri",
  "title": "Stranieri residenti",
+ "category": "Popolazione",
  "cards": [
   {
    "id": "stranieri-normalizzazioni",
@@ -257,8 +258,8 @@
     "u": " su 20"
    },
    "valueNote": "regioni in aumento",
-   "title": "2019–2026: chi è cambiato di più",
-   "reading": "Dal 2019 al 2026 il numero di stranieri residenti è salito in 19 regioni su 20. Variazione massima: Lombardia (+126.970); minima: Umbria (−735).",
+   "title": "Dal 2019 il numero di stranieri è salito in 19 regioni su 20",
+   "reading": "Fra 2019 e 2026 l'aumento maggiore è in Lombardia (+126.970), il calo più forte in Umbria (−735).",
    "viz": {
     "type": "dumbbell",
     "aLabel": "2019",
@@ -466,8 +467,8 @@
     "d": 0
    },
    "valueNote": "di distanza fra uomini e donne",
-   "title": "Uomini e Donne: la distanza si accorcia",
-   "reading": "Il numero di stranieri residenti: uomini 2.818.095, donne 2.741.432 (2026). Nel 2019 la distanza era 167.588, oggi è 76.663.",
+   "title": "Uomini 2.818.095, donne 2.741.432: il sorpasso rispetto al 2019",
+   "reading": "Il numero di stranieri residenti nel 2026: uomini 2.818.095, donne 2.741.432. Nel 2019 l'ordine era opposto, con 167.588 di differenza.",
    "viz": {
     "type": "line",
     "periods": [

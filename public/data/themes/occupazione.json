@@ -1,6 +1,7 @@
 {
  "id": "occupazione",
  "title": "Occupazione",
+ "category": "Lavoro",
  "cards": [
   {
    "id": "occupazione-tempo",
@@ -2561,8 +2562,8 @@
     "u": " punti"
    },
    "valueNote": "di distanza fra uomini e donne",
-   "title": "Uomini e Donne: la distanza si accorcia",
-   "reading": "Il tasso di occupazione 15-64 anni: uomini 71,8%, donne 54,2% (ottobre 2026). Nel gennaio 2004 la distanza era 24,4 punti, oggi è 17,6 punti.",
+   "title": "Uomini 71,8%, donne 54,2%: divario ridotto del 28% dal gennaio 2004",
+   "reading": "Il tasso di occupazione 15-64 anni nell'ottobre 2026: uomini 71,8%, donne 54,2%. Uomini restano sopra di 17,6 punti; nel gennaio 2004 la differenza era 24,4 punti.",
    "viz": {
     "type": "line",
     "periods": [

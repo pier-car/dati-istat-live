@@ -1,9 +1,12 @@
 title = "Speranza di vita"
+categoria = "Popolazione"
 dataflow = "22_293_DF_DCIS_INDDEMOG1_1"
 name = "Indicatori demografici"
 frequency = "annuale"
 dimensions = "territorio, sesso"
 soggetto = "la speranza di vita alla nascita"
+breve = "la speranza di vita"
+genere = "f"
 freq = "A"
 fmt = { d = 1, u = " anni" }
 

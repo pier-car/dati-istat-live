@@ -1,9 +1,12 @@
 title = "Strade"
+categoria = "Benessere"
 dataflow = "41_287"
 name = "Indicatori di incidentalità stradale"
 frequency = "annuale"
 dimensions = "territorio, tipo di strada"
 soggetto = "l'indice di mortalità stradale (morti ogni 100 incidenti)"
+breve = "la mortalità stradale"
+genere = "f"
 freq = "A"
 fmt = { d = 2 }
 

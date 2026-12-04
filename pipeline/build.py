@@ -291,16 +291,21 @@ def main() -> int:
             st["status"] = "error"
             st["error"] = f"solo {len(cards)} card valide"
             continue
-        block = {"id": cfg["id"], "title": cfg["title"], "cards": cards[:3]}
+        block = {"id": cfg["id"], "title": cfg["title"], "category": cfg.get("categoria"), "cards": cards[:3]}
         built[cfg["id"]] = block
         (OUT / "themes" / f"{cfg['id']}.json").write_text(json.dumps(block, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    # niente file di temi non costruiti oggi: una pagina non deve mostrare card vecchie
+    for old in (OUT / "themes").glob("*.json"):
+        if old.stem not in built:
+            old.unlink()
 
     # fonti
     sources = []
     for cfg in themes:
         st = info[cfg["id"]]
         sources.append({
-            "theme": cfg["id"], "title": cfg["title"], "dataflow": cfg["dataflow"], "name": cfg["name"],
+            "theme": cfg["id"], "title": cfg["title"], "category": cfg.get("categoria"), "dataflow": cfg["dataflow"], "name": cfg["name"],
             "frequency": cfg.get("frequency", ""), "dimensions": cfg.get("dimensions", ""),
             "url": databrowser_url(cfg["dataflow"]),
             "updated": st.get("last_period"), "fetched": st.get("fetched"), "new_data_seen": st.get("updated"),

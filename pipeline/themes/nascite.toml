@@ -1,9 +1,12 @@
 title = "Nascite"
+categoria = "Popolazione"
 dataflow = "22_293_DF_DCIS_INDDEMOG1_1"
 name = "Indicatori demografici"
 frequency = "annuale"
 dimensions = "territorio, indicatore"
 soggetto = "il numero medio di figli per donna"
+breve = "la fecondità"
+genere = "f"
 freq = "A"
 fmt = { d = 2 }
 

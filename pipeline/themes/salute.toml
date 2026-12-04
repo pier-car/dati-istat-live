@@ -1,9 +1,12 @@
 title = "Morti evitabili"
+categoria = "Benessere"
 dataflow = "DF_BES_TERRIT_1"
 name = "BES dei territori - Salute"
 frequency = "annuale"
 dimensions = "territorio, sesso"
 soggetto = "la mortalità evitabile (0-74 anni)"
+breve = "la mortalità evitabile"
+genere = "f"
 freq = "A"
 fmt = { d = 1 }
 

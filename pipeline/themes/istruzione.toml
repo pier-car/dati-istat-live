@@ -1,9 +1,12 @@
 title = "Laureati"
+categoria = "Benessere"
 dataflow = "DF_BES_TERRIT_2"
 name = "BES dei territori - Istruzione e formazione"
 frequency = "annuale"
 dimensions = "territorio, sesso"
 soggetto = "la quota di laureati fra i 25 e i 39 anni"
+breve = "la quota di laureati"
+genere = "f"
 freq = "A"
 fmt = { d = 1, u = "%" }
 

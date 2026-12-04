@@ -1,6 +1,7 @@
 {
  "id": "popolazione",
  "title": "Popolazione",
+ "category": "Popolazione",
  "cards": [
   {
    "id": "popolazione-tempo",
@@ -27,8 +28,8 @@
     "u": " su 20"
    },
    "valueNote": "regioni in aumento",
-   "title": "2019–2026: chi è cambiato di più",
-   "reading": "Dal 2019 al 2026 la popolazione residente è salito in 3 regioni su 20. Variazione massima: Lombardia (+54.861); minima: Campania (−171.588).",
+   "title": "Dal 2019 la popolazione è scesa in 17 regioni su 20",
+   "reading": "Fra 2019 e 2026 l'aumento maggiore è in Lombardia (+54.861), il calo più forte in Campania (−171.588).",
    "viz": {
     "type": "dumbbell",
     "aLabel": "2019",
@@ -236,9 +237,9 @@
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "Lombardia su Valle d'Aosta",
+   "valueNote": "Lombardia rispetto a Valle d'Aosta",
    "title": "Dove vive l'Italia: Lombardia la regione più popolosa, Valle d'Aosta la meno",
-   "reading": "La popolazione residente va da 122.554 in Valle d'Aosta a 10.065.694 in Lombardia (2026). Media italiana: 58.942.828.",
+   "reading": "La popolazione residente, 2026: massimo in Lombardia (10.065.694), minimo in Valle d'Aosta (122.554).",
    "viz": {
     "type": "map",
     "values": {
@@ -415,8 +416,8 @@
     "u": " su 100"
    },
    "valueNote": "nord-ovest",
-   "title": "Se l'Italia fosse 100 persone, 27 sarebbero: nord-ovest",
-   "reading": "27 nord-ovest; 20 nord-est; 20 centro; 22 sud; 11 isole (2026).",
+   "title": "Su 100 residenti, 27 vivono nel Nord-ovest",
+   "reading": "Su 100: Nord-ovest 27, Nord-est 20, Centro 20, Sud 22, Isole 11 (2026). Quote arrotondate in modo che la somma faccia 100.",
    "viz": {
     "type": "waffle",
     "unit": "residenti",
