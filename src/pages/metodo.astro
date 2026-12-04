@@ -44,7 +44,15 @@ const src = sources();
                 <td>{s.dimensions}</td>
                 <td>{s.frequency}</td>
                 <td>{s.updated ? s.updated : "—"}{s.fetched && <><br /><span class="mono" style="text-transform:none">scaricato {fmtDate(s.fetched)}</span></>}</td>
-                <td>{s.status === "ok" ? <span class="badge ok">aggiornato</span> : s.status === "stale" ? <span class="badge stale">in cache</span> : <span class="badge">non disponibile</span>}</td>
+                <td>
+                  {s.status === "ok" ? <span class="badge ok">aggiornato</span>
+                    : s.status === "stale" ? <span class="badge stale">in cache</span>
+                    : s.status === "old" ? <span class="badge old">non recente</span>
+                    : s.status === "error" ? <span class="badge err">errore</span>
+                    : <span class="badge">non disponibile</span>}
+                  {s.provisional && <><br /><span class="badge">provvisorio</span></>}
+                  {s.error && s.status !== "ok" && <><br /><small>{s.error}</small></>}
+                </td>
               </tr>
             ))}
           </tbody>

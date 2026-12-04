@@ -11,14 +11,18 @@ Progetto indipendente, non affiliato a ISTAT. Dati ISTAT con licenza CC BY 4.0.
 
 ```
 pipeline/ (Python)          public/data/*.json        src/ (Astro + TS)          GitHub Actions
- API SDMX ISTAT  ──fetch──▶  store/<tema>.json   ──▶   pagine statiche      ──▶  Pages + MP4 story
+ API SDMX ISTAT  ──fetch──▶  store/<tema>.json   ──▶   pagine statiche      ──▶  Vercel + MP4 story
  throttling+cache            themes/, latest,          motore Canvas unico
  analisi + test              archive/, sources         (card, story, OG)
 ```
 
 1. **`pipeline/build.py`** legge un file TOML per tema (`pipeline/themes/*.toml`),
-   scarica i dati con il client `istat/client.py` (1 richiesta ogni 13 s, retry
-   con backoff, cache su disco), salva l'ultimo dato valido in `pipeline/store/`,
+   costruisce le chiavi SDMX dai filtri per dimensione verificandole sulle
+   codelist (`istat/metadata.py`, metadati in `pipeline/meta/`), scarica i dati
+   con `istat/client.py` (1 richiesta ogni 20 s, mai in parallelo, backoff
+   esponenziale su timeout/5xx/429, stop dopo un secondo 429, budget massimo di
+   richieste per run, cache su disco), salva ogni query in
+   `pipeline/store/<tema>/<query>.json` con provenienza (`istat/store.py`),
    calcola le card (`istat/cards.py`, funzioni in `istat/analysis.py`), sceglie i
    temi del giorno (`istat/selection.py`) e scrive i JSON in `public/data/`.
 2. **Astro** genera le pagine: home "Oggi in Italia in 3 numeri", `/stories/`,
@@ -32,9 +36,18 @@ pipeline/ (Python)          public/data/*.json        src/ (Astro + TS)         
    PNG del fotogramma finale e OG 1200×630.
 
 ### Robustezza
-- Se un dataset non risponde si usa l'ultimo dato valido di `pipeline/store/`
-  (versionato nel repo) e la card mostra "dato in cache" con la data
-  dell'ultimo download riuscito. Se un tema non ha dati validi viene escluso.
+- Ogni file di `pipeline/store/` registra URL, dataflow e versione, DSD e
+  versione, data di acquisizione, righe, valori mancanti scartati, hash,
+  ultimo periodo, unità (`UNIT_MEASURE`, `UNIT_MULT`) e `OBS_STATUS`.
+- Una query acquisita da meno di 20 ore (`ISTAT_FRESH_HOURS`) non viene
+  riscaricata: un run interrotto riprende senza download duplicati.
+- Una risposta vuota, con meno della metà delle righe salvate o con un ultimo
+  periodo precedente **non sostituisce** il dato valido.
+- Stato di ogni fonte in `sources.json` e nelle card: `ok` (aggiornato),
+  `stale` (download fallito: ultimo dato valido), `old` (ultimo periodo
+  molto indietro rispetto alla frequenza), `missing` (mai acquisito),
+  `error` (codici non presenti nelle codelist, metadati o analisi non validi).
+  I valori con `OBS_STATUS = P` sono segnalati come provvisori.
 - Nessun numero inventato: una card che non si può calcolare viene scartata
   (`Skip`), mai riempita con valori di esempio. Le fixture sintetiche esistono
   solo nei test (`pipeline/tests/`) e non finiscono mai nel sito.
@@ -53,9 +66,10 @@ dimensions = "territorio, sesso, età" # descrizione per la pagina Metodo
 soggetto = "il tasso di disoccupazione"  # usato nei titoli e nelle frasi
 fmt = { d = 1, u = "%" }             # formato: decimali, unità
 
-[queries.italia]                     # una richiesta SDMX: dataflow/key
-key = "M.IT.UNEM_R.N.9.Y15-74"
-start = "2004"
+[queries.italia]                     # una richiesta SDMX
+filters = { FREQ = "M", REF_AREA = "IT" }   # per dimensione: chiave costruita e verificata sulle codelist
+start = "2004"                       # startPeriod (anche end = endPeriod)
+# key = "M.IT...."                   # in alternativa, chiave SDMX esplicita
 
 [[cards]]
 kind = "trend"                       # vedi elenco sotto
@@ -75,9 +89,10 @@ sono generati dai numeri; si possono sovrascrivere con `title`/`reading` e
 segnaposto `{...}`.
 
 Per scoprire codici e dimensioni di un dataflow: aggiungi l'id in
-`pipeline/explore_targets.json` e lancia il workflow **Esplora metadati ISTAT**
-(o `cd pipeline && python explore.py`): scrive in `pipeline/meta/` le
-dimensioni e i codici realmente presenti.
+`pipeline/explore_targets.json` (il push avvia il workflow **ISTAT · metadati**,
+oppure `cd pipeline && python explore.py <id>`): scrive in `pipeline/meta/`
+catalogo, DSD, codelist, concept scheme e disponibilità, con data e URL di
+acquisizione, e un riepilogo per dataflow in `pipeline/meta/flows/<id>.json`.
 
 ## In locale
 
@@ -93,25 +108,29 @@ node scripts/render-stories.mjs --base http://localhost:4321/ --out dist  # MP4 
 
 `ISTAT_OFFLINE=1 python build.py` ricostruisce tutto da cache/store senza rete.
 
-## GitHub Pages e automazioni
+## Deploy (Vercel) e automazioni
 
-- **`.github/workflows/daily.yml`** — ogni giorno alle 05:20 UTC (06:20 ora
-  italiana d'inverno, 07:20 d'estate) e a mano (`workflow_dispatch`, anche con
-  una data): dati → commit dei JSON (ultimo dato valido) → build → video delle
-  story (artifact `story-del-giorno`, conservato 30 giorni, e pagina
-  `/stories/`) → verifica Playwright → deploy su Pages (solo da `main`).
-  I video dei 6 giorni precedenti vengono ripresi dal sito pubblicato.
-- **`.github/workflows/explore.yml`** — esplorazione dei metadati ISTAT.
+Il sito è pubblicato da **Vercel** (build `npm run build`, output `dist/`), che
+legge i JSON committati in `public/data/`. Nessun workflow pubblica in produzione.
 
-Per attivare Pages: *Settings → Pages → Build and deployment → Source: GitHub
-Actions*. Con repository privato Pages richiede un piano GitHub a pagamento
-(Pro/Team); in alternativa rendere pubblico il repository. Poi lanciare a mano
-*Actions → Aggiornamento giornaliero → Run workflow*.
+- **`.github/workflows/istat-dati.yml`** — ogni giorno alle 05:20 UTC (lo
+  `schedule` di GitHub parte solo dal branch di default), a mano
+  (`workflow_dispatch`, con data ed eventuali video delle story) e al push di
+  `pipeline/themes/**` sul branch di sviluppo: test → acquisizione → commit di
+  `public/data`, `pipeline/store`, `pipeline/meta` anche se parziale →
+  verifica di lint, tipi, test e build del sito. Se parte da `main` i dati vanno
+  sul branch `dati-istat-aggiornamento` (Vercel crea solo un'anteprima): la
+  produzione si aggiorna con un merge manuale.
+- **`.github/workflows/istat-metadati.yml`** — metadati SDMX, commit dopo ogni
+  dataflow.
+- I due workflow condividono il gruppo di concorrenza `istat-api`: ISTAT non
+  viene mai interrogato da due run contemporaneamente. Nessun rilancio
+  automatico.
 
 ## Scelte (motivate in una riga)
 
 - **Astro + TypeScript**: HTML statico già pronto per SEO e Lighthouse, JS solo
-  dove serve (le card), build semplice per GitHub Pages.
+  dove serve (le card), build statica semplice su Vercel.
 - **Canvas 2D invece di SVG/D3 per i grafici**: un'unica funzione disegna web,
   story, video e OG in modo identico e deterministico; accessibilità garantita
   da `aria-label` descrittivi e tabelle dati per ogni card.
