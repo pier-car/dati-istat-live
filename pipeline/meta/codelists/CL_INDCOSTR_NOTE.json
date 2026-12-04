@@ -1,0 +1,1597 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:30:19Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_INDCOSTR_NOTE/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Industria e costruzioni - Note",
+ "codes": {
+  "ATECO_2007_PRODCOM__11051010_N1": {
+   "name": "Nuovo codice a partire dal 2013"
+  },
+  "ATECO_2007_PRODCOM__14132110_N1": {
+   "name": "A partire dal 2013 il codice 14132110 (impermeabili, da uomo o ragazzo) e il codice 14132120 (cappotti, giacconi, mantelli, ecc., per uomo o ragazzo) sono confluiti nel nuovo codice 14132115 (impermeabili, cappotti, giacconi, mantelli, ecc., da uomo o ragazzo)"
+  },
+  "ATECO_2007_PRODCOM__14132115_N1": {
+   "name": "A partire dal 2013 il codice 14132110 (impermeabili, da uomo o ragazzo) e il codice 14132120 (cappotti, giacconi, mantelli, ecc., per uomo o ragazzo) sono confluiti nel nuovo codice 14132115 (impermeabili, cappotti, giacconi, mantelli, ecc., da uomo o ragazzo)"
+  },
+  "ATECO_2007_PRODCOM__14132120_N1": {
+   "name": "A partire dal 2013 il codice 14132110 (impermeabili, da uomo o ragazzo) e il codice 14132120 (cappotti, giacconi, mantelli, ecc., per uomo o ragazzo) sono confluiti nel nuovo codice 14132115 (impermeabili, cappotti, giacconi, mantelli, ecc., da uomo o ragazzo)"
+  },
+  "ATECO_2007_PRODCOM__14132200_N1": {
+   "name": "A partire dal 2013 il codice 14132210 (vestiti da uomo o ragazzo, non a maglia) e il codice 14132220 (completi, da uomo o ragazzo, non a maglia) sono confluiti nel nuovo codice 14132200 (vestiti e completi, da uomo o ragazzo, non a maglia)"
+  },
+  "ATECO_2007_PRODCOM__14132210_N1": {
+   "name": "A partire dal 2013 il codice 14132210 (vestiti da uomo o ragazzo, non a maglia) e il codice 14132220 (completi, da uomo o ragazzo, non a maglia) sono confluiti nel nuovo codice 14132200 (vestiti e completi, da uomo o ragazzo, non a maglia)"
+  },
+  "ATECO_2007_PRODCOM__14132220_N1": {
+   "name": "A partire dal 2013 il codice 14132210 (vestiti da uomo o ragazzo, non a maglia) e il codice 14132220 (completi, da uomo o ragazzo, non a maglia) sono confluiti nel nuovo codice 14132200 (vestiti e completi, da uomo o ragazzo, non a maglia)"
+  },
+  "ATECO_2007_PRODCOM__14133110_N1": {
+   "name": "A partire dal 2013 il codice 14133110 (impermeabili, da donna o ragazza) e il codice 14133120 (cappotti, giacconi, mantelli, capospalla, ecc., per donna o ragazza) sono confluiti nel nuovo codice 14133115 (impermeabili, cappotti, ecc., da donna o ragazza)"
+  },
+  "ATECO_2007_PRODCOM__14133115_N1": {
+   "name": "A partire dal 2013 il codice 14133110 (impermeabili, da donna o ragazza) e il codice 14133120 (cappotti, giacconi, mantelli, capospalla, ecc., per donna o ragazza) sono confluiti nel nuovo codice 14133115 (impermeabili, cappotti, ecc., da donna o ragazza)"
+  },
+  "ATECO_2007_PRODCOM__14133120_N1": {
+   "name": "A partire dal 2013 il codice 14133110 (impermeabili, da donna o ragazza) e il codice 14133120 (cappotti, giacconi, mantelli, capospalla, ecc., per donna o ragazza) sono confluiti nel nuovo codice 14133115 (impermeabili, cappotti, ecc., da donna o ragazza)"
+  },
+  "ATECO_2007_PRODCOM__14133210_N1": {
+   "name": "A partire dal 2013 il codice 14133210 (tailleur da donna, non a maglia) e il codice 14133221 (completi, da donna o ragazza, non a maglia, esclusi gli abiti da sposa) sono confluiti nel nuovo codice 14133223 (tailleur e completi da donna o ragazza, non a maglia, esclusi gli abiti da sposa)"
+  },
+  "ATECO_2007_PRODCOM__14133221_N1": {
+   "name": "A partire dal 2013 il codice 14133210 (tailleur da donna, non a maglia) e il codice 14133221 (completi, da donna o ragazza, non a maglia, esclusi gli abiti da sposa) sono confluiti nel nuovo codice 14133223 (tailleur e completi da donna o ragazza, non a maglia, esclusi gli abiti da sposa)"
+  },
+  "ATECO_2007_PRODCOM__14133223_N1": {
+   "name": "A partire dal 2013 il codice 14133210 (tailleur da donna, non a maglia) e il codice 14133221 (completi, da donna o ragazza, non a maglia, esclusi gli abiti da sposa) sono confluiti nel nuovo codice 14133223 (tailleur e completi da donna o ragazza, non a maglia, esclusi gli abiti da sposa)"
+  },
+  "ATECO_2007_PRODCOM__16291495_N1": {
+   "name": "Nuovo codice a partire dal 2014"
+  },
+  "ATECO_2007_PRODCOM__20132434_N1": {
+   "name": "A partire dal 2014 l'unità di misura del codice 20132434 (Acido solforico; oleum) passa da t SO2 a t H2SO4"
+  },
+  "ATECO_2007_PRODCOM__20135275_N1": {
+   "name": "Nuovo codice a partire dal 2013"
+  },
+  "ATECO_2007_PRODCOM__23141220_N1": {
+   "name": "Nuovo codice a partire dal 2014"
+  },
+  "ATECO_2007_PRODCOM__23141240_N1": {
+   "name": "Nuovo codice a partire dal 2014"
+  },
+  "ATECO_2007_PRODCOM__24421153_N1": {
+   "name": "A partire dal 2013 il codice 24421153 (alluminio greggio, legato, forme primarie) e il codice 24421155 (alluminio greggio, legato, forme secondarie) sono confluiti nel nuovo codice 24421154 (alluminio greggio, legato, escluse polveri e pagliette)"
+  },
+  "ATECO_2007_PRODCOM__24421154_N1": {
+   "name": "A partire dal 2013 il codice 24421153 (alluminio greggio, legato, forme primarie) e il codice 24421155 (alluminio greggio, legato, forme secondarie) sono confluiti nel nuovo codice 24421154 (alluminio greggio, legato, escluse polveri e pagliette)"
+  },
+  "ATECO_2007_PRODCOM__24421155_N1": {
+   "name": "A partire dal 2013 il codice 24421153 (alluminio greggio, legato, forme primarie) e il codice 24421155 (alluminio greggio, legato, forme secondarie) sono confluiti nel nuovo codice 24421154 (alluminio greggio, legato, escluse polveri e pagliette)"
+  },
+  "ATECO_2007_PRODCOM__26401250_N1": {
+   "name": "Nuovo codice a partire dal 2013"
+  },
+  "ATECO_2007_PRODCOM__28293150_N1": {
+   "name": "A partire dal 2013 il nuovo codice 28293960 (livelle) sostituisce il vecchio codice 28293150 (livelle)"
+  },
+  "ATECO_2007_PRODCOM__28293960_N1": {
+   "name": "A partire dal 2013 il nuovo codice 28293960 (livelle) sostituisce il vecchio codice 28293150 (livelle)"
+  },
+  "ATECO_2007_PRODCOM__28993980_N1": {
+   "name": "A partire dal 2013 il nuovo codice 32404270 (tavoli speciali per case da gioco, giochi di birilli automatici «bowling», altri giochi di società, compresi flipper – esclusi giochi a monete o a gettoni, biliardi, videogiochi collegabili a televisori, carte da gioco, complessi di vetture da corsa elettriche con i loro circuiti, che presentano le caratteristiche di giochi da competizione) sostituisce il vecchio codice 28993980 (tavoli per case da gioco, giochi di birilli automatici, per esempio, bowling, e altri oggetti per giochi di società, compresi i giochi meccanici – esclusi i giochi a monete, a banconote, a carta bancaria, a gettoni o altri mezzi di pagamento, i bigliardi, i videogiochi dei tipi utilizzabili con un ricevitore della televisione, le carte da gioco e i complessi di vetture da corsa elettriche con i loro circuiti, che presentano le caratteristiche di giochi da competizione)"
+  },
+  "ATECO_2007_PRODCOM__30111010_N1": {
+   "name": "A partire dal 2013 l'unità di misura del codice 30111010 (navi da guerra) passa da p/st a CGT"
+  },
+  "ATECO_2007_PRODCOM__32404270_N1": {
+   "name": "A partire dal 2013 il nuovo codice 32404270 (tavoli speciali per case da gioco, giochi di birilli automatici «bowling», altri giochi di società, compresi flipper – esclusi giochi a monete o a gettoni, biliardi, videogiochi collegabili a televisori, carte da gioco, complessi di vetture da corsa elettriche con i loro circuiti, che presentano le caratteristiche di giochi da competizione) sostituisce il vecchio codice 28993980 (tavoli per case da gioco, giochi di birilli automatici, per esempio, bowling, e altri oggetti per giochi di società, compresi i giochi meccanici – esclusi i giochi a monete, a banconote, a carta bancaria, a gettoni o altri mezzi di pagamento, i bigliardi, i videogiochi dei tipi utilizzabili con un ricevitore della televisione, le carte da gioco e i complessi di vetture da corsa elettriche con i loro circuiti, che presentano le caratteristiche di giochi da competizione)"
+  },
+  "ATECO_2007_PRODCOM__32994150_N1": {
+   "name": "Nuovo codice a partire dal 2014"
+  },
+  "ATECO_2007_PRODCOM__33125500_N1": {
+   "name": "Nuovo codice a partire dal 2013"
+  },
+  "TIPO_DATO37__PR_1000_KWH_N1": {
+   "name": "1000 kWh = migliaia di chilowattora"
+  },
+  "TIPO_DATO37__PR_1000_P_ST_N1": {
+   "name": "1.000 p/st = 1.000 pezzi"
+  },
+  "TIPO_DATO37__PR_C_K_N1": {
+   "name": "c/k = numero dei carati (1 carato metrico = 2E–4 Kg)"
+  },
+  "TIPO_DATO37__PR_CE_EL_N1": {
+   "name": "ce/el = numero di elementi"
+  },
+  "TIPO_DATO37__PR_CGT_N1": {
+   "name": "CGT = stazza lorda compensata"
+  },
+  "TIPO_DATO37__PR_CT_L_N1": {
+   "name": "ct/l = capacità di carico utile in tonnellate"
+  },
+  "TIPO_DATO37__PR_G_N1": {
+   "name": "G = grammo"
+  },
+  "TIPO_DATO37__PR_GJ_N1": {
+   "name": "GJ = gigajoule (potere calorifico lordo)"
+  },
+  "TIPO_DATO37__PR_GT_N1": {
+   "name": "GT = tonnellate lorde"
+  },
+  "TIPO_DATO37__PR_KG_90PER_SDT_N1": {
+   "name": "kg 90% sdt = chilogrammo di materia secca al 90%"
+  },
+  "TIPO_DATO37__PR_KG_ACT_SUBST_N1": {
+   "name": "kg act.subst. = chilogrammo di sostanza attiva"
+  },
+  "TIPO_DATO37__PR_KG_AL2O3_N1": {
+   "name": "kg AL2 O3 = chilogrammo di triossido di alluminio"
+  },
+  "TIPO_DATO37__PR_KG_B2O3_N1": {
+   "name": "kg B2O3 = chilogrammo di triossido di boro"
+  },
+  "TIPO_DATO37__PR_KG_BACO3_N1": {
+   "name": "kg BaCO3 = chilogrammo di carbonato di bario"
+  },
+  "TIPO_DATO37__PR_KG_CL_N1": {
+   "name": "kg Cl = chilogrammo di cloro"
+  },
+  "TIPO_DATO37__PR_KG_F_N1": {
+   "name": "kg F = chilogrammo di fluoro"
+  },
+  "TIPO_DATO37__PR_KG_H2O2_N1": {
+   "name": "kg H2O2 = chilogrammo di perossido di idrogeno"
+  },
+  "TIPO_DATO37__PR_KG_H2SO4_N1": {
+   "name": "kg H2SO4 = chilogrammo di acido solforico"
+  },
+  "TIPO_DATO37__PR_KG_HCI_N1": {
+   "name": "kg HCI = chilogrammo di cloruro di idrogeno"
+  },
+  "TIPO_DATO37__PR_KG_HF_N1": {
+   "name": "kg HF = chilogrammo di fluoruro di idrogeno"
+  },
+  "TIPO_DATO37__PR_KG_K2CO3_N1": {
+   "name": "kg K2CO3 = chilogrammo di carbonato di potassio"
+  },
+  "TIPO_DATO37__PR_KG_K2O_N1": {
+   "name": "kg K2O = chilogrammo di ossido di potassio"
+  },
+  "TIPO_DATO37__PR_KG_KOH_N1": {
+   "name": "kg KOH = chilogrammo di idrossido di potassio"
+  },
+  "TIPO_DATO37__PR_KG_N_N1": {
+   "name": "kg N = chilogrammo di azoto"
+  },
+  "TIPO_DATO37__PR_KG_N1": {
+   "name": "Kg = chilogrammo"
+  },
+  "TIPO_DATO37__PR_KG_NA2CO3_N1": {
+   "name": "kg Na2CO3 = chilogrammo di carbonato di sodio"
+  },
+  "TIPO_DATO37__PR_KG_NA2S2O5_N1": {
+   "name": "kg Na2S2O5 = chilogrammo di pirosolfito di sodio"
+  },
+  "TIPO_DATO37__PR_KG_NAOH_N1": {
+   "name": "kg NaOH = chilogrammo di idrossido di sodio (soda caustica)"
+  },
+  "TIPO_DATO37__PR_KG_P2O5_N1": {
+   "name": "kg P2O5 = chilogrammo di anidride fosforica (pentossido di fosforo)"
+  },
+  "TIPO_DATO37__PR_KG_PBO_N1": {
+   "name": "kg PbO = chilogrammo di ossido di piombo"
+  },
+  "TIPO_DATO37__PR_KG_S_N1": {
+   "name": "kg S = chilogrammo di zolfo"
+  },
+  "TIPO_DATO37__PR_KG_SIO2_N1": {
+   "name": "kg SiO2 = chilogrammo di diossido di silicio"
+  },
+  "TIPO_DATO37__PR_KG_SO2_N1": {
+   "name": "kg SO2 = chilogrammo di biossido di zolfo"
+  },
+  "TIPO_DATO37__PR_KG_TIO2_N1": {
+   "name": "kg TiO2 = chilogrammo di diossido di titanio"
+  },
+  "TIPO_DATO37__PR_KM_N1": {
+   "name": "Km = chilometro"
+  },
+  "TIPO_DATO37__PR_KW_N1": {
+   "name": "kW = chilowatt"
+  },
+  "TIPO_DATO37__PR_L_ALC_100PER_N1": {
+   "name": "l alc 100% = litro di alcol puro (100%)"
+  },
+  "TIPO_DATO37__PR_LITRI_N1": {
+   "name": "L = litro"
+  },
+  "TIPO_DATO37__PR_M_N1": {
+   "name": "M = metro"
+  },
+  "TIPO_DATO37__PR_M2_N1": {
+   "name": "m2 = metro quadrato"
+  },
+  "TIPO_DATO37__PR_M3_N1": {
+   "name": "m3 = metro cubo"
+  },
+  "TIPO_DATO37__PR_P_ST_N1": {
+   "name": "p/st = numero dei pezzi"
+  },
+  "TIPO_DATO37__PR_PA_N1": {
+   "name": "pa = numero delle paia"
+  },
+  "TIPO_DATO37__PR_T_90PER_SDT_N1": {
+   "name": "t 90% sdt = tonnellata di materia secca al 90%"
+  },
+  "TIPO_DATO37__PR_T_ACT_SUBST_N1": {
+   "name": "t act.subst. = tonnellata di sostanza attiva"
+  },
+  "TIPO_DATO37__PR_T_AL2O3_N1": {
+   "name": "t AL2 O3 = tonnellata di triossido di alluminio"
+  },
+  "TIPO_DATO37__PR_T_B2O3_N1": {
+   "name": "t B2O3 = tonnellata di triossido di boro"
+  },
+  "TIPO_DATO37__PR_T_BACO3_N1": {
+   "name": "t BaCO3 = tonnellata di carbonato di bario"
+  },
+  "TIPO_DATO37__PR_T_CL_N1": {
+   "name": "t Cl = tonnellata di cloro"
+  },
+  "TIPO_DATO37__PR_T_EFFECT_N1": {
+   "name": "t effect = tonnellata effettiva"
+  },
+  "TIPO_DATO37__PR_T_F_N1": {
+   "name": "t F = tonnellata di fluoro"
+  },
+  "TIPO_DATO37__PR_T_H2O2_N1": {
+   "name": "t H2O2 = tonnellata di perossido di idrogeno"
+  },
+  "TIPO_DATO37__PR_T_H2SO4_N1": {
+   "name": "t H2SO4 = tonnellata di acido solforico"
+  },
+  "TIPO_DATO37__PR_T_HCI_N1": {
+   "name": "t HCI = tonnellata di cloruro di idrogeno"
+  },
+  "TIPO_DATO37__PR_T_HF_N1": {
+   "name": "t HF = tonnellata di fluoruro di idrogeno"
+  },
+  "TIPO_DATO37__PR_T_K2CO3_N1": {
+   "name": "t K2CO3 = tonnellata di carbonato di potassio"
+  },
+  "TIPO_DATO37__PR_T_K2O_N1": {
+   "name": "t K2O = tonnellata di ossido di potassio"
+  },
+  "TIPO_DATO37__PR_T_KOH_N1": {
+   "name": "t KOH = tonnellata di idrossido di potassio"
+  },
+  "TIPO_DATO37__PR_T_N_N1": {
+   "name": "t N = tonnellata di azoto"
+  },
+  "TIPO_DATO37__PR_T_N1": {
+   "name": "T = tonnellata"
+  },
+  "TIPO_DATO37__PR_T_NA2CO3_N1": {
+   "name": "t Na2CO3 = tonnellata di carbonato di sodio"
+  },
+  "TIPO_DATO37__PR_T_NA2S2O5_N1": {
+   "name": "t Na2S2O5 = tonnellata di pirosolfito di sodio"
+  },
+  "TIPO_DATO37__PR_T_NAOH_N1": {
+   "name": "t NaOH = tonnellata di idrossido di sodio (soda caustica)"
+  },
+  "TIPO_DATO37__PR_T_P2O5_N1": {
+   "name": "t P2O5 = tonnellata di anidride fosforica (pentossido di fosforo)"
+  },
+  "TIPO_DATO37__PR_T_PBO_N1": {
+   "name": "t PbO = tonnellata di ossido di piombo"
+  },
+  "TIPO_DATO37__PR_T_S_N1": {
+   "name": "t S = tonnellata di zolfo"
+  },
+  "TIPO_DATO37__PR_T_SIO2_N1": {
+   "name": "t SiO2 = tonnellata di diossido di silicio"
+  },
+  "TIPO_DATO37__PR_T_SO2_N1": {
+   "name": "t SO2 = tonnellata di biossido di zolfo"
+  },
+  "TIPO_DATO37__PR_T_TIO2_N1": {
+   "name": "t TiO2 = tonnellata di diossido di titanio"
+  },
+  "TIPO_DATO37__PR_TJ_N1": {
+   "name": "TJ = terajoule (potere calorifico lordo)"
+  },
+  "TIPO_DATO37__PV_1000_KWH_N1": {
+   "name": "1000 kWh = migliaia di chilowattora"
+  },
+  "TIPO_DATO37__PV_1000_P_ST_N1": {
+   "name": "1.000 p/st = 1.000 pezzi"
+  },
+  "TIPO_DATO37__PV_C_K_N1": {
+   "name": "c/k = numero dei carati (1 carato metrico = 2E–4 Kg)"
+  },
+  "TIPO_DATO37__PV_CE_EL_N1": {
+   "name": "ce/el = numero di elementi"
+  },
+  "TIPO_DATO37__PV_CGT_N1": {
+   "name": "CGT = stazza lorda compensata"
+  },
+  "TIPO_DATO37__PV_CT_L_N1": {
+   "name": "ct/l = capacità di carico utile in tonnellate"
+  },
+  "TIPO_DATO37__PV_G_N1": {
+   "name": "G = grammo"
+  },
+  "TIPO_DATO37__PV_GJ_N1": {
+   "name": "GJ = gigajoule (potere calorifico lordo)"
+  },
+  "TIPO_DATO37__PV_GT_N1": {
+   "name": "GT = tonnellate lorde"
+  },
+  "TIPO_DATO37__PV_KG_90PER_SDT_N1": {
+   "name": "kg 90% sdt = chilogrammo di materia secca al 90%"
+  },
+  "TIPO_DATO37__PV_KG_ACT_SUBST_N1": {
+   "name": "kg act.subst. = chilogrammo di sostanza attiva"
+  },
+  "TIPO_DATO37__PV_KG_AL2O3_N1": {
+   "name": "kg AL2 O3 = chilogrammo di triossido di alluminio"
+  },
+  "TIPO_DATO37__PV_KG_B2O3_N1": {
+   "name": "kg B2O3 = chilogrammo di triossido di boro"
+  },
+  "TIPO_DATO37__PV_KG_BACO3_N1": {
+   "name": "kg BaCO3 = chilogrammo di carbonato di bario"
+  },
+  "TIPO_DATO37__PV_KG_CL_N1": {
+   "name": "kg Cl = chilogrammo di cloro"
+  },
+  "TIPO_DATO37__PV_KG_F_N1": {
+   "name": "kg F = chilogrammo di fluoro"
+  },
+  "TIPO_DATO37__PV_KG_H2O2_N1": {
+   "name": "kg H2O2 = chilogrammo di perossido di idrogeno"
+  },
+  "TIPO_DATO37__PV_KG_H2SO4_N1": {
+   "name": "kg H2SO4 = chilogrammo di acido solforico"
+  },
+  "TIPO_DATO37__PV_KG_HCI_N1": {
+   "name": "kg HCI = chilogrammo di cloruro di idrogeno"
+  },
+  "TIPO_DATO37__PV_KG_HF_N1": {
+   "name": "kg HF = chilogrammo di fluoruro di idrogeno"
+  },
+  "TIPO_DATO37__PV_KG_K2CO3_N1": {
+   "name": "kg K2CO3 = chilogrammo di carbonato di potassio"
+  },
+  "TIPO_DATO37__PV_KG_K2O_N1": {
+   "name": "kg K2O = chilogrammo di ossido di potassio"
+  },
+  "TIPO_DATO37__PV_KG_KOH_N1": {
+   "name": "kg KOH = chilogrammo di idrossido di potassio"
+  },
+  "TIPO_DATO37__PV_KG_N_N1": {
+   "name": "kg N = chilogrammo di azoto"
+  },
+  "TIPO_DATO37__PV_KG_N1": {
+   "name": "Kg = chilogrammo"
+  },
+  "TIPO_DATO37__PV_KG_NA2CO3_N1": {
+   "name": "kg Na2CO3 = chilogrammo di carbonato di sodio"
+  },
+  "TIPO_DATO37__PV_KG_NA2S2O5_N1": {
+   "name": "kg Na2S2O5 = chilogrammo di pirosolfito di sodio"
+  },
+  "TIPO_DATO37__PV_KG_NAOH_N1": {
+   "name": "kg NaOH = chilogrammo di idrossido di sodio (soda caustica)"
+  },
+  "TIPO_DATO37__PV_KG_P2O5_N1": {
+   "name": "kg P2O5 = chilogrammo di anidride fosforica (pentossido di fosforo)"
+  },
+  "TIPO_DATO37__PV_KG_PBO_N1": {
+   "name": "kg PbO = chilogrammo di ossido di piombo"
+  },
+  "TIPO_DATO37__PV_KG_S_N1": {
+   "name": "kg S = chilogrammo di zolfo"
+  },
+  "TIPO_DATO37__PV_KG_SIO2_N1": {
+   "name": "kg SiO2 = chilogrammo di diossido di silicio"
+  },
+  "TIPO_DATO37__PV_KG_SO2_N1": {
+   "name": "kg SO2 = chilogrammo di biossido di zolfo"
+  },
+  "TIPO_DATO37__PV_KG_TIO2_N1": {
+   "name": "kg TiO2 = chilogrammo di diossido di titanio"
+  },
+  "TIPO_DATO37__PV_KM_N1": {
+   "name": "Km = chilometro"
+  },
+  "TIPO_DATO37__PV_KW_N1": {
+   "name": "kW = chilowatt"
+  },
+  "TIPO_DATO37__PV_L_ALC_100PER_N1": {
+   "name": "l alc 100% = litro di alcol puro (100%)"
+  },
+  "TIPO_DATO37__PV_LITRI_N1": {
+   "name": "L = litro"
+  },
+  "TIPO_DATO37__PV_M_IA_DI_EURO_N1": {
+   "name": "m.ia euro = migliaia di euro"
+  },
+  "TIPO_DATO37__PV_M_N1": {
+   "name": "M = metro"
+  },
+  "TIPO_DATO37__PV_M2_N1": {
+   "name": "m2 = metro quadrato"
+  },
+  "TIPO_DATO37__PV_M3_N1": {
+   "name": "m3 = metro cubo"
+  },
+  "TIPO_DATO37__PV_P_ST_N1": {
+   "name": "p/st = numero dei pezzi"
+  },
+  "TIPO_DATO37__PV_PA_N1": {
+   "name": "pa = numero delle paia"
+  },
+  "TIPO_DATO37__PV_T_90PER_SDT_N1": {
+   "name": "t 90% sdt = tonnellata di materia secca al 90%"
+  },
+  "TIPO_DATO37__PV_T_ACT_SUBST_N1": {
+   "name": "t act.subst. = tonnellata di sostanza attiva"
+  },
+  "TIPO_DATO37__PV_T_AL2O3_N1": {
+   "name": "t AL2 O3 = tonnellata di triossido di alluminio"
+  },
+  "TIPO_DATO37__PV_T_B2O3_N1": {
+   "name": "t B2O3 = tonnellata di triossido di boro"
+  },
+  "TIPO_DATO37__PV_T_BACO3_N1": {
+   "name": "t BaCO3 = tonnellata di carbonato di bario"
+  },
+  "TIPO_DATO37__PV_T_CL_N1": {
+   "name": "t Cl = tonnellata di cloro"
+  },
+  "TIPO_DATO37__PV_T_EFFECT_N1": {
+   "name": "t effect = tonnellata effettiva"
+  },
+  "TIPO_DATO37__PV_T_F_N1": {
+   "name": "t F = tonnellata di fluoro"
+  },
+  "TIPO_DATO37__PV_T_H2O2_N1": {
+   "name": "t H2O2 = tonnellata di perossido di idrogeno"
+  },
+  "TIPO_DATO37__PV_T_H2SO4_N1": {
+   "name": "t H2SO4 = tonnellata di acido solforico"
+  },
+  "TIPO_DATO37__PV_T_HCI_N1": {
+   "name": "t HCI = tonnellata di cloruro di idrogeno"
+  },
+  "TIPO_DATO37__PV_T_HF_N1": {
+   "name": "t HF = tonnellata di fluoruro di idrogeno"
+  },
+  "TIPO_DATO37__PV_T_K2CO3_N1": {
+   "name": "t K2CO3 = tonnellata di carbonato di potassio"
+  },
+  "TIPO_DATO37__PV_T_K2O_N1": {
+   "name": "t K2O = tonnellata di ossido di potassio"
+  },
+  "TIPO_DATO37__PV_T_KOH_N1": {
+   "name": "t KOH = tonnellata di idrossido di potassio"
+  },
+  "TIPO_DATO37__PV_T_N_N1": {
+   "name": "t N = tonnellata di azoto"
+  },
+  "TIPO_DATO37__PV_T_N1": {
+   "name": "T = tonnellata"
+  },
+  "TIPO_DATO37__PV_T_NA2CO3_N1": {
+   "name": "t Na2CO3 = tonnellata di carbonato di sodio"
+  },
+  "TIPO_DATO37__PV_T_NA2S2O5_N1": {
+   "name": "t Na2S2O5 = tonnellata di pirosolfito di sodio"
+  },
+  "TIPO_DATO37__PV_T_NAOH_N1": {
+   "name": "t NaOH = tonnellata di idrossido di sodio (soda caustica)"
+  },
+  "TIPO_DATO37__PV_T_P2O5_N1": {
+   "name": "t P2O5 = tonnellata di anidride fosforica (pentossido di fosforo)"
+  },
+  "TIPO_DATO37__PV_T_PBO_N1": {
+   "name": "t PbO = tonnellata di ossido di piombo"
+  },
+  "TIPO_DATO37__PV_T_S_N1": {
+   "name": "t S = tonnellata di zolfo"
+  },
+  "TIPO_DATO37__PV_T_SIO2_N1": {
+   "name": "t SiO2 = tonnellata di diossido di silicio"
+  },
+  "TIPO_DATO37__PV_T_SO2_N1": {
+   "name": "t SO2 = tonnellata di biossido di zolfo"
+  },
+  "TIPO_DATO37__PV_T_TIO2_N1": {
+   "name": "t TiO2 = tonnellata di diossido di titanio"
+  },
+  "TIPO_DATO37__PV_TJ_N1": {
+   "name": "TJ = terajoule (potere calorifico lordo)"
+  },
+  "CORREZ__Y_N2": {
+   "name": "Le serie correnti dei saldi relative alle seguenti variabili non sono affette da stagionalità: giudizi sul portafoglio ordini e/o piani di costruzione dell'impresa al momento attuale, giudizi sull'attività di costruzione dell'impresa negli ultimi tre mesi, tendenza dei prezzi praticati dall'impresa nei prossimi tre mesi, tendenza dell'occupazione presso l'impresa nei prossimi tre mesi. Di conseguenza anche il clima di fiducia delle imprese di costruzione non è affetto da stagionalità. I saldi della sezione 'Serie precedenti – clima (base 2005=100)' relativi alle seguenti variabili non sono affetti da stagionalità: tendenza dei prezzi praticati dall'impresa nei prossimi tre mesi; tendenza dell'occupazione presso l'impresa nei prossimi tre mesi."
+  },
+  "TIPO_DATO23__DOM100_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM101_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM102_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM103_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM104_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM11_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM12_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM13_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM1S_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM21_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM22_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM23_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM2S_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM30_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM31_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM32_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM33_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM34_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM35_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM36_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM37_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM41_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM42_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM43_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM4S_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM51_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM52_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM53_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM5S_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM61_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM62_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM63_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM6S_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM7_10_N1": {
+   "name": "A partire dal mese di settembre 2012, l'aggiornamento della variabile trimestrale 'mesi di attività assicurata dai lavori in corso o da eseguire' avviene nelle occasioni di indagine di gennaio, aprile, luglio e ottobre di ogni anno.Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM7_N1": {
+   "name": "A partire dal mese di settembre 2012, l'aggiornamento della variabile trimestrale 'mesi di attività assicurata dai lavori in corso o da eseguire' avviene nelle occasioni di indagine di gennaio, aprile, luglio e ottobre di ogni anno."
+  },
+  "TIPO_DATO23__DOM91_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM92_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM93_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM94_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOM9S_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO23__DOMINC1_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO23__DOMINC2_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO23__DOMINC3_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO23__DOMINC4_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO23__DOMINCS_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "CLLVT__TOTAL_N1": {
+   "name": "I dati da Gen–2000 sono disponibili per piccole  (classe di addetti 1–49), medie (classe di addetti 50–249) e grandi (classe di addetti 250 e più) imprese. Prima di Gen–2000, i dati sono disponibili per piccole e medie imprese (classe di addetti 1–249) e per le grandi imprese  (classe di addetti 250 e più)."
+  },
+  "CLLVT__W_GE250_N1": {
+   "name": "I dati da Gen–2000 sono disponibili per piccole  (classe di addetti 1–49), medie (classe di addetti 50–249) e grandi (classe di addetti 250 e più) imprese. Prima di Gen–2000, i dati sono disponibili per piccole e medie imprese (classe di addetti 1–249) e per le grandi imprese  (classe di addetti 250 e più)."
+  },
+  "CLLVT__W1_249_N1": {
+   "name": "I dati da Gen–2000 sono disponibili per piccole  (classe di addetti 1–49), medie (classe di addetti 50–249) e grandi (classe di addetti 250 e più) imprese. Prima di Gen–2000, i dati sono disponibili per piccole e medie imprese (classe di addetti 1–249) e per le grandi imprese  (classe di addetti 250 e più)."
+  },
+  "CLLVT__W1_49_N1": {
+   "name": "I dati da Gen–2000 sono disponibili per piccole  (classe di addetti 1–49), medie (classe di addetti 50–249) e grandi (classe di addetti 250 e più) imprese. Prima di Gen–2000, i dati sono disponibili per piccole e medie imprese (classe di addetti 1–249) e per le grandi imprese  (classe di addetti 250 e più)."
+  },
+  "CLLVT__W50_249_N1": {
+   "name": "I dati da Gen–2000 sono disponibili per piccole  (classe di addetti 1–49), medie (classe di addetti 50–249) e grandi (classe di addetti 250 e più) imprese. Prima di Gen–2000, i dati sono disponibili per piccole e medie imprese (classe di addetti 1–249) e per le grandi imprese  (classe di addetti 250 e più)."
+  },
+  "CORREZ__Y_N1": {
+   "name": "Le serie correnti dei saldi relative alle seguenti variabili non sono affette da stagionalità:  giudizi sulle scorte di prodotti finiti – beni strumentali, Nord–ovest, Nord–est, Centro, Mezzogiorno; eccesso capacita' produttiva – totale Italia; livello della liquidita' rispetto alle esigenze operative – Centro; livello nuovi ordinativi –totale Italia; prezzi all'esportazione in rapporto prezzi interni – totale Italia, Nord–ovest, Nord–est, Centro, Mezzogiorno; giudizi sugli ordini dall'estero – beni strumentali; grado utilizzo impianti – Nord–ovest, Mezzogiorno; durata della produzione assicurata – totale Italia. I saldi della sezione 'Serie precedenti – clima (base 2005=100)' relativi alle seguenti variabili non sono affetti da stagionalità: giudizi sulle scorte di prodotti finiti – beni strumentali, Nord–ovest, Nord–est, Centro, Mezzogiorno ; eccesso capacita' produttiva; livello della liquidita' rispetto alle esigenze operative – Centro; livello nuovi ordinativi; attese fatturato all'export – Nord–est; prezzi all'esportazione in rapporto prezzi interni per Italia e tutte le ripartizioni."
+  },
+  "TIPO_DATO24__ATTASS_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__CAPPRO_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__CAPPRO_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__CAPPRO_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__CAPPRO_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__COSTI_10_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4,000 unità).Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta. Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__COSTI_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4,000 unità).Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta."
+  },
+  "TIPO_DATO24__CREDITOOTTE_1_10_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito – Si, stesse condizioni Ottenimento credito – Si, ma a condizioni più onerose Ottenimento credito – Solo informazioni Ottenimento credito – No è 100."
+  },
+  "TIPO_DATO24__CREDITOOTTE_1_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito – Si, stesse condizioni Ottenimento credito – Si, ma a condizioni più onerose Ottenimento credito – Solo informazioni Ottenimento credito – No è 100."
+  },
+  "TIPO_DATO24__CREDITOOTTE_2_10_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito – Si, stesse condizioni Ottenimento credito – Si, ma a condizioni più onerose Ottenimento credito – Solo informazioni Ottenimento credito – No è 100."
+  },
+  "TIPO_DATO24__CREDITOOTTE_2_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito – Si, stesse condizioni Ottenimento credito – Si, ma a condizioni più onerose Ottenimento credito – Solo informazioni Ottenimento credito – No è 100."
+  },
+  "TIPO_DATO24__CREDITOOTTE_3_10_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito – Si, stesse condizioni Ottenimento credito – Si, ma a condizioni più onerose Ottenimento credito – Solo informazioni Ottenimento credito – No è 100. Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__CREDITOOTTE_3_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito – Si, stesse condizioni Ottenimento credito – Si, ma a condizioni più onerose Ottenimento credito – Solo informazioni Ottenimento credito – No è 100."
+  },
+  "TIPO_DATO24__CREDITOOTTE_4_10_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito – Si, stesse condizioni Ottenimento credito – Si, ma a condizioni più onerose Ottenimento credito – Solo informazioni Ottenimento credito – No è 100. Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__CREDITOOTTE_4_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito – Si, stesse condizioni Ottenimento credito – Si, ma a condizioni più onerose Ottenimento credito – Solo informazioni Ottenimento credito – No è 100."
+  },
+  "TIPO_DATO24__CREDITOOTTE_5_10_N1": {
+   "name": "Nel periodo marzo 2008 – agosto 2009 la domanda relativa all'ottenimento del credito prevedeva le seguenti modalità di risposta:Ottenimento credito – SiOttenimento credito – NoOttenimento credito – Solo informazioni.Dall'agosto 2009 la domanda relativa all'ottenimento del credito prevede invece le seguenti modalità di risposta:Ottenimento credito – Si, stesse condizioniOttenimento credito – Si, ma a condizioni più oneroseOttenimento credito – NoOttenimento credito – Solo informazioni.Quindi a partire dall'agosto 2009 la serie \"Ottenimento credito, Si\" riporta la frequenza di risposta come somma delle frequenze di risposta \"Ottenimento credito – Sì, stesse condizioni\" e \"Ottenimento credito – Sì, ma a condizioni più onerose\".La somma è calcolata considerando le frequenze non arrotondate.Le frequenze delle singole modalità di risposta per la domanda relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come numeratore sia coloro che hanno avuto il credito alle stesse condizioni sia coloro che lo hanno avuto a condizioni più onerose e come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito – Si, stesse condizioni Ottenimento credito – Si, ma a condizioni più onerose Ottenimento credito – Solo informazioni Ottenimento credito – No è 100. La somma delle percentuali relative alle modalità di risposta: Ottenimento credito – Si  Ottenimento credito – Solo informazioni Ottenimento credito – No è 100."
+  },
+  "TIPO_DATO24__CREDITOOTTE_5_N1": {
+   "name": "Nel periodo marzo 2008 – agosto 2009 la domanda relativa all'ottenimento del credito prevedeva le seguenti modalità di risposta:Ottenimento credito – SiOttenimento credito – NoOttenimento credito – Solo informazioni.Dall'agosto 2009 la domanda relativa all'ottenimento del credito prevede invece le seguenti modalità di risposta:Ottenimento credito – Si, stesse condizioniOttenimento credito – Si, ma a condizioni più oneroseOttenimento credito – NoOttenimento credito – Solo informazioni.Quindi a partire dall'agosto 2009 la serie \"Ottenimento credito, Si\" riporta la frequenza di risposta come somma delle frequenze di risposta \"Ottenimento credito – Sì, stesse condizioni\" e \"Ottenimento credito – Sì, ma a condizioni più onerose\".La somma è calcolata considerando le frequenze non arrotondate.Le frequenze delle singole modalità di risposta per la domanda relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come numeratore sia coloro che hanno avuto il credito alle stesse condizioni sia coloro che lo hanno avuto a condizioni più onerose e come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito – Si, stesse condizioni Ottenimento credito – Si, ma a condizioni più onerose Ottenimento credito – Solo informazioni Ottenimento credito – No è 100. La somma delle percentuali relative alle modalità di risposta: Ottenimento credito – Si  Ottenimento credito – Solo informazioni Ottenimento credito – No è 100."
+  },
+  "TIPO_DATO24__DOMINC1_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO24__DOMINC2_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO24__DOMINC3_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO24__DOMINC4_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO24__DOMINCS_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO24__ESPALTFAT_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ESPCONFATTNEG_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ESPCONFATTNEG_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ESPCOSPRE_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ESPDIFAMM_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ESPDIFQUAPRO_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ESPFIN_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ESPTEMCON_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__FATESP_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__GARANZIEPERSO_10_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4,000 unità).Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta. Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__GARANZIEPERSO_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4,000 unità).Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta."
+  },
+  "TIPO_DATO24__GARANZIEREALI_10_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4,000 unità).Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta. Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__GARANZIEREALI_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4,000 unità).Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta."
+  },
+  "TIPO_DATO24__GIAPROFIN_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__GIAPROFIN_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__GIAPROFIN_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__GIAPROFIN_4_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__GIAPROFIN_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__GIUDACCESSO_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__GIUDACCESSO_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__GIUDACCESSO_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__GIUDACCESSO_4_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__GIUDACCESSO_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__LIMITAZIONI_10_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4,000 unità).Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta. Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__LIMITAZIONI_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4,000 unità).Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta."
+  },
+  "TIPO_DATO24__LIQESIOPE_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__LIQESIOPE_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__LIQESIOPE_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__LIQESIOPE_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__MOTIVORIFI_1_10_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa al motivo del rifiuto del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche e non hanno ottenuto il credito. Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__MOTIVORIFI_1_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa al motivo del rifiuto del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche e non hanno ottenuto il credito."
+  },
+  "TIPO_DATO24__MOTIVORIFI_2_10_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa al motivo del rifiuto del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche e non hanno ottenuto il credito. Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__MOTIVORIFI_2_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa al motivo del rifiuto del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche e non hanno ottenuto il credito."
+  },
+  "TIPO_DATO24__NUOORD_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__NUOORD_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__NUOORD_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__NUOORD_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORDDOMEST_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORDDOMEST_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORDDOMEST_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORDDOMEST_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORDDOMGEN_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORDDOMGEN_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORDDOMGEN_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORDDOMGEN_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORDDOMINT_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORDDOMINT_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORDDOMINT_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORDDOMINT_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORELAV_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORELAV_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORELAV_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__ORELAV_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__OSTPRO_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__OSTPRO_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__OSTPROALT_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__OSTPROINSDOM_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__OSTPROINSIMP_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__OSTPROSCAMAN_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__OSTPROVINFIN_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PAEMAGCONALTEUROCC_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PAEMAGCONALTEXTUE_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PAEMAGCONALTUE_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PAEMAGCONCIN_10_N1": {
+   "name": "Prima del II trimestre 2004 paesi maggiormente concorrenti Belgio–Olanda–Lussemburgo"
+  },
+  "TIPO_DATO24__PAEMAGCONCIN_N1": {
+   "name": "Prima del II trimestre 2004 paesi maggiormente concorrenti Belgio–Olanda–Lussemburgo"
+  },
+  "TIPO_DATO24__PAEMAGCONFRA_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PAEMAGCONGER_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PAEMAGCONREGUNI_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PAEMAGCONSTAUNI_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__POSCONMEREXTUE_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__POSCONMEREXTUE_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__POSCONMEREXTUE_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__POSCONMEREXTUE_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__POSCONMERNAZ_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__POSCONMERNAZ_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__POSCONMERNAZ_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__POSCONMERNAZ_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__POSCONMERUE_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__POSCONMERUE_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__POSCONMERUE_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__POSCONMERUE_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PREESP_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PREESP_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PREESP_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PREESP_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PRODUZIONE_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PRODUZIONE_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PRODUZIONE_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__PRODUZIONE_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__SCOMATPRI_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__SCOMATPRI_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__SCOMATPRI_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__SCOMATPRI_4_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__SCOMATPRI_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TASSI_10_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4.000 unità).Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta. Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TASSI_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4.000 unità).Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta."
+  },
+  "TIPO_DATO24__TENGENECO_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENGENECO_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENGENECO_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENGENECO_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENLIQ_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENLIQ_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENLIQ_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENLIQ_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENMAN_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENMAN_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENMAN_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENMAN_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENORDDOMGEN_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENORDDOMGEN_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENORDDOMGEN_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENORDDOMGEN_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENPREVEN_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENPREVEN_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENPREVEN_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENPREVEN_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENPRO_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENPRO_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENPRO_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TENPRO_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TRIPASALTEUROCC_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TRIPASALTEXTUE_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TRIPASALTUE_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TRIPASBEN_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TRIPASFRA_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TRIPASGER_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TRIPASREGUNI_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TRIPASSTAUNI_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__TRIPASUE_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005.A partire dalla rilevazione di settembre 2020 (periodo di riferimento dei dati: III trimestre 2020), per la variabile relativa alla destinazione delle esportazioni nel trimestre in corso, l'aggregato UE non comprende il Regno Unito."
+  },
+  "TIPO_DATO24__UTIIMP_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__VARFATTRICOR_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__VARFATTRICOR_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__VARFATTRICOR_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__VARFATTRICOR_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__VARFATTRIPRE_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__VARFATTRIPRE_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__VARFATTRIPRE_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__VARFATTRIPRE_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__VOLESP_1_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__VOLESP_2_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__VOLESP_3_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO24__VOLESP_S_10_N1": {
+   "name": "Fino a dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO7__CONS_PROD_N1": {
+   "name": "indice della produzione nelle costruzioni – base 2005=100: numero indice che misura la variazione nel tempo della produzione del settore delle costruzioni"
+  },
+  "TIPO_DATO7__CONS_PROD1_N1": {
+   "name": "indice della produzione nelle costruzioni – base 2010=100: numero indice che misura la variazione nel tempo della produzione del settore delle costruzioni"
+  },
+  "TIPO_DATO7__CONS_PROD2_N1": {
+   "name": "indice della produzione nelle costruzioni – base 2015=100: numero indice che misura la variazione nel tempo della produzione del settore delle costruzioni"
+  },
+  "TIPO_DATO7__IND_PROD_N1": {
+   "name": "indice della produzione industriale – base 2005=100: numero indice che misura la variazione nel tempo del volume fisico della produzione effettuata dall'industria in senso stretto (ovvero dell'industria con esclusione delle costruzioni)"
+  },
+  "TIPO_DATO7__IND_PROD1_N1": {
+   "name": "indice della produzione industriale – base 2010=100: numero indice che misura la variazione nel tempo del volume fisico della produzione effettuata dall'industria in senso stretto (ovvero dell'industria con esclusione delle costruzioni)"
+  },
+  "TIPO_DATO7__IND_PROD2_N1": {
+   "name": "indice della produzione industriale – base 2015=100: numero indice che misura la variazione nel tempo del volume fisico della produzione effettuata dall'industria in senso stretto (ovvero dell'industria con esclusione delle costruzioni)."
+  },
+  "TIPO_DATO7__IND_DEFLTURN1_N1": {
+   "name": "Indice di volume del fatturato manifatturiero – dati mensili – base 2010=100: numero indice che misura la variazione nel tempo del volume del fatturato realizzato dalle industrie manifatturiere. La sezione C è identificata a parità di dominio rispetto all'indagine mensile sulla produzione industriale"
+  },
+  "TIPO_DATO7__IND_DEFLTURN2_N1": {
+   "name": "Indice di volume del fatturato manifatturiero – dati mensili – base 2015=100: numero indice che misura la variazione nel tempo del volume del fatturato realizzato dalle industrie manifatturiere. La sezione C è identificata a parità di dominio rispetto all'indagine mensile sulla produzione industriale"
+  },
+  "TIPO_DATO7__IND_ORD_N1": {
+   "name": "indice dei nuovi ordinativi dei prodotti industriali – dati mensili – base 2005=100: numero indice che coglie la dinamica del valore delle commesse che le imprese ricevono dai clienti"
+  },
+  "TIPO_DATO7__IND_ORD1_N1": {
+   "name": "indice dei nuovi ordinativi dei prodotti industriali – dati mensili – base 2010=100: numero indice che coglie la dinamica del valore delle commesse che le imprese ricevono dai clienti"
+  },
+  "TIPO_DATO7__IND_ORD2_N1": {
+   "name": "A partire dal comunicato stampa riferito alla mensilità di gennaio 2021, è interrotta la rilevazione e quindi la diffusione degli indici dei nuovi ordinativi. Per maggiori informazioni si rimanda alla nota metodologica allegata al comunicato stampa.indice dei nuovi ordinativi dei prodotti industriali – dati mensili – base 2015=100: numero indice che coglie la dinamica del valore delle commesse che le imprese ricevono dai clienti"
+  },
+  "TIPO_DATO7__IND_TURN_N1": {
+   "name": "indice del fatturato dei prodotti industriali – dati mensili – base 2005=100: numero indice che misura la variazione nel tempo del valore a prezzi correnti della produzione effettuata dall'industria in senso stretto"
+  },
+  "TIPO_DATO7__IND_TURN1_N1": {
+   "name": "indice del fatturato dei prodotti industriali – dati mensili – base 2010=100: numero indice che misura la variazione nel tempo del valore a prezzi correnti della produzione effettuata dall'industria in senso stretto"
+  },
+  "TIPO_DATO7__IND_TURN2_N1": {
+   "name": "indice del fatturato dei prodotti industriali – dati mensili – base 2015=100: numero indice che misura la variazione nel tempo del valore a prezzi correnti della produzione effettuata dall'industria in senso stretto"
+  },
+  "CORREZ__Y_N3": {
+   "name": "Le serie correnti dei saldi relative alle seguenti variabili non sono affette da stagionalità: giudizi sull'attività di costruzione dell'impresa negli ultimi tre mesi, tendenza dei prezzi praticati dall'impresa nei prossimi tre mesi, tendenza dell'occupazione presso l'impresa nei prossimi tre mesi. I saldi della sezione 'Serie precedenti - clima (base 2010=100)' relativi alle seguenti variabili non sono affetti da stagionalità: giudizi sul portafoglio ordini e/o piani di costruzione dell'impresa al momento attuale, giudizi sull'attività di costruzione dell'impresa negli ultimi tre mesi, tendenza dei prezzi praticati dall'impresa nei prossimi tre mesi, tendenza dell'occupazione presso l'impresa nei prossimi tre mesi. Di conseguenza anche il clima di fiducia delle imprese di costruzione non è affetto da stagionalità."
+  },
+  "TIPO_DATO23__DOM7_21_N1": {
+   "name": "A partire dal mese di settembre 2012, l'aggiornamento della variabile trimestrale 'mesi di attività assicurata dai lavori in corso o da eseguire' avviene nelle occasioni di indagine di gennaio, aprile, luglio e ottobre di ogni anno."
+  },
+  "TIPO_DATO23__DOMINC4_21_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO23__DOMINC3_21_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO23__DOMINC2_21_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO23__DOMINC1_21_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO23__DOMINCS_21_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "CORREZ__Y_N4": {
+   "name": "Le serie correnti dei saldi relative alle seguenti variabili non sono affette da stagionalità: giudizi sulle scorte di prodotti finiti - beni strumentali, Nord-ovest, Nord-est, Centro, Mezzogiorno; livello della liquidita' rispetto alle esigenze operative - Centro; giudizi sugli ordini dall’interno - beni strumentali, Nord-ovest; giudizi sugli ordini dall'estero - beni strumentali; eccesso capacita' produttiva - totale Italia; livello nuovi ordinativi -totale Italia; grado utilizzo impianti - Nord-ovest, Mezzogiorno; durata della produzione assicurata - totale Italia. I saldi della sezione 'Serie precedenti - clima (base 2010=100)' relativi alle seguenti variabili non sono affetti da stagionalità: giudizi sulle scorte di prodotti finiti - beni strumentali, Nord-ovest, Nord-est, Centro, Mezzogiorno; livello della liquidita' rispetto alle esigenze operative - Centro; giudizi sugli ordini dall'estero - beni strumentali; prezzi all'esportazione in rapporto prezzi interni - totale Italia, Nord-ovest, Nord-est, Centro, Mezzogiorno; eccesso capacita' produttiva - totale Italia; livello nuovi ordinativi -totale Italia; grado utilizzo impianti - Nord-ovest, Mezzogiorno; durata della produzione assicurata - totale Italia."
+  },
+  "TIPO_DATO24__COSTI_21_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4,000 unità). Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta. La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__CREDITOOTTE_1_21_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito - Sì, stesse condizioni; Ottenimento credito - Sì, ma a condizioni più onerose; Ottenimento credito - Solo informazioni; Ottenimento credito - No è 100. La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__CREDITOOTTE_2_21_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito - Sì, stesse condizioni; Ottenimento credito - Sì, ma a condizioni più onerose; Ottenimento credito - Solo informazioni; Ottenimento credito - No è 100. La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__CREDITOOTTE_3_21_N1": {
+   "name": "relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito - Sì, stesse condizioni; Ottenimento credito - Sì, ma a condizioni più onerose; Ottenimento credito - Solo informazioni; Ottenimento credito - No è 100. La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__CREDITOOTTE_4_21_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito - Sì, stesse condizioni; Ottenimento credito - Sì, ma a condizioni più onerose; Ottenimento credito - Solo informazioni; Ottenimento credito - No è 100. La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__CREDITOOTTE_5_21_N1": {
+   "name": "Nel periodo marzo 2008 - agosto 2009 la domanda relativa all'ottenimento del credito prevedeva le seguenti modalità di risposta: Ottenimento credito - Sì; Ottenimento credito - No; Ottenimento credito - Solo informazioni. Dall'agosto 2009 la domanda relativa all'ottenimento del credito prevede invece le seguenti modalità di risposta: Ottenimento credito - Sì, stesse condizioni; Ottenimento credito - Sì, ma a condizioni più onerose; Ottenimento credito - No; Ottenimento credito - Solo informazioni. Quindi a partire dall'agosto 2009 la serie \"Ottenimento credito, Si\" riporta la frequenza di risposta come somma delle frequenze di risposta \"Ottenimento credito - Sì, stesse condizioni\" e \"Ottenimento credito - Sì, ma a condizioni più onerose\". La somma è calcolata considerando le frequenze non arrotondate. Le frequenze delle singole modalità di risposta per la domanda relativa all'ottenimento del credito sono calcolate come rapporti percentuali, considerando come numeratore sia coloro che hanno avuto il credito alle stesse condizioni sia coloro che lo hanno avuto a condizioni più onerose e come denominatore il totale di coloro che hanno avuto contatti con le banche. La somma dei valori percentuali relativi alle modalità di risposta: Ottenimento credito - Sì, stesse condizioni; Ottenimento credito - Sì, ma a condizioni più onerose; Ottenimento credito - Solo informazioni; Ottenimento credito - No è 100. La somma delle percentuali relative alle modalità di risposta: Ottenimento credito - Sì; Ottenimento credito - Solo informazioni; Ottenimento credito - No è 100. La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__GARANZIEPERSO_21_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4,000 unità). Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta. La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__GARANZIEREALI_21_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4,000 unità). Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta. La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__LIMITAZIONI_21_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4,000 unità). Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta. La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__MOTIVORIFI_1_21_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa al motivo del rifiuto del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche e non hanno ottenuto il credito. La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__MOTIVORIFI_2_21_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa al motivo del rifiuto del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale di coloro che hanno avuto contatti con le banche e non hanno ottenuto il credito. La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__TASSI_21_N1": {
+   "name": "Le frequenze delle singole modalità di risposta per la domanda relativa all'aggravio delle condizioni del credito sono calcolate come rapporti percentuali, considerando come denominatore il totale del campione (circa 4.000 unità). Per questa domanda è prevista la risposta multipla, di conseguenza una stessa impresa può fornire più opzioni di risposta. La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__DOMINC4_21_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO24__DOMINC3_21_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO24__DOMINC2_21_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO24__DOMINC1_21_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO24__DOMINCS_21_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO7__IND_PROD_21_N1": {
+   "name": "indice della produzione industriale - base 2021=100: numero indice che misura la variazione nel tempo del volume fisico della produzione effettuata dall'industria in senso stretto (ovvero dell'industria con esclusione delle costruzioni)."
+  },
+  "TIPO_DATO7__CONS_PROD_21_N1": {
+   "name": "indice della produzione nelle costruzioni - base 2021=100: numero indice che misura la variazione nel tempo della produzione del settore delle costruzioni"
+  },
+  "TIPO_DATO7__IND_TURN_21_N1": {
+   "name": "Indice del fatturato dell'industria - dati mensili - base 2021=100: numero indice che misura la variazione nel tempo delle vendite delle imprese estrattive e manifatturiere espresso a prezzi correnti"
+  },
+  "TIPO_DATO7__IND_DEFLTURN_21_N1": {
+   "name": "Indice di volume del fatturato dell'industria - dati mensili - base 2021=100: numero indice che misura la variazione nel tempo del volume delle vendite delle imprese estrattive e manifatturiere"
+  },
+  "TIPO_DATO23__DOM100_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__DOM101_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__DOM102_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__DOM103_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__DOM104_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__D111_21_N1": {
+   "name": "NON IN USO La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__D112_21_N1": {
+   "name": "NON IN USO La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__D113_21_N1": {
+   "name": "NON IN USO La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__D114_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__ATTASS_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__MOTIVIGIUD_1_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__MOTIVIGIUD_2_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__ORDDOMINT_1_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__ORDDOMINT_2_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__ORDDOMINT_3_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__ORDDOMINT_S_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__ORELAV_1_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__ORELAV_2_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__ORELAV_3_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__ORELAV_S_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__POSCONMERNAZ_1_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__POSCONMERNAZ_2_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__POSCONMERNAZ_3_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__POSCONMERNAZ_S_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__SCOMATPRI_1_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__SCOMATPRI_2_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__SCOMATPRI_3_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__SCOMATPRI_4_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__SCOMATPRI_S_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__TENGENECO_1_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__TENGENECO_2_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__TENGENECO_3_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__TENGENECO_S_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__TENORDDOMGEN_1_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__TENORDDOMGEN_2_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__TENORDDOMGEN_3_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__TENORDDOMGEN_S_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__VOLESP_1_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__VOLESP_2_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__VOLESP_3_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__VOLESP_S_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO24__CREDITOTTENEW_1_21_N1": {
+   "name": "NON IN USO La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__CREDITOTTENEW_2_21_N1": {
+   "name": "NON IN USO La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__CREDITOTTENEW_3_21_N1": {
+   "name": "NON IN USO La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__CREDITOTTENEW_4_21_N1": {
+   "name": "NON IN USO La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__CREDITOOTTENEW_1_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__CREDITOOTTENEW_2_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__CREDITOOTTENEW_3_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO24__CREDITOOTTENEW_4_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__DOM121_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__DOM122_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__DOM123_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__DOM124_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "ATECO_2007__1042_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__1061_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__1091_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__1092_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__1394_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__1622_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2012_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2017_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2052_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2053_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2341_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2342_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2391_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2443_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2521_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2529_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2571_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2591_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2731_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2824_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__3091_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__3092_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__3103_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__3291_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "ATECO_2007__2733_N1": {
+   "name": "Classe Ateco rilevata da gennaio 2026"
+  },
+  "ATECO_2007__3317_N1": {
+   "name": "Classe Ateco rilevata da gennaio 2026"
+  },
+  "ATECO_2007__3299_N1": {
+   "name": "Classe Ateco non più rilevata da gennaio 2026"
+  },
+  "TIPO_DATO23__CREDITOOTTENEW_1_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__CREDITOOTTENEW_2_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__CREDITOOTTENEW_3_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO23__CREDITOOTTENEW_4_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "DATA_TYPE__NNRB_SUMSA_N1": {
+   "name": "NON IN USO_Il totale delle superfici non è confrontabile con la superficie totale, in quanto non tutte le componenti sono superfici lorde; la superficie utile abitabile compresa in \"superficie per altri usi\" è rilevata come superficie netta."
+  },
+  "DURATA__TOTAL_N1": {
+   "name": "I totali generali non sono confrontabili con gli stessi riportati in altre tavole per la presenza di mancate risposte a tale quesito sul modello di rilevazione."
+  },
+  "DOTAZIONI__OTHER_HST_N1": {
+   "name": "Per \"Altro\" si intende nessuna delle seguenti tipologie: fotovoltaico, solare termico, pompa di calore, caldaia a condensazione e geotermico."
+  },
+  "DOTAZIONI__PHOTVLT_N1": {
+   "name": "Le somme dei fabbricati e dei volumi non sono confrontabili con i totali riportati nelle altre tavole per la possibilità di risposte multiple."
+  },
+  "DOTAZIONI__SOLTH_N1": {
+   "name": "Le somme dei fabbricati e dei volumi non sono confrontabili con i totali riportati nelle altre tavole per la possibilità di risposte multiple."
+  },
+  "DOTAZIONI__HEATPUM_N1": {
+   "name": "Le somme dei fabbricati e dei volumi non sono confrontabili con i totali riportati nelle altre tavole per la possibilità di risposte multiple."
+  },
+  "DOTAZIONI__CONSB_N1": {
+   "name": "Le somme dei fabbricati e dei volumi non sono confrontabili con i totali riportati nelle altre tavole per la possibilità di risposte multiple."
+  },
+  "DOTAZIONI__GEOTH_N1": {
+   "name": "Le somme dei fabbricati e dei volumi non sono confrontabili con i totali riportati nelle altre tavole per la possibilità di risposte multiple."
+  },
+  "DATA_TYPE__NRB_SUMSA_N1": {
+   "name": "NON IN USO_Il totale delle superfici non è confrontabile con la superficie totale, in quanto non tutte le componenti sono superfici lorde; la superficie utile abitabile è rilevata come superficie netta."
+  },
+  "DATA_TYPE__DW_NRB_NUMR_N1": {
+   "name": "NON IN USO_Secondo le definizioni adottate, tra le stanze vengono considerate le cucine quando hanno le caratteristiche di stanza."
+  },
+  "SERVIZIO_PRF__PNEA_N1": {
+   "name": "DL 112/2008 e delibera CIPE 8-5-2009."
+  },
+  "TIPO_DATO7__NNRB_SUMSA_N1": {
+   "name": "Il totale delle superfici non è confrontabile con la superficie totale, in quanto non tutte le componenti sono superfici lorde; la superficie utile abitabile compresa in \"superficie per altri usi\" è rilevata come superficie netta."
+  },
+  "TIPO_DATO7__EXT_NRB_SUMSA_N1": {
+   "name": "Il totale delle superfici non è confrontabile con la superficie totale, in quanto non tutte le componenti sono superfici lorde; la superficie utile abitabile compresa in \"superficie per altri usi\" è rilevata come superficie netta."
+  },
+  "TIPO_DATO7__NRB_SUMSA_N1": {
+   "name": "Il totale delle superfici non è confrontabile con la superficie totale, in quanto non tutte le componenti sono superfici lorde; la superficie utile abitabile è rilevata come superficie netta."
+  },
+  "TIPO_DATO7__DW_NRB_NUMR_N1": {
+   "name": "Secondo le definizioni adottate, tra le stanze vengono considerate le cucine quando hanno le caratteristiche di stanza."
+  }
+ }
+}
