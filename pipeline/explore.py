@@ -81,7 +81,19 @@ def main() -> int:
             res["structure_error"] = str(e)[:300]
             names = {}
         try:
-            txt = client.get(f"data/{fid}/all", ACCEPT_CSV, {"lastNObservations": "1"}).text
+            key = "all"
+            dims = [d["id"] for d in res.get("dimensions", [])]
+            terr = [i for i, d in enumerate(dims) if d in ("REF_AREA", "ITTER107", "TERRITORIO")]
+            if terr:  # campione: Italia + due regioni (codici validi in tutte le versioni NUTS)
+                key = ".".join("IT+ITC1+ITF3+ITC4+ITG1" if i == terr[0] else "" for i in range(len(dims)))
+            try:
+                txt = client.get(f"data/{fid}/{key}", ACCEPT_CSV, {"lastNObservations": "1"}).text
+            except Exception:  # noqa: BLE001
+                if key == "all":
+                    raise
+                key = "all"
+                txt = client.get(f"data/{fid}/all", ACCEPT_CSV, {"lastNObservations": "1"}).text
+            res["sample_key"] = key
             rows = parse_csv(txt)
             cols = [c for c in (rows[0].keys() if rows else []) if c.isupper() and c not in ("DATAFLOW", "OBS_VALUE")]
             vals: dict[str, Counter] = defaultdict(Counter)
