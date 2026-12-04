@@ -2,7 +2,7 @@ title = "Fiducia"
 dataflow = "30_264"
 name = "Fiducia dei consumatori"
 frequency = "mensile"
-dimensions = "età, dati grezzi/destagionalizzati"
+dimensions = "dati grezzi (serie destagionalizzata e per età non disponibili per la base 2021)"
 soggetto = "il clima di fiducia dei consumatori (indice 2021=100)"
 freq = "M"
 fmt = { d = 1 }
@@ -14,18 +14,16 @@ filters = { FREQ = "M", REF_AREA = "IT", DATA_TYPE = "COF_21_WE", ADJUSTMENT = [
 kind = "trend"
 perspective = "tempo"
 query = "italia"
-filter = { ADJUSTMENT = "Y", AGE = "TOTAL" }
+filter = { ADJUSTMENT = "N", AGE = "TOTAL" }
 
 [[cards]]
-kind = "split"
-perspective = "persone"
+kind = "trend"
+perspective = "normalizzazioni"
+slug = "variazione"
 query = "italia"
-filter = { ADJUSTMENT = "N" }
-split_dim = "AGE"
-a = "Y_UN29"
-a_label = "Fino a 29 anni"
-b = "Y_GE65"
-b_label = "65 anni e più"
+filter = { ADJUSTMENT = "N", AGE = "TOTAL" }
+mode = "yoy"
+series_name = "Variazione sullo stesso mese dell'anno prima"
 
 [[cards]]
 kind = "seasonal"

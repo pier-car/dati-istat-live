@@ -17,16 +17,6 @@ perspective = "territorio"
 filter = { SEX = "T" }
 
 [[cards]]
-kind = "split"
-perspective = "persone"
-filter = { REF_AREA = "IT" }
-split_dim = "SEX"
-a = "M"
-a_label = "Uomini"
-b = "F"
-b_label = "Donne"
-
-[[cards]]
 kind = "scatter"
 perspective = "relazioni"
 filter = { SEX = "T" }
@@ -40,3 +30,8 @@ kind = "trend"
 perspective = "tempo"
 filter = { SEX = "T", REF_AREA = "IT" }
 good = "up"
+
+[[cards]]
+kind = "ranking"
+perspective = "disuguaglianza"
+filter = { SEX = "T" }
