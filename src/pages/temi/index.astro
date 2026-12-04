@@ -1,9 +1,8 @@
 ---
 import Base from "../../layouts/Base.astro";
-import Card from "../../components/Card.astro";
 import NoData from "../../components/NoData.astro";
 import { CATEGORIES, allThemes, latest } from "../../lib/data";
-import { fmtDate } from "../../lib/format";
+import { fmtDate, fmtNum, fmtPeriod } from "../../lib/format";
 import { u } from "../../lib/url";
 
 const themes = allThemes();
@@ -12,14 +11,14 @@ const date = pkg?.date ?? new Date().toISOString().slice(0, 10);
 const groups = CATEGORIES.map((c) => ({ ...c, themes: themes.filter((t) => t.category === c.label) })).filter((g) => g.themes.length);
 const nCards = themes.reduce((n, t) => n + t.cards.length, 0);
 ---
-<Base title="Tutti i temi" description={`Tutti i ${themes.length} temi di Istante divisi per area: lavoro, economia, popolazione, benessere. ${nCards} grafici sui dati ISTAT più recenti.`} current="temi">
+<Base title="Tutti i temi: lavoro, economia, popolazione, benessere" crumbs={[["Temi", "/temi/"]]} description={`Tutti i ${themes.length} temi di Istante divisi per area: lavoro, economia, popolazione, benessere. ${nCards} grafici sui dati ISTAT più recenti.`} current="temi">
   {themes.length === 0 ? <NoData /> : (
     <>
       <section class="hero hero-sm">
         <div class="wrap">
           <p class="mono">Tutti i temi · dati aggiornati al {fmtDate(date)}</p>
           <h1>L'Italia <em>per temi</em></h1>
-          <p class="hero-lede">{themes.length} temi in {groups.length} aree, ognuno con tre grafici sui dati ISTAT più recenti. Filtra per area o apri un tema per vederlo da solo e condividerlo.</p>
+          <p class="hero-lede">{themes.length} temi in {groups.length} aree, ognuno con tre grafici sui dati ISTAT più recenti. Filtra per area e apri un tema per vedere grafici, fonte e dati.</p>
           <div class="chips" role="group" aria-label="Filtra per area" data-chips>
             <button type="button" class="chip" aria-pressed="true" data-cat="tutti">Tutti <span>{themes.length}</span></button>
             {groups.map((g) => (
@@ -46,25 +45,29 @@ const nCards = themes.reduce((n, t) => n + t.cards.length, 0);
               <p>{g.lede}</p>
             </div>
           </section>
-          {g.themes.map((t) => (
-            <section class="theme" id={t.id} aria-labelledby={`${t.id}-h`}>
-              <div class="wrap">
-                <div class="theme-head">
-                  <h3 id={`${t.id}-h`} class="theme-title"><a href={u(`/temi/${t.id}/`)}>{t.title}</a></h3>
-                  <span class="upd mono">dati {t.cards[0].source.last_period ?? t.cards[0].period} · <a href={u(`/temi/${t.id}/`)}>apri il tema →</a></span>
-                </div>
-                <div class="cards">
-                  {t.cards.map((c) => <Card card={c} date={date} color={t.color} />)}
-                </div>
-              </div>
-            </section>
-          ))}
+          <div class="wrap">
+            <ul class="theme-tiles">
+              {g.themes.map((t) => {
+                const c0 = t.cards[0];
+                return (
+                  <li id={t.id} style={`--accent:var(--s${t.color})`}>
+                    <a href={u(`/temi/${t.id}/`)}>
+                      <span class="mono">{t.title} · dati {fmtPeriod(c0.source.last_period ?? c0.period)}</span>
+                      <span class="n">{fmtNum(c0.value, c0.valueFmt)}</span>
+                      <span class="t">{c0.title}</span>
+                      <ul class="also">{t.cards.slice(1).map((c) => <li>{c.title}</li>)}</ul>
+                      <span class="go">Apri i {t.cards.length} grafici →</span>
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
         </div>
       ))}
     </>
   )}
 </Base>
 <script>
-  import "../../scripts/cards";
   import "../../scripts/chips";
 </script>

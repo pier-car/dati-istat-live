@@ -10,7 +10,7 @@ const n = regionalBlocks().length;
 const date = latest()?.date;
 const slug = Object.fromEntries(REGION_LIST.map((r) => [r.id, r.slug]));
 ---
-<Base title="La tua regione" description={`Scegli la tua regione: ${n} indicatori ISTAT confrontati con l'Italia e con le altre 19 regioni.`} current="regioni" ogImage="og/regioni.png">
+<Base title="Dati ISTAT per regione: com'è messa la tua regione" description={`Scegli la tua regione: ${n} indicatori ISTAT (disoccupazione, reddito, NEET, laureati, nascite, salute…) confrontati con l'Italia e con le altre 19 regioni.`} current="regioni" ogImage="og/regioni.png" crumbs={[["Regioni", "/regioni/"]]}>
   <section class="hero hero-sm">
     <div class="wrap">
       <p class="mono">Regioni{date && ` · dati aggiornati al ${fmtDate(date)}`}</p>

@@ -1,6 +1,9 @@
 ---
 import "../styles/global.css";
 import { u } from "../lib/url";
+// font principali precaricati: evitano lo spostamento del layout quando arrivano (CLS)
+import frauncesUrl from "@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2?url";
+import interUrl from "@fontsource-variable/inter-tight/files/inter-tight-latin-wght-normal.woff2?url";
 
 interface Props {
   title: string;
@@ -8,12 +11,33 @@ interface Props {
   ogImage?: string;
   current?: "oggi" | "temi" | "regioni" | "story" | "archivio" | "metodo" | "guida";
   noindex?: boolean;
+  /** dati strutturati schema.org (JSON-LD) specifici della pagina */
+  jsonld?: Record<string, unknown>[];
+  /** briciole di pane: [etichetta, percorso] dopo la home */
+  crumbs?: [string, string][];
 }
-const { title, description, ogImage, current, noindex = false } = Astro.props;
+const { title, description, ogImage, current, noindex = false, jsonld = [], crumbs = [] } = Astro.props;
 const site = Astro.site ? new URL(import.meta.env.BASE_URL, Astro.site) : null;
 const canonical = site ? new URL(Astro.url.pathname.replace(import.meta.env.BASE_URL, ""), site).href : undefined;
 const og = ogImage && site ? new URL(ogImage.replace(/^\//, ""), site).href : site ? new URL("og/default.png", site).href : undefined;
 const fullTitle = title === "Istante" ? "Istante — l'Italia nei dati ISTAT, ogni giorno" : `${title} · Istante`;
+const home = site?.href ?? "/";
+const abs = (p: string) => (site ? new URL(p.replace(/^\//, ""), site).href : p);
+// verifica Google Search Console (facoltativa): variabile d'ambiente su Vercel
+const gsv = process.env.GOOGLE_SITE_VERIFICATION;
+const ld: Record<string, unknown>[] = [
+  ...(Astro.url.pathname === import.meta.env.BASE_URL ? [{
+    "@context": "https://schema.org", "@type": "WebSite", name: "Istante", alternateName: "Istante — l'Italia nei dati ISTAT", url: home, inLanguage: "it-IT",
+    description: "Ogni mattina tre numeri sull'Italia dai dati ISTAT più recenti, con grafici, confronti regionali e fonte.",
+    publisher: { "@type": "Organization", name: "Istante", url: home, logo: abs("/icon-512.png") },
+  }] : []),
+  ...(crumbs.length ? [{
+    "@context": "https://schema.org", "@type": "BreadcrumbList",
+    itemListElement: [["Istante", "/"], ...crumbs].map(([name, p], i) => ({ "@type": "ListItem", position: i + 1, name, item: abs(p) })),
+  }] : []),
+  ...jsonld,
+];
+const ldJson = JSON.stringify(ld.length === 1 ? ld[0] : ld).replace(/</g, "\\u003c");
 const nav = [
   { id: "oggi", href: "/", label: "Oggi" },
   { id: "temi", href: "/temi/", label: "Temi" },
@@ -31,7 +55,10 @@ const nav = [
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     {canonical && <link rel="canonical" href={canonical} />}
-    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="robots" content={noindex ? "noindex" : "index, follow, max-image-preview:large, max-snippet:-1"} />
+    {gsv && <meta name="google-site-verification" content={gsv} />}
+    <link rel="preload" href={frauncesUrl} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={interUrl} as="font" type="font/woff2" crossorigin />
     <meta name="theme-color" content="#f4efe6" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#12110f" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href={u("/favicon.svg")} type="image/svg+xml" />
@@ -50,6 +77,7 @@ const nav = [
     {og && <meta property="og:image:alt" content={description} />}
     {og && <meta name="twitter:image" content={og} />}
     <meta name="twitter:card" content="summary_large_image" />
+    {ld.length > 0 && <script type="application/ld+json" set:html={ldJson} />}
     <script is:inline>
       (function () {
         try {

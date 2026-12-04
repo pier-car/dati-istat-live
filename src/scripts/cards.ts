@@ -86,6 +86,20 @@ function setupCard(el: HTMLElement) {
 
   el.querySelector<HTMLButtonElement>("[data-story-download]")?.addEventListener("click", (e) => downloadStory(ref, e.currentTarget as HTMLButtonElement));
   el.querySelector<HTMLButtonElement>("[data-story-share]")?.addEventListener("click", (e) => shareStory(ref, e.currentTarget as HTMLButtonElement));
+  el.querySelector<HTMLButtonElement>("[data-csv]")?.addEventListener("click", () => {
+    const q = (v: string | number) => (/[";\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
+    const { head, rows } = ref.card.table;
+    // separatore ";" e virgola decimale: si apre bene in Excel con impostazioni italiane
+    const csv = [head, ...rows].map((r) => r.map(q).join(";")).join("\r\n")
+      + `\r\n\r\nFonte: ISTAT, ${ref.card.source.name} (dataflow ${ref.card.source.dataflow}); elaborazione Istante\r\n`;
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8" }));
+    a.download = `istante-${ref.card.id}-${ref.card.period}.csv`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  });
   const link = el.querySelector<HTMLButtonElement>("[data-card-link]");
   link?.addEventListener("click", () => {
     const url = new URL(link.dataset.url ?? "", location.origin).href;

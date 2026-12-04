@@ -135,6 +135,21 @@ legge i JSON committati in `public/data/` e pubblica ogni push su `main`.
   viene mai interrogato da due run contemporaneamente. Nessun rilancio
   automatico.
 
+### Motori di ricerca
+
+- Ogni pagina ha titolo e descrizione propri, URL canonico, anteprima social e
+  dati strutturati schema.org (`WebSite` in home, `Dataset` e `BreadcrumbList`
+  su temi e regioni), `robots` con `max-image-preview:large` (Google Discover).
+- `sitemap.xml` e `robots.txt` si generano a ogni build con l'indirizzo del sito
+  (`SITE_URL`, altrimenti il dominio di produzione Vercel).
+- **Google Search Console**: aggiungere la proprietà; per la verifica con meta
+  tag impostare su Vercel la variabile `GOOGLE_SITE_VERIFICATION` (solo il
+  codice) e rifare il deploy, oppure verificare il dominio via DNS. Poi inviare
+  `https://<dominio>/sitemap.xml`.
+- Con un dominio proprio: aggiungerlo su Vercel come dominio di produzione e
+  impostare `SITE_URL=https://<dominio>` così canonici, sitemap e story usano
+  quell'indirizzo.
+
 ## Scelte (motivate in una riga)
 
 - **Astro + TypeScript**: HTML statico già pronto per SEO e Lighthouse, JS solo
