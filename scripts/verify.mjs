@@ -68,6 +68,10 @@ for (const v of views) {
         }).length,
       );
       if (blank && p === "") problems.push(`[canvas vuoti] ${tag}: ${blank}`);
+      // pagina più larga dello schermo: sul telefono il browser rimpicciolisce tutto
+      // (si confronta con la larghezza del dispositivo, non con innerWidth che si allarga)
+      const wide = await page.evaluate(() => document.documentElement.scrollWidth - Math.min(screen.width, window.outerWidth || screen.width));
+      if (wide > 1) problems.push(`[pagina troppo larga] ${tag}: +${wide}px`);
       await page.close();
     }
     await ctx.close();

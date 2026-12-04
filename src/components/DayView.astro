@@ -4,21 +4,27 @@ import type { DayPackage } from "../lib/types";
 import { fmtDate, fmtNum } from "../lib/format";
 import { u } from "../lib/url";
 import ShareBar from "./ShareBar.astro";
+import { allThemes } from "../lib/data";
+import { REGION_LIST, regionalBlocks } from "../lib/regions";
 
 interface Props { pkg: DayPackage; archived?: boolean }
 const { pkg, archived = false } = Astro.props;
 const giorni = ["domenica", "lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato"];
 const [y, m, d] = pkg.date.split("-").map(Number);
 const weekday = giorni[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
+// curiosità per il resto del sito: un tema per area fra quelli non in prima pagina, poi gli altri
+const today = new Set(pkg.themes.map((t) => t.id));
+const rest = allThemes().filter((t) => !today.has(t.id));
+const others = [...rest.filter((t, i) => rest.findIndex((x) => x.category === t.category) === i), ...rest]
+  .filter((t, i, a) => a.indexOf(t) === i).slice(0, 5);
+const nThemes = allThemes().length;
+const nInd = regionalBlocks().length;
 ---
 <section class="hero">
   <div class="wrap">
     <p class="mono">{weekday} {fmtDate(pkg.date)}{archived ? " · edizione d'archivio" : " · edizione di oggi"}</p>
     <h1>Oggi in Italia <em>in 3 numeri</em></h1>
     <p class="hero-lede">Tre temi scelti fra i dati ISTAT pubblicati più di recente, ognuno visto da tre lati: nel tempo, sul territorio, fra le persone. Solo numeri ufficiali, con la fonte sotto ogni grafico.</p>
-    <ShareBar title={`Oggi in Italia in 3 numeri — ${fmtDate(pkg.date)}`} label="Condividi l'edizione"
-      text={`Oggi in Italia in 3 numeri (${fmtDate(pkg.date)}, dati ISTAT):\n` + pkg.themes.map((t) => `• ${t.title}: ${fmtNum(t.cards[0].value, t.cards[0].valueFmt)} — ${t.cards[0].title}`).join("\n")}
-      url={archived ? u(`/archivio/${pkg.date}/`) : u("/")} />
     <div class="three">
       {pkg.themes.map((t) => {
         const c = t.cards[0];
@@ -32,6 +38,12 @@ const weekday = giorni[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
         );
       })}
     </div>
+    <ShareBar compact title={`Oggi in Italia in 3 numeri — ${fmtDate(pkg.date)}`} label="Condividi l'edizione"
+      text={`Oggi in Italia in 3 numeri (${fmtDate(pkg.date)}, dati ISTAT):\n` + pkg.themes.map((t) => `• ${t.title}: ${fmtNum(t.cards[0].value, t.cards[0].valueFmt)} — ${t.cards[0].title}`).join("\n")}
+      url={archived ? u(`/archivio/${pkg.date}/`) : u("/")} />
+    {!archived && (
+      <p class="hero-more">Anche oggi: <a href={u("/regioni/")}>la tua regione</a> · <a href={u("/temi/")}>tutti i {nThemes} temi</a> · <a href="#disc-h">altri numeri</a></p>
+    )}
   </div>
 </section>
 {pkg.themes.map((t, i) => (
@@ -50,13 +62,37 @@ const weekday = giorni[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
   </section>
 ))}
 {!archived && (
-  <section class="wrap more-themes">
-    <a class="promo" href={u("/regioni/")}>
-      <span class="mono">Novità</span>
-      <strong>Com'è messa la tua regione?</strong>
-      <span>Lavoro, reddito, istruzione, salute: gli indicatori ISTAT della tua regione accanto al dato nazionale.</span>
-    </a>
-    <a class="btn" href={u("/temi/")}>Esplora tutti i temi per area →</a>
+  <section class="wrap discover" aria-labelledby="disc-h">
+    <h2 id="disc-h">Oltre ai 3 numeri di oggi</h2>
+    <div class="discover-grid">
+      <div class="disc-box region-box">
+        <p class="mono">La tua regione</p>
+        <p class="disc-title">Com'è messa la tua regione?</p>
+        <p class="disc-lede">{nInd} indicatori ISTAT accanto al dato nazionale e alla posizione fra le 20 regioni.</p>
+        <form class="region-go" action={u("/regioni/")} data-region-go>
+          <label class="sr-only" for="reg-home">Scegli la regione</label>
+          <select id="reg-home" name="r">
+            <option value="">Scegli la regione…</option>
+            {REGION_LIST.map((r) => <option value={u(`/regioni/${r.slug}/`)}>{r.name}</option>)}
+          </select>
+          <button class="btn icon" type="submit">Vedi</button>
+        </form>
+      </div>
+      <div class="disc-box">
+        <p class="mono">Negli altri temi</p>
+        <ul class="disc-list">
+          {others.map((t) => (
+            <li style={`--accent:var(--s${t.color})`}>
+              <a href={u(`/temi/${t.id}/`)}>
+                <span class="n">{fmtNum(t.cards[0].value, t.cards[0].valueFmt)}</span>
+                <span class="lbl"><strong>{t.title}</strong> · {t.cards[0].title}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <a class="disc-more" href={u("/temi/")}>Tutti i {nThemes} temi per area →</a>
+      </div>
+    </div>
   </section>
 )}
 {pkg.notes.length > 0 && (
@@ -67,4 +103,13 @@ const weekday = giorni[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
 <script>
   import "../scripts/cards";
   import "../scripts/share";
+  document.querySelector<HTMLFormElement>("[data-region-go]")?.addEventListener("submit", (e) => {
+    const v = (e.currentTarget as HTMLFormElement).querySelector("select")!.value;
+    e.preventDefault();
+    location.href = v || (e.currentTarget as HTMLFormElement).action;
+  });
+  document.querySelector<HTMLSelectElement>("[data-region-go] select")?.addEventListener("change", (e) => {
+    const v = (e.currentTarget as HTMLSelectElement).value;
+    if (v) location.href = v;
+  });
 </script>
