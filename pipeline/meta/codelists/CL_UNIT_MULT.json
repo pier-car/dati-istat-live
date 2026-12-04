@@ -1,0 +1,34 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:05:41Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_UNIT_MULT/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Unit multiplier",
+ "codes": {
+  "0": {
+   "name": "Unità"
+  },
+  "1": {
+   "name": "Decine"
+  },
+  "2": {
+   "name": "Centinaia"
+  },
+  "3": {
+   "name": "Migliaia"
+  },
+  "4": {
+   "name": "Decine di migliaia"
+  },
+  "6": {
+   "name": "Milioni"
+  },
+  "9": {
+   "name": "Miliardi"
+  }
+ }
+}

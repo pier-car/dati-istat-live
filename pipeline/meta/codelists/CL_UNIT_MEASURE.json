@@ -1,0 +1,160 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:05:21Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_UNIT_MEASURE/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "UnitÃ  di misura",
+ "codes": {
+  "PPS": {
+   "name": "standard di potere d'acquisto (SPA)"
+  },
+  "T": {
+   "name": "tonnellate"
+  },
+  "TME": {
+   "name": "tonnellate/milioni di euro"
+  },
+  "TTFTE": {
+   "name": "tonnellate/migliaia di ula"
+  },
+  "TONKM": {
+   "name": "tonnellate/Km"
+  },
+  "KME": {
+   "name": "chilogrammi/milioni di euro"
+  },
+  "KTFTE": {
+   "name": "chilogrammi/migliaia di ula"
+  },
+  "TPW": {
+   "name": "tonnellate di peso del prodotto"
+  },
+  "TLW": {
+   "name": "tonnellate di peso vivo"
+  },
+  "TOE": {
+   "name": "tonnellate equivalenti di petrolio"
+  },
+  "GT": {
+   "name": "stazza lorda"
+  },
+  "TKM": {
+   "name": "tonnellate per chilometro"
+  },
+  "PKM": {
+   "name": "passeggero/kilometro"
+  },
+  "M": {
+   "name": "metri"
+  },
+  "M2": {
+   "name": "metri quadrati"
+  },
+  "M3": {
+   "name": "metri cubi"
+  },
+  "KM": {
+   "name": "chilometri"
+  },
+  "KM2": {
+   "name": "chilometri quadrati"
+  },
+  "HA": {
+   "name": "ettari"
+  },
+  "GR": {
+   "name": "grammi"
+  },
+  "KG": {
+   "name": "chilogrammi"
+  },
+  "LT": {
+   "name": "litri"
+  },
+  "OZ": {
+   "name": "once"
+  },
+  "KW": {
+   "name": "kilowatt"
+  },
+  "MW": {
+   "name": "megawatt"
+  },
+  "GW": {
+   "name": "gigawatt"
+  },
+  "KWH": {
+   "name": "kilowatt/ora"
+  },
+  "GWH": {
+   "name": "gigawatt ora"
+  },
+  "TJ": {
+   "name": "terajoule"
+  },
+  "AWU": {
+   "name": "unità di lavoro annuali (ULA)"
+  },
+  "LSU": {
+   "name": "unità di bovino adulto (UBA)"
+  },
+  "FTE": {
+   "name": "equivalente a tempo pieno"
+  },
+  "Q": {
+   "name": "quintali"
+  },
+  "QF": {
+   "name": "quintali (unità foraggere per i gruppi erbosi, prati e pascoli)"
+  },
+  "DAYS": {
+   "name": "giorni"
+  },
+  "HOURS": {
+   "name": "ore"
+  },
+  "KLITRE": {
+   "name": "chilolitri"
+  },
+  "MAN-DY": {
+   "name": "giorni uomo"
+  },
+  "MAN-YR": {
+   "name": "anni uomo"
+  },
+  "MONTHS": {
+   "name": "mesi"
+  },
+  "PERS": {
+   "name": "persone"
+  },
+  "POINTS": {
+   "name": "punti"
+  },
+  "PURE_NUMB": {
+   "name": "numero"
+  },
+  "UNITS": {
+   "name": "unità descritte nel titolo"
+  },
+  "EURO": {
+   "name": "euro"
+  },
+  "C_K": {
+   "name": "numero dei carati (1 carato metrico = 2×10^-4Kg)"
+  },
+  "GJ": {
+   "name": "gigajoule (potere calorifico lordo)"
+  },
+  "EFFECT_TON": {
+   "name": "tonnellata effettiva"
+  },
+  "YEAR": {
+   "name": "anni"
+  }
+ }
+}

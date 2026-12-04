@@ -1,0 +1,553 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:04:41Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_POPOLA_NOTE/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Note per popolazione e famiglie",
+ "codes": {
+  "CONDIZIONE_DICH__10_N1": {
+   "name": "Compreso il servizio di leva, fin quando previsto, il servizio civile e gli inabili al lavoro"
+  },
+  "CONDIZIONE_DICH__11_N1": {
+   "name": "Disoccupati e in cerca di prima occupazione"
+  },
+  "CORREZ__N_N1": {
+   "name": "Compreso il servizio di leva, fin quando previsto, il servizio civile e gli inabili al lavoro"
+  },
+  "DURATA__Y3_N1": {
+   "name": "Sono inclusi i matrimoni con durata inferiore a 3 anni relativi ai casi previsti dall'art. 3 della legge 898/1970."
+  },
+  "DURATA__Y3_N2": {
+   "name": "Sono inclusi i matrimoni con durata inferiore a 3 anni."
+  },
+  "GENITORI__ALFF_N1": {
+   "name": "La stima nei nati con almeno padre straniero è ottenuta sommando:- il totale dei nati con entrambi i genitori stranieri desunti da modello ISTAT P3;- il totale dei nati con madre italiana e padre straniero desunti da modello ISTAT P4."
+  },
+  "GENITORI__ALOFP_N1": {
+   "name": "La stima nei nati con almeno un genitore straniero è ottenuta sommando:- il totale dei nati con entrambi i genitori stranieri desunti da modello ISTAT P3;- il totale dei nati con madre straniera e padre italiano desunti da modello ISTAT P4 ;- il totale dei nati con madre italiana e padre straniero desunti da modello ISTAT P4 ."
+  },
+  "GENITORI__ATFM_N1": {
+   "name": "La stima nei nati con almeno madre straniera è ottenuta sommando:- il totale dei nati con entrambi i genitori stranieri desunti da modello ISTAT P3;- il totale dei nati con padre italiano e madre straniera desunti da modello ISTAT P4."
+  },
+  "GENITORI__BFP_N1": {
+   "name": "La stima nei nati da genitori entrambi stranieri coincide con il totale dei nati con entrambi i genitori stranieri desunti da modello ISTAT P3."
+  },
+  "GENITORI__BITP_N1": {
+   "name": "La stima nei nati da genitori entrambi italiani è ottenuta sottraendo al totale dei nati da modello ISTAT P2 il totale dei nati con almeno un genitore straniero."
+  },
+  "ISO__X94_N1": {
+   "name": "L'informazione sulla cittadinanza riportata sul documento di soggiorno non consente un'esatta distinzione per alcuni cittadini dei due Stati. Per gli ingressi nell'anno 2007 e per i permessi di soggiorno al 1° gennaio 2008 il dato include anche i cittadini del Kosovo."
+  },
+  "PRES_LUOGO__GEN1_25_N1": {
+   "name": "generazione 1.25 (secondo la classificazione di R. Rumbaut, 2004)"
+  },
+  "PRES_LUOGO__GEN1_50_N1": {
+   "name": "generazione 1.5 (secondo la classificazione di R. Rumbaut, 2004)"
+  },
+  "PRES_LUOGO__GEN1_75_N1": {
+   "name": "generazione 1.75 (secondo la classificazione di R. Rumbaut, 2004)"
+  },
+  "PRES_LUOGO__GEN1_N1": {
+   "name": "generazione 1 (secondo la classificazione di R. Rumbaut, 2004)"
+  },
+  "PRES_LUOGO__GEN2_N1": {
+   "name": "generazione 2 (secondo la classificazione di R. Rumbaut, 2004)"
+  },
+  "STATCIV2__3_N1": {
+   "name": "Tra i divorziati e le divorziate sono compresi i \"già coniugati\", cioè le persone che hanno ottenuto lo scioglimento del matrimonio ai sensi della legge 1 dicembre 1970 n. 888. Nel caso in cui non compaia in maniera esplicita la voce \"già in unione civile (per scioglimento unione)\", questo stato civile è compreso nella voce \"divorziata/o\"."
+  },
+  "STATCIV2__4_N1": {
+   "name": "Nel caso in cui non compaia in maniera esplicita la voce \"già in unione civile (per decesso del partner)\", questo stato civile è compreso nella voce vedova/o."
+  },
+  "STATCIV2__DIV_N1": {
+   "name": "Tra i divorziati e le divorziate da matrimonio sono compresi i \"già coniugati\", cioè le persone che hanno ottenuto lo scioglimento del matrimonio ai sensi della legge 1 dicembre 1970 n. 888"
+  },
+  "STATCIV2__DIVSSCIV_N1": {
+   "name": "Tra i divorziati e le divorziate da unione civile sono comprese le persone che hanno ottenuto lo scioglimento dell'unione civile ai sensi della legge 20 maggio 2016 n. 76"
+  },
+  "TIP_FAM__ALL_NNAT_N1": {
+   "name": "Famiglie di soli stranieri e Famiglie con almeno un italiano residente compongono il totale delle Famiglie con almeno uno straniero residente."
+  },
+  "TIP_FAM__FR_HH_N1": {
+   "name": "Famiglie con almeno un componente di cittadinanza straniera residente in Italia."
+  },
+  "TIP_FAM__IT_HH_N1": {
+   "name": "Famiglie con almeno un componente di cittadinanza italiana residente in Italia."
+  },
+  "TIPCOPPIA__13_N1": {
+   "name": "Nelle tavole per cittadinanza, dove non esplicitamente indicato, si fa riferimento alla cittadinanza dell'unito 2"
+  },
+  "TIPCOPPIA__5_N1": {
+   "name": "Nelle tavole per cittadinanza si fa riferimento alla cittadinanza della sposa."
+  },
+  "TIPO_DATO_CVSTRA__NFAM_N1": {
+   "name": "L'unità di rilevazione è la famiglia di fatto con almeno un cittadino straniero residente in Italia."
+  },
+  "TIPO_DATO15__BRASM_103_N1": {
+   "name": "Matrimoni di vedove e divorziate sul totale."
+  },
+  "TIPO_DATO15__BRASM_107_N1": {
+   "name": "Matrimoni di vedove e divorziate sul totale."
+  },
+  "TIPO_DATO15__BRASM_110_N1": {
+   "name": "Matrimoni di vedove e divorziate sul totale."
+  },
+  "TIPO_DATO15__BRASM_FROM2017_N1": {
+   "name": "Matrimoni di vedove e divorziate sul totale."
+  },
+  "TIPO_DATO15__BRGRASM_103_N1": {
+   "name": "Matrimoni di vedovi e divorziati sul totale."
+  },
+  "TIPO_DATO15__BRGRASM_107_N1": {
+   "name": "Matrimoni di vedovi e divorziati sul totale."
+  },
+  "TIPO_DATO15__BRGRASM_110_N1": {
+   "name": "Matrimoni di vedovi e divorziati sul totale."
+  },
+  "TIPO_DATO15__BRGRASM_FROM2017_N1": {
+   "name": "Matrimoni di vedovi e divorziati sul totale."
+  },
+  "TIPO_DATO15__CIVILPART_T_N1": {
+   "name": "Rapporto tra le unioni civili costituite in ciascuna regione e l'ammontare medio della popolazione residente moltiplicato per centomila."
+  },
+  "TIPO_DATO15__FMRBR_110_N1": {
+   "name": "Somma dei quozienti specifici di nuzialità delle spose nubili per singolo anno di età tra i 16 e i 49 anni, moltiplicati per mille."
+  },
+  "TIPO_DATO15__FMRBR_FROM2017_N1": {
+   "name": "Somma dei quozienti specifici di nuzialità delle spose nubili per singolo anno di età tra i 16 e i 49 anni, moltiplicati per mille."
+  },
+  "TIPO_DATO15__FMRBRGR_110_N1": {
+   "name": "Somma dei quozienti specifici di nuzialità degli sposi celibi per singolo anno di età tra i 16 e i 49 anni, moltiplicati per mille."
+  },
+  "TIPO_DATO15__FMRBRGR_FROM2017_N1": {
+   "name": "Somma dei quozienti specifici di nuzialità degli sposi celibi per singolo anno di età tra i 16 e i 49 anni, moltiplicati per mille."
+  },
+  "TIPO_DATO15__LBIRTH_103_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTH_107_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTH_110_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTH_FROM2017_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTHES_103_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTHES_107_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTHES_110_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTHES_FROM2017_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTHESP_103_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTHESP_107_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTHESP_110_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTHESP_FROM2017_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTHP_103_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTHP_107_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTHP_110_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__LBIRTHP_FROM2017_N1": {
+   "name": "Riferimenti alle variazioni territoriali[http://www.istat.it/en/archive/6804]"
+  },
+  "TIPO_DATO15__MAGEMBR_110_N1": {
+   "name": "Età media delle spose, ponderata con i quozienti specifici di nuzialità."
+  },
+  "TIPO_DATO15__MAGEMBR_FROM2017_N1": {
+   "name": "Età media delle spose, ponderata con i quozienti specifici di nuzialità.Per gli anni 2010-2016 si può cliccare sul Tipo dato e selezionare l'indicatore corrispondente"
+  },
+  "TIPO_DATO15__MAGEMBRGR_110_N1": {
+   "name": "Età media degli sposi, ponderata con i quozienti specifici di nuzialità."
+  },
+  "TIPO_DATO15__MAGEMBRGR_FROM2017_N1": {
+   "name": "Età media delle spose, ponderata con i quozienti specifici di nuzialità.Per gli anni 2010-2016 si può cliccare sul Tipo dato e selezionare l'indicatore corrispondente"
+  },
+  "TIPO_DATO15__MAVACH_N1": {
+   "name": "Esprime il numero medio di figli per donna. In un anno di calendario (anno di evento), è dato dalla somma dei tassi specifici di fecondità calcolati rapportando, per ogni età feconda, il numero di nati vivi all'ammontare medio annuo della popolazione femminile di quell'età. Riferito alla generazione, misura il numero medio di figli messi al mondo al termine della vita feconda da 1.000 donne appartenenti ad una certa generazione in ipotesi di mortalità nulla."
+  },
+  "TIPO_DATO15__MENCIV18_49_N1": {
+   "name": "Anni e centesimi di anno. L'età media è calcolata come media ponderata delle età fra 18 e 49 anni con pesi proporzionali alla distribuzione per età degli uniti."
+  },
+  "TIPO_DATO15__MENCIVALAGE_N1": {
+   "name": "Anni e centesimi di anno. L'età media è calcolata come media ponderata delle età con pesi proporzionali alla distribuzione per età degli uniti."
+  },
+  "TIPO_DATO15__MENLEAST_N1": {
+   "name": "Uniti uomini divorziati (da matrimonio o unione civile) o vedovi (da matrimonio o unione civile) sul totale degli uniti uomini."
+  },
+  "TIPO_DATO15__NUPTRATE_110_N1": {
+   "name": "Rapporto tra i matrimoni celebrati in ciascuna regione e l'ammontare medio della popolazione residente moltiplicato per mille"
+  },
+  "TIPO_DATO15__NUPTRATE_FROM2017_N1": {
+   "name": "Rapporto tra i matrimoni celebrati in ciascuna regione e l'ammontare medio della popolazione residente moltiplicato per mille"
+  },
+  "TIPO_DATO15__TOTFERR_N1": {
+   "name": "Esprime l'età media delle madri al parto, ed è calcolato mediante la media delle età al parto ponderata con i tassi specifici di fecondità per età della madre al parto (calcolati per anno di evento o per generazione)."
+  },
+  "TIPO_DATO15__WOMENCIV18_49_N1": {
+   "name": "Anni e centesimi di anno. L'età media è calcolata come media ponderata delle età fra 18 e 49 anni con pesi proporzionali alla distribuzione per età degli uniti."
+  },
+  "TIPO_DATO15__WOMENCIVALAGE_N1": {
+   "name": "Anni e centesimi di anno. L'età media è calcolata come media ponderata delle età con pesi proporzionali alla distribuzione per età degli uniti."
+  },
+  "TIPO_DATO15__WOMENLEAST_N1": {
+   "name": "Uniti donne divorziate (da matrimonio o unione civile) o vedove o già unite (da matrimonio o unione civile) sul totale degli uniti donne."
+  },
+  "FILTER_ITC1": {
+   "name": "Filtro"
+  },
+  "FILTER__ITC1": {
+   "name": "Filtro"
+  },
+  "FILTER__ITC2": {
+   "name": "Filtro"
+  },
+  "FILTER__ITC3": {
+   "name": "Filtro"
+  },
+  "FILTER__ITC4": {
+   "name": "Filtro"
+  },
+  "FILTER__ITD1": {
+   "name": "Filtro"
+  },
+  "FILTER__ITD2": {
+   "name": "Filtro"
+  },
+  "FILTER__ITD3": {
+   "name": "Filtro"
+  },
+  "FILTER__ITD4": {
+   "name": "Filtro"
+  },
+  "FILTER__ITD5": {
+   "name": "Filtro"
+  },
+  "FILTER__ITE1": {
+   "name": "Filtro"
+  },
+  "FILTER__ITE2": {
+   "name": "Filtro"
+  },
+  "FILTER__ITE3": {
+   "name": "Filtro"
+  },
+  "FILTER__ITE4": {
+   "name": "Filtro"
+  },
+  "FILTER__ITF1": {
+   "name": "Filtro"
+  },
+  "FILTER__ITF2": {
+   "name": "Filtro"
+  },
+  "FILTER__ITF3": {
+   "name": "Filtro"
+  },
+  "FILTER__ITF4": {
+   "name": "Filtro"
+  },
+  "FILTER__ITF5": {
+   "name": "Filtro"
+  },
+  "FILTER__ITF6": {
+   "name": "Filtro"
+  },
+  "FILTER__ITG1": {
+   "name": "Filtro"
+  },
+  "FILTER__ITG2": {
+   "name": "Filtro"
+  },
+  "ITTER107__ITC1_N1": {
+   "name": "Dal 1974 al 2001, i valori relativi agli indicatori sulle funzioni biometriche sono l'insieme di Piemonte e Valle d'Aosta"
+  },
+  "ITTER107__ITC2_N1": {
+   "name": "Dal 1974 al 2001, i valori relativi agli indicatori sulle funzioni biometriche sono l'insieme di Piemonte e Valle d'Aosta"
+  },
+  "ITTER107__ITF1_N1": {
+   "name": "Dal 1974 al 2001, i valori relativi agli indicatori sulle funzioni biometriche sono l'insieme di Abruzzo e Molise"
+  },
+  "ITTER107__ITF2_N1": {
+   "name": "Dal 1974 al 2001, i valori relativi agli indicatori sulle funzioni biometriche sono l'insieme di Abruzzo e Molise"
+  },
+  "TIPO_DATO15__DEC_N1": {
+   "name": "Il dato del 2001 ha come riferimento la popolazione al 21 ottobre"
+  },
+  "TIPO_DATO15__JAN_N1": {
+   "name": "Il dato del 1991 ha come riferimento la popolazione al 20 ottobre"
+  },
+  "TIPO_DATO15__DEC_N2": {
+   "name": "Il dato del 2011 ha come riferimento la popolazione al 9 ottobre"
+  },
+  "TIPO_DATO15__JAN_N2": {
+   "name": "Il dato del 2011 ha come riferimento la popolazione al 22 ottobre"
+  },
+  "TEST": {
+   "name": "PROVA"
+  },
+  "TIPO_DATO15__POPEND_N1": {
+   "name": "A partire dal 2022 nella popolazione fine periodo non sono conteggiate le iscrizioni e cancellazioni anagrafiche per altri motivi (cfr. Glossario)."
+  },
+  "TIPO_DATO15__STAT_ADJUST_N1": {
+   "name": "L'aggiustamento statistico incorpora due componenti, il saldo delle poste relative a iscrizioni e cancellazioni anagrafiche per altri motivi e il saldo delle operazioni di sovra e sotto copertura censuaria."
+  },
+  "TIPO_DATO15__FSTAT_ADJUST_N1": {
+   "name": "L'aggiustamento statistico incorpora due componenti, il saldo delle poste relative a iscrizioni e cancellazioni anagrafiche per altri motivi e il saldo delle operazioni di sovra e sotto copertura censuaria."
+  },
+  "TIPO_DATO_AVQ__AVTYPE_HOUSEH_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__AVTYPE_RECON_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__AVTYPE_UNMCOUP_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__COUP_AGEL_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__COUP_NCH_AGEW_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__COUP_YCH_AGEW_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__COUP_YCH_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__HOUS_AREA_N1": {
+   "name": "Dal 16 dicembre 2015, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__HOUS_DOM_N1": {
+   "name": "Dal 2014 questa informazione non è più rilevata"
+  },
+  "TIPO_DATO_AVQ__HOUS_EC_RES_N1": {
+   "name": "Dal 16 dicembre 2015, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__HOUS_EC_SIT_N1": {
+   "name": "Dal 16 dicembre 2015, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__HOUS_ELECTR_N1": {
+   "name": "Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011."
+  },
+  "TIPO_DATO_AVQ__HOUS_GAS_N1": {
+   "name": "Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011."
+  },
+  "TIPO_DATO_AVQ__HOUS_GHOUS_THINK_N1": {
+   "name": "Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011."
+  },
+  "TIPO_DATO_AVQ__HOUS_GHOUS_YES_N1": {
+   "name": "Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011."
+  },
+  "TIPO_DATO_AVQ__HOUS_GOODS_N1": {
+   "name": "Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011."
+  },
+  "TIPO_DATO_AVQ__HOUS_HOUSE_N1": {
+   "name": "Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011."
+  },
+  "TIPO_DATO_AVQ__HOUS_TYPE_GAS_N1": {
+   "name": "Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011."
+  },
+  "TIPO_DATO_AVQ__HOUSE_CHAR_N1": {
+   "name": "Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011."
+  },
+  "TIPO_DATO_AVQ__HOUSE_PHON_N1": {
+   "name": "Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011."
+  },
+  "TIPO_DATO_AVQ__HOUSE_SERVICE_N1": {
+   "name": "Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011."
+  },
+  "TIPO_DATO_AVQ__HOUSE_TYPE_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__HOUSEH_ST_INC_N1": {
+   "name": "Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011."
+  },
+  "TIPO_DATO_AVQ__HOUSEHOLD_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__SING_MARSTAT_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__SING_MS_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__SING_P_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__SP_AGE_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__SP_AGEL_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__SP_GEN_MARSTAT_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__SP_NUCH_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO_AVQ__SP_SEX_N1": {
+   "name": "Media biennale calcolata sui dati dell'anno corrente e quello che lo precede. Dal 24 febbraio 2016, gli indicatori relativi agli anni 2011–2014 sono stati aggiornati in conseguenza del ricalcolo della popolazione in base ai dati del censimento 2011"
+  },
+  "TIPO_DATO15__FREGOTHR_N1": {
+   "name": "Dati in corso di validazione. I dati saranno rivisti nel bilancio demografico definitivo dell’anno, in seguito al rilascio dei dati dell’ultimo censimento permanente."
+  },
+  "TIPO_DATO15__FDEROTHR_N1": {
+   "name": "Dati in corso di validazione. I dati saranno rivisti nel bilancio demografico definitivo dell’anno, in seguito al rilascio dei dati dell’ultimo censimento permanente."
+  },
+  "TIPO_DATO15__FDEC_CP_P_N1": {
+   "name": "A partire dal 2022 nella popolazione al 31 dicembre provvisoria non sono conteggiate le iscrizioni e cancellazioni anagrafiche per altri motivi (cfr. Glossario)."
+  },
+  "TIPO_DATO15__REGOTHREAS_N1": {
+   "name": "Dati in corso di validazione. I dati saranno rivisti nel bilancio demografico definitivo dell’anno, in seguito al rilascio dei dati dell’ultimo censimento permanente."
+  },
+  "TIPO_DATO15__DEROTHREAS_N1": {
+   "name": "Dati in corso di validazione. I dati saranno rivisti nel bilancio demografico definitivo dell’anno, in seguito al rilascio dei dati dell’ultimo censimento permanente."
+  },
+  "TIPO_DATO15__DEC_CP_P_N1": {
+   "name": "A partire dal 2022 nella popolazione al 31 dicembre provvisoria non sono conteggiate le iscrizioni e cancellazioni anagrafiche per altri motivi (cfr. Glossario)."
+  },
+  "MOTIVOPS1__ALL1_N1": {
+   "name": "Asilo, richiesta asilo, motivi umanitari, protezione sussidiaria e protezione temporanea."
+  },
+  "MOTIVOPS1__OTH1_N1": {
+   "name": "Altri motivi: residenza elettiva, religione, salute, altro."
+  },
+  "YEAR_EVENT__2023_N1": {
+   "name": "dato stimato"
+  },
+  "TIME__2023_N1": {
+   "name": "dato stimato"
+  },
+  "STATCIV2__12_N1": {
+   "name": "A partire dal 2011 l’acquisizione dei dati avveniva tramite modello ISTAT e comprendeva la modalità dello stato civile “separati legalmente”, che è completa fino al 2017. Poi mano a mano che i Comuni sono subentrati in ANPR si è persa l’acquisizione di tale modalità in quanto ai fini anagrafici, la separazione non comporta l'uscita dalla condizione di \"coniugato/a\". Dal 2022 l’acquisizione dei dati avviene per tutti i comuni tramite ANPR e i “separati legalmente” sono compresi tra i “coniugati”."
+  },
+  "TIME__2024_N1": {
+   "name": "dato stimato"
+  },
+  "T_BIS__2024_N1": {
+   "name": "dato stimato"
+  },
+  "TIPO_DATO15__GROWTHRATET_N1": {
+   "name": "Differenza tra la popolazione censita al 31 dicembre e la popolazione censita al 1°gennaio dell’anno di riferimento divisa la popolazione media dell'anno, moltiplicato per 1.000."
+  },
+  "T_BIS__2024_N2": {
+   "name": "dato definitivo"
+  },
+  "TIME__2024_N2": {
+   "name": "dato definitivo"
+  },
+  "TIPO_DATO15__BIRTHRATE_N1": {
+   "name": "Rapporto tra il numero dei nati vivi dell’anno e l’ammontare medio della popolazione residente, moltiplicato per 1.000"
+  },
+  "TIPO_DATO15__DEATHRATE_N1": {
+   "name": "Rapporto tra il numero dei decessi nell’anno e l’ammontare medio della popolazione residente, moltiplicato per 1.000."
+  },
+  "TIPO_DATO15__GROWTHRATEN_N1": {
+   "name": "Differenza tra il tasso di natalità e il tasso di mortalità."
+  },
+  "TIPO_DATO15__MARRATE_N1": {
+   "name": "Rapporto tra il numero di matrimoni celebrati nell’anno e l’ammontare medio della popolazione residente, moltiplicato per 1.000."
+  },
+  "TIPO_DATO15__NMIGRATEIN_N1": {
+   "name": "Differenza tra il numero degli iscritti per trasferimento di residenza da altro Comune e il numero dei cancellati per trasferimento di residenza in altro Comune, rapportata all'ammontare medio della popolazione residente, moltiplicato per 1.000."
+  },
+  "TIPO_DATO15__NMIGRATEAB_N1": {
+   "name": "Differenza tra il numero degli iscritti per trasferimento di residenza dall’estero ed il numero dei cancellati per trasferimento di residenza all’estero, rapportata all'ammontare medio della popolazione residente, moltiplicato per 1.000."
+  },
+  "TIPO_DATO15__TMIGRATE_N1": {
+   "name": "Somma del saldo migratorio interno con il saldo migratorio con l'estero."
+  },
+  "TIPO_DATO15__TFR_N1": {
+   "name": "Somma dei quozienti specifici di fecondità calcolati rapportando, per ogni età feconda (15-50 anni), il numero di nati vivi all’ammontare medio annuo della popolazione femminile."
+  },
+  "TIPO_DATO15__MEANAGECH_N1": {
+   "name": "L’età media al parto delle madri espressa in anni e decimi di anno, calcolata considerando i soli nati vivi."
+  },
+  "TIPO_DATO15__LIFEEXP0M_N1": {
+   "name": "Numero medio di anni che restano da vivere a un neonato, nell’ipotesi in cui, nel corso della propria esistenza, fosse sottoposto ai rischi di mortalità per età che hanno caratterizzato l’anno di osservazione."
+  },
+  "TIPO_DATO15__LIFEEXP65M_N1": {
+   "name": "Numero medio di anni che restano da vivere a un 65enne, nell’ipotesi in cui, nel corso della propria esistenza, fosse sottoposto ai rischi di mortalità per età che hanno caratterizzato l’anno di osservazione."
+  },
+  "TIPO_DATO15__LIFEEXP0F_N1": {
+   "name": "Numero medio di anni che restano da vivere a una neonata, nell’ipotesi in cui, nel corso della propria esistenza, fosse sottoposta ai rischi di mortalità per età che hanno caratterizzato l’anno di osservazione."
+  },
+  "TIPO_DATO15__LIFEEXP65F_N1": {
+   "name": "Numero medio di anni che restano da vivere a una 65enne nell’ipotesi in cui, nel corso della propria esistenza, fosse sottoposta ai rischi di mortalità per età che hanno caratterizzato l’anno di osservazione."
+  },
+  "TIPO_DATO15__LIFEEXP0T_N1": {
+   "name": "Numero medio di anni che restano da vivere a un neonato (entrambi i sessi), nell’ipotesi in cui, nel corso della propria esistenza, fosse sottoposto ai rischi di mortalità per età che hanno caratterizzato l’anno di osservazione."
+  },
+  "TIPO_DATO15__LIFEEXP65T_N1": {
+   "name": "Numero medio di anni che restano da vivere a un 65enne (entrambi i sessi), nell’ipotesi in cui, nel corso della propria esistenza, fosse sottoposto ai rischi di mortalità per età che hanno caratterizzato l’anno di osservazione."
+  },
+  "TIPO_DATO15__POP014_N1": {
+   "name": "Rapporto tra la popolazione di 0-14 anni e la popolazione totale residente, moltiplicato per 100."
+  },
+  "TIPO_DATO15__POP1564_N1": {
+   "name": "Rapporto tra la popolazione di 15-64 anni e la popolazione totale residente, moltiplicato per 100."
+  },
+  "TIPO_DATO15__POP65OVER_N1": {
+   "name": "Rapporto tra la popolazione di 65 anni e oltre e la popolazione totale residente, moltiplicato per 100."
+  },
+  "TIPO_DATO15__DEPENDRATE_N1": {
+   "name": "Rapporto tra popolazione in età non attiva (0-14 anni e 65 anni e più) e popolazione in età attiva (15-64 anni), moltiplicato per 100."
+  },
+  "TIPO_DATO15__OLDAGEDEPR_N1": {
+   "name": "Rapporto tra popolazione di 65 anni e più e popolazione in età attiva (15-64 anni), moltiplicato per 100."
+  },
+  "TIPO_DATO15__AGEINDEX_N1": {
+   "name": "Rapporto tra popolazione di 65 anni e più e popolazione di età 0-14 anni, moltiplicato per 100."
+  },
+  "TIPO_DATO15__MEANAGEP_N1": {
+   "name": "Età media (aritmetica) della popolazione detenuta a una certa data espressa in anni e decimi di anno."
+  },
+  "TIPO_DATO15__POPLIVHOU_15_74_N1": {
+   "name": "per \"Popolazione che vive in famiglia al 1º gennaio (15-74 anni)\" si intende l'insieme delle persone, tra i 15 e 74 anni, che hanno la propria dimora abituale in un determinato Comune e che fanno parte di una famiglia, ossia che vivono in nuclei familiari o da sole in un'abitazione, con esclusione delle persone residenti in convivenze anagrafiche (ospedali, caserme, carceri, case di riposo, strutture religiose e altre convivenze)."
+  },
+  "TIPO_DATO15__ACTPOP_15_74_N1": {
+   "name": "per \"Popolazione attiva che vive in famiglia al 1º gennaio (15-74 anni)\" si intende l'insieme delle persone occupate e disoccupate (in cerca di occupazione), tra i 15 e 74 anni, che hanno la propria dimora abituale in un determinato Comune e che fanno parte di una famiglia, ossia che vivono in nuclei familiari o da sole in un'abitazione, con esclusione delle persone residenti in convivenze anagrafiche (ospedali, caserme, carceri, case di riposo, strutture religiose e altre convivenze)."
+  },
+  "TIPO_DATO15__INACTPOP_15_74_N1": {
+   "name": "per \"Popolazione inattiva che vive in famiglia al 1º gennaio (15-74 anni)\" si intende l'insieme delle persone non classificate come occupate o disoccupate (in cerca di occupazione), tra i 15 e 74 anni, che hanno la propria dimora abituale in un determinato Comune e che fanno parte di una famiglia, ossia che vivono in nuclei familiari o da sole in un'abitazione, con esclusione delle persone residenti in convivenze anagrafiche (ospedali, caserme, carceri, case di riposo, strutture religiose e altre convivenze)."
+  },
+  "TIPO_DATO15__ACTRATE_15_64_N1": {
+   "name": "il \"Tasso di attività (15-64 anni)\" è il rapporto percentuale tra la popolazione attiva (le persone occupate e quelle in cerca di occupazione) di età compresa tra 15 e 64 anni e la popolazione totale della stessa fascia di età."
+  },
+  "TIPO_DATO15__ACTRATE_15_74_N1": {
+   "name": "il \"Tasso di attività (15-74 anni)\" è il rapporto percentuale tra la popolazione attiva (le persone occupate e quelle in cerca di occupazione) di età compresa tra 15 e 74 anni e la popolazione totale della stessa fascia di età."
+  },
+  "T_BIS__2025_N1": {
+   "name": "dato stimato"
+  },
+  "TIME__2025_N1": {
+   "name": "dato stimato"
+  }
+ }
+}

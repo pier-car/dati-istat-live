@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:01:21Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/conceptscheme/IT1/CROSS_DOMAIN/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "CROSS_DOMAIN",
+ "concepts": {
+  "NOTE_ADJUSTMENT": "Correzione",
+  "NOTE_REF_AREA": "Territorio",
+  "NOTE_TIME_PERIOD": "Tempo",
+  "ADJUSTMENT": "Correzione",
+  "REF_AREA": "Territorio",
+  "TIME_PERIOD": "Tempo",
+  "FREQ": "Frequenza",
+  "OBS_VALUE": "Valore osservato",
+  "OBS_STATUS": "Stato dell'osservazione",
+  "NOTE_DS": "Nota del dataset",
+  "BASE_PER": "Anno base",
+  "UNIT_MEAS": "Unità di misura",
+  "UNIT_MULT": "Unità di moltiplicazione",
+  "NOTE_ISTAT_TERR_OFFICIAL_CODE": "Codifica territoriale ufficiale Istat"
+ }
+}

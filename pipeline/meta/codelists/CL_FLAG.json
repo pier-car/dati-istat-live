@@ -1,0 +1,109 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:04:01Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_FLAG/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Flag",
+ "codes": {
+  "-": {
+   "name": "il fenomeno non esiste oppure esiste e viene rilevato, ma i casi non si sono verificati"
+  },
+  "0": {
+   "name": "il dato non raggiunge la metà della cifra minima considerata"
+  },
+  "b": {
+   "name": "break nella serie"
+  },
+  "c": {
+   "name": "dato oscurato per la tutela del segreto statistico"
+  },
+  "e": {
+   "name": "dato stimato"
+  },
+  "f": {
+   "name": "dato previsto"
+  },
+  "g": {
+   "name": "il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione"
+  },
+  "n": {
+   "name": "dato statisticamente non significativo (vedasi metadati di dataset)"
+  },
+  "p": {
+   "name": "dato provvisorio"
+  },
+  "r": {
+   "name": "dato aggiornato"
+  },
+  "s": {
+   "name": "sciopero"
+  },
+  "t": {
+   "name": "è voce da considerarsi come titolo di raggruppamento"
+  },
+  "u": {
+   "name": "dato indisponibile o incerto (vedasi metadati di dataset)"
+  },
+  "y": {
+   "name": "dato non ricostruito rispetto alla popolazione del censimento 2011"
+  },
+  "a54": {
+   "name": "il valore è relativo all'insieme di più province della stessa regione"
+  },
+  "o54": {
+   "name": "il valore è diffuso insieme a quello della provincia della stessa regione indicata con (a)"
+  },
+  "gr": {
+   "name": "il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione - dato aggiornato"
+  },
+  "pr": {
+   "name": "dato provvisorio - dato aggiornato"
+  },
+  "J": {
+   "name": "Valore di prova"
+  },
+  "Z": {
+   "name": "non applicabile"
+  },
+  "0P": {
+   "name": "il dato non raggiunge la metà della cifra minima considerata - dato provvisorio"
+  },
+  "P_ERROR": {
+   "name": "dato provvisorio"
+  },
+  "BU": {
+   "name": "break nella serie - dato indisponibile o incerto (vedasi metadati di dataset)"
+  },
+  "PB": {
+   "name": "dato provvisorio - break nella serie"
+  },
+  "PE": {
+   "name": "dato provvisorio - dato stimato"
+  },
+  "CP": {
+   "name": "dato oscurato per la tutela del segreto statistico - dato provvisorio"
+  },
+  "GI": {
+   "name": "il fenomeno esiste, ma i dati non si conoscono per qualsiasi ragione - presenza metadati"
+  },
+  "I": {
+   "name": "dato imputato (vedi nota a livello di dataset)"
+  },
+  "PC": {
+   "name": "dato provvisorio - dato oscurato per la tutela del segreto statistico"
+  },
+  "O": {
+   "name": "il valore è diffuso insieme a quello di altri territori (vedasi metadati di dataset)"
+  },
+  "A": {
+   "name": "il valore è relativo all'insieme di più territori (vedasi metadati di dataset)"
+  },
+  "PI": {
+   "name": "dato provvisorio - dato imputato"
+  }
+ }
+}

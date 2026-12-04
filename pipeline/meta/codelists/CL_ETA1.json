@@ -1,0 +1,1063 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:03:21Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_ETA1/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Classe di età",
+ "codes": {
+  "NSP": {
+   "name": "non indicato"
+  },
+  "D0": {
+   "name": "0 giorni"
+  },
+  "D1": {
+   "name": "1 giorno"
+  },
+  "D2": {
+   "name": "2 giorni"
+  },
+  "D3": {
+   "name": "3 giorni"
+  },
+  "D4": {
+   "name": "4 giorni"
+  },
+  "D5": {
+   "name": "5 giorni"
+  },
+  "D6": {
+   "name": "6 giorni"
+  },
+  "D0-6": {
+   "name": "0-6 giorni"
+  },
+  "D7-13": {
+   "name": "7-13 giorni"
+  },
+  "D14-20": {
+   "name": "14-20 giorni"
+  },
+  "D21-27": {
+   "name": "21-27 giorni"
+  },
+  "D28-29": {
+   "name": "28-29 giorni"
+  },
+  "M0": {
+   "name": "0 mesi"
+  },
+  "M1": {
+   "name": "1 mese"
+  },
+  "M2": {
+   "name": "2 mesi"
+  },
+  "M3": {
+   "name": "3 mesi"
+  },
+  "M4": {
+   "name": "4 mesi"
+  },
+  "M5": {
+   "name": "5 mesi"
+  },
+  "M6": {
+   "name": "6 mesi"
+  },
+  "M7": {
+   "name": "7 mesi"
+  },
+  "M8": {
+   "name": "8 mesi"
+  },
+  "M9": {
+   "name": "9 mesi"
+  },
+  "M10": {
+   "name": "10 mesi"
+  },
+  "M11": {
+   "name": "11 mesi"
+  },
+  "Y0": {
+   "name": "0 anni"
+  },
+  "Y1": {
+   "name": "1 anni"
+  },
+  "Y_UN1": {
+   "name": "fino a 1 anno"
+  },
+  "Y2": {
+   "name": "2 anni"
+  },
+  "Y_UN2": {
+   "name": "fino a 2 anni"
+  },
+  "Y0-2": {
+   "name": "0-2 anni"
+  },
+  "Y3": {
+   "name": "3 anni"
+  },
+  "Y_UN3": {
+   "name": "fino a 3 anni"
+  },
+  "Y4": {
+   "name": "4 anni"
+  },
+  "Y1-4": {
+   "name": "1-4 anni"
+  },
+  "Y_UN4": {
+   "name": "fino a 4 anni"
+  },
+  "Y5": {
+   "name": "5 anni"
+  },
+  "Y3-5": {
+   "name": "3-5 anni"
+  },
+  "Y4-5": {
+   "name": "3-5 anni"
+  },
+  "Y_UN5": {
+   "name": "fino a 5 anni"
+  },
+  "Y0-5": {
+   "name": "0-5 anni"
+  },
+  "Y6": {
+   "name": "6 anni"
+  },
+  "Y4-CE": {
+   "name": "4-inizio della scuola dell'obbligo"
+  },
+  "Y7": {
+   "name": "7 anni"
+  },
+  "Y8": {
+   "name": "8 anni"
+  },
+  "Y9": {
+   "name": "9 anni"
+  },
+  "Y6-9": {
+   "name": "6-9 anni"
+  },
+  "Y5-9": {
+   "name": "5-9 anni"
+  },
+  "Y1-9": {
+   "name": "1-9 anni"
+  },
+  "Y0-9": {
+   "name": "0-9 anni"
+  },
+  "Y10": {
+   "name": "10 anni"
+  },
+  "Y6-10": {
+   "name": "6-10 anni"
+  },
+  "Y11": {
+   "name": "11 anni"
+  },
+  "Y12": {
+   "name": "12 anni"
+  },
+  "Y13": {
+   "name": "13 anni"
+  },
+  "Y11-13": {
+   "name": "11-13 anni"
+  },
+  "Y10-13": {
+   "name": "10-13 anni"
+  },
+  "Y6-13": {
+   "name": "6-13 anni"
+  },
+  "Y0-13": {
+   "name": "0-13 anni"
+  },
+  "Y_UN13": {
+   "name": "fino a 13 anni"
+  },
+  "Y14": {
+   "name": "14 anni"
+  },
+  "Y11-14": {
+   "name": "11-14 anni"
+  },
+  "Y10-14": {
+   "name": "10-14 anni"
+  },
+  "Y6-14": {
+   "name": "6-14 anni"
+  },
+  "Y3-14": {
+   "name": "3-14 anni"
+  },
+  "Y0-14": {
+   "name": "0-14 anni"
+  },
+  "Y_UN14": {
+   "name": "fino a 14 anni"
+  },
+  "Y15": {
+   "name": "15 anni"
+  },
+  "Y14-15": {
+   "name": "14-15 anni"
+  },
+  "Y11-15": {
+   "name": "11-15 anni"
+  },
+  "Y_UN15": {
+   "name": "fino a 15 anni"
+  },
+  "Y16": {
+   "name": "16 anni"
+  },
+  "Y15-16": {
+   "name": "15-16 anni"
+  },
+  "Y6-16": {
+   "name": "6-16 anni"
+  },
+  "Y_UN16": {
+   "name": "fino a 16 anni"
+  },
+  "Y17": {
+   "name": "17 anni"
+  },
+  "Y16-17": {
+   "name": "16-17 anni"
+  },
+  "Y15-17": {
+   "name": "15-17 anni"
+  },
+  "Y14-17": {
+   "name": "14-17 anni"
+  },
+  "Y6-17": {
+   "name": "6-17 anni"
+  },
+  "Y_UN17": {
+   "name": "fino a 17 anni"
+  },
+  "Y18": {
+   "name": "18 anni"
+  },
+  "Y_UN18": {
+   "name": "fino a 18 anni"
+  },
+  "Y19": {
+   "name": "19 anni"
+  },
+  "Y18-19": {
+   "name": "18-19 anni"
+  },
+  "Y16-19": {
+   "name": "16-19 anni"
+  },
+  "Y15-19": {
+   "name": "15-19 anni"
+  },
+  "Y14-19": {
+   "name": "14-19 anni"
+  },
+  "Y10-19": {
+   "name": "10-19 anni"
+  },
+  "Y_UN19": {
+   "name": "fino a 19 anni"
+  },
+  "Y20": {
+   "name": "20 anni"
+  },
+  "Y18-20": {
+   "name": "18-20 anni"
+  },
+  "Y_UN20": {
+   "name": "fino a 20 anni"
+  },
+  "Y21": {
+   "name": "21 anni"
+  },
+  "Y18-21": {
+   "name": "18-21 anni"
+  },
+  "Y22": {
+   "name": "22 anni"
+  },
+  "Y23": {
+   "name": "23 anni"
+  },
+  "Y24": {
+   "name": "24 anni"
+  },
+  "Y22-24": {
+   "name": "22-24 anni"
+  },
+  "Y21-24": {
+   "name": "21-24 anni"
+  },
+  "Y20-24": {
+   "name": "20-24 anni"
+  },
+  "Y18-24": {
+   "name": "18-24 anni"
+  },
+  "Y16-24": {
+   "name": "16-24 anni"
+  },
+  "Y15-24": {
+   "name": "15-24 anni"
+  },
+  "Y14-24": {
+   "name": "14-24 anni"
+  },
+  "Y11-24": {
+   "name": "11-24 anni"
+  },
+  "Y9-24": {
+   "name": "9-24 anni"
+  },
+  "Y6-24": {
+   "name": "6-24 anni"
+  },
+  "Y_UN24": {
+   "name": "fino a 24 anni"
+  },
+  "Y25": {
+   "name": "25 anni"
+  },
+  "Y_UN25": {
+   "name": "fino a 25 anni"
+  },
+  "Y26": {
+   "name": "26 anni"
+  },
+  "Y27": {
+   "name": "27 anni"
+  },
+  "Y28": {
+   "name": "28 anni"
+  },
+  "Y29": {
+   "name": "29 anni"
+  },
+  "Y28-29": {
+   "name": "28-29 anni"
+  },
+  "Y25-29": {
+   "name": "25-29 anni"
+  },
+  "Y20-29": {
+   "name": "20-29 anni"
+  },
+  "Y19-29": {
+   "name": "19-29 anni"
+  },
+  "Y18-29": {
+   "name": "18-29 anni"
+  },
+  "Y15-29": {
+   "name": "15-29 anni"
+  },
+  "Y_UN29": {
+   "name": "fino a 29 anni"
+  },
+  "Y30": {
+   "name": "30 anni"
+  },
+  "Y31": {
+   "name": "31 anni"
+  },
+  "Y32": {
+   "name": "32 anni"
+  },
+  "Y33": {
+   "name": "33 anni"
+  },
+  "Y34": {
+   "name": "34 anni"
+  },
+  "Y30-34": {
+   "name": "30-34 anni"
+  },
+  "Y25-34": {
+   "name": "25-34 anni"
+  },
+  "Y19-34": {
+   "name": "19-34 anni"
+  },
+  "Y18-34": {
+   "name": "18-34 anni"
+  },
+  "Y16-34": {
+   "name": "16-34 anni"
+  },
+  "Y15-34": {
+   "name": "15-34 anni"
+  },
+  "Y_UN34": {
+   "name": "fino a 34 anni"
+  },
+  "Y35": {
+   "name": "35 anni"
+  },
+  "Y26-35": {
+   "name": "26-35 anni"
+  },
+  "Y_UN35": {
+   "name": "fino a 35 anni"
+  },
+  "Y36": {
+   "name": "36 anni"
+  },
+  "Y37": {
+   "name": "37 anni"
+  },
+  "Y38": {
+   "name": "38 anni"
+  },
+  "Y39": {
+   "name": "39 anni"
+  },
+  "Y35-39": {
+   "name": "35-39 anni"
+  },
+  "Y30-39": {
+   "name": "30-39 anni"
+  },
+  "Y18-39": {
+   "name": "18-39 anni"
+  },
+  "Y15-39": {
+   "name": "15-39 anni"
+  },
+  "Y40": {
+   "name": "40 anni"
+  },
+  "Y26-40": {
+   "name": "26-40 anni"
+  },
+  "Y41": {
+   "name": "41 anni"
+  },
+  "Y42": {
+   "name": "42 anni"
+  },
+  "Y43": {
+   "name": "43 anni"
+  },
+  "Y44": {
+   "name": "44 anni"
+  },
+  "Y40-44": {
+   "name": "40-44 anni"
+  },
+  "Y35-44": {
+   "name": "35-44 anni"
+  },
+  "Y30-44": {
+   "name": "30-44 anni"
+  },
+  "Y25-44": {
+   "name": "25-44 anni"
+  },
+  "Y16-44": {
+   "name": "16-44 anni"
+  },
+  "Y15-44": {
+   "name": "15-44 anni"
+  },
+  "Y6-44": {
+   "name": "6-44 anni"
+  },
+  "Y45": {
+   "name": "45 anni"
+  },
+  "Y36-45": {
+   "name": "36-45 anni"
+  },
+  "Y46": {
+   "name": "46 anni"
+  },
+  "Y47": {
+   "name": "47 anni"
+  },
+  "Y48": {
+   "name": "48 anni"
+  },
+  "Y49": {
+   "name": "49 anni"
+  },
+  "Y45-49": {
+   "name": "45-49 anni"
+  },
+  "Y40-49": {
+   "name": "40-49 anni"
+  },
+  "Y35-49": {
+   "name": "35-49 anni"
+  },
+  "Y30-49": {
+   "name": "30-49 anni"
+  },
+  "Y25-49": {
+   "name": "25-49 anni"
+  },
+  "Y15-49": {
+   "name": "15-49 anni"
+  },
+  "Y50": {
+   "name": "50 anni"
+  },
+  "Y51": {
+   "name": "51 anni"
+  },
+  "Y52": {
+   "name": "52 anni"
+  },
+  "Y53": {
+   "name": "53 anni"
+  },
+  "Y54": {
+   "name": "54 anni"
+  },
+  "Y50-54": {
+   "name": "50-54 anni"
+  },
+  "Y45-54": {
+   "name": "45-54 anni"
+  },
+  "Y35-54": {
+   "name": "35-54 anni"
+  },
+  "Y30-54": {
+   "name": "30-54 anni"
+  },
+  "Y55": {
+   "name": "55 anni"
+  },
+  "Y46-55": {
+   "name": "46-55 anni"
+  },
+  "Y41-55": {
+   "name": "41-55 anni"
+  },
+  "Y56": {
+   "name": "56 anni"
+  },
+  "Y57": {
+   "name": "57 anni"
+  },
+  "Y58": {
+   "name": "58 anni"
+  },
+  "Y59": {
+   "name": "59 anni"
+  },
+  "Y55-59": {
+   "name": "55-59 anni"
+  },
+  "Y50-59": {
+   "name": "50-59 anni"
+  },
+  "Y45-59": {
+   "name": "45-59 anni"
+  },
+  "Y60": {
+   "name": "60 anni"
+  },
+  "Y61": {
+   "name": "61 anni"
+  },
+  "Y62": {
+   "name": "62 anni"
+  },
+  "Y60-62": {
+   "name": "60-62 anni"
+  },
+  "Y15-62": {
+   "name": "15-62 anni"
+  },
+  "Y63": {
+   "name": "63 anni"
+  },
+  "Y64": {
+   "name": "64 anni"
+  },
+  "Y60-64": {
+   "name": "60-64 anni"
+  },
+  "Y55-64": {
+   "name": "55-64 anni"
+  },
+  "Y50-64": {
+   "name": "50-64 anni"
+  },
+  "Y45-64": {
+   "name": "45-64 anni"
+  },
+  "Y40-64": {
+   "name": "40-64 anni"
+  },
+  "Y35-64": {
+   "name": "35-64 anni"
+  },
+  "Y25-64": {
+   "name": "25-64 anni"
+  },
+  "Y20-64": {
+   "name": "20-64 anni"
+  },
+  "Y18-64": {
+   "name": "18-64 anni"
+  },
+  "Y15-64": {
+   "name": "15-64 anni"
+  },
+  "Y6-64": {
+   "name": "6-64 anni"
+  },
+  "Y65": {
+   "name": "65 anni"
+  },
+  "Y56-65": {
+   "name": "56-65 anni"
+  },
+  "Y66": {
+   "name": "66 anni"
+  },
+  "Y67": {
+   "name": "67 anni"
+  },
+  "Y68": {
+   "name": "68 anni"
+  },
+  "Y69": {
+   "name": "69 anni"
+  },
+  "Y65-69": {
+   "name": "65-69 anni"
+  },
+  "Y60-69": {
+   "name": "60-69 anni"
+  },
+  "Y70": {
+   "name": "70 anni"
+  },
+  "Y65-70": {
+   "name": "65-70 anni"
+  },
+  "Y16-70": {
+   "name": "16-70 anni"
+  },
+  "Y71": {
+   "name": "71 anni"
+  },
+  "Y72": {
+   "name": "72 anni"
+  },
+  "Y73": {
+   "name": "73 anni"
+  },
+  "Y74": {
+   "name": "74 anni"
+  },
+  "Y70-74": {
+   "name": "70-74 anni"
+  },
+  "Y65-74": {
+   "name": "65-74 anni"
+  },
+  "Y60-74": {
+   "name": "60-74 anni"
+  },
+  "Y55-74": {
+   "name": "55-74 anni"
+  },
+  "Y25-74": {
+   "name": "25-74 anni"
+  },
+  "Y15-74": {
+   "name": "15-74 anni"
+  },
+  "Y75": {
+   "name": "75 anni"
+  },
+  "Y76": {
+   "name": "76 anni"
+  },
+  "Y77": {
+   "name": "77 anni"
+  },
+  "Y78": {
+   "name": "78 anni"
+  },
+  "Y79": {
+   "name": "79 anni"
+  },
+  "Y75-79": {
+   "name": "75-79 anni"
+  },
+  "Y70-79": {
+   "name": "70-79 anni"
+  },
+  "Y80": {
+   "name": "80 anni"
+  },
+  "Y81": {
+   "name": "81 anni"
+  },
+  "Y82": {
+   "name": "82 anni"
+  },
+  "Y83": {
+   "name": "83 anni"
+  },
+  "Y84": {
+   "name": "84 anni"
+  },
+  "Y80-84": {
+   "name": "80-84 anni"
+  },
+  "Y75-84": {
+   "name": "75-84 anni"
+  },
+  "Y65-84": {
+   "name": "65-84 anni"
+  },
+  "Y85": {
+   "name": "85 anni"
+  },
+  "Y86": {
+   "name": "86 anni"
+  },
+  "Y87": {
+   "name": "87 anni"
+  },
+  "Y88": {
+   "name": "88 anni"
+  },
+  "Y89": {
+   "name": "89 anni"
+  },
+  "Y85-89": {
+   "name": "85-89 anni"
+  },
+  "Y80-89": {
+   "name": "80-89 anni"
+  },
+  "Y90": {
+   "name": "90 anni"
+  },
+  "Y91": {
+   "name": "91 anni"
+  },
+  "Y92": {
+   "name": "92 anni"
+  },
+  "Y93": {
+   "name": "93 anni"
+  },
+  "Y94": {
+   "name": "94 anni"
+  },
+  "Y90-94": {
+   "name": "90-94 anni"
+  },
+  "Y95": {
+   "name": "95 anni"
+  },
+  "Y96": {
+   "name": "96 anni"
+  },
+  "Y97": {
+   "name": "97 anni"
+  },
+  "Y98": {
+   "name": "98 anni"
+  },
+  "Y99": {
+   "name": "99 anni"
+  },
+  "Y95-99": {
+   "name": "95-99 anni"
+  },
+  "Y90-99": {
+   "name": "90-99 anni"
+  },
+  "Y100": {
+   "name": "100 anni"
+  },
+  "Y101": {
+   "name": "101 anni"
+  },
+  "Y102": {
+   "name": "102 anni"
+  },
+  "Y103": {
+   "name": "103 anni"
+  },
+  "Y104": {
+   "name": "104 anni"
+  },
+  "Y100-104": {
+   "name": "100-104 anni"
+  },
+  "Y105": {
+   "name": "105 anni"
+  },
+  "Y106": {
+   "name": "106 anni"
+  },
+  "Y107": {
+   "name": "107 anni"
+  },
+  "Y108": {
+   "name": "108 anni"
+  },
+  "Y109": {
+   "name": "109 anni"
+  },
+  "Y105-109": {
+   "name": "105-109 anni"
+  },
+  "Y110": {
+   "name": "110 anni"
+  },
+  "Y111": {
+   "name": "111 anni"
+  },
+  "Y112": {
+   "name": "112 anni"
+  },
+  "Y113": {
+   "name": "113 anni"
+  },
+  "Y114": {
+   "name": "114 anni"
+  },
+  "Y110-114": {
+   "name": "110-114 anni"
+  },
+  "Y115": {
+   "name": "115 anni"
+  },
+  "Y116": {
+   "name": "116 anni"
+  },
+  "Y117": {
+   "name": "117 anni"
+  },
+  "Y118": {
+   "name": "118 anni"
+  },
+  "Y119": {
+   "name": "119 anni"
+  },
+  "Y115-119": {
+   "name": "115-119 anni"
+  },
+  "Y_GE120": {
+   "name": "120 anni e più"
+  },
+  "Y_GE110": {
+   "name": "110 anni e più"
+  },
+  "Y_GE100": {
+   "name": "100 anni e più"
+  },
+  "Y_GE95": {
+   "name": "95 anni e più"
+  },
+  "Y_GE90": {
+   "name": "90 anni e più"
+  },
+  "Y_GE85": {
+   "name": "85 anni e più"
+  },
+  "Y_GE80": {
+   "name": "80 anni e più"
+  },
+  "Y_GE76": {
+   "name": "76 anni e più"
+  },
+  "Y_GE75": {
+   "name": "75 anni e più"
+  },
+  "Y_GE70": {
+   "name": "70 anni e più"
+  },
+  "Y_GE66": {
+   "name": "66 anni e più"
+  },
+  "Y_GE65": {
+   "name": "65 anni e più"
+  },
+  "Y_GE60": {
+   "name": "60 anni e più"
+  },
+  "Y_GE56": {
+   "name": "56 anni e più"
+  },
+  "Y_GE55": {
+   "name": "55 anni e più"
+  },
+  "Y_GE50": {
+   "name": "50 anni e più"
+  },
+  "Y_GE45": {
+   "name": "45 anni e più"
+  },
+  "Y_GE35": {
+   "name": "35 anni e più"
+  },
+  "Y_GE30": {
+   "name": "30 anni e più"
+  },
+  "Y_GE25": {
+   "name": "25 anni e più"
+  },
+  "Y_GE20": {
+   "name": "20 anni e più"
+  },
+  "Y_GE22": {
+   "name": "22 anni e più"
+  },
+  "Y_GE21": {
+   "name": "21 anni e più"
+  },
+  "Y_GE18": {
+   "name": "18 anni e più"
+  },
+  "Y_GE19": {
+   "name": "19 anni e più"
+  },
+  "Y_GE16": {
+   "name": "16 anni e più"
+  },
+  "Y_GE15": {
+   "name": "15 anni e più"
+  },
+  "Y_GE14": {
+   "name": "14 anni e più"
+  },
+  "Y_GE11": {
+   "name": "11 anni e più"
+  },
+  "Y_GE9": {
+   "name": "9 anni e più"
+  },
+  "Y_GE6": {
+   "name": "6 anni e più"
+  },
+  "Y_GE5": {
+   "name": "5 anni e più"
+  },
+  "Y_GE3": {
+   "name": "3 anni e più"
+  },
+  "Y_GE1": {
+   "name": "1 anno e più"
+  },
+  "Y_GE0": {
+   "name": "0 anni e più"
+  },
+  "UNK": {
+   "name": "imprecisata"
+  },
+  "NAP": {
+   "name": "non applicabile"
+  },
+  "NDIV": {
+   "name": "non ripartibili"
+  },
+  "TOTAL": {
+   "name": "totale"
+  },
+  "Y18-49": {
+   "name": "18-49 anni"
+  },
+  "UNAV": {
+   "name": "non disponibile"
+  },
+  "Y65-89": {
+   "name": "65-89 anni"
+  },
+  "Y50-89": {
+   "name": "50-89 anni"
+  },
+  "Y15-89": {
+   "name": "15-89 anni"
+  },
+  "Y50-74": {
+   "name": "50-74 anni"
+  },
+  "Y_UN40": {
+   "name": "fino a 40 anni"
+  },
+  "Y_GE41": {
+   "name": "41 anni e più"
+  },
+  "Y30-69": {
+   "name": "30-69 anni"
+  },
+  "Y70-84": {
+   "name": "70-84 anni"
+  },
+  "Y1-24": {
+   "name": "1-24 anni"
+  },
+  "Y_GE13": {
+   "name": "13 anni e più"
+  },
+  "Y9-12": {
+   "name": "9-12 anni"
+  },
+  "Y5-8": {
+   "name": "5-8 anni"
+  },
+  "Y_UN8": {
+   "name": "fino a 8 anni"
+  },
+  "Y9-16": {
+   "name": "9-16 anni"
+  },
+  "Y17-29": {
+   "name": "17-29 anni"
+  },
+  "D1-6": {
+   "name": "1-6 giorni"
+  },
+  "D7-29": {
+   "name": "7-29 giorni"
+  },
+  "M1-11": {
+   "name": "1-11 mesi"
+  },
+  "Y3-10": {
+   "name": "3-10 anni"
+  },
+  "Y11-19": {
+   "name": "11-19 anni"
+  },
+  "Y20-34": {
+   "name": "20-34 anni"
+  },
+  "Y35-59": {
+   "name": "35-59 anni"
+  }
+ }
+}
