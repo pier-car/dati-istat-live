@@ -1,0 +1,463 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:15:55Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_DURATA/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Durata",
+ "codes": {
+  "ABS": {
+   "name": "assenti"
+  },
+  "M_UN15": {
+   "name": "fino a 15 minuti"
+  },
+  "M16-30": {
+   "name": "16-30 minuti"
+  },
+  "M31-45": {
+   "name": "31-45 minuti"
+  },
+  "M46-60": {
+   "name": "46-60 minuti"
+  },
+  "M_GE61": {
+   "name": "61 minuti e più"
+  },
+  "H0": {
+   "name": "0 ore"
+  },
+  "H0-4": {
+   "name": "0-4 ore"
+  },
+  "H4-12": {
+   "name": "4-12 ore"
+  },
+  "H1-10": {
+   "name": "1-10 ore"
+  },
+  "H_UN11": {
+   "name": "fino a 11 ore"
+  },
+  "H11-15": {
+   "name": "11-15 ore"
+  },
+  "H11-25": {
+   "name": "11-25 ore"
+  },
+  "H12-24": {
+   "name": "12-24 ore"
+  },
+  "MORNING": {
+   "name": "mattino"
+  },
+  "AFTERNOON": {
+   "name": "pomeriggio"
+  },
+  "NIGHT": {
+   "name": "notte"
+  },
+  "H25-35": {
+   "name": "25-35 ore"
+  },
+  "H26-39": {
+   "name": "26-39 ore"
+  },
+  "H36-40": {
+   "name": "36-40 ore"
+  },
+  "H16-40": {
+   "name": "16-40 ore"
+  },
+  "H40": {
+   "name": "40 ore"
+  },
+  "H_GE41": {
+   "name": "41 ore e più"
+  },
+  "H_GE1": {
+   "name": "1 ora e più"
+  },
+  "D0-364": {
+   "name": "0-364 giorni"
+  },
+  "D1": {
+   "name": "1 giorno"
+  },
+  "D2-3": {
+   "name": "2-3 giorni"
+  },
+  "D1-3": {
+   "name": "1-3 giorni"
+  },
+  "D4-5": {
+   "name": "4-5 giorni"
+  },
+  "D6-10": {
+   "name": "6-10 giorni"
+  },
+  "D_UN10": {
+   "name": "fino a 10 giorni"
+  },
+  "D_UN14": {
+   "name": "fino a 14 giorni"
+  },
+  "D11-15": {
+   "name": "11-15 giorni"
+  },
+  "D11-20": {
+   "name": "11-20 giorni"
+  },
+  "D15-21": {
+   "name": "15-21 giorni"
+  },
+  "D16-30": {
+   "name": "16-30 giorni"
+  },
+  "D4-30": {
+   "name": "4-30 giorni"
+  },
+  "D21-30": {
+   "name": "21-30 giorni"
+  },
+  "D22-28": {
+   "name": "22-28 giorni"
+  },
+  "D_GE28": {
+   "name": "29 giorni e più"
+  },
+  "D31-50": {
+   "name": "31-50 giorni"
+  },
+  "D_UN50": {
+   "name": "fino a 50 giorni"
+  },
+  "D31-60": {
+   "name": "31-60 giorni"
+  },
+  "D_UN90": {
+   "name": "fino a 90 giorni"
+  },
+  "D51-100": {
+   "name": "51-100 giorni"
+  },
+  "D_GE91": {
+   "name": "91 giorni e più"
+  },
+  "D101-200": {
+   "name": "101-200 giorni"
+  },
+  "D201-250": {
+   "name": "201-250 giorni"
+  },
+  "D251-300": {
+   "name": "251-300 giorni"
+  },
+  "D201-300": {
+   "name": "201-300 giorni"
+  },
+  "D301-500": {
+   "name": "301-500 giorni"
+  },
+  "D201-200": {
+   "name": "201-300 giorni"
+  },
+  "D501-1000": {
+   "name": "501-1000 giorni"
+  },
+  "D1001-2500": {
+   "name": "1001-2500 giorni"
+  },
+  "D_GE2501": {
+   "name": "2501 giorni e più"
+  },
+  "D_GE301": {
+   "name": "301 giorni e più"
+  },
+  "D_GE61": {
+   "name": "61 giorni e più"
+  },
+  "D_GE1": {
+   "name": "1 giorno e più"
+  },
+  "W4": {
+   "name": "4 settimane"
+  },
+  "W_UN8": {
+   "name": "fino a 8 settimane"
+  },
+  "W9-10": {
+   "name": "9-10 settimane"
+  },
+  "W11-12": {
+   "name": "11-12 settimane"
+  },
+  "W13-15": {
+   "name": "13-15 settimane"
+  },
+  "W_GE13": {
+   "name": "13 settimane e più"
+  },
+  "W16-20": {
+   "name": "16-20 settimane"
+  },
+  "W21-25": {
+   "name": "21-25 settimane"
+  },
+  "M0": {
+   "name": "0 mesi"
+  },
+  "M_UN1": {
+   "name": "fino a un mese"
+  },
+  "M2-3": {
+   "name": "2-3 mesi"
+  },
+  "M1-3": {
+   "name": "1-3 mesi"
+  },
+  "M0-3": {
+   "name": "0-3 mesi"
+  },
+  "M_UN3": {
+   "name": "fino a 3 mesi"
+  },
+  "M1-5": {
+   "name": "1-5 mesi"
+  },
+  "M4-6": {
+   "name": "4-6 mesi"
+  },
+  "M2-6": {
+   "name": "2-6 mesi"
+  },
+  "M1D1-3": {
+   "name": "1 mese e 1 giorno - 3 mesi"
+  },
+  "M7-9": {
+   "name": "7-9 mesi"
+  },
+  "M_GE9": {
+   "name": "9 mesi e più"
+  },
+  "M7-11": {
+   "name": "7-11 mesi"
+  },
+  "M6-11": {
+   "name": "6-11 mesi"
+  },
+  "M_UN12": {
+   "name": "meno di 12 mesi"
+  },
+  "M12": {
+   "name": "12 mesi"
+  },
+  "M10-12": {
+   "name": "10-12 mesi"
+  },
+  "M3D1-6": {
+   "name": "3 mesi e 1 giorno - 6 mesi"
+  },
+  "M7-12": {
+   "name": "7-12 mesi"
+  },
+  "M4-12": {
+   "name": "4-12 mesi"
+  },
+  "M1-12": {
+   "name": "1-12 mesi"
+  },
+  "M_GE12": {
+   "name": "12 mesi e più"
+  },
+  "M0-12": {
+   "name": "0-12 mesi"
+  },
+  "M6D1-12": {
+   "name": "6 mesi e 1 giorno - 12 mesi"
+  },
+  "M6D1-9": {
+   "name": "6 mesi e 1 giorno - 9 mesi"
+  },
+  "M13-18": {
+   "name": "13-18 mesi"
+  },
+  "M19-24": {
+   "name": "19-24 mesi"
+  },
+  "Y_UN1": {
+   "name": "meno di 1 anno"
+  },
+  "Y1": {
+   "name": "1 anno"
+  },
+  "Y2": {
+   "name": "2 anni"
+  },
+  "M_GE25": {
+   "name": "25 mesi e più"
+  },
+  "Y1-2": {
+   "name": "1-2 anni"
+  },
+  "Y3": {
+   "name": "3 anni"
+  },
+  "Y3-4": {
+   "name": "3-4 anni"
+  },
+  "Y4-5": {
+   "name": "4-5 anni"
+  },
+  "Y5-9": {
+   "name": "5-9 anni"
+  },
+  "Y6-10": {
+   "name": "6-10 anni"
+  },
+  "Y_GE11": {
+   "name": "11 anni e più"
+  },
+  "Y_GE10": {
+   "name": "10 anni e più"
+  },
+  "Y_GE4": {
+   "name": "4 anni e più"
+  },
+  "Y1D1-2": {
+   "name": "1 anno e 1 giorno - 2 anni"
+  },
+  "Y_GE1": {
+   "name": "1 anno e più"
+  },
+  "Y1-5": {
+   "name": "1-5 anni"
+  },
+  "NSP": {
+   "name": "non indicato"
+  },
+  "Y2D1-3": {
+   "name": "2 anni e 1 giorno - 3 anni"
+  },
+  "NAP": {
+   "name": "non applicabile"
+  },
+  "Y3D1-5": {
+   "name": "3 anni e 1 giorno - 5 anni"
+  },
+  "Y4": {
+   "name": "4 anni"
+  },
+  "YGE3D1": {
+   "name": "3 anni e un giorno e più"
+  },
+  "Y5": {
+   "name": "5 anni"
+  },
+  "YGE5D1": {
+   "name": "5 anni e un giorno e più"
+  },
+  "Y5D1-10": {
+   "name": "5 anni e 1 giorno - 10 anni"
+  },
+  "Y6": {
+   "name": "6 anni"
+  },
+  "Y7": {
+   "name": "7 anni"
+  },
+  "Y8": {
+   "name": "8 anni"
+  },
+  "Y_GE8": {
+   "name": "8 anni e più"
+  },
+  "Y9": {
+   "name": "9 anni"
+  },
+  "Y10": {
+   "name": "10 anni"
+  },
+  "Y_GE10D1": {
+   "name": "10 anni e un giorno e più"
+  },
+  "Y11": {
+   "name": "11 anni"
+  },
+  "Y12": {
+   "name": "12 anni"
+  },
+  "Y13": {
+   "name": "13 anni"
+  },
+  "Y14": {
+   "name": "14 anni"
+  },
+  "Y15": {
+   "name": "15 anni"
+  },
+  "Y16": {
+   "name": "16 anni"
+  },
+  "Y17": {
+   "name": "17 anni"
+  },
+  "Y18": {
+   "name": "18 anni"
+  },
+  "Y19": {
+   "name": "19 anni"
+  },
+  "Y20_24": {
+   "name": "20-24 anni"
+  },
+  "Y_GE25": {
+   "name": "25 anni e più"
+  },
+  "NLONGT": {
+   "name": "con scadenza"
+  },
+  "LONGT": {
+   "name": "di lungo periodo"
+  },
+  "NKWNRM": {
+   "name": "non so, non ricorda"
+  },
+  "TOTALP": {
+   "name": "totale periodi"
+  },
+  "TOTAL": {
+   "name": "totale"
+  },
+  "D_UN30": {
+   "name": "fino a 30 giorni"
+  },
+  "D31-200": {
+   "name": "31-200 giorni"
+  },
+  "D_GE201": {
+   "name": "201 giorni e più"
+  },
+  "OCCAS": {
+   "name": "occasionale"
+  },
+  "M6-10": {
+   "name": "6-10 mesi"
+  },
+  "M11-15": {
+   "name": "11-15 mesi"
+  },
+  "M16-20": {
+   "name": "16-20 mesi"
+  },
+  "M21-30": {
+   "name": "21-30 mesi"
+  },
+  "M_GE31": {
+   "name": "31 mesi e più"
+  }
+ }
+}
