@@ -1,0 +1,603 @@
+{
+ "id": "istruzione",
+ "title": "Laureati",
+ "cards": [
+  {
+   "id": "istruzione-territorio",
+   "theme": "istruzione",
+   "themeTitle": "Laureati",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_2",
+    "name": "BES dei territori - Istruzione e formazione",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 1.5770925110132157,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Emilia-Romagna su Sicilia",
+   "title": "Emilia-Romagna contro Sicilia: 1,6 volte tanto",
+   "reading": "La quota di laureati fra i 25 e i 39 anni va da 22,7% in Sicilia a 35,8% in Emilia-Romagna (2025). Media italiana: 30,3%.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 29.0,
+     "aosta-valley": 29.6,
+     "liguria": 27.4,
+     "lombardy": 33.1,
+     "veneto": 33.3,
+     "friuli-venezia-giulia": 35.2,
+     "emilia-romagna": 35.8,
+     "trentino-south-tyrol": 28.3,
+     "tuscany": 31.5,
+     "umbria": 32.1,
+     "marche": 32.9,
+     "lazio": 35.4,
+     "abruzzo": 32.8,
+     "molise": 28.4,
+     "campania": 25.8,
+     "apulia": 27.0,
+     "basilicata": 28.8,
+     "calabria": 24.1,
+     "sicily": 22.7,
+     "sardinia": 22.8
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "legend": "La quota di laureati fra i 25 e i 39 anni",
+    "callouts": [
+     "emilia-romagna",
+     "sicily"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per la quota di laureati fra i 25 e i 39 anni (2025): massimo Emilia-Romagna 35,8%, minimo Sicilia 22,7%.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Emilia-Romagna",
+      "35,8%"
+     ],
+     [
+      "Lazio",
+      "35,4%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "35,2%"
+     ],
+     [
+      "Veneto",
+      "33,3%"
+     ],
+     [
+      "Lombardia",
+      "33,1%"
+     ],
+     [
+      "Marche",
+      "32,9%"
+     ],
+     [
+      "Abruzzo",
+      "32,8%"
+     ],
+     [
+      "Umbria",
+      "32,1%"
+     ],
+     [
+      "Toscana",
+      "31,5%"
+     ],
+     [
+      "Valle d'Aosta",
+      "29,6%"
+     ],
+     [
+      "Piemonte",
+      "29,0%"
+     ],
+     [
+      "Basilicata",
+      "28,8%"
+     ],
+     [
+      "Molise",
+      "28,4%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "28,3%"
+     ],
+     [
+      "Liguria",
+      "27,4%"
+     ],
+     [
+      "Puglia",
+      "27,0%"
+     ],
+     [
+      "Campania",
+      "25,8%"
+     ],
+     [
+      "Calabria",
+      "24,1%"
+     ],
+     [
+      "Sardegna",
+      "22,8%"
+     ],
+     [
+      "Sicilia",
+      "22,7%"
+     ],
+     [
+      "Italia",
+      "30,3%"
+     ]
+    ]
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2025"
+  },
+  {
+   "id": "istruzione-relazioni",
+   "theme": "istruzione",
+   "themeTitle": "Laureati",
+   "perspective": "relazioni",
+   "perspectiveLabel": "Relazioni",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_2",
+    "name": "BES dei territori - Istruzione e formazione",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 0.5953067858733231,
+   "valueFmt": {
+    "d": 2
+   },
+   "valueNote": "correlazione di Pearson (r)",
+   "title": "Laureati 25-39 anni e reddito pro capite vanno insieme?",
+   "reading": "Fra le regioni la correlazione è moderata (r = 0,60): dove uno è più alto, tende a esserlo anche l’altro. La regione più lontana dalla tendenza è Trentino-Alto Adige.",
+   "viz": {
+    "type": "scatter",
+    "xLabel": "Reddito pro capite",
+    "yLabel": "Laureati 25-39 anni",
+    "xFmt": {
+     "d": 0,
+     "u": " €"
+    },
+    "yFmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "fit": {
+     "slope": 0.0006104241019264017,
+     "intercept": 16.060290466633155
+    },
+    "points": [
+     {
+      "label": "Piemonte",
+      "x": 25426.1,
+      "y": 29.0,
+      "hl": false
+     },
+     {
+      "label": "Valle d'Aosta",
+      "x": 25749.7,
+      "y": 29.6,
+      "hl": false
+     },
+     {
+      "label": "Liguria",
+      "x": 25502.8,
+      "y": 27.4,
+      "hl": false
+     },
+     {
+      "label": "Lombardia",
+      "x": 28154.6,
+      "y": 33.1,
+      "hl": false
+     },
+     {
+      "label": "Veneto",
+      "x": 24652.0,
+      "y": 33.3,
+      "hl": false
+     },
+     {
+      "label": "Friuli-Venezia Giulia",
+      "x": 24781.9,
+      "y": 35.2,
+      "hl": false
+     },
+     {
+      "label": "Emilia-Romagna",
+      "x": 26684.1,
+      "y": 35.8,
+      "hl": false
+     },
+     {
+      "label": "Trentino-Alto Adige",
+      "x": 29344.7,
+      "y": 28.3,
+      "hl": true
+     },
+     {
+      "label": "Toscana",
+      "x": 24495.6,
+      "y": 31.5,
+      "hl": false
+     },
+     {
+      "label": "Umbria",
+      "x": 22524.8,
+      "y": 32.1,
+      "hl": false
+     },
+     {
+      "label": "Marche",
+      "x": 22488.6,
+      "y": 32.9,
+      "hl": false
+     },
+     {
+      "label": "Lazio",
+      "x": 24436.9,
+      "y": 35.4,
+      "hl": false
+     },
+     {
+      "label": "Abruzzo",
+      "x": 20309.4,
+      "y": 32.8,
+      "hl": false
+     },
+     {
+      "label": "Molise",
+      "x": 18660.5,
+      "y": 28.4,
+      "hl": false
+     },
+     {
+      "label": "Campania",
+      "x": 17177.0,
+      "y": 25.8,
+      "hl": false
+     },
+     {
+      "label": "Puglia",
+      "x": 17897.5,
+      "y": 27.0,
+      "hl": false
+     },
+     {
+      "label": "Basilicata",
+      "x": 17815.6,
+      "y": 28.8,
+      "hl": false
+     },
+     {
+      "label": "Calabria",
+      "x": 16795.9,
+      "y": 24.1,
+      "hl": true
+     },
+     {
+      "label": "Sicilia",
+      "x": 17402.2,
+      "y": 22.7,
+      "hl": false
+     },
+     {
+      "label": "Sardegna",
+      "x": 19869.4,
+      "y": 22.8,
+      "hl": false
+     }
+    ]
+   },
+   "alt": "Grafico a dispersione delle regioni: Reddito pro capite (asse orizzontale, 2024) e Laureati 25-39 anni (verticale, 2025), r = 0,60.",
+   "table": {
+    "head": [
+     "Regione",
+     "Reddito pro capite",
+     "Laureati 25-39 anni"
+    ],
+    "rows": [
+     [
+      "Piemonte",
+      "25.426 €",
+      "29,0%"
+     ],
+     [
+      "Valle d'Aosta",
+      "25.750 €",
+      "29,6%"
+     ],
+     [
+      "Liguria",
+      "25.503 €",
+      "27,4%"
+     ],
+     [
+      "Lombardia",
+      "28.155 €",
+      "33,1%"
+     ],
+     [
+      "Veneto",
+      "24.652 €",
+      "33,3%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "24.782 €",
+      "35,2%"
+     ],
+     [
+      "Emilia-Romagna",
+      "26.684 €",
+      "35,8%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "29.345 €",
+      "28,3%"
+     ],
+     [
+      "Toscana",
+      "24.496 €",
+      "31,5%"
+     ],
+     [
+      "Umbria",
+      "22.525 €",
+      "32,1%"
+     ],
+     [
+      "Marche",
+      "22.489 €",
+      "32,9%"
+     ],
+     [
+      "Lazio",
+      "24.437 €",
+      "35,4%"
+     ],
+     [
+      "Abruzzo",
+      "20.309 €",
+      "32,8%"
+     ],
+     [
+      "Molise",
+      "18.660 €",
+      "28,4%"
+     ],
+     [
+      "Campania",
+      "17.177 €",
+      "25,8%"
+     ],
+     [
+      "Puglia",
+      "17.898 €",
+      "27,0%"
+     ],
+     [
+      "Basilicata",
+      "17.816 €",
+      "28,8%"
+     ],
+     [
+      "Calabria",
+      "16.796 €",
+      "24,1%"
+     ],
+     [
+      "Sicilia",
+      "17.402 €",
+      "22,7%"
+     ],
+     [
+      "Sardegna",
+      "19.869 €",
+      "22,8%"
+     ]
+    ]
+   },
+   "method": "Correlazione di Pearson fra i valori regionali (Reddito pro capite: 2024; Laureati 25-39 anni: 2025) e retta dei minimi quadrati. Regione evidenziata = residuo con z-score più alto. Correlazione non è causalità.",
+   "period": "2025"
+  },
+  {
+   "id": "istruzione-tempo",
+   "theme": "istruzione",
+   "themeTitle": "Laureati",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_2",
+    "name": "BES dei territori - Istruzione e formazione",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 30.3,
+   "valueFmt": {
+    "d": 1,
+    "u": "%"
+   },
+   "valueNote": "2025",
+   "title": "La quota di laureati fra i 25 e i 39 anni: così basso non si vedeva dal 2023",
+   "reading": "La quota di laureati fra i 25 e i 39 anni è a 30,3% (2025). L'ultima volta che era a questo livello o più giù: 2023.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "series": [
+     {
+      "name": "La quota di laureati fra i 25 e i 39 anni",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        27.1
+       ],
+       [
+        1,
+        27.4
+       ],
+       [
+        2,
+        28.2
+       ],
+       [
+        3,
+        28.1
+       ],
+       [
+        4,
+        28.6
+       ],
+       [
+        5,
+        30.0
+       ],
+       [
+        6,
+        30.9
+       ],
+       [
+        7,
+        30.3
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 6,
+      "v": 30.9,
+      "label": "max 2024"
+     },
+     {
+      "i": 0,
+      "v": 27.1,
+      "label": "min 2018"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la quota di laureati fra i 25 e i 39 anni dal 2018 al 2025. Ultimo valore 30,3%; massimo 30,9% (2024), minimo 27,1% (2018).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La quota di laureati fra i 25 e i 39 anni"
+    ],
+    "rows": [
+     [
+      "2018",
+      "27,1%"
+     ],
+     [
+      "2019",
+      "27,4%"
+     ],
+     [
+      "2020",
+      "28,2%"
+     ],
+     [
+      "2021",
+      "28,1%"
+     ],
+     [
+      "2022",
+      "28,6%"
+     ],
+     [
+      "2023",
+      "30,0%"
+     ],
+     [
+      "2024",
+      "30,9%"
+     ],
+     [
+      "2025",
+      "30,3%"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2025"
+  }
+ ]
+}

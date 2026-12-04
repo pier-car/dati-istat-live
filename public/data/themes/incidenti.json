@@ -1,0 +1,881 @@
+{
+ "id": "incidenti",
+ "title": "Strade",
+ "cards": [
+  {
+   "id": "incidenti-tempo",
+   "theme": "incidenti",
+   "themeTitle": "Strade",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "41_287",
+    "name": "Indicatori di incidentalità stradale",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,41_287,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": null
+   },
+   "value": 1.61845,
+   "valueFmt": {
+    "d": 2
+   },
+   "valueNote": "2025",
+   "title": "Mai così in basso: l'indice di mortalità stradale (morti ogni 100 incidenti) al minimo storico",
+   "reading": "L'indice di mortalità stradale (morti ogni 100 incidenti) scende a 1,62 (2025): il valore più basso dal 2001, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2001",
+     "2002",
+     "2003",
+     "2004",
+     "2005",
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "fmt": {
+     "d": 2
+    },
+    "series": [
+     {
+      "name": "L'indice di mortalità stradale (morti ogni 100 incidenti)",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        2.6971
+       ],
+       [
+        1,
+        2.63
+       ],
+       [
+        2,
+        2.6016
+       ],
+       [
+        3,
+        2.5143
+       ],
+       [
+        4,
+        2.4241
+       ],
+       [
+        5,
+        2.3807
+       ],
+       [
+        6,
+        2.2224
+       ],
+       [
+        7,
+        2.1579
+       ],
+       [
+        8,
+        1.967
+       ],
+       [
+        9,
+        1.9315
+       ],
+       [
+        10,
+        1.8771
+       ],
+       [
+        11,
+        1.9939
+       ],
+       [
+        12,
+        1.8722
+       ],
+       [
+        13,
+        1.9098
+       ],
+       [
+        14,
+        1.964
+       ],
+       [
+        15,
+        1.8676
+       ],
+       [
+        16,
+        1.931
+       ],
+       [
+        17,
+        1.9322
+       ],
+       [
+        18,
+        1.8428
+       ],
+       [
+        19,
+        2.0246
+       ],
+       [
+        20,
+        1.893
+       ],
+       [
+        21,
+        1.9043
+       ],
+       [
+        22,
+        1.825
+       ],
+       [
+        23,
+        1.7478
+       ],
+       [
+        24,
+        1.6184
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 0,
+      "v": 2.69707,
+      "label": "max 2001"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: l'indice di mortalità stradale (morti ogni 100 incidenti) dal 2001 al 2025. Ultimo valore 1,62; massimo 2,70 (2001), minimo 1,62 (2025).",
+   "table": {
+    "head": [
+     "Periodo",
+     "L'indice di mortalità stradale (morti ogni 100 incidenti)"
+    ],
+    "rows": [
+     [
+      "2001",
+      "2,70"
+     ],
+     [
+      "2002",
+      "2,63"
+     ],
+     [
+      "2003",
+      "2,60"
+     ],
+     [
+      "2004",
+      "2,51"
+     ],
+     [
+      "2005",
+      "2,42"
+     ],
+     [
+      "2006",
+      "2,38"
+     ],
+     [
+      "2007",
+      "2,22"
+     ],
+     [
+      "2008",
+      "2,16"
+     ],
+     [
+      "2009",
+      "1,97"
+     ],
+     [
+      "2010",
+      "1,93"
+     ],
+     [
+      "2011",
+      "1,88"
+     ],
+     [
+      "2012",
+      "1,99"
+     ],
+     [
+      "2013",
+      "1,87"
+     ],
+     [
+      "2014",
+      "1,91"
+     ],
+     [
+      "2015",
+      "1,96"
+     ],
+     [
+      "2016",
+      "1,87"
+     ],
+     [
+      "2017",
+      "1,93"
+     ],
+     [
+      "2018",
+      "1,93"
+     ],
+     [
+      "2019",
+      "1,84"
+     ],
+     [
+      "2020",
+      "2,02"
+     ],
+     [
+      "2021",
+      "1,89"
+     ],
+     [
+      "2022",
+      "1,90"
+     ],
+     [
+      "2023",
+      "1,82"
+     ],
+     [
+      "2024",
+      "1,75"
+     ],
+     [
+      "2025",
+      "1,62"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2025"
+  },
+  {
+   "id": "incidenti-territorio",
+   "theme": "incidenti",
+   "themeTitle": "Strade",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "41_287",
+    "name": "Indicatori di incidentalità stradale",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,41_287,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": null
+   },
+   "value": 4.277948066733809,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Basilicata su Liguria",
+   "title": "Basilicata contro Liguria: 4,3 volte tanto",
+   "reading": "L'indice di mortalità stradale (morti ogni 100 incidenti) va da 0,91 in Liguria a 3,91 in Basilicata (2025). Media italiana: 1,62.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 1.8405,
+     "aosta-valley": 2.7356,
+     "liguria": 0.9135,
+     "lombardy": 1.1295,
+     "veneto": 1.9294,
+     "friuli-venezia-giulia": 2.0792,
+     "emilia-romagna": 1.5348,
+     "trentino-south-tyrol": 1.7253,
+     "tuscany": 1.2088,
+     "umbria": 1.5306,
+     "marche": 1.6693,
+     "lazio": 1.4335,
+     "abruzzo": 2.1852,
+     "molise": 3.0738,
+     "campania": 2.1418,
+     "apulia": 1.689,
+     "basilicata": 3.9078,
+     "calabria": 2.2267,
+     "sicily": 2.084,
+     "sardinia": 2.7594
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 2
+    },
+    "legend": "L'indice di mortalità stradale (morti ogni 100 incidenti)",
+    "callouts": [
+     "basilicata",
+     "liguria"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per l'indice di mortalità stradale (morti ogni 100 incidenti) (2025): massimo Basilicata 3,91, minimo Liguria 0,91.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Basilicata",
+      "3,91"
+     ],
+     [
+      "Molise",
+      "3,07"
+     ],
+     [
+      "Sardegna",
+      "2,76"
+     ],
+     [
+      "Valle d'Aosta",
+      "2,74"
+     ],
+     [
+      "Calabria",
+      "2,23"
+     ],
+     [
+      "Abruzzo",
+      "2,19"
+     ],
+     [
+      "Campania",
+      "2,14"
+     ],
+     [
+      "Sicilia",
+      "2,08"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "2,08"
+     ],
+     [
+      "Veneto",
+      "1,93"
+     ],
+     [
+      "Piemonte",
+      "1,84"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "1,73"
+     ],
+     [
+      "Puglia",
+      "1,69"
+     ],
+     [
+      "Marche",
+      "1,67"
+     ],
+     [
+      "Emilia-Romagna",
+      "1,53"
+     ],
+     [
+      "Umbria",
+      "1,53"
+     ],
+     [
+      "Lazio",
+      "1,43"
+     ],
+     [
+      "Toscana",
+      "1,21"
+     ],
+     [
+      "Lombardia",
+      "1,13"
+     ],
+     [
+      "Liguria",
+      "0,91"
+     ],
+     [
+      "Italia",
+      "1,62"
+     ]
+    ]
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2025"
+  },
+  {
+   "id": "incidenti-relazioni",
+   "theme": "incidenti",
+   "themeTitle": "Strade",
+   "perspective": "relazioni",
+   "perspectiveLabel": "Relazioni",
+   "source": {
+    "dataflow": "41_287",
+    "name": "Indicatori di incidentalità stradale",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,41_287,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": null
+   },
+   "value": 2.67068,
+   "valueFmt": {
+    "d": 2
+   },
+   "valueNote": "di distanza fra strade urbane e strade extraurbane",
+   "title": "Strade urbane e Strade extraurbane: la distanza si accorcia",
+   "reading": "L'indice di mortalità stradale (morti ogni 100 incidenti): strade urbane 0,94, strade extraurbane 3,61 (2025). Nel 2001 la distanza era 5,25, oggi è 2,67.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2001",
+     "2002",
+     "2003",
+     "2004",
+     "2005",
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "fmt": {
+     "d": 2
+    },
+    "series": [
+     {
+      "name": "Strade urbane",
+      "c": 1,
+      "pts": [
+       [
+        0,
+        1.6376
+       ],
+       [
+        1,
+        1.549
+       ],
+       [
+        2,
+        1.4243
+       ],
+       [
+        3,
+        1.395
+       ],
+       [
+        4,
+        1.4034
+       ],
+       [
+        5,
+        1.369
+       ],
+       [
+        6,
+        1.2827
+       ],
+       [
+        7,
+        1.2315
+       ],
+       [
+        8,
+        1.1557
+       ],
+       [
+        9,
+        1.1026
+       ],
+       [
+        10,
+        1.1107
+       ],
+       [
+        11,
+        1.1231
+       ],
+       [
+        12,
+        1.0452
+       ],
+       [
+        13,
+        1.1265
+       ],
+       [
+        14,
+        1.1513
+       ],
+       [
+        15,
+        1.1159
+       ],
+       [
+        16,
+        1.1245
+       ],
+       [
+        17,
+        1.1054
+       ],
+       [
+        18,
+        1.048
+       ],
+       [
+        19,
+        1.224
+       ],
+       [
+        20,
+        1.1392
+       ],
+       [
+        21,
+        1.0943
+       ],
+       [
+        22,
+        1.0893
+       ],
+       [
+        23,
+        1.0257
+       ],
+       [
+        24,
+        0.9362
+       ]
+      ]
+     },
+     {
+      "name": "Strade extraurbane",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        6.8849
+       ],
+       [
+        1,
+        6.1901
+       ],
+       [
+        2,
+        6.9593
+       ],
+       [
+        3,
+        6.6316
+       ],
+       [
+        4,
+        6.3791
+       ],
+       [
+        5,
+        6.0641
+       ],
+       [
+        6,
+        5.7909
+       ],
+       [
+        7,
+        5.7216
+       ],
+       [
+        8,
+        5.052
+       ],
+       [
+        9,
+        4.9768
+       ],
+       [
+        10,
+        4.7277
+       ],
+       [
+        11,
+        5.0335
+       ],
+       [
+        12,
+        4.6192
+       ],
+       [
+        13,
+        4.6347
+       ],
+       [
+        14,
+        4.6443
+       ],
+       [
+        15,
+        4.3766
+       ],
+       [
+        16,
+        4.6042
+       ],
+       [
+        17,
+        4.4072
+       ],
+       [
+        18,
+        4.2429
+       ],
+       [
+        19,
+        4.3531
+       ],
+       [
+        20,
+        4.1001
+       ],
+       [
+        21,
+        4.289
+       ],
+       [
+        22,
+        4.1229
+       ],
+       [
+        23,
+        3.972
+       ],
+       [
+        24,
+        3.6068
+       ]
+      ]
+     }
+    ]
+   },
+   "alt": "Due linee: l'indice di mortalità stradale (morti ogni 100 incidenti) per strade urbane e strade extraurbane dal 2001 al 2025.",
+   "table": {
+    "head": [
+     "Periodo",
+     "Strade urbane",
+     "Strade extraurbane"
+    ],
+    "rows": [
+     [
+      "2001",
+      "1,64",
+      "6,88"
+     ],
+     [
+      "2002",
+      "1,55",
+      "6,19"
+     ],
+     [
+      "2003",
+      "1,42",
+      "6,96"
+     ],
+     [
+      "2004",
+      "1,40",
+      "6,63"
+     ],
+     [
+      "2005",
+      "1,40",
+      "6,38"
+     ],
+     [
+      "2006",
+      "1,37",
+      "6,06"
+     ],
+     [
+      "2007",
+      "1,28",
+      "5,79"
+     ],
+     [
+      "2008",
+      "1,23",
+      "5,72"
+     ],
+     [
+      "2009",
+      "1,16",
+      "5,05"
+     ],
+     [
+      "2010",
+      "1,10",
+      "4,98"
+     ],
+     [
+      "2011",
+      "1,11",
+      "4,73"
+     ],
+     [
+      "2012",
+      "1,12",
+      "5,03"
+     ],
+     [
+      "2013",
+      "1,05",
+      "4,62"
+     ],
+     [
+      "2014",
+      "1,13",
+      "4,63"
+     ],
+     [
+      "2015",
+      "1,15",
+      "4,64"
+     ],
+     [
+      "2016",
+      "1,12",
+      "4,38"
+     ],
+     [
+      "2017",
+      "1,12",
+      "4,60"
+     ],
+     [
+      "2018",
+      "1,11",
+      "4,41"
+     ],
+     [
+      "2019",
+      "1,05",
+      "4,24"
+     ],
+     [
+      "2020",
+      "1,22",
+      "4,35"
+     ],
+     [
+      "2021",
+      "1,14",
+      "4,10"
+     ],
+     [
+      "2022",
+      "1,09",
+      "4,29"
+     ],
+     [
+      "2023",
+      "1,09",
+      "4,12"
+     ],
+     [
+      "2024",
+      "1,03",
+      "3,97"
+     ],
+     [
+      "2025",
+      "0,94",
+      "3,61"
+     ]
+    ]
+   },
+   "method": "Valori pubblicati da ISTAT per strade urbane e strade extraurbane; distanza = differenza assoluta nello stesso periodo. Strade extraurbane = 'altra strada' nella classificazione ISTAT (escluse le autostrade).",
+   "period": "2025"
+  }
+ ]
+}

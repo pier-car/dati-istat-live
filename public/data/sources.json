@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04",
- "requests": 16,
+ "requests": 14,
  "istat_unavailable": null,
  "sources": [
   {
@@ -17,6 +17,7 @@
    "status": "ok",
    "error": null,
    "provisional": false,
+   "estimated": false,
    "obs_status": [],
    "unit": null,
    "unit_mult": [],
@@ -54,19 +55,56 @@
    ]
   },
   {
+   "theme": "fiducia",
+   "title": "Fiducia",
+   "dataflow": "30_264",
+   "name": "Fiducia dei consumatori",
+   "frequency": "mensile",
+   "dimensions": "età, dati grezzi/destagionalizzati",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,30_264,1.0",
+   "updated": "2026-11",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "error",
+   "error": "solo 1 card valide",
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": null,
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "30_264",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Fiducia dei consumatori",
+     "dsd": "DCSC_FIDCONS",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/30_264/M.IT.COF_21_WE.N+Y.TOTAL+Y_UN29+Y_GE65.9.99.99",
+     "observations_in_response": 347,
+     "missing_values_dropped": 1,
+     "query": "italia",
+     "rows": 346,
+     "hash": "06cdd14301227cdc",
+     "fetched_at": "2026-12-04T11:51:58+00:00"
+    }
+   ]
+  },
+  {
    "theme": "giovani-lavoro",
    "title": "Giovani e lavoro",
    "dataflow": "151_874",
    "name": "Tasso di disoccupazione - dati mensili",
    "frequency": "mensile (Italia), annuale (regioni)",
-   "dimensions": "territorio, sesso, età 15-24",
+   "dimensions": "territorio, età 15-24",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,151_874,1.0",
    "updated": "2026-10",
    "fetched": "2026-12-04",
    "new_data_seen": null,
-   "status": "error",
-   "error": "solo 2 card valide",
+   "status": "ok",
+   "error": null,
    "provisional": false,
+   "estimated": false,
    "obs_status": [],
    "unit": null,
    "unit_mult": [],
@@ -78,13 +116,13 @@
      "name": "Tasso di disoccupazione  - dati mensili",
      "dsd": "DCCV_TAXDISOCCUMENS1",
      "dsd_version": "1.0",
-     "url": "https://esploradati.istat.it/SDMXWS/rest/data/151_874/M.IT.UNEM_R.Y.1+2+9.Y15-24.2026M12G2?startPeriod=2004-01",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/151_874/M.IT.UNEM_R.Y.9.Y15-24.2026M12G2?startPeriod=2004-01",
      "observations_in_response": 274,
      "missing_values_dropped": 0,
      "query": "italia",
      "rows": 274,
      "hash": "85ada4eeb2d300ea",
-     "fetched_at": "2026-12-04T11:40:34+00:00"
+     "fetched_at": "2026-12-04T11:52:15+00:00"
     },
     {
      "dataflow": "151_914",
@@ -93,13 +131,64 @@
      "name": "Tasso di  disoccupazione",
      "dsd": "DCCV_TAXDISOCCU1",
      "dsd_version": "1.0",
-     "url": "https://esploradati.istat.it/SDMXWS/rest/data/151_914/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.UNEM_R.9.Y15-24.99.TOTAL.TOTAL?startPeriod=2014",
-     "observations_in_response": 172,
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/151_914/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.UNEM_R.9.Y15-24.99.TOTAL.TOTAL?startPeriod=2018",
+     "observations_in_response": 168,
      "missing_values_dropped": 0,
      "query": "regioni",
-     "rows": 172,
-     "hash": "d2f1f2ef4fbabc6d",
-     "fetched_at": "2026-12-04T11:40:54+00:00"
+     "rows": 168,
+     "hash": "ccaf0f3d8b0ddd48",
+     "fetched_at": "2026-12-04T11:52:37+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "incidenti",
+   "title": "Strade",
+   "dataflow": "41_287",
+   "name": "Indicatori di incidentalità stradale",
+   "frequency": "annuale",
+   "dimensions": "territorio, tipo di strada",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,41_287,1.0",
+   "updated": "2025",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": null,
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "41_287",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Indicatori di incidentalità stradale",
+     "dsd": "DCIS_INDINCIDENT",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/41_287/A.IT.KILLEDINDX.1+2+3+9",
+     "observations_in_response": 100,
+     "missing_values_dropped": 0,
+     "query": "italia",
+     "rows": 100,
+     "hash": "56fb690f54967eac",
+     "fetched_at": "2026-12-04T11:52:56+00:00"
+    },
+    {
+     "dataflow": "41_287",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Indicatori di incidentalità stradale",
+     "dsd": "DCIS_INDINCIDENT",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/41_287/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.KILLEDINDX.9",
+     "observations_in_response": 524,
+     "missing_values_dropped": 0,
+     "query": "regioni",
+     "rows": 524,
+     "hash": "8103369642adbfdf",
+     "fetched_at": "2026-12-04T11:53:16+00:00"
     }
    ]
   },
@@ -109,14 +198,15 @@
    "dataflow": "167_745",
    "name": "Nic - mensili dal 2026 (base 2025)",
    "frequency": "mensile",
-   "dimensions": "territorio, tipo di misura, divisione di spesa (ECOICOP)",
+   "dimensions": "tipo di misura, divisione di spesa (ECOICOP)",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,167_745,1.0",
    "updated": "2026-11",
    "fetched": "2026-12-04",
    "new_data_seen": null,
-   "status": "error",
-   "error": "solo 1 card valide",
+   "status": "ok",
+   "error": null,
    "provisional": true,
+   "estimated": false,
    "obs_status": [
     {
      "code": "p",
@@ -148,28 +238,49 @@
      "name": "Nic - mensili dal 2026 (base 2025)",
      "dsd": "DCSP_NIC1B2025",
      "dsd_version": "1.0",
-     "url": "https://esploradati.istat.it/SDMXWS/rest/data/167_745/M.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2..7.00?startPeriod=2025-01",
-     "observations_in_response": 463,
-     "missing_values_dropped": 0,
-     "query": "regioni",
-     "rows": 463,
-     "hash": "48c80d16e31e3970",
-     "fetched_at": "2026-12-04T11:41:34+00:00"
-    },
-    {
-     "dataflow": "167_745",
-     "dataflow_version": "1.0",
-     "agency": "IT1",
-     "name": "Nic - mensili dal 2026 (base 2025)",
-     "dsd": "DCSP_NIC1B2025",
-     "dsd_version": "1.0",
-     "url": "https://esploradati.istat.it/SDMXWS/rest/data/167_745/M.IT..7.01+02+03+04+05+06+07+08+09+10+11+12?startPeriod=2025-01",
-     "observations_in_response": 276,
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/167_745/M.IT..7.01+04+07+11?startPeriod=2016-01",
+     "observations_in_response": 524,
      "missing_values_dropped": 0,
      "query": "divisioni",
-     "rows": 276,
-     "hash": "7274526502fed03e",
-     "fetched_at": "2026-12-04T11:41:55+00:00"
+     "rows": 524,
+     "hash": "06631ba755141504",
+     "fetched_at": "2026-12-04T11:53:41+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "istruzione",
+   "title": "Laureati",
+   "dataflow": "DF_BES_TERRIT_2",
+   "name": "BES dei territori - Istruzione e formazione",
+   "frequency": "annuale",
+   "dimensions": "territorio, sesso",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+   "updated": "2025",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Valori percentuali",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_2",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Istruzione e formazione",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_2/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_02.02IST003P-N22.F+M+T.2026",
+     "observations_in_response": 168,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 168,
+     "hash": "55ec392adee22fa2",
+     "fetched_at": "2026-12-04T11:54:04+00:00"
     }
    ]
   },
@@ -187,6 +298,7 @@
    "status": "ok",
    "error": null,
    "provisional": false,
+   "estimated": true,
    "obs_status": [
     {
      "code": "e",
@@ -225,6 +337,72 @@
      "rows": 504,
      "hash": "2c13c0ffabefa949",
      "fetched_at": "2026-12-04T11:42:46+00:00"
+    },
+    {
+     "dataflow": "25_326_DF_DCIS_FECONDITA1_5",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Tasso di fecondità totale per anno di evento e cittadinanza della madre",
+     "dsd": "DCIS_FECONDITA1",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/25_326_DF_DCIS_FECONDITA1_5/A.IT.TOTFERR.ITL+FRG.TOTAL",
+     "observations_in_response": 48,
+     "missing_values_dropped": 0,
+     "query": "cittadinanza",
+     "rows": 48,
+     "hash": "e6d9d91bdad29d87",
+     "fetched_at": "2026-12-04T11:54:19+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "neet",
+   "title": "Né studio né lavoro",
+   "dataflow": "172_931",
+   "name": "NEET (giovani non occupati e non in istruzione e formazione)",
+   "frequency": "annuale",
+   "dimensions": "territorio, sesso, età 15-34",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,172_931,1.0",
+   "updated": "2025",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": null,
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "172_931",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "NEET  (giovani non occupati e non in istruzione e formazione)",
+     "dsd": "DCCV_NEET1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/172_931/A.IT.NEET_I.1+2+9.Y15-34.99.TOT.99.TOTAL.TOT",
+     "observations_in_response": 24,
+     "missing_values_dropped": 0,
+     "query": "italia",
+     "rows": 24,
+     "hash": "881db944acbbbd90",
+     "fetched_at": "2026-12-04T11:54:42+00:00"
+    },
+    {
+     "dataflow": "172_931",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "NEET  (giovani non occupati e non in istruzione e formazione)",
+     "dsd": "DCCV_NEET1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/172_931/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.NEET_I.9.Y15-34.99.TOT.99.TOTAL.TOT",
+     "observations_in_response": 168,
+     "missing_values_dropped": 0,
+     "query": "regioni",
+     "rows": 168,
+     "hash": "177524096f2b1ee8",
+     "fetched_at": "2026-12-04T11:54:56+00:00"
     }
    ]
   },
@@ -242,6 +420,7 @@
    "status": "ok",
    "error": null,
    "provisional": true,
+   "estimated": false,
    "obs_status": [
     {
      "code": "p",
@@ -282,6 +461,7 @@
    "status": "ok",
    "error": null,
    "provisional": false,
+   "estimated": true,
    "obs_status": [
     {
      "code": "e",
@@ -324,6 +504,114 @@
    ]
   },
   {
+   "theme": "produzione-industriale",
+   "title": "Industria",
+   "dataflow": "115_333",
+   "name": "Indice della produzione industriale",
+   "frequency": "mensile",
+   "dimensions": "settore (Ateco), dati grezzi/corretti/destagionalizzati",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,115_333,1.0",
+   "updated": "2026-09",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": null,
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "115_333",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Indice della produzione industriale",
+     "dsd": "DCSC_INDXPRODIND_1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/115_333/M.IT.IND_PROD_21.N+W+Y.0020+0040+0050+0080+0090?startPeriod=2005-01",
+     "observations_in_response": 3915,
+     "missing_values_dropped": 0,
+     "query": "italia",
+     "rows": 3915,
+     "hash": "abbdf30038253b83",
+     "fetched_at": "2026-12-04T11:55:21+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "reddito",
+   "title": "Reddito",
+   "dataflow": "DF_BES_TERRIT_4",
+   "name": "BES dei territori - Benessere economico",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
+   "updated": "2024",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Euro",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_4",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Benessere economico",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_4/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_04.04BEC001P.T.2026",
+     "observations_in_response": 84,
+     "missing_values_dropped": 0,
+     "query": "regioni",
+     "rows": 84,
+     "hash": "cf501766260724f4",
+     "fetched_at": "2026-12-04T11:55:37+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "salute",
+   "title": "Morti evitabili",
+   "dataflow": "DF_BES_TERRIT_1",
+   "name": "BES dei territori - Salute",
+   "frequency": "annuale",
+   "dimensions": "territorio, sesso",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_1,1.0",
+   "updated": "2023",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "old",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Tassi standardizzati per 10.000 residenti",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_1",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Salute",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_1/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_01.01SAL020.F+M+T.2026",
+     "observations_in_response": 1260,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 1260,
+     "hash": "57822434a7ce44c3",
+     "fetched_at": "2026-12-04T11:55:56+00:00"
+    }
+   ]
+  },
+  {
    "theme": "speranza-di-vita",
    "title": "Speranza di vita",
    "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
@@ -337,6 +625,7 @@
    "status": "ok",
    "error": null,
    "provisional": false,
+   "estimated": true,
    "obs_status": [
     {
      "code": "e",
@@ -379,6 +668,47 @@
    ]
   },
   {
+   "theme": "stranieri",
+   "title": "Stranieri residenti",
+   "dataflow": "29_7",
+   "name": "Stranieri residenti al 1° gennaio",
+   "frequency": "annuale",
+   "dimensions": "territorio, sesso",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,29_7,1.0",
+   "updated": "2026",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": true,
+   "obs_status": [
+    {
+     "code": "e",
+     "label": "dato stimato"
+    }
+   ],
+   "unit": null,
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "29_7",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Stranieri residenti al 1° gennaio",
+     "dsd": "DCIS_POPSTRRES1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/29_7/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.JAN.1+2+9.TOTAL",
+     "observations_in_response": 504,
+     "missing_values_dropped": 0,
+     "query": "regioni",
+     "rows": 504,
+     "hash": "1776a7e384ffb878",
+     "fetched_at": "2026-12-04T11:56:41+00:00"
+    }
+   ]
+  },
+  {
    "theme": "vecchiaia",
    "title": "Un Paese che invecchia",
    "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
@@ -392,6 +722,7 @@
    "status": "ok",
    "error": null,
    "provisional": false,
+   "estimated": true,
    "obs_status": [
     {
      "code": "e",

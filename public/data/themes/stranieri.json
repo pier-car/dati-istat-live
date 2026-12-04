@@ -1,0 +1,619 @@
+{
+ "id": "stranieri",
+ "title": "Stranieri residenti",
+ "cards": [
+  {
+   "id": "stranieri-normalizzazioni",
+   "theme": "stranieri",
+   "themeTitle": "Stranieri residenti",
+   "perspective": "normalizzazioni",
+   "perspectiveLabel": "In proporzione",
+   "source": {
+    "dataflow": "29_7",
+    "name": "Stranieri residenti al 1° gennaio",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,29_7,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2026",
+    "provisional": false,
+    "estimated": true,
+    "unit": null
+   },
+   "value": 94.32066951385502,
+   "valueFmt": {
+    "d": 1
+   },
+   "valueNote": "ogni 1.000 abitanti, Italia",
+   "title": "Ogni 1.000 abitanti: Emilia-Romagna in testa, Sardegna in coda",
+   "reading": "In Italia 94,3 ogni 1.000 abitanti (2026). Si va da 37,2 in Sardegna a 128,8 in Emilia-Romagna.",
+   "viz": {
+    "type": "bars",
+    "fmt": {
+     "d": 1
+    },
+    "ref": {
+     "v": 94.3207,
+     "label": "Italia"
+    },
+    "items": [
+     {
+      "label": "Emilia-Romagna",
+      "v": 128.7896,
+      "hl": true
+     },
+     {
+      "label": "Lombardia",
+      "v": 124.935,
+      "hl": false
+     },
+     {
+      "label": "Toscana",
+      "v": 122.5627,
+      "hl": false
+     },
+     {
+      "label": "Lazio",
+      "v": 116.0724,
+      "hl": false
+     },
+     {
+      "label": "Liguria",
+      "v": 113.9837,
+      "hl": false
+     },
+     {
+      "label": "Piemonte",
+      "v": 108.6736,
+      "hl": false
+     },
+     {
+      "label": "Umbria",
+      "v": 108.2637,
+      "hl": false
+     },
+     {
+      "label": "Veneto",
+      "v": 106.0838,
+      "hl": false
+     },
+     {
+      "label": "Friuli-Venezia Giulia",
+      "v": 105.9878,
+      "hl": false
+     },
+     {
+      "label": "Trentino-Alto Adige",
+      "v": 100.7217,
+      "hl": false
+     },
+     {
+      "label": "Marche",
+      "v": 94.8054,
+      "hl": false
+     },
+     {
+      "label": "Valle d'Aosta",
+      "v": 75.02,
+      "hl": false
+     },
+     {
+      "label": "Abruzzo",
+      "v": 74.9498,
+      "hl": false
+     },
+     {
+      "label": "Calabria",
+      "v": 60.4425,
+      "hl": false
+     },
+     {
+      "label": "Basilicata",
+      "v": 53.6817,
+      "hl": false
+     },
+     {
+      "label": "Molise",
+      "v": 53.2454,
+      "hl": false
+     },
+     {
+      "label": "Campania",
+      "v": 52.8067,
+      "hl": false
+     },
+     {
+      "label": "Sicilia",
+      "v": 46.0109,
+      "hl": false
+     },
+     {
+      "label": "Puglia",
+      "v": 42.894,
+      "hl": false
+     },
+     {
+      "label": "Sardegna",
+      "v": 37.153,
+      "hl": true
+     }
+    ]
+   },
+   "alt": "Barre: il numero di stranieri residenti ogni 1.000 abitanti per regione (2026).",
+   "table": {
+    "head": [
+     "Regione",
+     "Ogni 1.000 ab."
+    ],
+    "rows": [
+     [
+      "Emilia-Romagna",
+      "128,8"
+     ],
+     [
+      "Lombardia",
+      "124,9"
+     ],
+     [
+      "Toscana",
+      "122,6"
+     ],
+     [
+      "Lazio",
+      "116,1"
+     ],
+     [
+      "Liguria",
+      "114,0"
+     ],
+     [
+      "Piemonte",
+      "108,7"
+     ],
+     [
+      "Umbria",
+      "108,3"
+     ],
+     [
+      "Veneto",
+      "106,1"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "106,0"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "100,7"
+     ],
+     [
+      "Marche",
+      "94,8"
+     ],
+     [
+      "Valle d'Aosta",
+      "75,0"
+     ],
+     [
+      "Abruzzo",
+      "74,9"
+     ],
+     [
+      "Calabria",
+      "60,4"
+     ],
+     [
+      "Basilicata",
+      "53,7"
+     ],
+     [
+      "Molise",
+      "53,2"
+     ],
+     [
+      "Campania",
+      "52,8"
+     ],
+     [
+      "Sicilia",
+      "46,0"
+     ],
+     [
+      "Puglia",
+      "42,9"
+     ],
+     [
+      "Sardegna",
+      "37,2"
+     ]
+    ]
+   },
+   "method": "Valore regionale diviso per la popolazione residente della regione (dataset popolazione ISTAT, ultimo anno disponibile), moltiplicato per 1.000. La media Italia è calcolata sulla somma delle regioni.",
+   "period": "2026"
+  },
+  {
+   "id": "stranieri-tempo",
+   "theme": "stranieri",
+   "themeTitle": "Stranieri residenti",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "29_7",
+    "name": "Stranieri residenti al 1° gennaio",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,29_7,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2026",
+    "provisional": false,
+    "estimated": true,
+    "unit": null
+   },
+   "value": 19.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 20"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "2019–2026: chi è cambiato di più",
+   "reading": "Dal 2019 al 2026 il numero di stranieri residenti è salito in 19 regioni su 20. Variazione massima: Lombardia (+126.970); minima: Umbria (−735).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2019",
+    "bLabel": "2026",
+    "fmt": {
+     "d": 0
+    },
+    "items": [
+     {
+      "label": "Lombardia",
+      "a": 1130587.0,
+      "b": 1257557.0
+     },
+     {
+      "label": "Toscana",
+      "a": 396301.0,
+      "b": 448484.0
+     },
+     {
+      "label": "Piemonte",
+      "a": 411083.0,
+      "b": 462407.0
+     },
+     {
+      "label": "Emilia-Romagna",
+      "a": 529580.0,
+      "b": 576592.0
+     },
+     {
+      "label": "Campania",
+      "a": 252228.0,
+      "b": 294065.0
+     },
+     {
+      "label": "Lazio",
+      "a": 626748.0,
+      "b": 662709.0
+     },
+     {
+      "label": "Basilicata",
+      "a": 22210.0,
+      "b": 28198.0
+     },
+     {
+      "label": "Calabria",
+      "a": 104735.0,
+      "b": 110463.0
+     },
+     {
+      "label": "Sardegna",
+      "a": 52246.0,
+      "b": 57754.0
+     },
+     {
+      "label": "Molise",
+      "a": 13297.0,
+      "b": 15225.0
+     },
+     {
+      "label": "Valle d'Aosta",
+      "a": 8084.0,
+      "b": 9194.0
+     },
+     {
+      "label": "Umbria",
+      "a": 92827.0,
+      "b": 92092.0
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: il numero di stranieri residenti per regione nel 2019 e nel 2026.",
+   "table": {
+    "head": [
+     "Regione",
+     "2019",
+     "2026"
+    ],
+    "rows": [
+     [
+      "Lombardia",
+      "1.130.587",
+      "1.257.557"
+     ],
+     [
+      "Toscana",
+      "396.301",
+      "448.484"
+     ],
+     [
+      "Piemonte",
+      "411.083",
+      "462.407"
+     ],
+     [
+      "Emilia-Romagna",
+      "529.580",
+      "576.592"
+     ],
+     [
+      "Campania",
+      "252.228",
+      "294.065"
+     ],
+     [
+      "Lazio",
+      "626.748",
+      "662.709"
+     ],
+     [
+      "Liguria",
+      "137.806",
+      "172.342"
+     ],
+     [
+      "Puglia",
+      "132.092",
+      "165.797"
+     ],
+     [
+      "Veneto",
+      "481.916",
+      "515.298"
+     ],
+     [
+      "Sicilia",
+      "187.543",
+      "219.711"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "105.902",
+      "126.496"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "95.459",
+      "109.869"
+     ],
+     [
+      "Abruzzo",
+      "84.611",
+      "94.978"
+     ],
+     [
+      "Marche",
+      "130.903",
+      "140.296"
+     ],
+     [
+      "Basilicata",
+      "22.210",
+      "28.198"
+     ],
+     [
+      "Calabria",
+      "104.735",
+      "110.463"
+     ],
+     [
+      "Sardegna",
+      "52.246",
+      "57.754"
+     ],
+     [
+      "Molise",
+      "13.297",
+      "15.225"
+     ],
+     [
+      "Valle d'Aosta",
+      "8.084",
+      "9.194"
+     ],
+     [
+      "Umbria",
+      "92.827",
+      "92.092"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2019 e 2026. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2026"
+  },
+  {
+   "id": "stranieri-persone",
+   "theme": "stranieri",
+   "themeTitle": "Stranieri residenti",
+   "perspective": "persone",
+   "perspectiveLabel": "Fra le persone",
+   "source": {
+    "dataflow": "29_7",
+    "name": "Stranieri residenti al 1° gennaio",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,29_7,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2026",
+    "provisional": false,
+    "estimated": true,
+    "unit": null
+   },
+   "value": 76663.0,
+   "valueFmt": {
+    "d": 0
+   },
+   "valueNote": "di distanza fra uomini e donne",
+   "title": "Uomini e Donne: la distanza si accorcia",
+   "reading": "Il numero di stranieri residenti: uomini 2.818.095, donne 2.741.432 (2026). Nel 2019 la distanza era 167.588, oggi è 76.663.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025",
+     "2026"
+    ],
+    "fmt": {
+     "d": 0
+    },
+    "series": [
+     {
+      "name": "Uomini",
+      "c": 1,
+      "pts": [
+       [
+        0,
+        2414285.0
+       ],
+       [
+        1,
+        2431678.0
+       ],
+       [
+        2,
+        2524644.0
+       ],
+       [
+        3,
+        2468202.0
+       ],
+       [
+        4,
+        2517539.0
+       ],
+       [
+        5,
+        2602650.0
+       ],
+       [
+        6,
+        2689622.0
+       ],
+       [
+        7,
+        2818095.0
+       ]
+      ]
+     },
+     {
+      "name": "Donne",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        2581873.0
+       ],
+       [
+        1,
+        2607959.0
+       ],
+       [
+        2,
+        2647250.0
+       ],
+       [
+        3,
+        2562514.0
+       ],
+       [
+        4,
+        2623802.0
+       ],
+       [
+        5,
+        2651008.0
+       ],
+       [
+        6,
+        2681629.0
+       ],
+       [
+        7,
+        2741432.0
+       ]
+      ]
+     }
+    ]
+   },
+   "alt": "Due linee: il numero di stranieri residenti per uomini e donne dal 2019 al 2026.",
+   "table": {
+    "head": [
+     "Periodo",
+     "Uomini",
+     "Donne"
+    ],
+    "rows": [
+     [
+      "2019",
+      "2.414.285",
+      "2.581.873"
+     ],
+     [
+      "2020",
+      "2.431.678",
+      "2.607.959"
+     ],
+     [
+      "2021",
+      "2.524.644",
+      "2.647.250"
+     ],
+     [
+      "2022",
+      "2.468.202",
+      "2.562.514"
+     ],
+     [
+      "2023",
+      "2.517.539",
+      "2.623.802"
+     ],
+     [
+      "2024",
+      "2.602.650",
+      "2.651.008"
+     ],
+     [
+      "2025",
+      "2.689.622",
+      "2.681.629"
+     ],
+     [
+      "2026",
+      "2.818.095",
+      "2.741.432"
+     ]
+    ]
+   },
+   "method": "Valori pubblicati da ISTAT per uomini e donne; distanza = differenza assoluta nello stesso periodo.",
+   "period": "2026"
+  }
+ ]
+}

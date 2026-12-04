@@ -1,0 +1,495 @@
+{
+ "id": "neet",
+ "title": "Né studio né lavoro",
+ "cards": [
+  {
+   "id": "neet-territorio",
+   "theme": "neet",
+   "themeTitle": "Né studio né lavoro",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "172_931",
+    "name": "NEET (giovani non occupati e non in istruzione e formazione)",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,172_931,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": null
+   },
+   "value": 3.590292916096618,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Sicilia su Trentino-Alto Adige",
+   "title": "Sicilia contro Trentino-Alto Adige: 3,6 volte tanto",
+   "reading": "La quota di giovani NEET (15-34 anni) va da 7,7% in Trentino-Alto Adige a 27,5% in Sicilia (2025). Media italiana: 15,6%.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 10.2679,
+     "aosta-valley": 9.0035,
+     "liguria": 14.6511,
+     "lombardy": 9.9068,
+     "veneto": 9.4454,
+     "friuli-venezia-giulia": 10.3191,
+     "emilia-romagna": 9.5641,
+     "trentino-south-tyrol": 7.6521,
+     "tuscany": 10.9966,
+     "umbria": 10.0238,
+     "marche": 11.6483,
+     "lazio": 15.6421,
+     "abruzzo": 15.828,
+     "molise": 16.0366,
+     "campania": 26.1131,
+     "apulia": 22.8254,
+     "basilicata": 18.9678,
+     "calabria": 24.2809,
+     "sicily": 27.4734,
+     "sardinia": 18.5012
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "legend": "La quota di giovani NEET (15-34 anni)",
+    "callouts": [
+     "sicily",
+     "trentino-south-tyrol"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per la quota di giovani NEET (15-34 anni) (2025): massimo Sicilia 27,5%, minimo Trentino-Alto Adige 7,7%.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Sicilia",
+      "27,5%"
+     ],
+     [
+      "Campania",
+      "26,1%"
+     ],
+     [
+      "Calabria",
+      "24,3%"
+     ],
+     [
+      "Puglia",
+      "22,8%"
+     ],
+     [
+      "Basilicata",
+      "19,0%"
+     ],
+     [
+      "Sardegna",
+      "18,5%"
+     ],
+     [
+      "Molise",
+      "16,0%"
+     ],
+     [
+      "Abruzzo",
+      "15,8%"
+     ],
+     [
+      "Lazio",
+      "15,6%"
+     ],
+     [
+      "Liguria",
+      "14,7%"
+     ],
+     [
+      "Marche",
+      "11,6%"
+     ],
+     [
+      "Toscana",
+      "11,0%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "10,3%"
+     ],
+     [
+      "Piemonte",
+      "10,3%"
+     ],
+     [
+      "Umbria",
+      "10,0%"
+     ],
+     [
+      "Lombardia",
+      "9,9%"
+     ],
+     [
+      "Emilia-Romagna",
+      "9,6%"
+     ],
+     [
+      "Veneto",
+      "9,4%"
+     ],
+     [
+      "Valle d'Aosta",
+      "9,0%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "7,7%"
+     ],
+     [
+      "Italia",
+      "15,6%"
+     ]
+    ]
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2025"
+  },
+  {
+   "id": "neet-persone",
+   "theme": "neet",
+   "themeTitle": "Né studio né lavoro",
+   "perspective": "persone",
+   "perspectiveLabel": "Fra le persone",
+   "source": {
+    "dataflow": "172_931",
+    "name": "NEET (giovani non occupati e non in istruzione e formazione)",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,172_931,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": null
+   },
+   "value": 6.712315,
+   "valueFmt": {
+    "d": 1,
+    "u": " punti"
+   },
+   "valueNote": "di distanza fra ragazzi e ragazze",
+   "title": "Ragazzi e Ragazze: la distanza si accorcia",
+   "reading": "La quota di giovani NEET (15-34 anni): ragazzi 12,3%, ragazze 19,1% (2025). Nel 2018 la distanza era 7,8 punti, oggi è 6,7 punti.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "series": [
+     {
+      "name": "Ragazzi",
+      "c": 1,
+      "pts": [
+       [
+        0,
+        20.7587
+       ],
+       [
+        1,
+        19.8539
+       ],
+       [
+        2,
+        21.5376
+       ],
+       [
+        3,
+        20.4869
+       ],
+       [
+        4,
+        17.111
+       ],
+       [
+        5,
+        14.5207
+       ],
+       [
+        6,
+        14.1951
+       ],
+       [
+        7,
+        12.3401
+       ]
+      ]
+     },
+     {
+      "name": "Ragazze",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        28.5904
+       ],
+       [
+        1,
+        27.6064
+       ],
+       [
+        2,
+        29.6703
+       ],
+       [
+        3,
+        28.5709
+       ],
+       [
+        4,
+        24.6989
+       ],
+       [
+        5,
+        21.7542
+       ],
+       [
+        6,
+        20.6481
+       ],
+       [
+        7,
+        19.0525
+       ]
+      ]
+     }
+    ]
+   },
+   "alt": "Due linee: la quota di giovani NEET (15-34 anni) per ragazzi e ragazze dal 2018 al 2025.",
+   "table": {
+    "head": [
+     "Periodo",
+     "Ragazzi",
+     "Ragazze"
+    ],
+    "rows": [
+     [
+      "2018",
+      "20,8%",
+      "28,6%"
+     ],
+     [
+      "2019",
+      "19,9%",
+      "27,6%"
+     ],
+     [
+      "2020",
+      "21,5%",
+      "29,7%"
+     ],
+     [
+      "2021",
+      "20,5%",
+      "28,6%"
+     ],
+     [
+      "2022",
+      "17,1%",
+      "24,7%"
+     ],
+     [
+      "2023",
+      "14,5%",
+      "21,8%"
+     ],
+     [
+      "2024",
+      "14,2%",
+      "20,6%"
+     ],
+     [
+      "2025",
+      "12,3%",
+      "19,1%"
+     ]
+    ]
+   },
+   "method": "Valori pubblicati da ISTAT per ragazzi e ragazze; distanza = differenza assoluta nello stesso periodo.",
+   "period": "2025"
+  },
+  {
+   "id": "neet-tempo",
+   "theme": "neet",
+   "themeTitle": "Né studio né lavoro",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "172_931",
+    "name": "NEET (giovani non occupati e non in istruzione e formazione)",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,172_931,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": null
+   },
+   "value": 15.581164,
+   "valueFmt": {
+    "d": 1,
+    "u": "%"
+   },
+   "valueNote": "2025",
+   "title": "Mai così in basso: la quota di giovani NEET (15-34 anni) al minimo storico",
+   "reading": "La quota di giovani NEET (15-34 anni) scende a 15,6% (2025): il valore più basso dal 2018, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "series": [
+     {
+      "name": "La quota di giovani NEET (15-34 anni)",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        24.5926
+       ],
+       [
+        1,
+        23.6448
+       ],
+       [
+        2,
+        25.5129
+       ],
+       [
+        3,
+        24.4306
+       ],
+       [
+        4,
+        20.8055
+       ],
+       [
+        5,
+        18.0354
+       ],
+       [
+        6,
+        17.3234
+       ],
+       [
+        7,
+        15.5812
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 2,
+      "v": 25.512884,
+      "label": "max 2020"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la quota di giovani NEET (15-34 anni) dal 2018 al 2025. Ultimo valore 15,6%; massimo 25,5% (2020), minimo 15,6% (2025).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La quota di giovani NEET (15-34 anni)"
+    ],
+    "rows": [
+     [
+      "2018",
+      "24,6%"
+     ],
+     [
+      "2019",
+      "23,6%"
+     ],
+     [
+      "2020",
+      "25,5%"
+     ],
+     [
+      "2021",
+      "24,4%"
+     ],
+     [
+      "2022",
+      "20,8%"
+     ],
+     [
+      "2023",
+      "18,0%"
+     ],
+     [
+      "2024",
+      "17,3%"
+     ],
+     [
+      "2025",
+      "15,6%"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2025"
+  }
+ ]
+}

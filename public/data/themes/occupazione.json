@@ -18,6 +18,7 @@
     "status": "ok",
     "last_period": "2026-10",
     "provisional": true,
+    "estimated": false,
     "unit": null
    },
    "value": 63.035964,
@@ -26,8 +27,8 @@
     "u": "%"
    },
    "valueNote": "ottobre 2026",
-   "title": "Il tasso di occupazione 15-64 anni: così alto non si vedeva dal 2026",
-   "reading": "Il tasso di occupazione 15-64 anni è a 63,0% (ottobre 2026). L'ultima volta che era a questo livello o più su: giugno 2026.",
+   "title": "Il tasso di occupazione 15-64 anni: 63,0% a ottobre 2026",
+   "reading": "Il tasso di occupazione 15-64 anni è a 63,0% (ottobre 2026). Dal gennaio 2004 il massimo è stato 63,1% (aprile 2026), il minimo 54,7% (settembre 2013).",
    "viz": {
     "type": "line",
     "periods": [
@@ -2551,16 +2552,17 @@
     "status": "ok",
     "last_period": "2026-10",
     "provisional": true,
+    "estimated": false,
     "unit": null
    },
    "value": 17.626416000000006,
    "valueFmt": {
     "d": 1,
-    "u": "%"
+    "u": " punti"
    },
    "valueNote": "di distanza fra uomini e donne",
    "title": "Uomini e Donne: la distanza si accorcia",
-   "reading": "Il tasso di occupazione 15-64 anni: uomini 71,8%, donne 54,2% (ottobre 2026). Nel gennaio 2004 la distanza era 24,4%, oggi è 17,6%.",
+   "reading": "Il tasso di occupazione 15-64 anni: uomini 71,8%, donne 54,2% (ottobre 2026). Nel gennaio 2004 la distanza era 24,4 punti, oggi è 17,6 punti.",
    "viz": {
     "type": "line",
     "periods": [
@@ -6449,6 +6451,7 @@
     "status": "ok",
     "last_period": "2026-10",
     "provisional": true,
+    "estimated": false,
     "unit": null
    },
    "value": 65.17587580707072,

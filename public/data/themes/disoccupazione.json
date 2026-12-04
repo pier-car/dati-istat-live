@@ -18,6 +18,7 @@
     "status": "ok",
     "last_period": "2026-10",
     "provisional": false,
+    "estimated": false,
     "unit": null
    },
    "value": 6.452209,
@@ -26,8 +27,8 @@
     "u": "%"
    },
    "valueNote": "ottobre 2026",
-   "title": "Il tasso di disoccupazione: così alto non si vedeva dal 2025",
-   "reading": "Il tasso di disoccupazione è a 6,5% (ottobre 2026). L'ultima volta che era a questo livello o più su: maggio 2025.",
+   "title": "Il tasso di disoccupazione: 6,5% a ottobre 2026",
+   "reading": "Il tasso di disoccupazione è a 6,5% (ottobre 2026). Dal gennaio 2004 il massimo è stato 13,1% (novembre 2014), il minimo 5,5% (gennaio 2026).",
    "viz": {
     "type": "line",
     "periods": [
@@ -2551,17 +2552,18 @@
     "status": "ok",
     "last_period": "2026-10",
     "provisional": false,
+    "estimated": false,
     "unit": null
    },
    "value": -7.336867800605865,
    "valueFmt": {
     "d": 1,
-    "u": "%",
+    "u": " punti",
     "sign": true
    },
    "valueNote": "Nord meno Mezzogiorno",
    "title": "Nord 3,8%, Mezzogiorno 11,2%: la classifica regione per regione",
-   "reading": "In testa Campania, in fondo Trentino-Alto Adige. Fra Nord e Mezzogiorno ci sono 7,3% di differenza (2025).",
+   "reading": "In testa Campania, in fondo Trentino-Alto Adige. Fra Nord e Mezzogiorno ci sono 7,3 punti di differenza (2025).",
    "viz": {
     "type": "bars",
     "fmt": {
@@ -2787,16 +2789,17 @@
     "status": "ok",
     "last_period": "2026-10",
     "provisional": false,
+    "estimated": false,
     "unit": null
    },
    "value": 1.3833380000000002,
    "valueFmt": {
     "d": 1,
-    "u": "%"
+    "u": " punti"
    },
    "valueNote": "di distanza fra uomini e donne",
    "title": "Uomini e Donne: la distanza si accorcia",
-   "reading": "Il tasso di disoccupazione: uomini 5,9%, donne 7,2% (ottobre 2026). Nel gennaio 2004 la distanza era 4,8%, oggi è 1,4%.",
+   "reading": "Il tasso di disoccupazione: uomini 5,9%, donne 7,2% (ottobre 2026). Nel gennaio 2004 la distanza era 4,8 punti, oggi è 1,4 punti.",
    "viz": {
     "type": "line",
     "periods": [

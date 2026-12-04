@@ -18,6 +18,7 @@
     "status": "ok",
     "last_period": "2026",
     "provisional": false,
+    "estimated": true,
     "unit": null
    },
    "value": 3.0,
@@ -227,6 +228,7 @@
     "status": "ok",
     "last_period": "2026",
     "provisional": false,
+    "estimated": true,
     "unit": null
    },
    "value": 82.13272516604925,
@@ -235,7 +237,7 @@
     "u": " volte"
    },
    "valueNote": "Lombardia su Valle d'Aosta",
-   "title": "Lombardia contro Valle d'Aosta: 82,1 volte tanto",
+   "title": "Dove vive l'Italia: Lombardia la regione più popolosa, Valle d'Aosta la meno",
    "reading": "La popolazione residente va da 122.554 in Valle d'Aosta a 10.065.694 in Lombardia (2026). Media italiana: 58.942.828.",
    "viz": {
     "type": "map",
@@ -404,6 +406,7 @@
     "status": "ok",
     "last_period": "2026",
     "provisional": false,
+    "estimated": true,
     "unit": null
    },
    "value": 27.0,
