@@ -625,7 +625,8 @@ def _check(card: dict) -> None:
             raise Skip(f"{k} non valido")
 
 
-def build_cards(cfg: dict, data: dict, all_data: dict, source: dict, configs: dict | None = None) -> list[dict]:
+def build_cards(cfg: dict, data: dict, all_data: dict, source: dict, configs: dict | None = None,
+                query_sources: dict | None = None) -> list[dict]:
     configs = configs or {}
     ctx = {"population": population_weights(all_data, configs), "all_data": all_data, "configs": configs}
     out = []
@@ -645,7 +646,7 @@ def build_cards(cfg: dict, data: dict, all_data: dict, source: dict, configs: di
             "id": f"{cfg['id']}-{spec.get('slug', persp)}",
             "theme": cfg["id"], "themeTitle": cfg["title"],
             "perspective": persp, "perspectiveLabel": PERSPECTIVE_LABEL[persp],
-            "source": source,
+            "source": (query_sources or {}).get(spec.get("query", next(iter(cfg["queries"]))), source),
             **res,
         }
         if spec.get("method_note"):

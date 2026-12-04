@@ -1,0 +1,37 @@
+title = "Speranza di vita"
+dataflow = "22_293_DF_DCIS_INDDEMOG1_1"
+name = "Indicatori demografici"
+frequency = "annuale"
+dimensions = "territorio, sesso"
+soggetto = "la speranza di vita alla nascita"
+freq = "A"
+fmt = { d = 1, u = " anni" }
+
+[queries.italia]
+filters = { FREQ = "A", REF_AREA = "IT", DATA_TYPE = ["LIFEEXP0T", "LIFEEXP0M", "LIFEEXP0F"] }
+
+[queries.regioni]
+filters = { FREQ = "A", REF_AREA = "@regioni", DATA_TYPE = "LIFEEXP0T" }
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+query = "italia"
+filter = { DATA_TYPE = "LIFEEXP0T" }
+good = "up"
+
+[[cards]]
+kind = "split"
+perspective = "persone"
+query = "italia"
+split_dim = "DATA_TYPE"
+a = "LIFEEXP0M"
+a_label = "Uomini"
+b = "LIFEEXP0F"
+b_label = "Donne"
+
+[[cards]]
+kind = "ranking"
+perspective = "territorio"
+query = "regioni"
+aggregate = "mean"

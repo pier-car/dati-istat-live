@@ -23,7 +23,8 @@ from pathlib import Path
 
 DROP_COLS = {"DATAFLOW", "STRUCTURE", "STRUCTURE_ID", "ACTION"}
 # attributi SDMX conservati quando presenti nella risposta
-KEEP_ATTRS = {"OBS_STATUS", "UNIT_MEASURE", "UNIT_MULT", "CONF_STATUS", "BASE_PER", "DECIMALS"}
+# (le DSD ISTAT usano UNIT_MEAS; UNIT_MEASURE è il nome SDMX standard)
+KEEP_ATTRS = {"OBS_STATUS", "UNIT_MEAS", "UNIT_MEASURE", "UNIT_MULT", "CONF_STATUS", "BASE_PER", "DECIMALS"}
 
 
 def normalize(rows: list[dict], dims: list[str]) -> list[dict]:
@@ -44,7 +45,7 @@ def summarize(rows: list[dict]) -> dict:
     periods = sorted({r["TIME_PERIOD"] for r in rows})
     last = periods[-1] if periods else None
     status_last = sorted({r["OBS_STATUS"] for r in rows if r["TIME_PERIOD"] == last and r.get("OBS_STATUS")})
-    units = sorted({r["UNIT_MEASURE"] for r in rows if r.get("UNIT_MEASURE")})
+    units = sorted({r.get("UNIT_MEAS") or r["UNIT_MEASURE"] for r in rows if r.get("UNIT_MEAS") or r.get("UNIT_MEASURE")})
     mult = sorted({r["UNIT_MULT"] for r in rows if r.get("UNIT_MULT")})
     return {"rows": len(rows), "first_period": periods[0] if periods else None, "last_period": last,
             "obs_status_last_period": status_last, "unit_measure": units, "unit_mult": mult}

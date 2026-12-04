@@ -1,0 +1,40 @@
+title = "Nascite"
+dataflow = "22_293_DF_DCIS_INDDEMOG1_1"
+name = "Indicatori demografici"
+frequency = "annuale"
+dimensions = "territorio, indicatore"
+soggetto = "il numero medio di figli per donna"
+freq = "A"
+fmt = { d = 2 }
+
+[queries.italia]
+filters = { FREQ = "A", REF_AREA = "IT", DATA_TYPE = "TFR" }
+
+[queries.regioni]
+filters = { FREQ = "A", REF_AREA = "@regioni", DATA_TYPE = "TFR" }
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+query = "italia"
+filter = { DATA_TYPE = "TFR" }
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+query = "regioni"
+filter = { DATA_TYPE = "TFR" }
+aggregate = "mean"
+
+[[cards]]
+kind = "change"
+perspective = "disuguaglianza"
+query = "regioni"
+filter = { DATA_TYPE = "TFR" }
+years_back = 10
+
+[[cards]]
+kind = "projection"
+perspective = "proiezioni"
+query = "italia"
+filter = { DATA_TYPE = "TFR" }
