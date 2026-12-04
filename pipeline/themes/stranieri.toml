@@ -1,0 +1,38 @@
+title = "Stranieri residenti"
+dataflow = "29_7"
+name = "Stranieri residenti al 1° gennaio"
+frequency = "annuale"
+dimensions = "territorio, sesso"
+soggetto = "il numero di stranieri residenti"
+freq = "A"
+fmt = { d = 0 }
+
+[queries.regioni]
+filters = { FREQ = "A", REF_AREA = "@regioni", DATA_TYPE = "JAN", SEX = ["1", "2", "9"], AGE = "TOTAL" }
+
+[[cards]]
+kind = "per_capita"
+perspective = "normalizzazioni"
+filter = { SEX = "9" }
+per = 1000
+
+[[cards]]
+kind = "change"
+perspective = "tempo"
+filter = { SEX = "9" }
+years_back = 7
+
+[[cards]]
+kind = "split"
+perspective = "persone"
+filter = { REF_AREA = "IT" }
+split_dim = "SEX"
+a = "1"
+a_label = "Uomini"
+b = "2"
+b_label = "Donne"
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+filter = { SEX = "9" }

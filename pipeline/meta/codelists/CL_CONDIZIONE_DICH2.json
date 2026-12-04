@@ -1,0 +1,79 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:33:18Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_CONDIZIONE_DICH2/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Condizione dichiarata",
+ "codes": {
+  "1": {
+   "name": "occupato"
+  },
+  "1A": {
+   "name": "indipendente",
+   "parent": "1"
+  },
+  "1A1": {
+   "name": "imprenditore e libero professionista",
+   "parent": "1A"
+  },
+  "1AB": {
+   "name": "lavoratore in proprio",
+   "parent": "1A"
+  },
+  "1A_OTH": {
+   "name": "altro indipendente",
+   "parent": "1A"
+  },
+  "1B": {
+   "name": "dipendente",
+   "parent": "1"
+  },
+  "1B1": {
+   "name": "dirigente, quadro e impiegato",
+   "parent": "1B"
+  },
+  "1B2": {
+   "name": "operaio e assimilato",
+   "parent": "1B"
+  },
+  "2": {
+   "name": "non occupato"
+  },
+  "2A": {
+   "name": "ritirato dal lavoro",
+   "parent": "2"
+  },
+  "2B": {
+   "name": "in cerca di occupazione",
+   "parent": "2"
+  },
+  "2C": {
+   "name": "in altra condizione",
+   "parent": "2"
+  },
+  "2D": {
+   "name": "in altra condizione, disoccupati, in cerca di prima occupazione, casalinghe, studenti, inabile al lavoro, pensionato, in servizio di leva o in servizio civile",
+   "parent": "2"
+  },
+  "2D2": {
+   "name": "inattivo",
+   "parent": "2"
+  },
+  "2D1": {
+   "name": "disoccupato"
+  },
+  "2D3": {
+   "name": "nessuna esperienza precedente"
+  },
+  "3": {
+   "name": "diverso da occupato o ritirato dal lavoro"
+  },
+  "99": {
+   "name": "totale"
+  }
+ }
+}

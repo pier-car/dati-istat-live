@@ -1,0 +1,238 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:28:58Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_HEALTHSTAT_NOTE/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Mortalità per territorio di evento - Note",
+ "codes": {
+  "AGGREGATI_CLINICI__065_N1": {
+   "name": "La diagnosi può far riferimento a problemi di salute insorti precedentemente al ricovero."
+  },
+  "AGGREGATI_CLINICI__066_N1": {
+   "name": "La diagnosi può far riferimento a problemi di salute insorti precedentemente al ricovero."
+  },
+  "AGGREGATI_CLINICI__067_N1": {
+   "name": "La diagnosi può far riferimento a problemi di salute insorti precedentemente al ricovero."
+  },
+  "AGGREGATI_CLINICI__068_N1": {
+   "name": "La diagnosi può far riferimento a problemi di salute insorti precedentemente al ricovero."
+  },
+  "AGGREGATI_CLINICI__069_N1": {
+   "name": "La diagnosi può far riferimento a problemi di salute insorti precedentemente al ricovero."
+  },
+  "AGGREGATI_CLINICI__070_N1": {
+   "name": "La diagnosi può far riferimento a problemi di salute insorti precedentemente al ricovero."
+  },
+  "AGGREGATI_CLINICI__071_N1": {
+   "name": "La diagnosi può far riferimento a problemi di salute insorti precedentemente al ricovero."
+  },
+  "AGGREGATI_CLINICI__072_N1": {
+   "name": "La diagnosi può far riferimento a problemi di salute insorti precedentemente al ricovero."
+  },
+  "AGGREGATI_CLINICI__073_N1": {
+   "name": "La diagnosi può far riferimento a problemi di salute insorti precedentemente al ricovero."
+  },
+  "AGGREGATI_CLINICI__074_N1": {
+   "name": "La diagnosi può far riferimento a problemi di salute insorti precedentemente al ricovero."
+  },
+  "AGGREGATI_CLINICI__075_N1": {
+   "name": "La diagnosi può far riferimento a problemi di salute insorti precedentemente al ricovero."
+  },
+  "AGGREGATI_CLINICI__999_N1": {
+   "name": "La diagnosi può far riferimento a problemi di salute insorti precedentemente al ricovero."
+  },
+  "CATEGVEICOLI__4_N1": {
+   "name": "Nella voce \"autocarri e motrici\" sono esclusi i rimorchi"
+  },
+  "CATEGVEICOLI__5_N1": {
+   "name": "A partire dal 2020, l’Istat include nel gruppo “velocipede” anche i monopattini elettrici, definiti “veicoli” con la Legge di Bilancio 2020 n.160 del 27/12/2019, che li equipara alle biciclette, anche in termini di norme di circolazione."
+  },
+  "ISO__AFR_N1": {
+   "name": "Africa: Algeria, Angola, Benin, Botswana, Burkina Faso, Burundi, Camerun, Capo Verde, Ciad, Comore, Costa d’Avorio, Egitto, Eritrea, Etiopia, Gabon, Gambia, Ghana, Gibuti, Guinea, Guinea Bissau, Guinea Equatoriale, Kenya, Lesotho, Liberia, Libia, Madagascar, Malawi, Mali, Marocco, Mauritania, Mauritius, Mozambico, Namibia, Niger, Nigeria, Repubblica Centrafricana, Repubblica del Congo, Repubblica democratica del Congo, Sudan, Ruanda, Sao Tomè e Principe, Senegal, Seychelles, Sierra Leone, Somalia, Sud Africa, Sudan, Swaziland, Tanzania, Togo, Tunisia, Uganda, Zambia, Zimbabwe."
+  },
+  "ISO__AME_C_S_N1": {
+   "name": "America centro–meridionale: Antigua e Barbuda, Argentina, Bahamas, Barbados, Belize, Bolivia, Brasile, Cile, Colombia, Costa Rica, Cuba, Dominica, Ecuador, El Salvador, Giamaica, Grenada, Guatemala, Guyana, Haiti, Honduras, Messico, Nicaragua, Panama, Paraguay, Perù, Saint Kitts e Nevis, Repubblica Dominicana, Saint Lucia, Saint Vincent e Grenadine, Suriname, Trinidad e Tobago, Uruguay, Venezuela."
+  },
+  "ISO__AME_N_N1": {
+   "name": "America del Nord: Canada, Stati Uniti d’America."
+  },
+  "ISO__ASI_N1": {
+   "name": "Asia: Afghanistan, Arabia Saudita, Armenia, Azerbaigian, Bahrein, Bangladesh, Bhutan, Brunei, Cambogia, Emirati Arabi Uniti, Filippine, Georgia, Giappone, Giordania, India, Indonesia, Iraq, Israele, Kazakistan, Kirghizistan, Kuwait, Laos, Libano, Malaysia, Maldive, Mongolia, Myanmar, Nepal, Oman, Pakistan, Qatar, Repubblica Islamica dell’Iran, Repubblica Popolare Cinese, Repubblica della Corea, Repubblica popolare democratica della Corea, Singapore, Siria, Sri Lanka, Tagikistan, Taiwan, Territori dell’Autonomia Palestinese, Thailandia, Timor Orientale, Turkmenistan, Uzbekistan, Vietnam, Yemen."
+  },
+  "ISO__ASI_N2": {
+   "name": "Asia: Afghanistan, Arabia Saudita, Armenia, Azerbaigian, Bahrein, Bangladesh, Bhutan, Brunei, Cambogia, Emirati Arabi Uniti, Filippine, Georgia, Giappone, Giordania, India, Indonesia, Iraq, Israele, Kazakistan, Kirghizistan, Kuwait, Laos, Libano, Malaysia, Maldive, Mongolia, Myanmar, Nepal, Oman, Pakistan, Qatar, Repubblica Islamica dell'Iran, Repubblica Popolare Cinese, Repubblica della Corea, Repubblica popolare democratica della Corea, Singapore, Siria, Sri Lanka, Tagikistan, Taiwan, Territori dell'Autonomia Palestinese, Thailandia, Timor Orientale, Turkmenistan, Uzbekistan, Vietnam, Yemen."
+  },
+  "ISO__EU_OTH_N1": {
+   "name": "Altri paesi europei: Andorra, Islanda, Liechtenstein, Monaco, Norvegia, San Marino, Stato della Città del Vaticano, Svizzera."
+  },
+  "ISO__EU27_N1": {
+   "name": "Unione europea: Austria, Belgio, Bulgaria, Cipro, Croazia, Danimarca, Estonia, Finlandia, Francia, Germania, Grecia, Irlanda, Lettonia, Lituania, Lussemburgo, Malta, Paesi Bassi, Polonia, Portogallo, Regno Unito, Repubblica Ceca, Romania, Slovacchia, Slovenia, Spagna, Svezia, Ungheria."
+  },
+  "ISO__EU27_N2": {
+   "name": "Unione europea: Austria, Belgio, Bulgaria, Cipro, Danimarca, Estonia, Finlandia, Francia, Germania, Grecia, Irlanda, Lettonia, Lituania, Lussemburgo, Malta, Paesi Bassi, Polonia, Portogallo, Regno Unito, Repubblica Ceca, Romania, Slovacchia, Slovenia, Spagna, Svezia, Ungheria."
+  },
+  "ISO__EUR_C_E_N1": {
+   "name": "Europa centro–orientale: Albania, Bielorussia, Bosnia–Erzegovina, Croazia, Federazione Russa, Kosovo, Moldova, Montenegro, Repubblica di Macedonia, Repubblica di Serbia, Turchia, Ucraina."
+  },
+  "ISO__EUR_C_E_N2": {
+   "name": "Europa centro–orientale: Albania, Bielorussia, Bosnia–Erzegovina, Federazione Russa, Kosovo, Moldova, Montenegro, Repubblica di Macedonia, Repubblica di Serbia, Turchia, Ucraina."
+  },
+  "ISO__EUR_C_E_OTH_N1": {
+   "name": "Altri paesi europei: Andorra, Islanda, Liechtenstein, Monaco, Norvegia, San Marino, Stato della Città del Vaticano, Svizzera."
+  },
+  "ISO__OCE_N1": {
+   "name": "Oceania: Australia, Figi, Isole Marshall, Isole Salomone, Kiribati, Nauru, Nuova Zelanda, Palau, Papua Nuova Guinea, Samoa, Stati Federati della Micronesia, Tonga, Tuvalu, Vanuatu."
+  },
+  "ORA__1_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__10_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__11_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__12_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__13_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__14_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__15_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__16_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__17_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__18_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__19_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__2_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__20_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__21_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__22_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__23_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__24_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__25_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__3_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__4_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__5_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__6_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__7_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__8_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__9_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "ORA__99_N1": {
+   "name": "A partire dai dati riferiti all'anno 2011 è stata rilevata l'informazione completa sull'ora e i minuti di accadimento dell'incidente.Per fornire un'informazione sull'ora dell'incidente stradale leggibile su una tabella di dati, è stato scelto di utilizzare il criterio di arrotondamento, a partire dall'informazione su ora e minuti, sotto indicato.dalle ore 00.01 alle ore 01.00 = 1a oradalle ore 01.01 alle ore 02.00 = 2a oradalle ore 02.01 alle ore 03.00 = 3a oradalle ore 03.01 alle ore 04.00 = 4a oradalle ore 04.01 alle ore 05.00 = 5a ora dalle ore 05.01 alle ore 06.00 = 6a ora dalle ore 06.01 alle ore 07.00 = 7a ora dalle ore 07.01 alle ore 08.00 = 8a ora dalle ore 08.01 alle ore 09.00 = 9a ora dalle ore 09.01 alle ore 10.00 = 10a ora dalle ore 10.01 alle ore 11.00 = 11a ora dalle ore 11.01 alle ore 12.00 = 12a ora dalle ore 12.01 alle ore 13.00 = 13a ora dalle ore 13.01 alle ore 14.00 = 14a ora  dalle ore 14.01 alle ore 15.00 = 15a ora dalle ore 15.01 alle ore 16.00 = 16a oradalle ore 16.01 alle ore 17.00 = 17a ora dalle ore 17.01 alle ore 18.00 = 18a ora dalle ore 18.01 alle ore 19.00 = 19a ora dalle ore 19.01 alle ore 20.00 = 20a ora dalle ore 20.01 alle ore 21.00 = 21a ora dalle ore 21.01 alle ore 22.00 = 22a ora dalle ore 22.01 alle ore 23.00 = 23a ora dalle ore 23.01 alle ore 00.00 = 24a oraora imprecisata = 25a ora"
+  },
+  "PERSONALE__GENPRACT_N1": {
+   "name": "I medici generici includono i medici di medicina generale (medici di famiglia), i medici laureati in medicina che non hanno ancora conseguito una specializzazione ed i medici specializzati in medicina generale."
+  },
+  "RUOLO__C_N1": {
+   "name": "Conducenti, morti o feriti in incidenti stradali, compresi nelle classi di età 0–4 e 5–9 anni, sono rappresentati da conducenti di biciclette (velocipedi)."
+  },
+  "TIME__2012_N1": {
+   "name": "Dato diffuso il 6 novembre 2013 e rettificato in data 4 novembre 2014"
+  },
+  "TIME__2013_N1": {
+   "name": "Dato diffuso il 4 novembre 2014 e rettificato in data 3 novembre 2015"
+  },
+  "TIME__2018_N1": {
+   "name": "Sono inclusi tra le vittime per il Comune di Genova i 43 deceduti sulla A10 Genova–Ventimiglia, sul Ponte Morandi il 14 agosto 2018.Con riferimento all’incidente avvenuto il 6 Agosto 2018 a Bologna, lungo il raccordo di Casalecchio in direzione della A14, sono inclusi tra le vittime e feriti soltanto i soggetti direttamente coinvolti nello scontro (2 morti, 4 feriti); a causa della successiva deflagrazione, hanno però subito lesioni fisiche altre 142 persone."
+  },
+  "TIPO_ATTIVITASAN__6_N1": {
+   "name": "A partire dal 1° gennaio 2007 il Ministero della Salute con il decreto del 5 dicembre 2006 \"Variazione dei modelli di rilevazione dei dati delle attività gestionali delle strutture sanitarie\" inizia a rilevare anche l'assistenza ai malati terminali con il nuovo modello STS.24."
+  },
+  "TIPO_DATO14__18_N1": {
+   "name": "Sono gli istituti in cui si sono verificate dimissioni di pazienti affetti da disturbi psichici."
+  },
+  "TIPO_DATO14__40_N1": {
+   "name": "Percentuale di dimissioni di non residenti sul totale delle dimissioni (escludendo i \"non indicato\")."
+  },
+  "TIPO_DATO14__42_N1": {
+   "name": "Percentuale di dimissioni di non residenti sul totale delle dimissioni (escludendo i \"non indicato\")."
+  },
+  "TIPO_DATO14__48_N1": {
+   "name": "Il tasso standardizzato è stato calcolato utilizzando come popolazione standard quella residente al Censimento 2001."
+  },
+  "TIPO_DATO14__49_N1": {
+   "name": "La degenza media viene calcolata sui soli casi di ricovero in regime ordinario."
+  },
+  "TIPO_DATO14__51_N1": {
+   "name": "Percentuale di dimissioni di residenti che si sono ricoverati fuori del luogo di residenza."
+  },
+  "TIPO_DATO14__53_N1": {
+   "name": "Percentuale di dimissioni di residenti che si sono ricoverati fuori del luogo di residenza."
+  },
+  "TIPO_DATO14__56_N1": {
+   "name": "A seguito dell'arrotondamento alla seconda cifra decimale, talvolta la somma delle percentuali non è esattamente uguale al totale."
+  },
+  "TIPO_DATO14__65_N1": {
+   "name": "A seguito dell'arrotondamento alla seconda cifra decimale, talvolta la somma delle percentuali non è esattamente uguale al totale."
+  },
+  "ITTER107__ITG2_N1": {
+   "name": "Per la Sardegna si fa presente che dal 2017 risulta un dato anomalo in aumento del numero di dimissioni con cittadinanza italiana che potrebbe derivare da un'errata codifica del campo cittadinanza nella SDO."
+  },
+  "ITTER107__ITG25_N1": {
+   "name": "Per la Sardegna si fa presente che dal 2017 risulta un dato anomalo in aumento del numero di dimissioni con cittadinanza italiana che potrebbe derivare da un'errata codifica del campo cittadinanza nella SDO."
+  },
+  "ITTER107__ITG26_N1": {
+   "name": "Per la Sardegna si fa presente che dal 2017 risulta un dato anomalo in aumento del numero di dimissioni con cittadinanza italiana che potrebbe derivare da un'errata codifica del campo cittadinanza nella SDO."
+  },
+  "ITTER107__ITG27_N1": {
+   "name": "Per la Sardegna si fa presente che dal 2017 risulta un dato anomalo in aumento del numero di dimissioni con cittadinanza italiana che potrebbe derivare da un'errata codifica del campo cittadinanza nella SDO."
+  },
+  "ITTER107__ITG28_N1": {
+   "name": "Per la Sardegna si fa presente che dal 2017 risulta un dato anomalo in aumento del numero di dimissioni con cittadinanza italiana che potrebbe derivare da un'errata codifica del campo cittadinanza nella SDO."
+  },
+  "ITTER107__IT111_N1": {
+   "name": "Per la Sardegna si fa presente che dal 2017 risulta un dato anomalo in aumento del numero di dimissioni con cittadinanza italiana che potrebbe derivare da un'errata codifica del campo cittadinanza nella SDO."
+  },
+  "PERSONALE__NURS_N1": {
+   "name": "I dati sugli infermieri includono anche gli infermieri pediatrici."
+  },
+  "SETTITOLARE__9_N1": {
+   "name": "Il totale può differire dalla somma di pubblico e privato perché per alcuni casi il settore di lavoro è \"non indicato\"."
+  }
+ }
+}

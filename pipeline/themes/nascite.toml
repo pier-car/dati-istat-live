@@ -13,6 +13,10 @@ filters = { FREQ = "A", REF_AREA = "IT", DATA_TYPE = "TFR" }
 [queries.regioni]
 filters = { FREQ = "A", REF_AREA = "@regioni", DATA_TYPE = "TFR" }
 
+[queries.cittadinanza]
+dataflow = "25_326_DF_DCIS_FECONDITA1_5"
+filters = { FREQ = "A", REF_AREA = "IT", DATA_TYPE = "TOTFERR", CITIZENSHIP = ["ITL", "FRG"], MOTHER_AGE = "TOTAL" }
+
 [[cards]]
 kind = "trend"
 perspective = "tempo"
@@ -38,3 +42,13 @@ kind = "projection"
 perspective = "proiezioni"
 query = "italia"
 filter = { DATA_TYPE = "TFR" }
+
+[[cards]]
+kind = "split"
+perspective = "persone"
+query = "cittadinanza"
+split_dim = "CITIZENSHIP"
+a = "ITL"
+a_label = "Madri italiane"
+b = "FRG"
+b_label = "Madri straniere"

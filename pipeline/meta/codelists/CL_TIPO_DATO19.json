@@ -1,0 +1,874 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:32:58Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_TIPO_DATO19/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Tipo dato",
+ "codes": {
+  "COF": {
+   "name": "clima di fiducia dei consumatori (numero indice base 2005=100)"
+  },
+  "COF_10": {
+   "name": "clima di fiducia dei consumatori (numero indice base 2010=100)"
+  },
+  "COF_10_WE": {
+   "name": "clima di fiducia dei consumatori (numero indice base 2010=100) - stime pesate (serie fino a dicembre 2023)"
+  },
+  "COF_PER": {
+   "name": "clima personale dei consumatori (numero indice base 2005=100)",
+   "parent": "COF"
+  },
+  "COF_PER_10": {
+   "name": "clima personale dei consumatori (numero indice base 2010=100)",
+   "parent": "COF_10"
+  },
+  "COF_PER_10_WE": {
+   "name": "clima personale dei consumatori (numero indice base 2010=100) - stime pesate (serie fino a dicembre 2023)",
+   "parent": "COF_10_WE"
+  },
+  "COF_ECO": {
+   "name": "clima economico dei consumatori (numero indice base 2005=100)",
+   "parent": "COF"
+  },
+  "COF_ECO_10": {
+   "name": "clima economico dei consumatori (numero indice base 2010=100)",
+   "parent": "COF_10"
+  },
+  "COF_ECO_10_WE": {
+   "name": "clima economico dei consumatori (numero indice base 2010=100) - stime pesate (serie fino a dicembre 2023)",
+   "parent": "COF_10_WE"
+  },
+  "COF_COR": {
+   "name": "clima corrente dei consumatori (numero indice base 2005=100)",
+   "parent": "COF"
+  },
+  "COF_COR_10": {
+   "name": "clima corrente dei consumatori (numero indice base 2010=100)",
+   "parent": "COF_10"
+  },
+  "COF_COR_10_WE": {
+   "name": "clima corrente dei consumatori (numero indice base 2010=100) - stime pesate (serie fino a dicembre 2023)",
+   "parent": "COF_10_WE"
+  },
+  "COF_FUT": {
+   "name": "consumer future climate (based 2005=100)",
+   "parent": "COF"
+  },
+  "COF_FUT_10": {
+   "name": "clima futuro dei consumatori (numero indice base 2010=100)",
+   "parent": "COF_10"
+  },
+  "COF_FUT_10_WE": {
+   "name": "clima futuro dei consumatori (numero indice base 2010=100) - stime pesate (serie fino a dicembre 2023)",
+   "parent": "COF_10_WE"
+  },
+  "1_S": {
+   "name": "giudizi sulla situazione economica della famiglia - saldo"
+  },
+  "1_1": {
+   "name": "giudizi sulla situazione economica della famiglia - molto migliorata (frequenze percentuali)",
+   "parent": "1_S"
+  },
+  "1_2": {
+   "name": "giudizi sulla situazione economica della famiglia - migliorata (frequenze percentuali)",
+   "parent": "1_S"
+  },
+  "1_3": {
+   "name": "giudizi sulla situazione economica della famiglia - invariata (frequenze percentuali)",
+   "parent": "1_S"
+  },
+  "1_4": {
+   "name": "giudizi sulla situazione economica della famiglia - peggiorata (frequenze percentuali)",
+   "parent": "1_S"
+  },
+  "1_5": {
+   "name": "giudizi sulla situazione economica della famiglia - molto peggiorata (frequenze percentuali)",
+   "parent": "1_S"
+  },
+  "1_6": {
+   "name": "giudizi sulla situazione economica della famiglia - non sa, non risponde (frequenze percentuali)",
+   "parent": "1_S"
+  },
+  "1_S_WE": {
+   "name": "giudizi sulla situazione economica della famiglia - saldo - stime pesate"
+  },
+  "1_1_WE": {
+   "name": "giudizi sulla situazione economica della famiglia - molto migliorata (frequenze percentuali) - stime pesate",
+   "parent": "1_S_WE"
+  },
+  "1_2_WE": {
+   "name": "giudizi sulla situazione economica della famiglia - migliorata (frequenze percentuali) - stime pesate",
+   "parent": "1_S_WE"
+  },
+  "1_3_WE": {
+   "name": "giudizi sulla situazione economica della famiglia - invariata (frequenze percentuali) - stime pesate",
+   "parent": "1_S_WE"
+  },
+  "1_4_WE": {
+   "name": "giudizi sulla situazione economica della famiglia - peggiorata (frequenze percentuali) - stime pesate",
+   "parent": "1_S_WE"
+  },
+  "1_5_WE": {
+   "name": "giudizi sulla situazione economica della famiglia - molto peggiorata (frequenze percentuali) - stime pesate",
+   "parent": "1_S_WE"
+  },
+  "1_6_WE": {
+   "name": "giudizi sulla situazione economica della famiglia - non sa, non risponde (frequenze percentuali) - stime pesate",
+   "parent": "1_S_WE"
+  },
+  "2_S": {
+   "name": "attese sulla situazione economica della famiglia - saldo"
+  },
+  "2_1": {
+   "name": "attese sulla situazione economica della famiglia - migliorerà molto (frequenze percentuali)",
+   "parent": "2_S"
+  },
+  "2_2": {
+   "name": "attese sulla situazione economica della famiglia - migliorerà leggermente (frequenze percentuali)",
+   "parent": "2_S"
+  },
+  "2_3": {
+   "name": "attese sulla situazione economica della famiglia - rimarrà stazionaria (frequenze percentuali)",
+   "parent": "2_S"
+  },
+  "2_4": {
+   "name": "attese sulla situazione economica della famiglia - peggiorerà lievemente (frequenze percentuali)",
+   "parent": "2_S"
+  },
+  "2_5": {
+   "name": "attese sulla situazione economica della famiglia - peggiorerà molto (frequenze percentuali)",
+   "parent": "2_S"
+  },
+  "2_6": {
+   "name": "attese sulla situazione economica della famiglia - non sa/ non risponde (frequenze percentuali)",
+   "parent": "2_S"
+  },
+  "2_S_WE": {
+   "name": "attese sulla situazione economica della famiglia - saldo - stime pesate"
+  },
+  "2_1_WE": {
+   "name": "attese sulla situazione economica della famiglia - migliorerà molto (frequenze percentuali) - stime pesate",
+   "parent": "2_S_WE"
+  },
+  "2_2_WE": {
+   "name": "attese sulla situazione economica della famiglia - migliorerà leggermente (frequenze percentuali) - stime pesate",
+   "parent": "2_S_WE"
+  },
+  "2_3_WE": {
+   "name": "attese sulla situazione economica della famiglia - rimarrà stazionaria (frequenze percentuali) - stime pesate",
+   "parent": "2_S_WE"
+  },
+  "2_4_WE": {
+   "name": "attese sulla situazione economica della famiglia - peggiorerà lievemente (frequenze percentuali) - stime pesate",
+   "parent": "2_S_WE"
+  },
+  "2_5_WE": {
+   "name": "attese sulla situazione economica della famiglia - peggiorerà molto (frequenze percentuali) - stime pesate",
+   "parent": "2_S_WE"
+  },
+  "2_6_WE": {
+   "name": "attese sulla situazione economica della famiglia - non sa/ non risponde (frequenze percentuali) - stime pesate",
+   "parent": "2_S_WE"
+  },
+  "3_S": {
+   "name": "giudizi sulla situazione economica dell'Italia - saldo"
+  },
+  "3_1": {
+   "name": "giudizi sulla situazione economica dell'Italia - molto migliorata (frequenze percentuali)",
+   "parent": "3_S"
+  },
+  "3_2": {
+   "name": "giudizi sulla situazione economica dell'Italia - migliorata (frequenze percentuali)",
+   "parent": "3_S"
+  },
+  "3_3": {
+   "name": "giudizi sulla situazione economica dell'Italia - invariata (frequenze percentuali)",
+   "parent": "3_S"
+  },
+  "3_4": {
+   "name": "giudizi sulla situazione economica dell'Italia - peggiorata (frequenze percentuali)",
+   "parent": "3_S"
+  },
+  "3_5": {
+   "name": "giudizi sulla situazione economica dell'Italia - molto peggiorata (frequenze percentuali)",
+   "parent": "3_S"
+  },
+  "3_6": {
+   "name": "giudizi sulla situazione economica dell'Italia - non sa, non risponde (frequenze percentuali)",
+   "parent": "3_S"
+  },
+  "3_S_WE": {
+   "name": "giudizi sulla situazione economica dell'Italia - saldo - stime pesate"
+  },
+  "3_1_WE": {
+   "name": "giudizi sulla situazione economica dell'Italia - molto migliorata (frequenze percentuali) - stime pesate",
+   "parent": "3_S_WE"
+  },
+  "3_2_WE": {
+   "name": "giudizi sulla situazione economica dell'Italia - migliorata (frequenze percentuali) - stime pesate",
+   "parent": "3_S_WE"
+  },
+  "3_3_WE": {
+   "name": "giudizi sulla situazione economica dell'Italia - invariata (frequenze percentuali) - stime pesate",
+   "parent": "3_S_WE"
+  },
+  "3_4_WE": {
+   "name": "giudizi sulla situazione economica dell'Italia - peggiorata (frequenze percentuali) - stime pesate",
+   "parent": "3_S_WE"
+  },
+  "3_5_WE": {
+   "name": "giudizi sulla situazione economica dell'Italia - molto peggiorata (frequenze percentuali) - stime pesate",
+   "parent": "3_S_WE"
+  },
+  "3_6_WE": {
+   "name": "giudizi sulla situazione economica dell'Italia - non sa, non risponde (frequenze percentuali) - stime pesate",
+   "parent": "3_S_WE"
+  },
+  "4_S": {
+   "name": "attese sulla situazione economica dell'Italia - saldo"
+  },
+  "4_1": {
+   "name": "attese sulla situazione economica dell'Italia - migliorerà molto (frequenze percentuali)",
+   "parent": "4_S"
+  },
+  "4_2": {
+   "name": "attese sulla situazione economica dell'Italia - migliorerà leggermente (frequenze percentuali)",
+   "parent": "4_S"
+  },
+  "4_3": {
+   "name": "attese sulla situazione economica dell'Italia - rimarrà stazionaria (frequenze percentuali)",
+   "parent": "4_S"
+  },
+  "4_4": {
+   "name": "attese sulla situazione economica dell'Italia - peggiorerà lievemente (frequenze percentuali)",
+   "parent": "4_S"
+  },
+  "4_5": {
+   "name": "attese sulla situazione economica dell'Italia - peggiorerà molto (frequenze percentuali)",
+   "parent": "4_S"
+  },
+  "4_6": {
+   "name": "attese sulla situazione economica dell'Italia - non sa/ non risponde (frequenze percentuali)",
+   "parent": "4_S"
+  },
+  "4_S_WE": {
+   "name": "attese sulla situazione economica dell'Italia - saldo - stime pesate"
+  },
+  "4_1_WE": {
+   "name": "attese sulla situazione economica dell'Italia - migliorerà molto (frequenze percentuali) - stime pesate",
+   "parent": "4_S_WE"
+  },
+  "4_2_WE": {
+   "name": "attese sulla situazione economica dell'Italia - migliorerà leggermente (frequenze percentuali) - stime pesate",
+   "parent": "4_S_WE"
+  },
+  "4_3_WE": {
+   "name": "attese sulla situazione economica dell'Italia - rimarrà stazionaria (frequenze percentuali) - stime pesate",
+   "parent": "4_S_WE"
+  },
+  "4_4_WE": {
+   "name": "attese sulla situazione economica dell'Italia - peggiorerà lievemente (frequenze percentuali) - stime pesate",
+   "parent": "4_S_WE"
+  },
+  "4_5_WE": {
+   "name": "attese sulla situazione economica dell'Italia - peggiorerà molto (frequenze percentuali) - stime pesate",
+   "parent": "4_S_WE"
+  },
+  "4_6_WE": {
+   "name": "attese sulla situazione economica dell'Italia - non sa/ non risponde (frequenze percentuali) - stime pesate",
+   "parent": "4_S_WE"
+  },
+  "5_S": {
+   "name": "giudizi sui prezzi - saldo"
+  },
+  "5_1": {
+   "name": "giudizi sui prezzi - forte crescita (frequenze percentuali)",
+   "parent": "5_S"
+  },
+  "5_2": {
+   "name": "giudizi sui prezzi - crescita moderata (frequenze percentuali)",
+   "parent": "5_S"
+  },
+  "5_3": {
+   "name": "giudizi sui prezzi - crescita lieve (frequenze percentuali)",
+   "parent": "5_S"
+  },
+  "5_4": {
+   "name": "giudizi sui prezzi - stabili (frequenze percentuali)",
+   "parent": "5_S"
+  },
+  "5_5": {
+   "name": "giudizi sui prezzi - diminuiti (frequenze percentuali)",
+   "parent": "5_S"
+  },
+  "5_6": {
+   "name": "giudizi sui prezzi - non sa, non risponde(frequenze percentuali)",
+   "parent": "5_S"
+  },
+  "5_S_WE": {
+   "name": "giudizi sui prezzi - saldo - stime pesate"
+  },
+  "5_1_WE": {
+   "name": "giudizi sui prezzi - forte crescita (frequenze percentuali) - stime pesate",
+   "parent": "5_S_WE"
+  },
+  "5_2_WE": {
+   "name": "giudizi sui prezzi - crescita moderata (frequenze percentuali) - stime pesate",
+   "parent": "5_S_WE"
+  },
+  "5_3_WE": {
+   "name": "giudizi sui prezzi - crescita lieve (frequenze percentuali) - stime pesate",
+   "parent": "5_S_WE"
+  },
+  "5_4_WE": {
+   "name": "giudizi sui prezzi - stabili (frequenze percentuali) - stime pesate",
+   "parent": "5_S_WE"
+  },
+  "5_5_WE": {
+   "name": "giudizi sui prezzi - diminuiti (frequenze percentuali) - stime pesate",
+   "parent": "5_S_WE"
+  },
+  "5_6_WE": {
+   "name": "giudizi sui prezzi - non sa, non risponde(frequenze percentuali) - stime pesate",
+   "parent": "5_S_WE"
+  },
+  "6_S": {
+   "name": "attese sui prezzi - saldo"
+  },
+  "6_1": {
+   "name": "attese sui prezzi - incremento più rapido (frequenze percentuali)",
+   "parent": "6_S"
+  },
+  "6_2": {
+   "name": "attese sui prezzi - incremento costante (frequenze percentuali)",
+   "parent": "6_S"
+  },
+  "6_3": {
+   "name": "attese sui prezzi - incremento più debole (frequenze percentuali)",
+   "parent": "6_S"
+  },
+  "6_4": {
+   "name": "attese sui prezzi - stabili (frequenze percentuali)",
+   "parent": "6_S"
+  },
+  "6_5": {
+   "name": "attese sui prezzi - diminuzione (frequenze percentuali)",
+   "parent": "6_S"
+  },
+  "6_6": {
+   "name": "attese sui prezzi - non sa, non risponde (frequenze percentuali)",
+   "parent": "6_S"
+  },
+  "6_S_WE": {
+   "name": "attese sui prezzi - saldo - stime pesate"
+  },
+  "6_1_WE": {
+   "name": "attese sui prezzi - incremento più rapido (frequenze percentuali) - stime pesate",
+   "parent": "6_S_WE"
+  },
+  "6_2_WE": {
+   "name": "attese sui prezzi - incremento costante (frequenze percentuali) - stime pesate",
+   "parent": "6_S_WE"
+  },
+  "6_3_WE": {
+   "name": "attese sui prezzi - incremento più debole (frequenze percentuali) - stime pesate",
+   "parent": "6_S_WE"
+  },
+  "6_4_WE": {
+   "name": "attese sui prezzi - stabili (frequenze percentuali) - stime pesate",
+   "parent": "6_S_WE"
+  },
+  "6_5_WE": {
+   "name": "attese sui prezzi - diminuzione (frequenze percentuali) - stime pesate",
+   "parent": "6_S_WE"
+  },
+  "6_6_WE": {
+   "name": "attese sui prezzi - non sa, non risponde (frequenze percentuali) - stime pesate",
+   "parent": "6_S_WE"
+  },
+  "7_S": {
+   "name": "attese sulla disoccupazione - saldo"
+  },
+  "7_1": {
+   "name": "attese sulla disoccupazione - aumenterà molto (frequenze percentuali)",
+   "parent": "7_S"
+  },
+  "7_2": {
+   "name": "attese sulla disoccupazione - aumenterà poco (frequenze percentuali)",
+   "parent": "7_S"
+  },
+  "7_3": {
+   "name": "attese sulla disoccupazione - rimarrà stabile (frequenze percentuali)",
+   "parent": "7_S"
+  },
+  "7_4": {
+   "name": "attese sulla disoccupazione - diminuirà poco (frequenze percentuali)",
+   "parent": "7_S"
+  },
+  "7_5": {
+   "name": "attese sulla disoccupazione - diminuirà molto (frequenze percentuali)",
+   "parent": "7_S"
+  },
+  "7_6": {
+   "name": "attese sulla disoccupazione - non sa/ non risponde (frequenze percentuali)",
+   "parent": "7_S"
+  },
+  "7_S_WE": {
+   "name": "attese sulla disoccupazione - saldo - stime pesate"
+  },
+  "7_1_WE": {
+   "name": "attese sulla disoccupazione - aumenterà molto (frequenze percentuali) - stime pesate",
+   "parent": "7_S_WE"
+  },
+  "7_2_WE": {
+   "name": "attese sulla disoccupazione - aumenterà poco (frequenze percentuali) - stime pesate",
+   "parent": "7_S_WE"
+  },
+  "7_3_WE": {
+   "name": "attese sulla disoccupazione - rimarrà stabile (frequenze percentuali) - stime pesate",
+   "parent": "7_S_WE"
+  },
+  "7_4_WE": {
+   "name": "attese sulla disoccupazione - diminuirà poco (frequenze percentuali) - stime pesate",
+   "parent": "7_S_WE"
+  },
+  "7_5_WE": {
+   "name": "attese sulla disoccupazione - diminuirà molto (frequenze percentuali) - stime pesate",
+   "parent": "7_S_WE"
+  },
+  "7_6_WE": {
+   "name": "attese sulla disoccupazione - non sa/ non risponde (frequenze percentuali) - stime pesate",
+   "parent": "7_S_WE"
+  },
+  "8_S": {
+   "name": "opportunità attuale all'acquisto di beni durevoli - saldo"
+  },
+  "8_1": {
+   "name": "opportunità attuale all'acquisto di beni durevoli - favorevole (frequenze percentuali)",
+   "parent": "8_S"
+  },
+  "8_2": {
+   "name": "opportunità attuale all'acquisto di beni durevoli - indifferente (frequenze percentuali)",
+   "parent": "8_S"
+  },
+  "8_3": {
+   "name": "opportunità attuale all'acquisto di beni durevoli - sfavorevole (frequenze percentuali)",
+   "parent": "8_S"
+  },
+  "8_4": {
+   "name": "opportunità attuale all'acquisto di beni durevoli - non sa/ non risponde (frequenze percentuali)",
+   "parent": "8_S"
+  },
+  "8_S_WE": {
+   "name": "opportunità attuale all'acquisto di beni durevoli - saldo - stime pesate"
+  },
+  "8_1_WE": {
+   "name": "opportunità attuale all'acquisto di beni durevoli - favorevole (frequenze percentuali) - stime pesate",
+   "parent": "8_S_WE"
+  },
+  "8_2_WE": {
+   "name": "opportunità attuale all'acquisto di beni durevoli - indifferente (frequenze percentuali) - stime pesate",
+   "parent": "8_S_WE"
+  },
+  "8_3_WE": {
+   "name": "opportunità attuale all'acquisto di beni durevoli - sfavorevole (frequenze percentuali) - stime pesate",
+   "parent": "8_S_WE"
+  },
+  "8_4_WE": {
+   "name": "opportunità attuale all'acquisto di beni durevoli - non sa/ non risponde (frequenze percentuali) - stime pesate",
+   "parent": "8_S_WE"
+  },
+  "9_S": {
+   "name": "beni durevoli: intenzioni future di acquisto - saldo"
+  },
+  "9_1": {
+   "name": "beni durevoli: intenzioni future di acquisto - molto di più (frequenze percentuali)",
+   "parent": "9_S"
+  },
+  "9_2": {
+   "name": "beni durevoli: intenzioni future di acquisto - un po' di più (frequenze percentuali)",
+   "parent": "9_S"
+  },
+  "9_3": {
+   "name": "beni durevoli: intenzioni future di acquisto - uguale (frequenze percentuali)",
+   "parent": "9_S"
+  },
+  "9_4": {
+   "name": "beni durevoli: intenzioni future di acquisto - un po' di meno (frequenze percentuali)",
+   "parent": "9_S"
+  },
+  "9_5": {
+   "name": "beni durevoli: intenzioni future di acquisto - molto meno (frequenze percentuali)",
+   "parent": "9_S"
+  },
+  "9_7": {
+   "name": "beni durevoli: intenzioni future di acquisto - nessun acquisto (frequenze percentuali)",
+   "parent": "9_S"
+  },
+  "9_6": {
+   "name": "beni durevoli: intenzioni future di acquisto - non sa, non risponde (frequenze percentuali)",
+   "parent": "9_S"
+  },
+  "9_S_WE": {
+   "name": "beni durevoli: intenzioni future di acquisto - saldo - stime pesate"
+  },
+  "9_1_WE": {
+   "name": "beni durevoli: intenzioni future di acquisto - molto di più (frequenze percentuali) - stime pesate",
+   "parent": "9_S_WE"
+  },
+  "9_2_WE": {
+   "name": "beni durevoli: intenzioni future di acquisto - un po' di più (frequenze percentuali) - stime pesate",
+   "parent": "9_S_WE"
+  },
+  "9_3_WE": {
+   "name": "beni durevoli: intenzioni future di acquisto - uguale (frequenze percentuali) - stime pesate",
+   "parent": "9_S_WE"
+  },
+  "9_4_WE": {
+   "name": "beni durevoli: intenzioni future di acquisto - un po' di meno (frequenze percentuali) - stime pesate",
+   "parent": "9_S_WE"
+  },
+  "9_5_WE": {
+   "name": "beni durevoli: intenzioni future di acquisto - molto meno (frequenze percentuali) - stime pesate",
+   "parent": "9_S_WE"
+  },
+  "9_7_WE": {
+   "name": "beni durevoli: intenzioni future di acquisto - nessun acquisto (frequenze percentuali) - stime pesate",
+   "parent": "9_S_WE"
+  },
+  "9_6_WE": {
+   "name": "beni durevoli: intenzioni future di acquisto - non sa, non risponde (frequenze percentuali) - stime pesate",
+   "parent": "9_S_WE"
+  },
+  "10_S": {
+   "name": "opportunità attuale del risparmio - saldo"
+  },
+  "10_1": {
+   "name": "opportunità attuale del risparmio - certamente si (frequenze percentuali)",
+   "parent": "10_S"
+  },
+  "10_2": {
+   "name": "opportunità attuale del risparmio - probabilmente si (frequenze percentuali)",
+   "parent": "10_S"
+  },
+  "10_3": {
+   "name": "opportunità attuale del risparmio - probabilmente no (frequenze percentuali)",
+   "parent": "10_S"
+  },
+  "10_4": {
+   "name": "opportunità attuale del risparmio - certamente no (frequenze percentuali)",
+   "parent": "10_S"
+  },
+  "10_5": {
+   "name": "opportunità attuale del risparmio - non sa/ non risponde (frequenze percentuali)",
+   "parent": "10_S"
+  },
+  "10_S_WE": {
+   "name": "opportunità attuale del risparmio - saldo - stime pesate"
+  },
+  "10_1_WE": {
+   "name": "opportunità attuale del risparmio - certamente si (frequenze percentuali) - stime pesate",
+   "parent": "10_S_WE"
+  },
+  "10_2_WE": {
+   "name": "opportunità attuale del risparmio - probabilmente si (frequenze percentuali) - stime pesate",
+   "parent": "10_S_WE"
+  },
+  "10_3_WE": {
+   "name": "opportunità attuale del risparmio - probabilmente no (frequenze percentuali) - stime pesate",
+   "parent": "10_S_WE"
+  },
+  "10_4_WE": {
+   "name": "opportunità attuale del risparmio - certamente no (frequenze percentuali) - stime pesate",
+   "parent": "10_S_WE"
+  },
+  "10_5_WE": {
+   "name": "opportunità attuale del risparmio - non sa/ non risponde (frequenze percentuali) - stime pesate",
+   "parent": "10_S_WE"
+  },
+  "11_S": {
+   "name": "possibilità future di risparmio - saldo"
+  },
+  "11_1": {
+   "name": "possibilità future di risparmio - certamente si (frequenze percentuali)",
+   "parent": "11_S"
+  },
+  "11_2": {
+   "name": "possibilità future di risparmio - probabilmente si (frequenze percentuali)",
+   "parent": "11_S"
+  },
+  "11_3": {
+   "name": "possibilità future di risparmio - probabilmente no (frequenze percentuali)",
+   "parent": "11_S"
+  },
+  "11_4": {
+   "name": "possibilità future di risparmio - certamente no (frequenze percentuali)",
+   "parent": "11_S"
+  },
+  "11_5": {
+   "name": "possibilità future di risparmio - non sa, non risponde (frequenzepercentuali)",
+   "parent": "11_S"
+  },
+  "11_S_WE": {
+   "name": "possibilità future di risparmio - saldo - stime pesate"
+  },
+  "11_1_WE": {
+   "name": "possibilità future di risparmio - certamente si (frequenze percentuali) - stime pesate",
+   "parent": "11_S_WE"
+  },
+  "11_2_WE": {
+   "name": "possibilità future di risparmio - probabilmente si (frequenze percentuali) - stime pesate",
+   "parent": "11_S_WE"
+  },
+  "11_3_WE": {
+   "name": "possibilità future di risparmio - probabilmente no (frequenze percentuali) - stime pesate",
+   "parent": "11_S_WE"
+  },
+  "11_4_WE": {
+   "name": "possibilità future di risparmio - certamente no (frequenze percentuali) - stime pesate",
+   "parent": "11_S_WE"
+  },
+  "11_5_WE": {
+   "name": "possibilità future di risparmio - non sa, non risponde (frequenzepercentuali) - stime pesate",
+   "parent": "11_S_WE"
+  },
+  "12_S": {
+   "name": "giudizi sul bilancio familiare - saldo"
+  },
+  "12_1": {
+   "name": "giudizi sul bilancio familiare - risparmia abbastanza (frequenze percentuali)",
+   "parent": "12_S"
+  },
+  "12_2": {
+   "name": "giudizi sul bilancio familiare - risparmia qualcosa (frequenze percentuali)",
+   "parent": "12_S"
+  },
+  "12_3": {
+   "name": "giudizi sul bilancio familiare - quadra il bilancio (frequenze percentuali)",
+   "parent": "12_S"
+  },
+  "12_4": {
+   "name": "giudizi sul bilancio familiare - usa i risparmi (frequenze percentuali)",
+   "parent": "12_S"
+  },
+  "12_5": {
+   "name": "giudizi sul bilancio familiare - contrae debiti (frequenze percentuali)",
+   "parent": "12_S"
+  },
+  "12_6": {
+   "name": "giudizi sul bilancio familiare - non sa, non risponde (frequenze percentuali)",
+   "parent": "12_S"
+  },
+  "12_S_WE": {
+   "name": "giudizi sul bilancio familiare - saldo - stime pesate"
+  },
+  "12_1_WE": {
+   "name": "giudizi sul bilancio familiare - risparmia abbastanza (frequenze percentuali) - stime pesate",
+   "parent": "12_S_WE"
+  },
+  "12_2_WE": {
+   "name": "giudizi sul bilancio familiare - risparmia qualcosa (frequenze percentuali) - stime pesate",
+   "parent": "12_S_WE"
+  },
+  "12_3_WE": {
+   "name": "giudizi sul bilancio familiare - quadra il bilancio (frequenze percentuali) - stime pesate",
+   "parent": "12_S_WE"
+  },
+  "12_4_WE": {
+   "name": "giudizi sul bilancio familiare - usa i risparmi (frequenze percentuali) - stime pesate",
+   "parent": "12_S_WE"
+  },
+  "12_5_WE": {
+   "name": "giudizi sul bilancio familiare - contrae debiti (frequenze percentuali) - stime pesate",
+   "parent": "12_S_WE"
+  },
+  "12_6_WE": {
+   "name": "giudizi sul bilancio familiare - non sa, non risponde (frequenze percentuali) - stime pesate",
+   "parent": "12_S_WE"
+  },
+  "13_S": {
+   "name": "intenzioni di acquisto autovettura - saldo"
+  },
+  "13_1": {
+   "name": "intenzioni di acquisto autovettura - certamente si (frequenze percentuali)",
+   "parent": "13_S"
+  },
+  "13_2": {
+   "name": "intenzioni di acquisto autovettura - probabilmente si (frequenze percentuali)",
+   "parent": "13_S"
+  },
+  "13_3": {
+   "name": "intenzioni di acquisto autovettura - probabilmente no (frequenze percentuali)",
+   "parent": "13_S"
+  },
+  "13_4": {
+   "name": "intenzioni di acquisto autovettura - certamente no (frequenze percentuali)",
+   "parent": "13_S"
+  },
+  "13_5": {
+   "name": "intenzioni di acquisto autovettura - non sa, non risponde (frequenze percentuali)",
+   "parent": "13_S"
+  },
+  "13_S_WE": {
+   "name": "intenzioni di acquisto autovettura - saldo - stime pesate"
+  },
+  "13_1_WE": {
+   "name": "intenzioni di acquisto autovettura - certamente si (frequenze percentuali) - stime pesate",
+   "parent": "13_S_WE"
+  },
+  "13_2_WE": {
+   "name": "intenzioni di acquisto autovettura - probabilmente si (frequenze percentuali) - stime pesate",
+   "parent": "13_S_WE"
+  },
+  "13_3_WE": {
+   "name": "intenzioni di acquisto autovettura - probabilmente no (frequenze percentuali) - stime pesate",
+   "parent": "13_S_WE"
+  },
+  "13_4_WE": {
+   "name": "intenzioni di acquisto autovettura - certamente no (frequenze percentuali) - stime pesate",
+   "parent": "13_S_WE"
+  },
+  "13_5_WE": {
+   "name": "intenzioni di acquisto autovettura - non sa, non risponde (frequenze percentuali) - stime pesate",
+   "parent": "13_S_WE"
+  },
+  "14_S": {
+   "name": "intenzioni di acquisto abitazione - saldo"
+  },
+  "14_1": {
+   "name": "intenzioni di acquisto abitazione - certamente si (frequenze percentuali)",
+   "parent": "14_S"
+  },
+  "14_2": {
+   "name": "intenzioni di acquisto abitazione - probabilmente si (frequenze percentuali)",
+   "parent": "14_S"
+  },
+  "14_3": {
+   "name": "intenzioni di acquisto abitazione - probabilmente no (frequenze percentuali)",
+   "parent": "14_S"
+  },
+  "14_4": {
+   "name": "intenzioni di acquisto abitazione - certamente no (frequenze percentuali)",
+   "parent": "14_S"
+  },
+  "14_5": {
+   "name": "intenzioni di acquisto abitazione - non sa, non risponde (frequenze percentuali)",
+   "parent": "14_S"
+  },
+  "14_S_WE": {
+   "name": "intenzioni di acquisto abitazione - saldo - stime pesate"
+  },
+  "14_1_WE": {
+   "name": "intenzioni di acquisto abitazione - certamente si (frequenze percentuali) - stime pesate",
+   "parent": "14_S_WE"
+  },
+  "14_2_WE": {
+   "name": "intenzioni di acquisto abitazione - probabilmente si (frequenze percentuali) - stime pesate",
+   "parent": "14_S_WE"
+  },
+  "14_3_WE": {
+   "name": "intenzioni di acquisto abitazione - probabilmente no (frequenze percentuali) - stime pesate",
+   "parent": "14_S_WE"
+  },
+  "14_4_WE": {
+   "name": "intenzioni di acquisto abitazione - certamente no (frequenze percentuali) - stime pesate",
+   "parent": "14_S_WE"
+  },
+  "14_5_WE": {
+   "name": "intenzioni di acquisto abitazione - non sa, non risponde (frequenze percentuali) - stime pesate",
+   "parent": "14_S_WE"
+  },
+  "15_S": {
+   "name": "intenzioni di spese per manutenzione straordinaria - saldo"
+  },
+  "15_1": {
+   "name": "intenzioni di spese per manutenzione straordinaria - certamente si (frequenze percentuali)",
+   "parent": "15_S"
+  },
+  "15_2": {
+   "name": "intenzioni di spese per manutenzione straordinaria - probabilmente si (frequenze percentuali)",
+   "parent": "15_S"
+  },
+  "15_3": {
+   "name": "intenzioni di spese per manutenzione straordinaria - probabilmente no (frequenze percentuali)",
+   "parent": "15_S"
+  },
+  "15_4": {
+   "name": "intenzioni di spese per manutenzione straordinaria - certamente no (frequenze percentuali)",
+   "parent": "15_S"
+  },
+  "15_5": {
+   "name": "intenzioni di spese per manutenzione straordinaria - non sa, non risponde (frequenze percentuali)",
+   "parent": "15_S"
+  },
+  "15_S_WE": {
+   "name": "intenzioni di spese per manutenzione straordinaria - saldo - stime pesate"
+  },
+  "15_1_WE": {
+   "name": "intenzioni di spese per manutenzione straordinaria - certamente si (frequenze percentuali) - stime pesate",
+   "parent": "15_S_WE"
+  },
+  "15_2_WE": {
+   "name": "intenzioni di spese per manutenzione straordinaria - probabilmente si (frequenze percentuali) - stime pesate",
+   "parent": "15_S_WE"
+  },
+  "15_3_WE": {
+   "name": "intenzioni di spese per manutenzione straordinaria - probabilmente no (frequenze percentuali) - stime pesate",
+   "parent": "15_S_WE"
+  },
+  "15_4_WE": {
+   "name": "intenzioni di spese per manutenzione straordinaria - certamente no (frequenze percentuali) - stime pesate",
+   "parent": "15_S_WE"
+  },
+  "15_5_WE": {
+   "name": "intenzioni di spese per manutenzione straordinaria - non sa, non risponde (frequenze percentuali) - stime pesate",
+   "parent": "15_S_WE"
+  },
+  "16_S_WE": {
+   "name": "prevedibilità della futura situazione economica della famiglia - saldo - stime pesate"
+  },
+  "16_1_WE": {
+   "name": "prevedibilità dell'andamento futuro della situazione economica della famiglia - facile da prevedere (frequenze percentuali) - stime pesate",
+   "parent": "16_S_WE"
+  },
+  "16_2_WE": {
+   "name": "prevedibilità dell'andamento futuro della situazione economica della famiglia - abbastanza facile da prevedere (frequenze percentuali) - stime pesate",
+   "parent": "16_S_WE"
+  },
+  "16_3_WE": {
+   "name": "prevedibilità dell'andamento futuro della situazione economica della famiglia - abbastanza difficile da prevedere (frequenze percentuali) - stime pesate",
+   "parent": "16_S_WE"
+  },
+  "16_4_WE": {
+   "name": "prevedibilità dell'andamento futuro della situazione economica della famiglia - difficile da prevedere (frequenze percentuali) - stime pesate",
+   "parent": "16_S_WE"
+  },
+  "16_5_WE": {
+   "name": "prevedibilità dell'andamento futuro della situazione economica della famiglia - non sa, non risponde (frequenze percentuali) - stime pesate",
+   "parent": "16_S_WE"
+  },
+  "COF_21_WE": {
+   "name": "clima di fiducia dei consumatori (numero indice base 2021=100) - stime pesate"
+  },
+  "COF_PER_21_WE": {
+   "name": "clima personale dei consumatori (numero indice base 2021=100) - stime pesate",
+   "parent": "COF_21_WE"
+  },
+  "COF_ECO_21_WE": {
+   "name": "clima economico dei consumatori (numero indice base 2021=100) - stime pesate",
+   "parent": "COF_21_WE"
+  },
+  "COF_COR_21_WE": {
+   "name": "clima corrente dei consumatori (numero indice base 2021=100) - stime pesate",
+   "parent": "COF_21_WE"
+  },
+  "COF_FUT_21_WE": {
+   "name": "clima futuro dei consumatori (numero indice base 2021=100) - stime pesate",
+   "parent": "COF_21_WE"
+  }
+ }
+}

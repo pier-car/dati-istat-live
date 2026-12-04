@@ -1,0 +1,174 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:26:18Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_TIPOITTER1/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Tipo territorio",
+ "codes": {
+  "OR1": {
+   "name": "Classe di ampiezza demografica del comune"
+  },
+  "N_UN500": {
+   "name": "fino a 500 ab.",
+   "parent": "OR1"
+  },
+  "N501-1000": {
+   "name": "501-1.000 ab.",
+   "parent": "OR1"
+  },
+  "N1001-2000": {
+   "name": "1.001-2.000 ab.",
+   "parent": "OR1"
+  },
+  "N2001-3000": {
+   "name": "2.001-3.000 ab.",
+   "parent": "OR1"
+  },
+  "N3001-4000": {
+   "name": "3.001-4.000 ab.",
+   "parent": "OR1"
+  },
+  "N4001-5000": {
+   "name": "4.001-5.000 ab.",
+   "parent": "OR1"
+  },
+  "N5001-10000": {
+   "name": "5.001-10.000 ab.",
+   "parent": "OR1"
+  },
+  "N10001-15000": {
+   "name": "10.001-15.000 ab.",
+   "parent": "OR1"
+  },
+  "N15001-20000": {
+   "name": "15.001-20.000 ab.",
+   "parent": "OR1"
+  },
+  "N20001-30000": {
+   "name": "20.001-30.000 ab.",
+   "parent": "OR1"
+  },
+  "N30001-40000": {
+   "name": "30.001-40.000 ab.",
+   "parent": "OR1"
+  },
+  "N40001-50000": {
+   "name": "40.001-50.000 ab.",
+   "parent": "OR1"
+  },
+  "N50001-65000": {
+   "name": "50.001-65.000 ab.",
+   "parent": "OR1"
+  },
+  "N65001-80000": {
+   "name": "65.001-80.000 ab.",
+   "parent": "OR1"
+  },
+  "N80001-100000": {
+   "name": "80.001-100.000 ab.",
+   "parent": "OR1"
+  },
+  "N100001-250000": {
+   "name": "100.001-250.000 ab.",
+   "parent": "OR1"
+  },
+  "N-250001-500000": {
+   "name": "250.001-500.000 ab.",
+   "parent": "OR1"
+  },
+  "N500001_GE": {
+   "name": "500.001 e più ab.",
+   "parent": "OR1"
+  },
+  "OR2": {
+   "name": "Tipo di località abitate"
+  },
+  "URBAR": {
+   "name": "centri abitati",
+   "parent": "OR2"
+  },
+  "SMINAR": {
+   "name": "nuclei abitati",
+   "parent": "OR2"
+  },
+  "NOURBAR": {
+   "name": "case sparse",
+   "parent": "OR2"
+  },
+  "OR3": {
+   "name": "Interesse turistico"
+  },
+  "TOUR": {
+   "name": "località di interesse turistico"
+  },
+  "TOUR_HIST_ART": {
+   "name": "città di interesse storico e artistico",
+   "parent": "TOUR"
+  },
+  "TOUR_MOUNT": {
+   "name": "località montane",
+   "parent": "TOUR"
+  },
+  "TOUR_LACSTR": {
+   "name": "località lacuali",
+   "parent": "TOUR"
+  },
+  "TOUR_SEASD": {
+   "name": "località marine",
+   "parent": "TOUR"
+  },
+  "TOUR_THRM": {
+   "name": "località termali",
+   "parent": "TOUR"
+  },
+  "TOUR_HILL": {
+   "name": "località collinari e di interesse vario",
+   "parent": "TOUR"
+  },
+  "CPROV_MUN": {
+   "name": "capoluoghi di provincia e comuni",
+   "parent": "OR3"
+  },
+  "CPROV": {
+   "name": "capoluoghi di provincia  n.a.c.",
+   "parent": "CPROV_MUN"
+  },
+  "ALL": {
+   "name": "tutte le voci"
+  },
+  "MUN": {
+   "name": "comuni  n.a.c.",
+   "parent": "CPROV_MUN"
+  },
+  "OR4": {
+   "name": "Grado di urbanizzazione"
+  },
+  "HIGH_DSY": {
+   "name": "zona a forte densità demografica",
+   "parent": "OR4"
+  },
+  "MEAN_DSY": {
+   "name": "zona densità demografica intermedia",
+   "parent": "OR4"
+  },
+  "LOW_DSY": {
+   "name": "zona a scarsa densità demografica",
+   "parent": "OR4"
+  },
+  "OR5": {
+   "name": "Vicinanza alla costa"
+  },
+  "COSTL": {
+   "name": "zone costiera",
+   "parent": "OR5"
+  },
+  "NONCOSTL": {
+   "name": "zona non-costiera",
+   "parent": "OR5"
+  }
+ }
+}

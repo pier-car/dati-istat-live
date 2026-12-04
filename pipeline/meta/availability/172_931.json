@@ -1,0 +1,97 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:38:00Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/availableconstraint/172_931/.IT......../all?mode=available",
+  "version": null,
+  "method": "availableconstraint"
+ },
+ "values": {
+  "FREQ": [
+   "A",
+   "Q"
+  ],
+  "REF_AREA": [
+   "IT",
+   "ITC",
+   "ITC1",
+   "ITC2",
+   "ITC3",
+   "ITC4",
+   "ITCD",
+   "ITD",
+   "ITD1",
+   "ITD2",
+   "ITD3",
+   "ITD4",
+   "ITD5",
+   "ITDA",
+   "ITE",
+   "ITE1",
+   "ITE2",
+   "ITE3",
+   "ITE4",
+   "ITF1",
+   "ITF2",
+   "ITF3",
+   "ITF4",
+   "ITF5",
+   "ITF6",
+   "ITFG",
+   "ITG1",
+   "ITG2"
+  ],
+  "DATA_TYPE": [
+   "NEET",
+   "NEET_I"
+  ],
+  "SEX": [
+   "1",
+   "2",
+   "9"
+  ],
+  "AGE": [
+   "Y15-19",
+   "Y15-24",
+   "Y15-29",
+   "Y15-34",
+   "Y18-29",
+   "Y20-24",
+   "Y25-29",
+   "Y25-34",
+   "Y30-34"
+  ],
+  "LABPROF_STATUS_A": [
+   "99"
+  ],
+  "EURO_LABOUR_STATUS": [
+   "LFP",
+   "NOT",
+   "TOT",
+   "TOTIN",
+   "UNEM"
+  ],
+  "EDU_LEV_HIGHEST": [
+   "11",
+   "13",
+   "7",
+   "99"
+  ],
+  "CITIZENSHIP": [
+   "FRG",
+   "ITL",
+   "TOTAL"
+  ],
+  "ROLE_IN_HOUSEHOLD": [
+   "PA",
+   "SD",
+   "SPO",
+   "TOT"
+  ]
+ },
+ "time_range": {
+  "start": "2018-01-01",
+  "end": "2026-06-30"
+ },
+ "series_count": 11580,
+ "key": ".IT........"
+}
