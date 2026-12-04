@@ -1,0 +1,45 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:38:58Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_RUOLO_FAM/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Ruolo in famiglia",
+ "codes": {
+  "SD": {
+   "name": "figlio/a"
+  },
+  "PA": {
+   "name": "genitore"
+  },
+  "PAC": {
+   "name": "genitore in coppia",
+   "parent": "PA"
+  },
+  "SPA": {
+   "name": "monogenitore",
+   "parent": "PA"
+  },
+  "SPO": {
+   "name": "single, partner senza figli, altro ruolo"
+  },
+  "S": {
+   "name": "single",
+   "parent": "SPO"
+  },
+  "PWOC": {
+   "name": "coniuge/convivente senza figli",
+   "parent": "SPO"
+  },
+  "OTH": {
+   "name": "altro (diverso da figlio, genitore, single o coniuge/convivente senza figli)",
+   "parent": "SPO"
+  },
+  "TOT": {
+   "name": "totale"
+  }
+ }
+}

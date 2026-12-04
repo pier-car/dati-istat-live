@@ -1,0 +1,132 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:38:18Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_CONDIZIONE_PROF/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Condizione professionale",
+ "codes": {
+  "1_2": {
+   "name": "forze lavoro"
+  },
+  "1": {
+   "name": "occupati"
+  },
+  "2": {
+   "name": "disoccupati"
+  },
+  "2A": {
+   "name": "disoccupati ex-occupati",
+   "parent": "2"
+  },
+  "2B": {
+   "name": "disoccupati ex-inattivi",
+   "parent": "2"
+  },
+  "2C": {
+   "name": "disoccupati senza esperienza di lavoro",
+   "parent": "2"
+  },
+  "3_4": {
+   "name": "inattivi"
+  },
+  "3": {
+   "name": "inattivi in età lavorativa"
+  },
+  "3A_3B_3C": {
+   "name": "zona grigia dell'inattività",
+   "parent": "3"
+  },
+  "3A": {
+   "name": "cercano lavoro non attivamente",
+   "parent": "3"
+  },
+  "3B": {
+   "name": "cercano lavoro ma non disponibili a lavorare",
+   "parent": "3"
+  },
+  "3C": {
+   "name": "non cercano ma disponibili a lavorare",
+   "parent": "3"
+  },
+  "3D": {
+   "name": "non cercano e non disponibili a lavorare",
+   "parent": "3"
+  },
+  "4": {
+   "name": "inattivi in età non lavorativa"
+  },
+  "4A": {
+   "name": "non forze di lavoro fino a 14 anni",
+   "parent": "4"
+  },
+  "4B": {
+   "name": "non forze di lavoro di 65 anni e più",
+   "parent": "4"
+  },
+  "99": {
+   "name": "totale"
+  },
+  "TOTIN": {
+   "name": "totale inattivi"
+  },
+  "IN": {
+   "name": "inattivi (15-74 anni)",
+   "parent": "TOTIN"
+  },
+  "LFP": {
+   "name": "forze lavoro potenziali",
+   "parent": "IN"
+  },
+  "NSEEK": {
+   "name": "persone che non cercano ma disponibili a lavorare",
+   "parent": "LFP"
+  },
+  "SEEK": {
+   "name": "persone che cercano lavoro ma non immediatamente disponibili 15-74 anni (in migliaia)",
+   "parent": "LFP"
+  },
+  "NOT": {
+   "name": "non cercano e non disponibili",
+   "parent": "IN"
+  },
+  "IN14Y": {
+   "name": "non forze di lavoro fino a 14 anni",
+   "parent": "TOTIN"
+  },
+  "IN75Y": {
+   "name": "non forze di lavoro di 75 anni e più",
+   "parent": "TOTIN"
+  },
+  "TOT": {
+   "name": "totale"
+  },
+  "OR1": {
+   "name": "Condizione professionale europea"
+  },
+  "LF": {
+   "name": "forze lavoro"
+  },
+  "EMP": {
+   "name": "occupati"
+  },
+  "UNEM": {
+   "name": "disoccupati"
+  },
+  "UNEMEXE": {
+   "name": "disoccupati ex-occupati",
+   "parent": "UNEM"
+  },
+  "UNEMEXI": {
+   "name": "disoccupati ex-inattivi",
+   "parent": "UNEM"
+  },
+  "UNEMWE": {
+   "name": "disoccupati senza esperienza di lavoro",
+   "parent": "UNEM"
+  }
+ }
+}
