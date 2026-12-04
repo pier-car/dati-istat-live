@@ -1,0 +1,543 @@
+{
+ "id": "vecchiaia",
+ "title": "Un Paese che invecchia",
+ "cards": [
+  {
+   "id": "vecchiaia-tempo",
+   "theme": "vecchiaia",
+   "themeTitle": "Un Paese che invecchia",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+    "name": "Indicatori demografici",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2026",
+    "provisional": false,
+    "unit": null
+   },
+   "value": 216.3,
+   "valueFmt": {
+    "d": 1
+   },
+   "valueNote": "2026",
+   "title": "Mai così in alto: l'indice di vecchiaia tocca il record",
+   "reading": "L'indice di vecchiaia vale 216,3 (2026): il valore più alto dal 2002, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2002",
+     "2003",
+     "2004",
+     "2005",
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025",
+     "2026"
+    ],
+    "fmt": {
+     "d": 1
+    },
+    "series": [
+     {
+      "name": "L'indice di vecchiaia",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        131.7
+       ],
+       [
+        1,
+        133.5
+       ],
+       [
+        2,
+        135.6
+       ],
+       [
+        3,
+        138.0
+       ],
+       [
+        4,
+        140.3
+       ],
+       [
+        5,
+        142.1
+       ],
+       [
+        6,
+        143.1
+       ],
+       [
+        7,
+        143.7
+       ],
+       [
+        8,
+        144.4
+       ],
+       [
+        9,
+        145.2
+       ],
+       [
+        10,
+        148.4
+       ],
+       [
+        11,
+        151.1
+       ],
+       [
+        12,
+        154.6
+       ],
+       [
+        13,
+        158.3
+       ],
+       [
+        14,
+        162.0
+       ],
+       [
+        15,
+        165.9
+       ],
+       [
+        16,
+        169.5
+       ],
+       [
+        17,
+        174.0
+       ],
+       [
+        18,
+        179.4
+       ],
+       [
+        19,
+        182.6
+       ],
+       [
+        20,
+        187.6
+       ],
+       [
+        21,
+        193.1
+       ],
+       [
+        22,
+        199.8
+       ],
+       [
+        23,
+        207.7
+       ],
+       [
+        24,
+        216.3
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 0,
+      "v": 131.7,
+      "label": "min 2002"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: l'indice di vecchiaia dal 2002 al 2026. Ultimo valore 216,3; massimo 216,3 (2026), minimo 131,7 (2002).",
+   "table": {
+    "head": [
+     "Periodo",
+     "L'indice di vecchiaia"
+    ],
+    "rows": [
+     [
+      "2002",
+      "131,7"
+     ],
+     [
+      "2003",
+      "133,5"
+     ],
+     [
+      "2004",
+      "135,6"
+     ],
+     [
+      "2005",
+      "138,0"
+     ],
+     [
+      "2006",
+      "140,3"
+     ],
+     [
+      "2007",
+      "142,1"
+     ],
+     [
+      "2008",
+      "143,1"
+     ],
+     [
+      "2009",
+      "143,7"
+     ],
+     [
+      "2010",
+      "144,4"
+     ],
+     [
+      "2011",
+      "145,2"
+     ],
+     [
+      "2012",
+      "148,4"
+     ],
+     [
+      "2013",
+      "151,1"
+     ],
+     [
+      "2014",
+      "154,6"
+     ],
+     [
+      "2015",
+      "158,3"
+     ],
+     [
+      "2016",
+      "162,0"
+     ],
+     [
+      "2017",
+      "165,9"
+     ],
+     [
+      "2018",
+      "169,5"
+     ],
+     [
+      "2019",
+      "174,0"
+     ],
+     [
+      "2020",
+      "179,4"
+     ],
+     [
+      "2021",
+      "182,6"
+     ],
+     [
+      "2022",
+      "187,6"
+     ],
+     [
+      "2023",
+      "193,1"
+     ],
+     [
+      "2024",
+      "199,8"
+     ],
+     [
+      "2025",
+      "207,7"
+     ],
+     [
+      "2026",
+      "216,3"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale. Indice di vecchiaia: persone di 65 anni e più ogni 100 under 15.",
+   "period": "2026"
+  },
+  {
+   "id": "vecchiaia-territorio",
+   "theme": "vecchiaia",
+   "themeTitle": "Un Paese che invecchia",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+    "name": "Indicatori demografici",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2026",
+    "provisional": false,
+    "unit": null
+   },
+   "value": 1.778635014836795,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Sardegna su Trentino-Alto Adige",
+   "title": "Sardegna contro Trentino-Alto Adige: 1,8 volte tanto",
+   "reading": "L'indice di vecchiaia va da 168,5 in Trentino-Alto Adige a 299,7 in Sardegna (2026). Media italiana: 216,3.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 248.3,
+     "aosta-valley": 237.4,
+     "liguria": 290.2,
+     "lombardy": 203.0,
+     "veneto": 221.4,
+     "friuli-venezia-giulia": 262.0,
+     "emilia-romagna": 218.6,
+     "trentino-south-tyrol": 168.5,
+     "tuscany": 251.7,
+     "umbria": 257.6,
+     "marche": 245.0,
+     "lazio": 209.6,
+     "abruzzo": 238.6,
+     "molise": 272.4,
+     "campania": 168.8,
+     "apulia": 219.7,
+     "basilicata": 250.2,
+     "calabria": 205.1,
+     "sicily": 192.0,
+     "sardinia": 299.7
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1
+    },
+    "legend": "L'indice di vecchiaia",
+    "callouts": [
+     "sardinia",
+     "trentino-south-tyrol"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per l'indice di vecchiaia (2026): massimo Sardegna 299,7, minimo Trentino-Alto Adige 168,5.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Sardegna",
+      "299,7"
+     ],
+     [
+      "Liguria",
+      "290,2"
+     ],
+     [
+      "Molise",
+      "272,4"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "262,0"
+     ],
+     [
+      "Umbria",
+      "257,6"
+     ],
+     [
+      "Toscana",
+      "251,7"
+     ],
+     [
+      "Basilicata",
+      "250,2"
+     ],
+     [
+      "Piemonte",
+      "248,3"
+     ],
+     [
+      "Marche",
+      "245,0"
+     ],
+     [
+      "Abruzzo",
+      "238,6"
+     ],
+     [
+      "Valle d'Aosta",
+      "237,4"
+     ],
+     [
+      "Veneto",
+      "221,4"
+     ],
+     [
+      "Puglia",
+      "219,7"
+     ],
+     [
+      "Emilia-Romagna",
+      "218,6"
+     ],
+     [
+      "Lazio",
+      "209,6"
+     ],
+     [
+      "Calabria",
+      "205,1"
+     ],
+     [
+      "Lombardia",
+      "203,0"
+     ],
+     [
+      "Sicilia",
+      "192,0"
+     ],
+     [
+      "Campania",
+      "168,8"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "168,5"
+     ],
+     [
+      "Italia",
+      "216,3"
+     ]
+    ]
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2026"
+  },
+  {
+   "id": "vecchiaia-normalizzazioni",
+   "theme": "vecchiaia",
+   "themeTitle": "Un Paese che invecchia",
+   "perspective": "normalizzazioni",
+   "perspectiveLabel": "In proporzione",
+   "source": {
+    "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+    "name": "Indicatori demografici",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2026",
+    "provisional": false,
+    "unit": null
+   },
+   "value": 25.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 100"
+   },
+   "valueNote": "65 anni e più",
+   "title": "Se l'Italia fosse 100 persone, 25 sarebbero: 65 anni e più",
+   "reading": "12 under 15; 63 15-64 anni; 25 65 anni e più (2026).",
+   "viz": {
+    "type": "waffle",
+    "unit": "persone",
+    "groups": [
+     {
+      "label": "Under 15",
+      "n": 12,
+      "c": 0
+     },
+     {
+      "label": "15-64 anni",
+      "n": 63,
+      "c": 1
+     },
+     {
+      "label": "65 anni e più",
+      "n": 25,
+      "c": 2
+     }
+    ]
+   },
+   "alt": "Griglia di 100 punti: 12 under 15, 63 15-64 anni, 25 65 anni e più.",
+   "table": {
+    "head": [
+     "Categoria",
+     "Valore ISTAT",
+     "Su 100"
+    ],
+    "rows": [
+     [
+      "Under 15",
+      "11,6",
+      12
+     ],
+     [
+      "15-64 anni",
+      "63,2",
+      63
+     ],
+     [
+      "65 anni e più",
+      "25,1",
+      25
+     ]
+    ]
+   },
+   "method": "Quote calcolate sui valori ISTAT dell'ultimo periodo e arrotondate a 100 con il metodo dei resti maggiori (la somma fa sempre 100).",
+   "period": "2026"
+  }
+ ]
+}

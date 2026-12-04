@@ -1,0 +1,437 @@
+{
+ "generated": "2026-12-04",
+ "requests": 16,
+ "istat_unavailable": null,
+ "sources": [
+  {
+   "theme": "disoccupazione",
+   "title": "Disoccupazione",
+   "dataflow": "151_874",
+   "name": "Tasso di disoccupazione - dati mensili",
+   "frequency": "mensile (Italia), annuale (regioni)",
+   "dimensions": "territorio, sesso, età, dati grezzi/destagionalizzati",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,151_874,1.0",
+   "updated": "2026-10",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "obs_status": [],
+   "unit": null,
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "151_874",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Tasso di disoccupazione  - dati mensili",
+     "dsd": "DCCV_TAXDISOCCUMENS1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/151_874/M.IT.UNEM_R.Y.1+2+9.Y15-74.2026M12G2?startPeriod=2004-01",
+     "observations_in_response": 822,
+     "missing_values_dropped": 0,
+     "query": "italia",
+     "rows": 822,
+     "hash": "0f3d03e89effb266",
+     "fetched_at": "2026-12-04T11:39:56+00:00"
+    },
+    {
+     "dataflow": "151_914",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Tasso di  disoccupazione",
+     "dsd": "DCCV_TAXDISOCCU1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/151_914/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.UNEM_R.9.Y15-74.99.TOTAL.TOTAL?startPeriod=2014",
+     "observations_in_response": 172,
+     "missing_values_dropped": 0,
+     "query": "regioni",
+     "rows": 172,
+     "hash": "1d930a94ceac00d4",
+     "fetched_at": "2026-12-04T11:40:14+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "giovani-lavoro",
+   "title": "Giovani e lavoro",
+   "dataflow": "151_874",
+   "name": "Tasso di disoccupazione - dati mensili",
+   "frequency": "mensile (Italia), annuale (regioni)",
+   "dimensions": "territorio, sesso, età 15-24",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,151_874,1.0",
+   "updated": "2026-10",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "error",
+   "error": "solo 2 card valide",
+   "provisional": false,
+   "obs_status": [],
+   "unit": null,
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "151_874",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Tasso di disoccupazione  - dati mensili",
+     "dsd": "DCCV_TAXDISOCCUMENS1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/151_874/M.IT.UNEM_R.Y.1+2+9.Y15-24.2026M12G2?startPeriod=2004-01",
+     "observations_in_response": 274,
+     "missing_values_dropped": 0,
+     "query": "italia",
+     "rows": 274,
+     "hash": "85ada4eeb2d300ea",
+     "fetched_at": "2026-12-04T11:40:34+00:00"
+    },
+    {
+     "dataflow": "151_914",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Tasso di  disoccupazione",
+     "dsd": "DCCV_TAXDISOCCU1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/151_914/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.UNEM_R.9.Y15-24.99.TOTAL.TOTAL?startPeriod=2014",
+     "observations_in_response": 172,
+     "missing_values_dropped": 0,
+     "query": "regioni",
+     "rows": 172,
+     "hash": "d2f1f2ef4fbabc6d",
+     "fetched_at": "2026-12-04T11:40:54+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "inflazione",
+   "title": "Prezzi",
+   "dataflow": "167_745",
+   "name": "Nic - mensili dal 2026 (base 2025)",
+   "frequency": "mensile",
+   "dimensions": "territorio, tipo di misura, divisione di spesa (ECOICOP)",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,167_745,1.0",
+   "updated": "2026-11",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "error",
+   "error": "solo 1 card valide",
+   "provisional": true,
+   "obs_status": [
+    {
+     "code": "p",
+     "label": "dato provvisorio"
+    }
+   ],
+   "unit": null,
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "167_745",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Nic - mensili dal 2026 (base 2025)",
+     "dsd": "DCSP_NIC1B2025",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/167_745/M.IT..7.00?startPeriod=2000-01",
+     "observations_in_response": 323,
+     "missing_values_dropped": 0,
+     "query": "italia",
+     "rows": 323,
+     "hash": "bbc3acb3d8f27ed9",
+     "fetched_at": "2026-12-04T11:41:14+00:00"
+    },
+    {
+     "dataflow": "167_745",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Nic - mensili dal 2026 (base 2025)",
+     "dsd": "DCSP_NIC1B2025",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/167_745/M.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2..7.00?startPeriod=2025-01",
+     "observations_in_response": 463,
+     "missing_values_dropped": 0,
+     "query": "regioni",
+     "rows": 463,
+     "hash": "48c80d16e31e3970",
+     "fetched_at": "2026-12-04T11:41:34+00:00"
+    },
+    {
+     "dataflow": "167_745",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Nic - mensili dal 2026 (base 2025)",
+     "dsd": "DCSP_NIC1B2025",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/167_745/M.IT..7.01+02+03+04+05+06+07+08+09+10+11+12?startPeriod=2025-01",
+     "observations_in_response": 276,
+     "missing_values_dropped": 0,
+     "query": "divisioni",
+     "rows": 276,
+     "hash": "7274526502fed03e",
+     "fetched_at": "2026-12-04T11:41:55+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "nascite",
+   "title": "Nascite",
+   "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+   "name": "Indicatori demografici",
+   "frequency": "annuale",
+   "dimensions": "territorio, indicatore",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
+   "updated": "2025",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "obs_status": [
+    {
+     "code": "e",
+     "label": "dato stimato"
+    }
+   ],
+   "unit": null,
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Indicatori demografici",
+     "dsd": "DCIS_INDDEMOG1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/22_293_DF_DCIS_INDDEMOG1_1/A.IT.TFR",
+     "observations_in_response": 24,
+     "missing_values_dropped": 0,
+     "query": "italia",
+     "rows": 24,
+     "hash": "d93bc96d89f0ddaa",
+     "fetched_at": "2026-12-04T11:42:14+00:00"
+    },
+    {
+     "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Indicatori demografici",
+     "dsd": "DCIS_INDDEMOG1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/22_293_DF_DCIS_INDDEMOG1_1/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.TFR",
+     "observations_in_response": 504,
+     "missing_values_dropped": 0,
+     "query": "regioni",
+     "rows": 504,
+     "hash": "2c13c0ffabefa949",
+     "fetched_at": "2026-12-04T11:42:46+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "occupazione",
+   "title": "Occupazione",
+   "dataflow": "150_872",
+   "name": "Tasso di occupazione - dati mensili",
+   "frequency": "mensile",
+   "dimensions": "sesso, età, dati grezzi/destagionalizzati",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,150_872,1.0",
+   "updated": "2026-10",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": true,
+   "obs_status": [
+    {
+     "code": "p",
+     "label": "dato provvisorio"
+    }
+   ],
+   "unit": null,
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "150_872",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Tasso di occupazione  - dati mensili",
+     "dsd": "DCCV_TAXOCCUMENS1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/150_872/M.IT.EMP_R.N+Y.1+2+9.Y15-64.2026M12G2?startPeriod=2004-01",
+     "observations_in_response": 1644,
+     "missing_values_dropped": 0,
+     "query": "italia",
+     "rows": 1644,
+     "hash": "fe66cf169129d4e2",
+     "fetched_at": "2026-12-04T11:43:00+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "popolazione",
+   "title": "Popolazione",
+   "dataflow": "22_289",
+   "name": "Popolazione residente al 1° gennaio",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_289,1.0",
+   "updated": "2026",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "obs_status": [
+    {
+     "code": "e",
+     "label": "dato stimato"
+    }
+   ],
+   "unit": null,
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "22_289",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Popolazione residente  al 1° gennaio",
+     "dsd": "DCIS_POPRES1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/22_289/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.JAN.9.TOTAL.99",
+     "observations_in_response": 168,
+     "missing_values_dropped": 0,
+     "query": "regioni",
+     "rows": 168,
+     "hash": "53788103771ba0b6",
+     "fetched_at": "2026-12-04T11:43:16+00:00"
+    },
+    {
+     "dataflow": "22_289",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Popolazione residente  al 1° gennaio",
+     "dsd": "DCIS_POPRES1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/22_289/A.ITC+ITD+ITE+ITF+ITG.JAN.9.TOTAL.99",
+     "observations_in_response": 40,
+     "missing_values_dropped": 0,
+     "query": "ripartizioni",
+     "rows": 40,
+     "hash": "0e209892b54a637d",
+     "fetched_at": "2026-12-04T11:43:36+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "speranza-di-vita",
+   "title": "Speranza di vita",
+   "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+   "name": "Indicatori demografici",
+   "frequency": "annuale",
+   "dimensions": "territorio, sesso",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
+   "updated": "2025",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "obs_status": [
+    {
+     "code": "e",
+     "label": "dato stimato"
+    }
+   ],
+   "unit": null,
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Indicatori demografici",
+     "dsd": "DCIS_INDDEMOG1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/22_293_DF_DCIS_INDDEMOG1_1/A.IT.LIFEEXP0T+LIFEEXP0M+LIFEEXP0F",
+     "observations_in_response": 72,
+     "missing_values_dropped": 0,
+     "query": "italia",
+     "rows": 72,
+     "hash": "b3154f7c795435ac",
+     "fetched_at": "2026-12-04T11:43:54+00:00"
+    },
+    {
+     "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Indicatori demografici",
+     "dsd": "DCIS_INDDEMOG1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/22_293_DF_DCIS_INDDEMOG1_1/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.LIFEEXP0T",
+     "observations_in_response": 504,
+     "missing_values_dropped": 0,
+     "query": "regioni",
+     "rows": 504,
+     "hash": "766ea9039467c1f9",
+     "fetched_at": "2026-12-04T11:44:14+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "vecchiaia",
+   "title": "Un Paese che invecchia",
+   "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+   "name": "Indicatori demografici",
+   "frequency": "annuale",
+   "dimensions": "territorio, indicatore",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
+   "updated": "2026",
+   "fetched": "2026-12-04",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "obs_status": [
+    {
+     "code": "e",
+     "label": "dato stimato"
+    }
+   ],
+   "unit": null,
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Indicatori demografici",
+     "dsd": "DCIS_INDDEMOG1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/22_293_DF_DCIS_INDDEMOG1_1/A.IT.AGEINDEX+POP014+POP1564+POP65OVER+MEANAGEP",
+     "observations_in_response": 125,
+     "missing_values_dropped": 0,
+     "query": "italia",
+     "rows": 125,
+     "hash": "1a6c13db47687ddb",
+     "fetched_at": "2026-12-04T11:44:34+00:00"
+    },
+    {
+     "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Indicatori demografici",
+     "dsd": "DCIS_INDDEMOG1",
+     "dsd_version": "1.0",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/22_293_DF_DCIS_INDDEMOG1_1/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.AGEINDEX+MEANAGEP",
+     "observations_in_response": 1050,
+     "missing_values_dropped": 0,
+     "query": "regioni",
+     "rows": 1050,
+     "hash": "4280ff20dec8e22d",
+     "fetched_at": "2026-12-04T11:44:55+00:00"
+    }
+   ]
+  }
+ ]
+}
