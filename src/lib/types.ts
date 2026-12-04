@@ -146,6 +146,8 @@ export interface Card {
 export interface ThemeBlock {
   id: string;
   title: string;
+  /** area tematica (Lavoro, Economia, Popolazione, Benessere) */
+  category?: string | null;
   color: number;
   cards: Card[];
 }

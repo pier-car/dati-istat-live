@@ -1,10 +1,14 @@
 title = "Stranieri residenti"
+categoria = "Popolazione"
 dataflow = "29_7"
 name = "Stranieri residenti al 1° gennaio"
 frequency = "annuale"
 dimensions = "territorio, sesso"
 soggetto = "il numero di stranieri residenti"
+breve = "il numero di stranieri"
+genere = "m"
 freq = "A"
+rate = false   # valori assoluti: niente confronti "sopra il dato nazionale"
 fmt = { d = 0 }
 
 [queries.regioni]

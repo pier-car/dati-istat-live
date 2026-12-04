@@ -1,9 +1,12 @@
 title = "Giovani e lavoro"
+categoria = "Lavoro"
 dataflow = "151_874"
 name = "Tasso di disoccupazione - dati mensili"
 frequency = "mensile (Italia), annuale (regioni)"
 dimensions = "territorio, età 15-24"
 soggetto = "la disoccupazione giovanile (15-24 anni)"
+breve = "la disoccupazione giovanile"
+genere = "f"
 freq = "M"
 fmt = { d = 1, u = "%" }
 

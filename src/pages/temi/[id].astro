@@ -1,0 +1,53 @@
+---
+import Base from "../../layouts/Base.astro";
+import Card from "../../components/Card.astro";
+import { allThemes, categoryOf, latest } from "../../lib/data";
+import { fmtDate, fmtNum } from "../../lib/format";
+import { u } from "../../lib/url";
+
+export function getStaticPaths() {
+  const themes = allThemes();
+  return themes.map((t) => ({ params: { id: t.id }, props: { theme: t, related: themes.filter((x) => x.category === t.category && x.id !== t.id) } }));
+}
+const { theme, related } = Astro.props;
+const date = latest()?.date ?? new Date().toISOString().slice(0, 10);
+const cat = categoryOf(theme.category);
+const c0 = theme.cards[0];
+const src = c0.source;
+const desc = `${theme.title}: ${c0.title}. ${theme.cards.length} grafici sui dati ISTAT (dataflow ${src.dataflow}).`;
+---
+<Base title={`${theme.title} — Temi`} description={desc} current="temi">
+  <section class="hero hero-sm" style={`--accent:var(--s${theme.color})`}>
+    <div class="wrap">
+      <p class="mono"><a href={u("/temi/")}>Temi</a> · <a href={u(`/temi/#area-${cat?.id ?? ""}`)}>{theme.category}</a></p>
+      <h1>{theme.title}</h1>
+      <p class="hero-lede">{c0.title}: <strong>{fmtNum(c0.value, c0.valueFmt)}</strong>. Fonte ISTAT, <a href={src.url} rel="noopener">{src.name}</a> (<code>{src.dataflow}</code>), ultimo periodo {src.last_period ?? c0.period}, scaricato il {fmtDate(src.fetched)}.</p>
+    </div>
+  </section>
+  <section class="theme" aria-label={`Grafici: ${theme.title}`}>
+    <div class="wrap">
+      <div class="cards">
+        {theme.cards.map((c) => <Card card={c} date={date} color={theme.color} />)}
+      </div>
+    </div>
+  </section>
+  {related.length > 0 && (
+    <section class="wrap related" aria-labelledby="rel-h">
+      <h2 id="rel-h">Altri temi: {theme.category}</h2>
+      <ul class="related-list">
+        {related.map((t) => (
+          <li style={`--accent:var(--s${t.color})`}>
+            <a href={u(`/temi/${t.id}/`)}>
+              <span class="mono">{t.title}</span>
+              <span class="n">{fmtNum(t.cards[0].value, t.cards[0].valueFmt)}</span>
+              <span class="lbl">{t.cards[0].title}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+</Base>
+<script>
+  import "../../scripts/cards";
+</script>

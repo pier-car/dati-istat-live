@@ -1,0 +1,70 @@
+---
+import Base from "../../layouts/Base.astro";
+import Card from "../../components/Card.astro";
+import NoData from "../../components/NoData.astro";
+import { CATEGORIES, allThemes, latest } from "../../lib/data";
+import { fmtDate } from "../../lib/format";
+import { u } from "../../lib/url";
+
+const themes = allThemes();
+const pkg = latest();
+const date = pkg?.date ?? new Date().toISOString().slice(0, 10);
+const groups = CATEGORIES.map((c) => ({ ...c, themes: themes.filter((t) => t.category === c.label) })).filter((g) => g.themes.length);
+const nCards = themes.reduce((n, t) => n + t.cards.length, 0);
+---
+<Base title="Tutti i temi" description={`Tutti i ${themes.length} temi di Istante divisi per area: lavoro, economia, popolazione, benessere. ${nCards} grafici sui dati ISTAT più recenti.`} current="temi">
+  {themes.length === 0 ? <NoData /> : (
+    <>
+      <section class="hero hero-sm">
+        <div class="wrap">
+          <p class="mono">Tutti i temi · dati aggiornati al {fmtDate(date)}</p>
+          <h1>L'Italia <em>per temi</em></h1>
+          <p class="hero-lede">{themes.length} temi in {groups.length} aree, ognuno con tre grafici sui dati ISTAT più recenti. Filtra per area o apri un tema per vederlo da solo e condividerlo.</p>
+          <div class="chips" role="group" aria-label="Filtra per area" data-chips>
+            <button type="button" class="chip" aria-pressed="true" data-cat="tutti">Tutti <span>{themes.length}</span></button>
+            {groups.map((g) => (
+              <button type="button" class="chip" aria-pressed="false" data-cat={g.id} style={`--accent:var(--s${g.color})`}>
+                <i aria-hidden="true"></i>{g.label} <span>{g.themes.length}</span>
+              </button>
+            ))}
+          </div>
+          <nav class="toc" aria-label="Indice dei temi">
+            {groups.map((g) => (
+              <div class="toc-group" data-cat-group={g.id}>
+                <p class="mono">{g.label}</p>
+                <ul>{g.themes.map((t) => <li><a href={`#${t.id}`}>{t.title}</a></li>)}</ul>
+              </div>
+            ))}
+          </nav>
+        </div>
+      </section>
+      {groups.map((g) => (
+        <div data-cat-group={g.id}>
+          <section class="area-head" aria-labelledby={`area-${g.id}`} style={`--accent:var(--s${g.color})`}>
+            <div class="wrap">
+              <h2 id={`area-${g.id}`}><i aria-hidden="true"></i>{g.label}</h2>
+              <p>{g.lede}</p>
+            </div>
+          </section>
+          {g.themes.map((t) => (
+            <section class="theme" id={t.id} aria-labelledby={`${t.id}-h`}>
+              <div class="wrap">
+                <div class="theme-head">
+                  <h3 id={`${t.id}-h`} class="theme-title"><a href={u(`/temi/${t.id}/`)}>{t.title}</a></h3>
+                  <span class="upd mono">dati {t.cards[0].source.last_period ?? t.cards[0].period} · <a href={u(`/temi/${t.id}/`)}>apri il tema →</a></span>
+                </div>
+                <div class="cards">
+                  {t.cards.map((c) => <Card card={c} date={date} color={t.color} />)}
+                </div>
+              </div>
+            </section>
+          ))}
+        </div>
+      ))}
+    </>
+  )}
+</Base>
+<script>
+  import "../../scripts/cards";
+  import "../../scripts/chips";
+</script>

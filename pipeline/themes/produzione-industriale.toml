@@ -1,9 +1,12 @@
 title = "Industria"
+categoria = "Economia"
 dataflow = "115_333"
 name = "Indice della produzione industriale"
 frequency = "mensile"
 dimensions = "settore (Ateco), dati grezzi/corretti/destagionalizzati"
 soggetto = "la produzione industriale (indice 2021=100)"
+breve = "la produzione industriale"
+genere = "f"
 freq = "M"
 fmt = { d = 1 }
 

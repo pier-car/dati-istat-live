@@ -1,9 +1,12 @@
 title = "Né studio né lavoro"
+categoria = "Lavoro"
 dataflow = "172_931"
 name = "NEET (giovani non occupati e non in istruzione e formazione)"
 frequency = "annuale"
 dimensions = "territorio, sesso, età 15-34"
 soggetto = "la quota di giovani NEET (15-34 anni)"
+breve = "la quota di NEET"
+genere = "f"
 freq = "A"
 fmt = { d = 1, u = "%" }
 

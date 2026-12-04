@@ -1,9 +1,12 @@
 title = "Un Paese che invecchia"
+categoria = "Popolazione"
 dataflow = "22_293_DF_DCIS_INDDEMOG1_1"
 name = "Indicatori demografici"
 frequency = "annuale"
 dimensions = "territorio, indicatore"
 soggetto = "l'indice di vecchiaia"
+breve = "l'indice di vecchiaia"
+genere = "m"
 freq = "A"
 fmt = { d = 1 }
 rate = true
@@ -35,6 +38,7 @@ query = "italia"
 split_dim = "DATA_TYPE"
 categories = [["POP014", "Under 15"], ["POP1564", "15-64 anni"], ["POP65OVER", "65 anni e più"]]
 focus = 2
+title = "Su 100 residenti, {n} hanno 65 anni o più"
 
 [[cards]]
 kind = "projection"

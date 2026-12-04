@@ -6,7 +6,7 @@ interface Props {
   title: string;
   description: string;
   ogImage?: string;
-  current?: "oggi" | "story" | "archivio" | "metodo" | "guida";
+  current?: "oggi" | "temi" | "story" | "archivio" | "metodo" | "guida";
   noindex?: boolean;
 }
 const { title, description, ogImage, current, noindex = false } = Astro.props;
@@ -16,6 +16,7 @@ const og = ogImage && site ? new URL(ogImage.replace(/^\//, ""), site).href : si
 const fullTitle = title === "Istante" ? "Istante — l'Italia nei dati ISTAT, ogni giorno" : `${title} · Istante`;
 const nav = [
   { id: "oggi", href: "/", label: "Oggi" },
+  { id: "temi", href: "/temi/", label: "Temi" },
   { id: "story", href: "/stories/", label: "Story" },
   { id: "archivio", href: "/archivio/", label: "Archivio" },
   { id: "metodo", href: "/metodo/", label: "Metodo e fonti" },
