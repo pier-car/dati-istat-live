@@ -45,14 +45,21 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # il commit che ha avviato il run può essere già superato (dati di un run precedente,
+          # altri commit): si parte sempre dall'ultima versione del branch dei dati
+          git fetch origin "$GITHUB_REF_NAME"
           if [ "$DATA_BRANCH" != "$GITHUB_REF_NAME" ]; then
             if git ls-remote --exit-code --heads origin "$DATA_BRANCH" >/dev/null; then
+              git fetch origin "$DATA_BRANCH"
               git checkout -B "$DATA_BRANCH" "origin/$DATA_BRANCH"
               git merge --no-edit "origin/$GITHUB_REF_NAME"
             else
-              git checkout -B "$DATA_BRANCH"
+              git checkout -B "$DATA_BRANCH" "origin/$GITHUB_REF_NAME"
             fi
+          else
+            git checkout -B "$DATA_BRANCH" "origin/$GITHUB_REF_NAME"
           fi
+          git log --oneline -1
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -79,8 +86,18 @@ jobs:
           git add public/data pipeline/store pipeline/meta || true
           git diff --cached --quiet && { echo "nessuna modifica"; exit 0; }
           git commit -m "dati: aggiornamento ISTAT $(TZ=Europe/Rome date +%F)"
-          git pull --no-rebase --no-edit origin "$DATA_BRANCH" 2>/dev/null || true
-          git push origin "HEAD:refs/heads/$DATA_BRANCH"
+          # se nel frattempo il branch è avanzato: si riapplica il commit dei dati sopra
+          # l'ultima versione (in caso di conflitto sui file dati vincono i dati appena acquisiti).
+          # Al massimo 3 tentativi, poi il job fallisce (i dati restano nell'artifact).
+          for i in 1 2 3; do
+            if git ls-remote --exit-code --heads origin "$DATA_BRANCH" >/dev/null; then
+              git fetch origin "$DATA_BRANCH"
+              git rebase -X theirs "origin/$DATA_BRANCH" || { git rebase --abort; echo "rebase non riuscito"; exit 1; }
+            fi
+            git push origin "HEAD:refs/heads/$DATA_BRANCH" && exit 0
+            echo "push rifiutato (tentativo $i), riprovo fra 20 s"; sleep 20
+          done
+          exit 1
       - uses: actions/upload-artifact@v4
         if: always()
         with:

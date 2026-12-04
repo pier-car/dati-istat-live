@@ -1,0 +1,610 @@
+{
+ "id": "reddito",
+ "title": "Reddito",
+ "cards": [
+  {
+   "id": "reddito-territorio",
+   "theme": "reddito",
+   "themeTitle": "Reddito",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_4",
+    "name": "BES dei territori - Benessere economico",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Euro"
+   },
+   "value": 1.7471347174012704,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Trentino-Alto Adige su Calabria",
+   "title": "Trentino-Alto Adige contro Calabria: 1,7 volte tanto",
+   "reading": "Il reddito medio disponibile pro capite va da 16.796 € in Calabria a 29.345 € in Trentino-Alto Adige (2024). Media italiana: 23.155 €.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 25426.1,
+     "aosta-valley": 25749.7,
+     "liguria": 25502.8,
+     "lombardy": 28154.6,
+     "veneto": 24652.0,
+     "friuli-venezia-giulia": 24781.9,
+     "emilia-romagna": 26684.1,
+     "trentino-south-tyrol": 29344.7,
+     "tuscany": 24495.6,
+     "umbria": 22524.8,
+     "marche": 22488.6,
+     "lazio": 24436.9,
+     "abruzzo": 20309.4,
+     "molise": 18660.5,
+     "campania": 17177.0,
+     "apulia": 17897.5,
+     "basilicata": 17815.6,
+     "calabria": 16795.9,
+     "sicily": 17402.2,
+     "sardinia": 19869.4
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 0,
+     "u": " €"
+    },
+    "legend": "Il reddito medio disponibile pro capite",
+    "callouts": [
+     "trentino-south-tyrol",
+     "calabria"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per il reddito medio disponibile pro capite (2024): massimo Trentino-Alto Adige 29.345 €, minimo Calabria 16.796 €.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Trentino-Alto Adige",
+      "29.345 €"
+     ],
+     [
+      "Lombardia",
+      "28.155 €"
+     ],
+     [
+      "Emilia-Romagna",
+      "26.684 €"
+     ],
+     [
+      "Valle d'Aosta",
+      "25.750 €"
+     ],
+     [
+      "Liguria",
+      "25.503 €"
+     ],
+     [
+      "Piemonte",
+      "25.426 €"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "24.782 €"
+     ],
+     [
+      "Veneto",
+      "24.652 €"
+     ],
+     [
+      "Toscana",
+      "24.496 €"
+     ],
+     [
+      "Lazio",
+      "24.437 €"
+     ],
+     [
+      "Umbria",
+      "22.525 €"
+     ],
+     [
+      "Marche",
+      "22.489 €"
+     ],
+     [
+      "Abruzzo",
+      "20.309 €"
+     ],
+     [
+      "Sardegna",
+      "19.869 €"
+     ],
+     [
+      "Molise",
+      "18.660 €"
+     ],
+     [
+      "Puglia",
+      "17.898 €"
+     ],
+     [
+      "Basilicata",
+      "17.816 €"
+     ],
+     [
+      "Sicilia",
+      "17.402 €"
+     ],
+     [
+      "Campania",
+      "17.177 €"
+     ],
+     [
+      "Calabria",
+      "16.796 €"
+     ],
+     [
+      "Italia",
+      "23.155 €"
+     ]
+    ]
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2024"
+  },
+  {
+   "id": "reddito-disuguaglianza",
+   "theme": "reddito",
+   "themeTitle": "Reddito",
+   "perspective": "disuguaglianza",
+   "perspectiveLabel": "Disuguaglianze",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_4",
+    "name": "BES dei territori - Benessere economico",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Euro"
+   },
+   "value": 0.09843388937023523,
+   "valueFmt": {
+    "d": 3
+   },
+   "valueNote": "indice di Gini fra regioni",
+   "title": "Quanto è diseguale l'Italia per il reddito medio disponibile pro capite?",
+   "reading": "Indice di Gini fra regioni: 0,098 (0 = tutte uguali, 1 = tutto in una). Il primo 20% della popolazione, nelle regioni dai valori più bassi, ha il 15,3% del totale (2024).",
+   "viz": {
+    "type": "lorenz",
+    "pts": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.031,
+      0.0225
+     ],
+     [
+      0.1255,
+      0.0925
+     ],
+     [
+      0.2065,
+      0.1534
+     ],
+     [
+      0.2154,
+      0.1602
+     ],
+     [
+      0.281,
+      0.2109
+     ],
+     [
+      0.2858,
+      0.2148
+     ],
+     [
+      0.3122,
+      0.2374
+     ],
+     [
+      0.3337,
+      0.2562
+     ],
+     [
+      0.3588,
+      0.2806
+     ],
+     [
+      0.3732,
+      0.2946
+     ],
+     [
+      0.4701,
+      0.3968
+     ],
+     [
+      0.5322,
+      0.4625
+     ],
+     [
+      0.6146,
+      0.5501
+     ],
+     [
+      0.6348,
+      0.5718
+     ],
+     [
+      0.707,
+      0.651
+     ],
+     [
+      0.7327,
+      0.6793
+     ],
+     [
+      0.7348,
+      0.6816
+     ],
+     [
+      0.8107,
+      0.769
+     ],
+     [
+      0.9815,
+      0.9766
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ],
+    "gini": 0.0984,
+    "xLabel": "quota di popolazione",
+    "yLabel": "quota del totale"
+   },
+   "alt": "Curva di Lorenz di il reddito medio disponibile pro capite fra le regioni, indice di Gini 0,098.",
+   "table": {
+    "head": [
+     "Quota popolazione",
+     "Quota cumulata"
+    ],
+    "rows": [
+     [
+      "0,0%",
+      "0,0%"
+     ],
+     [
+      "3,1%",
+      "2,2%"
+     ],
+     [
+      "12,5%",
+      "9,3%"
+     ],
+     [
+      "20,6%",
+      "15,3%"
+     ],
+     [
+      "21,5%",
+      "16,0%"
+     ],
+     [
+      "28,1%",
+      "21,1%"
+     ],
+     [
+      "28,6%",
+      "21,5%"
+     ],
+     [
+      "31,2%",
+      "23,7%"
+     ],
+     [
+      "33,4%",
+      "25,6%"
+     ],
+     [
+      "35,9%",
+      "28,1%"
+     ],
+     [
+      "37,3%",
+      "29,5%"
+     ],
+     [
+      "47,0%",
+      "39,7%"
+     ],
+     [
+      "53,2%",
+      "46,2%"
+     ],
+     [
+      "61,5%",
+      "55,0%"
+     ],
+     [
+      "63,5%",
+      "57,2%"
+     ],
+     [
+      "70,7%",
+      "65,1%"
+     ],
+     [
+      "73,3%",
+      "67,9%"
+     ],
+     [
+      "73,5%",
+      "68,2%"
+     ],
+     [
+      "81,1%",
+      "76,9%"
+     ],
+     [
+      "98,1%",
+      "97,7%"
+     ],
+     [
+      "100,0%",
+      "100,0%"
+     ]
+    ]
+   },
+   "method": "Indice di Gini fra regioni ponderato per popolazione residente (curva di Lorenz a trapezi). Misura le differenze fra medie regionali, non fra individui: la disuguaglianza fra persone è più alta.",
+   "period": "2024"
+  },
+  {
+   "id": "reddito-tempo",
+   "theme": "reddito",
+   "themeTitle": "Reddito",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_4",
+    "name": "BES dei territori - Benessere economico",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Euro"
+   },
+   "value": 20.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 20"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "2021–2024: chi è cambiato di più",
+   "reading": "Dal 2021 al 2024 il reddito medio disponibile pro capite è salito in 20 regioni su 20. Variazione massima: Trentino-Alto Adige (+4.382 €); minima: Basilicata (+2.243 €).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2021",
+    "bLabel": "2024",
+    "fmt": {
+     "d": 0,
+     "u": " €"
+    },
+    "items": [
+     {
+      "label": "Trentino-Alto Adige",
+      "a": 24962.2,
+      "b": 29344.7
+     },
+     {
+      "label": "Lombardia",
+      "a": 24317.4,
+      "b": 28154.6
+     },
+     {
+      "label": "Valle d'Aosta",
+      "a": 22066.0,
+      "b": 25749.7
+     },
+     {
+      "label": "Piemonte",
+      "a": 21865.8,
+      "b": 25426.1
+     },
+     {
+      "label": "Toscana",
+      "a": 21127.6,
+      "b": 24495.6
+     },
+     {
+      "label": "Liguria",
+      "a": 22212.3,
+      "b": 25502.8
+     },
+     {
+      "label": "Campania",
+      "a": 14716.0,
+      "b": 17177.0
+     },
+     {
+      "label": "Sicilia",
+      "a": 15033.5,
+      "b": 17402.2
+     },
+     {
+      "label": "Molise",
+      "a": 16329.6,
+      "b": 18660.5
+     },
+     {
+      "label": "Calabria",
+      "a": 14468.8,
+      "b": 16795.9
+     },
+     {
+      "label": "Puglia",
+      "a": 15624.6,
+      "b": 17897.5
+     },
+     {
+      "label": "Basilicata",
+      "a": 15572.3,
+      "b": 17815.6
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: il reddito medio disponibile pro capite per regione nel 2021 e nel 2024.",
+   "table": {
+    "head": [
+     "Regione",
+     "2021",
+     "2024"
+    ],
+    "rows": [
+     [
+      "Trentino-Alto Adige",
+      "24.962 €",
+      "29.345 €"
+     ],
+     [
+      "Lombardia",
+      "24.317 €",
+      "28.155 €"
+     ],
+     [
+      "Valle d'Aosta",
+      "22.066 €",
+      "25.750 €"
+     ],
+     [
+      "Piemonte",
+      "21.866 €",
+      "25.426 €"
+     ],
+     [
+      "Toscana",
+      "21.128 €",
+      "24.496 €"
+     ],
+     [
+      "Liguria",
+      "22.212 €",
+      "25.503 €"
+     ],
+     [
+      "Umbria",
+      "19.277 €",
+      "22.525 €"
+     ],
+     [
+      "Emilia-Romagna",
+      "23.440 €",
+      "26.684 €"
+     ],
+     [
+      "Veneto",
+      "21.415 €",
+      "24.652 €"
+     ],
+     [
+      "Lazio",
+      "21.264 €",
+      "24.437 €"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "21.695 €",
+      "24.782 €"
+     ],
+     [
+      "Sardegna",
+      "16.990 €",
+      "19.869 €"
+     ],
+     [
+      "Abruzzo",
+      "17.525 €",
+      "20.309 €"
+     ],
+     [
+      "Marche",
+      "19.843 €",
+      "22.489 €"
+     ],
+     [
+      "Campania",
+      "14.716 €",
+      "17.177 €"
+     ],
+     [
+      "Sicilia",
+      "15.034 €",
+      "17.402 €"
+     ],
+     [
+      "Molise",
+      "16.330 €",
+      "18.660 €"
+     ],
+     [
+      "Calabria",
+      "14.469 €",
+      "16.796 €"
+     ],
+     [
+      "Puglia",
+      "15.625 €",
+      "17.898 €"
+     ],
+     [
+      "Basilicata",
+      "15.572 €",
+      "17.816 €"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2021 e 2024. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2024"
+  }
+ ]
+}

@@ -18,6 +18,7 @@
     "status": "ok",
     "last_period": "2025",
     "provisional": false,
+    "estimated": true,
     "unit": null
    },
    "value": 83.7,
@@ -296,6 +297,7 @@
     "status": "ok",
     "last_period": "2025",
     "provisional": false,
+    "estimated": true,
     "unit": null
    },
    "value": 4.0,
@@ -694,6 +696,7 @@
     "status": "ok",
     "last_period": "2025",
     "provisional": false,
+    "estimated": true,
     "unit": null
    },
    "value": 1.38200541688677,

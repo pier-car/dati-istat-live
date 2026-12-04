@@ -22,10 +22,10 @@ perspective = "disuguaglianza"
 query = "regioni"
 
 [[cards]]
-kind = "trend"
+kind = "change"
 perspective = "tempo"
 query = "regioni"
-filter = { REF_AREA = "IT" }
+years_back = 3
 
 [[cards]]
 kind = "ranking"

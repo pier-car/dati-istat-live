@@ -1,0 +1,766 @@
+{
+ "id": "salute",
+ "title": "Morti evitabili",
+ "cards": [
+  {
+   "id": "salute-territorio",
+   "theme": "salute",
+   "themeTitle": "Morti evitabili",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_1",
+    "name": "BES dei territori - Salute",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "old",
+    "last_period": "2023",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Tassi standardizzati per 10.000 residenti"
+   },
+   "value": 1.5488721804511278,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Campania su Veneto",
+   "title": "Campania contro Veneto: 1,5 volte tanto",
+   "reading": "La mortalità evitabile (0-74 anni) va da 13,3 in Veneto a 20,6 in Campania (2023). Media italiana: 16,0.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 16.7,
+     "aosta-valley": 15.1,
+     "liguria": 15.6,
+     "lombardy": 14.6,
+     "veneto": 13.3,
+     "friuli-venezia-giulia": 15.6,
+     "emilia-romagna": 14.4,
+     "trentino-south-tyrol": 13.3,
+     "tuscany": 13.8,
+     "umbria": 14.5,
+     "marche": 13.9,
+     "lazio": 17.0,
+     "abruzzo": 16.9,
+     "molise": 18.1,
+     "campania": 20.6,
+     "apulia": 16.2,
+     "basilicata": 15.6,
+     "calabria": 18.7,
+     "sicily": 17.6,
+     "sardinia": 17.6
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1
+    },
+    "legend": "La mortalità evitabile (0-74 anni)",
+    "callouts": [
+     "campania",
+     "veneto"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per la mortalità evitabile (0-74 anni) (2023): massimo Campania 20,6, minimo Veneto 13,3.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Campania",
+      "20,6"
+     ],
+     [
+      "Calabria",
+      "18,7"
+     ],
+     [
+      "Molise",
+      "18,1"
+     ],
+     [
+      "Sicilia",
+      "17,6"
+     ],
+     [
+      "Sardegna",
+      "17,6"
+     ],
+     [
+      "Lazio",
+      "17,0"
+     ],
+     [
+      "Abruzzo",
+      "16,9"
+     ],
+     [
+      "Piemonte",
+      "16,7"
+     ],
+     [
+      "Puglia",
+      "16,2"
+     ],
+     [
+      "Liguria",
+      "15,6"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "15,6"
+     ],
+     [
+      "Basilicata",
+      "15,6"
+     ],
+     [
+      "Valle d'Aosta",
+      "15,1"
+     ],
+     [
+      "Lombardia",
+      "14,6"
+     ],
+     [
+      "Umbria",
+      "14,5"
+     ],
+     [
+      "Emilia-Romagna",
+      "14,4"
+     ],
+     [
+      "Marche",
+      "13,9"
+     ],
+     [
+      "Toscana",
+      "13,8"
+     ],
+     [
+      "Veneto",
+      "13,3"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "13,3"
+     ],
+     [
+      "Italia",
+      "16,0"
+     ]
+    ]
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2023"
+  },
+  {
+   "id": "salute-persone",
+   "theme": "salute",
+   "themeTitle": "Morti evitabili",
+   "perspective": "persone",
+   "perspectiveLabel": "Fra le persone",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_1",
+    "name": "BES dei territori - Salute",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "old",
+    "last_period": "2023",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Tassi standardizzati per 10.000 residenti"
+   },
+   "value": 9.499999999999998,
+   "valueFmt": {
+    "d": 1
+   },
+   "valueNote": "di distanza fra donne e uomini",
+   "title": "Donne e Uomini: la distanza si accorcia",
+   "reading": "La mortalità evitabile (0-74 anni): donne 11,4, uomini 20,9 (2023). Nel 2004 la distanza era 18,2, oggi è 9,5.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2004",
+     "2005",
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "fmt": {
+     "d": 1
+    },
+    "series": [
+     {
+      "name": "Donne",
+      "c": 1,
+      "pts": [
+       [
+        0,
+        15.5
+       ],
+       [
+        1,
+        15.2
+       ],
+       [
+        2,
+        14.6
+       ],
+       [
+        3,
+        14.5
+       ],
+       [
+        4,
+        14.1
+       ],
+       [
+        5,
+        14.0
+       ],
+       [
+        6,
+        13.4
+       ],
+       [
+        7,
+        13.4
+       ],
+       [
+        8,
+        13.2
+       ],
+       [
+        9,
+        12.7
+       ],
+       [
+        10,
+        12.5
+       ],
+       [
+        11,
+        12.8
+       ],
+       [
+        12,
+        12.3
+       ],
+       [
+        13,
+        12.3
+       ],
+       [
+        14,
+        11.9
+       ],
+       [
+        15,
+        11.6
+       ],
+       [
+        16,
+        13.3
+       ],
+       [
+        17,
+        13.4
+       ],
+       [
+        18,
+        12.5
+       ],
+       [
+        19,
+        11.4
+       ]
+      ]
+     },
+     {
+      "name": "Uomini",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        33.7
+       ],
+       [
+        1,
+        32.7
+       ],
+       [
+        2,
+        31.3
+       ],
+       [
+        3,
+        30.3
+       ],
+       [
+        4,
+        29.5
+       ],
+       [
+        5,
+        28.6
+       ],
+       [
+        6,
+        27.5
+       ],
+       [
+        7,
+        26.8
+       ],
+       [
+        8,
+        26.2
+       ],
+       [
+        9,
+        25.2
+       ],
+       [
+        10,
+        24.5
+       ],
+       [
+        11,
+        24.8
+       ],
+       [
+        12,
+        23.7
+       ],
+       [
+        13,
+        23.3
+       ],
+       [
+        14,
+        22.5
+       ],
+       [
+        15,
+        21.7
+       ],
+       [
+        16,
+        26.6
+       ],
+       [
+        17,
+        25.5
+       ],
+       [
+        18,
+        23.2
+       ],
+       [
+        19,
+        20.9
+       ]
+      ]
+     }
+    ]
+   },
+   "alt": "Due linee: la mortalità evitabile (0-74 anni) per donne e uomini dal 2004 al 2023.",
+   "table": {
+    "head": [
+     "Periodo",
+     "Donne",
+     "Uomini"
+    ],
+    "rows": [
+     [
+      "2004",
+      "15,5",
+      "33,7"
+     ],
+     [
+      "2005",
+      "15,2",
+      "32,7"
+     ],
+     [
+      "2006",
+      "14,6",
+      "31,3"
+     ],
+     [
+      "2007",
+      "14,5",
+      "30,3"
+     ],
+     [
+      "2008",
+      "14,1",
+      "29,5"
+     ],
+     [
+      "2009",
+      "14,0",
+      "28,6"
+     ],
+     [
+      "2010",
+      "13,4",
+      "27,5"
+     ],
+     [
+      "2011",
+      "13,4",
+      "26,8"
+     ],
+     [
+      "2012",
+      "13,2",
+      "26,2"
+     ],
+     [
+      "2013",
+      "12,7",
+      "25,2"
+     ],
+     [
+      "2014",
+      "12,5",
+      "24,5"
+     ],
+     [
+      "2015",
+      "12,8",
+      "24,8"
+     ],
+     [
+      "2016",
+      "12,3",
+      "23,7"
+     ],
+     [
+      "2017",
+      "12,3",
+      "23,3"
+     ],
+     [
+      "2018",
+      "11,9",
+      "22,5"
+     ],
+     [
+      "2019",
+      "11,6",
+      "21,7"
+     ],
+     [
+      "2020",
+      "13,3",
+      "26,6"
+     ],
+     [
+      "2021",
+      "13,4",
+      "25,5"
+     ],
+     [
+      "2022",
+      "12,5",
+      "23,2"
+     ],
+     [
+      "2023",
+      "11,4",
+      "20,9"
+     ]
+    ]
+   },
+   "method": "Valori pubblicati da ISTAT per donne e uomini; distanza = differenza assoluta nello stesso periodo.",
+   "period": "2023"
+  },
+  {
+   "id": "salute-tempo",
+   "theme": "salute",
+   "themeTitle": "Morti evitabili",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_1",
+    "name": "BES dei territori - Salute",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "old",
+    "last_period": "2023",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Tassi standardizzati per 10.000 residenti"
+   },
+   "value": 16.0,
+   "valueFmt": {
+    "d": 1
+   },
+   "valueNote": "2023",
+   "title": "Mai così in basso: la mortalità evitabile (0-74 anni) al minimo storico",
+   "reading": "La mortalità evitabile (0-74 anni) scende a 16,0 (2023): il valore più basso dal 2004, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2004",
+     "2005",
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "fmt": {
+     "d": 1
+    },
+    "series": [
+     {
+      "name": "La mortalità evitabile (0-74 anni)",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        24.0
+       ],
+       [
+        1,
+        23.4
+       ],
+       [
+        2,
+        22.5
+       ],
+       [
+        3,
+        22.0
+       ],
+       [
+        4,
+        21.4
+       ],
+       [
+        5,
+        20.9
+       ],
+       [
+        6,
+        20.1
+       ],
+       [
+        7,
+        19.8
+       ],
+       [
+        8,
+        19.4
+       ],
+       [
+        9,
+        18.7
+       ],
+       [
+        10,
+        18.2
+       ],
+       [
+        11,
+        18.5
+       ],
+       [
+        12,
+        17.7
+       ],
+       [
+        13,
+        17.6
+       ],
+       [
+        14,
+        17.0
+       ],
+       [
+        15,
+        16.5
+       ],
+       [
+        16,
+        19.7
+       ],
+       [
+        17,
+        19.2
+       ],
+       [
+        18,
+        17.6
+       ],
+       [
+        19,
+        16.0
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 0,
+      "v": 24.0,
+      "label": "max 2004"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la mortalità evitabile (0-74 anni) dal 2004 al 2023. Ultimo valore 16,0; massimo 24,0 (2004), minimo 16,0 (2023).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La mortalità evitabile (0-74 anni)"
+    ],
+    "rows": [
+     [
+      "2004",
+      "24,0"
+     ],
+     [
+      "2005",
+      "23,4"
+     ],
+     [
+      "2006",
+      "22,5"
+     ],
+     [
+      "2007",
+      "22,0"
+     ],
+     [
+      "2008",
+      "21,4"
+     ],
+     [
+      "2009",
+      "20,9"
+     ],
+     [
+      "2010",
+      "20,1"
+     ],
+     [
+      "2011",
+      "19,8"
+     ],
+     [
+      "2012",
+      "19,4"
+     ],
+     [
+      "2013",
+      "18,7"
+     ],
+     [
+      "2014",
+      "18,2"
+     ],
+     [
+      "2015",
+      "18,5"
+     ],
+     [
+      "2016",
+      "17,7"
+     ],
+     [
+      "2017",
+      "17,6"
+     ],
+     [
+      "2018",
+      "17,0"
+     ],
+     [
+      "2019",
+      "16,5"
+     ],
+     [
+      "2020",
+      "19,7"
+     ],
+     [
+      "2021",
+      "19,2"
+     ],
+     [
+      "2022",
+      "17,6"
+     ],
+     [
+      "2023",
+      "16,0"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2023"
+  }
+ ]
+}

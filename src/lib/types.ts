@@ -136,6 +136,8 @@ export interface Card {
     last_period?: string | null;
     /** OBS_STATUS = P nell'ultimo periodo */
     provisional?: boolean;
+    /** OBS_STATUS "dato stimato" nell'ultimo periodo */
+    estimated?: boolean;
     /** unità di misura dalla codelist ISTAT (UNIT_MEASURE), se presente nei dati */
     unit?: string | null;
   };

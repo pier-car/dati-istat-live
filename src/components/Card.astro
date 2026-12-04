@@ -26,7 +26,7 @@ const accent = `var(--s${color})`;
     <dl>
       <dt>Fonte</dt><dd>ISTAT — <a href={card.source.url} rel="noopener">{card.source.name}</a></dd>
       <dt>Dataflow</dt><dd><code>{card.source.dataflow}</code></dd>
-      {card.source.last_period && <><dt>Ultimo periodo</dt><dd>{card.source.last_period}{card.source.provisional && " (provvisorio)"}</dd></>}
+      {card.source.last_period && <><dt>Ultimo periodo</dt><dd>{card.source.last_period}{card.source.provisional && " (provvisorio)"}{card.source.estimated && " (stima)"}</dd></>}
       {card.source.unit && <><dt>Unità</dt><dd>{card.source.unit}</dd></>}
       <dt>Aggiornato</dt><dd>{card.source.updated ? fmtDate(card.source.updated) : "n.d."} (scaricato il {fmtDate(card.source.fetched)})</dd>
       <dt>Metodo</dt><dd>{card.method}</dd>
@@ -34,6 +34,7 @@ const accent = `var(--s${color})`;
     {card.source.stale && <p><span class="badge stale">dato in cache</span> L'ultimo download non è riuscito: mostriamo l'ultimo dato valido.</p>}
     {card.source.status === "old" && <p><span class="badge old">dato non recente</span> ISTAT non ha ancora pubblicato periodi successivi al {card.source.last_period}.</p>}
     {card.source.provisional && <p><span class="badge">provvisorio</span> L'ultimo periodo è segnalato da ISTAT come provvisorio e può essere rivisto.</p>}
+    {card.source.estimated && <p><span class="badge">stima</span> L'ultimo periodo è segnalato da ISTAT come dato stimato.</p>}
     <div class="table-scroll">
       <table>
         <caption class="sr-only">Dati del grafico: {card.title}</caption>

@@ -24,6 +24,7 @@ years_back = 7
 kind = "map"
 perspective = "territorio"
 query = "regioni"
+title = "Dove vive l'Italia: {reg_max} la regione più popolosa, {reg_min} la meno"
 
 [[cards]]
 kind = "waffle"

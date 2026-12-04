@@ -55,6 +55,11 @@ def _n(v: float, f: dict, sign: bool = False) -> str:
     return num(x, f.get("d", 0), sign=sign, unit=f.get("u", ""))
 
 
+def _dfmt(f: dict) -> dict:
+    """Formato per differenze: fra due tassi in % la distanza è in punti percentuali."""
+    return {**f, "u": " punti"} if f.get("u") == "%" else f
+
+
 def _cap(s: str) -> str:
     return s[:1].upper() + s[1:]
 
@@ -113,8 +118,12 @@ def k_trend(cfg, data, spec, ctx):
         when = "minimo"
     else:
         # quando è stata l'ultima volta che il valore era così alto / basso?
+        # confronto "non si vedeva dal…" solo se risale ad almeno due anni prima
+        min_gap = 2 * A.period_step(last_p)
         hi_gap = above and (A.period_index(last_p) - A.period_index(above[0]))
         lo_gap = below and (A.period_index(last_p) - A.period_index(below[0]))
+        hi_gap = hi_gap if hi_gap and hi_gap >= min_gap else 0
+        lo_gap = lo_gap if lo_gap and lo_gap >= min_gap else 0
         if hi_gap and (not lo_gap or hi_gap >= lo_gap):
             v["ultima_volta"] = fper(above[0])
             title = spec.get("title_high") or f"{_cap(cfg['soggetto'])}: così alto non si vedeva dal {above[0][:4]}"
@@ -124,7 +133,10 @@ def k_trend(cfg, data, spec, ctx):
             title = spec.get("title_low") or f"{_cap(cfg['soggetto'])}: così basso non si vedeva dal {below[0][:4]}"
             reading = f"{v['Soggetto']} è a {v['ultimo']} ({v['periodo']}). L'ultima volta che era a questo livello o più giù: {v['ultima_volta']}."
         else:
-            raise Skip("nessun confronto storico significativo")
+            prep = "a" if A.period_step(last_p) == 12 else "nel"
+            title = spec.get("title_level") or f"{_cap(cfg['soggetto'])}: {v['ultimo']} {prep} {v['periodo']}"
+            reading = (f"{v['Soggetto']} è a {v['ultimo']} ({v['periodo']}). Dal {v['periodo_inizio']} il massimo è stato "
+                       f"{v['max']} ({v['periodo_max']}), il minimo {v['min']} ({v['periodo_min']}).")
         when = "storico"
     marks = []
     idx = {p: i for i, p in enumerate(pts_periods)}
@@ -274,13 +286,13 @@ def k_map(cfg, data, spec, ctx):
     ratio = regs[hi] / regs[lo] if regs[lo] > 0 else None
     v = {"soggetto": cfg["soggetto"], "Soggetto": _cap(cfg["soggetto"]), "periodo": fper(p),
          "reg_max": NAME_BY_ID[hi], "reg_min": NAME_BY_ID[lo], "max": _n(regs[hi], f), "min": _n(regs[lo], f),
-         "italia": _n(italia, f) if italia is not None else "n.d.", "rapporto": num(ratio, 1) if ratio else "n.d.", "divario": _n(gap, f)}
+         "italia": _n(italia, f) if italia is not None else "n.d.", "rapporto": num(ratio, 1) if ratio else "n.d.", "divario": _n(gap, _dfmt(f))}
     use_ratio = spec.get("number", "ratio" if ratio and ratio >= 1.5 else "gap") == "ratio" and ratio
     title = spec.get("title") or (f"{v['reg_max']} contro {v['reg_min']}: {v['rapporto']} volte tanto" if use_ratio else f"Da {v['reg_min']} a {v['reg_max']}: {v['divario']} di distanza")
     reading = spec.get("reading") or f"{v['Soggetto']} va da {v['min']} in {v['reg_min']} a {v['max']} in {v['reg_max']} ({v['periodo']})." + (f" Media italiana: {v['italia']}." if italia is not None else "")
     viz = {"type": "map", "values": {k: round(x, 4) for k, x in regs.items()}, "names": NAME_BY_ID, "fmt": f, "legend": spec.get("legend", _cap(cfg["soggetto"])), "callouts": [hi, lo]}
     return {
-        "value": ratio if use_ratio else gap, "valueFmt": {"d": 1, "u": " volte"} if use_ratio else {**f}, "valueNote": f"{v['reg_max']} su {v['reg_min']}",
+        "value": ratio if use_ratio else gap, "valueFmt": {"d": 1, "u": " volte"} if use_ratio else _dfmt(f), "valueNote": f"{v['reg_max']} su {v['reg_min']}",
         "title": title, "reading": reading, "viz": viz, "vars": v,
         "alt": f"Mappa delle regioni italiane colorata per {cfg['soggetto']} ({v['periodo']}): massimo {v['reg_max']} {v['max']}, minimo {v['reg_min']} {v['min']}.",
         "table": _region_rows(regs, f, italia),
@@ -309,7 +321,7 @@ def k_ranking(cfg, data, spec, ctx):
     nord, sud = mean(areas["Nord"]), mean(areas["Mezzogiorno"])
     v = {"soggetto": cfg["soggetto"], "Soggetto": _cap(cfg["soggetto"]), "periodo": fper(p),
          "primo": NAME_BY_ID[ranked[0][0]], "ultimo_reg": NAME_BY_ID[ranked[-1][0]],
-         "nord": _n(nord, f), "sud": _n(sud, f), "divario": _n(abs(nord - sud), f),
+         "nord": _n(nord, f), "sud": _n(sud, f), "divario": _n(abs(nord - sud), _dfmt(f)),
          "italia": _n(italia, f) if italia is not None else "n.d."}
     hl = {ranked[0][0], ranked[-1][0]}
     title = spec.get("title") or f"Nord {v['nord']}, Mezzogiorno {v['sud']}: la classifica regione per regione"
@@ -318,7 +330,7 @@ def k_ranking(cfg, data, spec, ctx):
     if italia is not None:
         viz["ref"] = {"v": round(italia, 4), "label": "Italia"}
     return {
-        "value": nord - sud, "valueFmt": {**f, "sign": True}, "valueNote": "Nord meno Mezzogiorno",
+        "value": nord - sud, "valueFmt": {**_dfmt(f), "sign": True}, "valueNote": "Nord meno Mezzogiorno",
         "title": title, "reading": reading, "viz": viz, "vars": v,
         "alt": f"Barre orizzontali: {cfg['soggetto']} nelle 20 regioni ({v['periodo']}), da {v['primo']} a {v['ultimo_reg']}.",
         "table": _region_rows(regs, f, italia),
@@ -379,7 +391,7 @@ def k_change(cfg, data, spec, ctx):
     delta = {k: b[k] - a[k] for k in keys}
     best, worst = keys[0], keys[-1]
     v = {"soggetto": cfg["soggetto"], "Soggetto": _cap(cfg["soggetto"]), "da": fper(p0), "a": fper(p1),
-         "best": NAME_BY_ID[best], "worst": NAME_BY_ID[worst], "d_best": _n(delta[best], f, True), "d_worst": _n(delta[worst], f, True)}
+         "best": NAME_BY_ID[best], "worst": NAME_BY_ID[worst], "d_best": _n(delta[best], _dfmt(f), True), "d_worst": _n(delta[worst], _dfmt(f), True)}
     n_up = sum(1 for k in keys if delta[k] > 0)
     title = spec.get("title") or f"{v['da']}–{v['a']}: chi è cambiato di più"
     reading = spec.get("reading") or f"Dal {v['da']} al {v['a']} {cfg['soggetto']} è salito in {n_up} regioni su {len(keys)}. Variazione massima: {v['best']} ({v['d_best']}); minima: {v['worst']} ({v['d_worst']})."
@@ -412,13 +424,13 @@ def k_split(cfg, data, spec, ctx):
     gap1 = db[p1] - da[p1]
     gap0 = db[p0] - da[p0]
     v = {"soggetto": cfg["soggetto"], "a": la, "b": lb, "periodo": fper(p1), "inizio": fper(p0),
-         "va": _n(da[p1], f), "vb": _n(db[p1], f), "gap": _n(abs(gap1), f), "gap0": _n(abs(gap0), f)}
+         "va": _n(da[p1], f), "vb": _n(db[p1], f), "gap": _n(abs(gap1), _dfmt(f)), "gap0": _n(abs(gap0), _dfmt(f))}
     shrink = abs(gap1) < abs(gap0)
     title = spec.get("title") or f"{la} e {lb}: la distanza {'si accorcia' if shrink else 'non si chiude'}"
     reading = spec.get("reading") or f"{_cap(cfg['soggetto'])}: {la.lower()} {v['va']}, {lb.lower()} {v['vb']} ({v['periodo']}). Nel {v['inizio']} la distanza era {v['gap0']}, oggi è {v['gap']}."
     idx = {p: i for i, p in enumerate(common)}
     return {
-        "value": abs(gap1), "valueFmt": f, "valueNote": f"di distanza fra {la.lower()} e {lb.lower()}",
+        "value": abs(gap1), "valueFmt": _dfmt(f), "valueNote": f"di distanza fra {la.lower()} e {lb.lower()}",
         "title": title, "reading": reading, "vars": v,
         "viz": {"type": "line", "periods": common, "fmt": f, "series": [
             {"name": la, "c": 1, "pts": [[idx[p], round(da[p], 4)] for p in common]},
