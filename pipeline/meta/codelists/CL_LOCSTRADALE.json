@@ -1,0 +1,25 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:28:38Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_LOCSTRADALE/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Localizzazione",
+ "codes": {
+  "1": {
+   "name": "strada urbana"
+  },
+  "2": {
+   "name": "autostrada"
+  },
+  "3": {
+   "name": "altra strada"
+  },
+  "9": {
+   "name": "totale"
+  }
+ }
+}
