@@ -111,16 +111,17 @@ node scripts/render-stories.mjs --base http://localhost:4321/ --out dist  # MP4 
 ## Deploy (Vercel) e automazioni
 
 Il sito è pubblicato da **Vercel** (build `npm run build`, output `dist/`), che
-legge i JSON committati in `public/data/`. Nessun workflow pubblica in produzione.
+legge i JSON committati in `public/data/` e pubblica ogni push su `main`.
 
-- **`.github/workflows/istat-dati.yml`** — ogni giorno alle 05:20 UTC (lo
-  `schedule` di GitHub parte solo dal branch di default), a mano
-  (`workflow_dispatch`, con data ed eventuali video delle story) e al push di
-  `pipeline/themes/**` sul branch di sviluppo: test → acquisizione → commit di
-  `public/data`, `pipeline/store`, `pipeline/meta` anche se parziale →
-  verifica di lint, tipi, test e build del sito. Se parte da `main` i dati vanno
-  sul branch `dati-istat-aggiornamento` (Vercel crea solo un'anteprima): la
-  produzione si aggiorna con un merge manuale.
+- **`.github/workflows/istat-dati.yml`** — ogni giorno alle 05:20 UTC (06:20
+  ora italiana d'inverno, 07:20 d'estate; lo `schedule` di GitHub parte solo da
+  `main`), a mano (`workflow_dispatch`, con data ed eventuali video delle story)
+  e al push di `pipeline/themes/**` sul branch di sviluppo: test → acquisizione →
+  verifica del sito con i nuovi dati (lint, tipi, test, build) → commit sul
+  branch da cui è partito il run. Da `main` l'edizione del giorno va quindi in
+  produzione da sola. `public/data` si aggiorna solo se la verifica del sito
+  passa; `pipeline/store` e `pipeline/meta` (ultimo dato valido) vengono salvati
+  comunque.
 - **`.github/workflows/istat-metadati.yml`** — metadati SDMX, commit dopo ogni
   dataflow.
 - I due workflow condividono il gruppo di concorrenza `istat-api`: ISTAT non
