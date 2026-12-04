@@ -1,0 +1,79 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:08:47Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_MISURA1/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Misura",
+ "codes": {
+  "1": {
+   "name": "valori percentuali"
+  },
+  "2": {
+   "name": "differenze congiunturali in punti percentuali"
+  },
+  "3": {
+   "name": "differenze tendenziali in punti percentuali"
+  },
+  "4": {
+   "name": "numeri indici"
+  },
+  "5": {
+   "name": "indici concatenati"
+  },
+  "6": {
+   "name": "variazioni percentuali congiunturali"
+  },
+  "7": {
+   "name": "variazioni percentuali tendenziali"
+  },
+  "8": {
+   "name": "variazioni percentuali medie annue"
+  },
+  "9": {
+   "name": "valori assoluti"
+  },
+  "10": {
+   "name": "valori per cento"
+  },
+  "11": {
+   "name": "valori per mille"
+  },
+  "12": {
+   "name": "valori per centomila"
+  },
+  "13": {
+   "name": "valori per diecimila"
+  },
+  "14": {
+   "name": "valori per unità del collettivo del denominatore"
+  },
+  "15": {
+   "name": "valori medi"
+  },
+  "16": {
+   "name": "indice su reddito familiare italiano"
+  },
+  "17": {
+   "name": "rapporto interdecilico"
+  },
+  "18": {
+   "name": "periodo singolo"
+  },
+  "19": {
+   "name": "periodo cumulato"
+  },
+  "20": {
+   "name": "per 100 persone con le stesse caratteristiche"
+  },
+  "21": {
+   "name": "valori mediani"
+  },
+  "22": {
+   "name": "non applicabile"
+  }
+ }
+}

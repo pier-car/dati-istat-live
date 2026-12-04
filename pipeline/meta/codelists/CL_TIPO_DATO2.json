@@ -1,0 +1,356 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:08:27Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_TIPO_DATO2/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Tipo indice",
+ "codes": {
+  "1": {
+   "name": "indice dei prezzi al consumo per l'intera collettività (base 1995=100) - dati mensili"
+  },
+  "2": {
+   "name": "indice dei prezzi al consumo per l'intera collettività (base 1995=100) - medie annue"
+  },
+  "3": {
+   "name": "indice dei prezzi al consumo per l'intera collettività - pesi"
+  },
+  "4": {
+   "name": "indice dei prezzi al consumo per le famiglie di operai e impiegati (base 1995=100) - dati mensili"
+  },
+  "5": {
+   "name": "indice dei prezzi al consumo per le famiglie di operai e impiegati (base 1995=100) - medie annue"
+  },
+  "6": {
+   "name": "indice dei prezzi al consumo per le famiglie di operai e impiegati - pesi"
+  },
+  "7": {
+   "name": "indice dei prezzi al consumo per l'intera collettività  (base dicembre 1998=100) - dati mensili"
+  },
+  "8": {
+   "name": "indice dei prezzi al consumo per l'intera collettività  (base dicembre 1998=100) - medie annue"
+  },
+  "9": {
+   "name": "indice dei prezzi al consumo per l'intera collettività (base 2010=100) - dati mensili"
+  },
+  "10": {
+   "name": "indice dei prezzi al consumo per l'intera collettività (base 2010=100) - medie annue"
+  },
+  "11": {
+   "name": "indice dei prezzi al consumo per le famiglie di operai e impiegati (base 2010=100) - dati mensili"
+  },
+  "12": {
+   "name": "indice dei prezzi al consumo per le famiglie di operai e impiegati (base 2010=100) - medie annue"
+  },
+  "13": {
+   "name": "indice armonizzato dei prezzi al consumo (base 2005=100) - dati mensili"
+  },
+  "14": {
+   "name": "indice armonizzato dei prezzi al consumo (base 2005=100) - medie annue"
+  },
+  "15": {
+   "name": "indice armonizzato dei prezzi al consumo - pesi"
+  },
+  "16": {
+   "name": "indice armonizzato dei prezzi al consumo a tassazione costante (base 2005=100) - dati mensili"
+  },
+  "17": {
+   "name": "indice armonizzato dei prezzi al consumo a tassazione costante (base 2005=100) - medie annue"
+  },
+  "18": {
+   "name": "indice dei prezzi delle abitazioni (base 2010=100) - dati trimestrali"
+  },
+  "19": {
+   "name": "indice dei prezzi delle abitazioni (base 2010=100) - medie annue"
+  },
+  "20": {
+   "name": "indice dei prezzi delle abitazioni (base 2010=100) - pesi"
+  },
+  "21": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa (base 2005=100)"
+  },
+  "22": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 1° gruppo (base 2005=100)",
+   "parent": "21"
+  },
+  "23": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 2° gruppo (base 2005=100)",
+   "parent": "21"
+  },
+  "24": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 3° gruppo (base 2005=100)",
+   "parent": "21"
+  },
+  "25": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 4° gruppo (base 2005=100)",
+   "parent": "21"
+  },
+  "26": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 5° gruppo (base 2005=100)",
+   "parent": "21"
+  },
+  "27": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa (base 2005=100) - medie annue"
+  },
+  "28": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 1° gruppo (base 2005=100) - medie annue",
+   "parent": "27"
+  },
+  "29": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 2° gruppo (base 2005=100) - medie annue",
+   "parent": "27"
+  },
+  "30": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 3° gruppo (base 2005=100) - medie annue",
+   "parent": "27"
+  },
+  "31": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 4° gruppo (base 2005=100) - medie annue",
+   "parent": "27"
+  },
+  "32": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 5° gruppo (base 2005=100) - medie annue",
+   "parent": "27"
+  },
+  "33": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa (base 2005=100) - pesi"
+  },
+  "34": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 1° gruppo(base 2005=100) - pesi",
+   "parent": "33"
+  },
+  "35": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 2° gruppo(base 2005=100) - pesi",
+   "parent": "33"
+  },
+  "36": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 3° gruppo(base 2005=100) - pesi",
+   "parent": "33"
+  },
+  "37": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 4° gruppo(base 2005=100) - pesi",
+   "parent": "33"
+  },
+  "38": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 5° gruppo(base 2005=100) - pesi",
+   "parent": "33"
+  },
+  "39": {
+   "name": "indice dei prezzi al consumo per l'intera collettività (base 2015=100) - dati mensili"
+  },
+  "40": {
+   "name": "indice dei prezzi al consumo per l'intera collettività (base 2015=100) - medie annue"
+  },
+  "41": {
+   "name": "indice armonizzato dei prezzi al consumo (base 2015=100) - dati mensili"
+  },
+  "42": {
+   "name": "indice armonizzato dei prezzi al consumo (base 2015=100) - medie annue"
+  },
+  "43": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa (base 2015=100)"
+  },
+  "44": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 1° gruppo (base 2015=100)",
+   "parent": "43"
+  },
+  "45": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 2° gruppo (base 2015=100)",
+   "parent": "43"
+  },
+  "46": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 3° gruppo (base 2015=100)",
+   "parent": "43"
+  },
+  "47": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 4° gruppo (base 2015=100)",
+   "parent": "43"
+  },
+  "48": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 5° gruppo (base 2015=100)",
+   "parent": "43"
+  },
+  "49": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa (base 2015=100) - medie annue"
+  },
+  "50": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 1° gruppo (base 2015=100) - medie annue",
+   "parent": "49"
+  },
+  "51": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 2° gruppo (base 2015=100) - medie annue",
+   "parent": "49"
+  },
+  "52": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 3° gruppo (base 2015=100) - medie annue",
+   "parent": "49"
+  },
+  "53": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 4° gruppo (base 2015=100) - medie annue",
+   "parent": "49"
+  },
+  "54": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 5° gruppo (base 2015=100) - medie annue",
+   "parent": "49"
+  },
+  "55": {
+   "name": "indice dei prezzi al consumo per le famiglie di operai e impiegati (base 2015=100) - dati mensili"
+  },
+  "56": {
+   "name": "indice dei prezzi al consumo per le famiglie di operai e impiegati (base 2015=100) - medie annue"
+  },
+  "57": {
+   "name": "indice armonizzato dei prezzi al consumo a tassazione costante (base 2015=100) - dati mensili"
+  },
+  "58": {
+   "name": "indice armonizzato dei prezzi al consumo a tassazione costante (base 2015=100) - medie annue"
+  },
+  "59": {
+   "name": "indice dei prezzi delle abitazioni (base 2015=100) - dati trimestrali"
+  },
+  "60": {
+   "name": "indice dei prezzi delle abitazioni (base 2015=100) - medie annue"
+  },
+  "61": {
+   "name": "indice dei prezzi dei prodotti acquistati dagli agricoltori (base 2010=100) - dati mensili"
+  },
+  "62": {
+   "name": "indice dei prezzi alla produzione dei prodotti venduti dagli agricoltori (base 2010=100) - dati mensili"
+  },
+  "63": {
+   "name": "indice dei prezzi dei prodotti acquistati dagli agricoltori (base 2010=100) - medie annue"
+  },
+  "64": {
+   "name": "indice dei prezzi alla produzione dei prodotti venduti dagli agricoltori (base 2010=100) - medie annue"
+  },
+  "65": {
+   "name": "indice dei prezzi dei prodotti acquistati dagli agricoltori (base 2015=100) - dati mensili"
+  },
+  "66": {
+   "name": "indice dei prezzi alla produzione dei prodotti venduti dagli agricoltori (base 2015=100) - dati mensili"
+  },
+  "67": {
+   "name": "indice dei prezzi dei prodotti acquistati dagli agricoltori (base 2015=100) - medie annue"
+  },
+  "68": {
+   "name": "indice dei prezzi alla produzione dei prodotti venduti dagli agricoltori (base 2015=100) - medie annue"
+  },
+  "69": {
+   "name": "variazioni congiunturali dei prezzi dei prodotti acquistati dagli agricoltori (base 2015=100) - dati mensili"
+  },
+  "70": {
+   "name": "variazioni tendenziali dei prezzi dei prodotti acquistati dagli agricoltori (base 2015=100) - dati mensili"
+  },
+  "71": {
+   "name": "variazioni congiunturali alla produzione dei prodotti venduti dagli agricoltori (base 2015=100) - dati mensili"
+  },
+  "72": {
+   "name": "variazioni tendenziali dei prezzi dei prodotti venduti dagli agricoltori (base 2015=100) - dati mensili"
+  },
+  "73": {
+   "name": "variazioni tendenziali dei prodotti acquistati dagli agricoltori (base 2015=100) - medie annue"
+  },
+  "74": {
+   "name": "variazioni tendenziali alla produzione dei prodotti venduti dagli agricoltori (base 2015=100) - medie annue"
+  },
+  "75": {
+   "name": "indice dei prezzi dei prodotti acquistati dagli agricoltori (base 2020=100) - dati mensili"
+  },
+  "76": {
+   "name": "indice dei prezzi alla produzione dei prodotti venduti dagli agricoltori (base 2020=100) - dati mensili"
+  },
+  "77": {
+   "name": "indice dei prezzi dei prodotti acquistati dagli agricoltori (base 2020=100) - medie annue"
+  },
+  "78": {
+   "name": "indice dei prezzi alla produzione dei prodotti venduti dagli agricoltori (base 2020=100) - medie annue"
+  },
+  "79": {
+   "name": "variazioni congiunturali dei prezzi dei prodotti acquistati dagli agricoltori (base 2020=100) - dati mensili"
+  },
+  "80": {
+   "name": "variazioni tendenziali dei prezzi dei prodotti acquistati dagli agricoltori (base 2020=100) - dati mensili"
+  },
+  "81": {
+   "name": "variazioni congiunturali alla produzione dei prodotti venduti dagli agricoltori (base 2020=100) - dati mensili"
+  },
+  "82": {
+   "name": "variazioni tendenziali dei prezzi dei prodotti venduti dagli agricoltori (base 2020=100) - dati mensili"
+  },
+  "83": {
+   "name": "variazioni tendenziali dei prodotti acquistati dagli agricoltori (base 2020=100) - medie annue"
+  },
+  "84": {
+   "name": "variazioni tendenziali alla produzione dei prodotti venduti dagli agricoltori (base 2020=100) - medie annue"
+  },
+  "85": {
+   "name": "indice dei prezzi al consumo per l'intera collettività (base 2025=100) - dati mensili"
+  },
+  "87": {
+   "name": "indice armonizzato dei prezzi al consumo (base 2025=100) - dati mensili"
+  },
+  "86": {
+   "name": "indice dei prezzi al consumo per l'intera collettività (base 2025=100) - medie annue"
+  },
+  "88": {
+   "name": "indice armonizzato dei prezzi al consumo (base 2025=100) - medie annue"
+  },
+  "89": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa (base 2025=100)"
+  },
+  "90": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 1° gruppo (base 2025=100)"
+  },
+  "91": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 2° gruppo (base 2025=100)"
+  },
+  "92": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 3° gruppo (base 2025=100)"
+  },
+  "93": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 4° gruppo (base 2025=100)"
+  },
+  "94": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 5° gruppo (base 2025=100)"
+  },
+  "95": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa (base 2025=100) - medie annue"
+  },
+  "96": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 1° gruppo (base 2025=100) - medie annue"
+  },
+  "97": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 2° gruppo (base 2025=100) - medie annue"
+  },
+  "98": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 3° gruppo (base 2025=100) - medie annue"
+  },
+  "99": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 4° gruppo (base 2025=100) - medie annue"
+  },
+  "100": {
+   "name": "indice armonizzato dei prezzi al consumo per classi di spesa 5° gruppo (base 2025=100) - medie annue"
+  },
+  "101": {
+   "name": "indice dei prezzi al consumo per le famiglie di operai e impiegati (base 2025=100) - dati mensili"
+  },
+  "102": {
+   "name": "indice dei prezzi al consumo per le famiglie di operai e impiegati (base 2025=100) - medie annue"
+  },
+  "103": {
+   "name": "indice armonizzato dei prezzi al consumo a tassazione costante (base 2025=100) - dati mensili"
+  },
+  "104": {
+   "name": "indice armonizzato dei prezzi al consumo a tassazione costante (base 2025=100) - medie annue"
+  },
+  "105": {
+   "name": "indice dei prezzi delle abitazioni (base 2025=100) - dati trimestrali"
+  },
+  "106": {
+   "name": "indice dei prezzi delle abitazioni (base 2025=100) - medie annue"
+  }
+ }
+}
