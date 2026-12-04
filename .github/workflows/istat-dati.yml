@@ -1,0 +1,139 @@
+name: ISTAT · dati e pacchetto del giorno
+
+# Scarica solo i dati necessari ai temi (pipeline/themes/*.toml), conserva l'ultimo
+# dato valido, ricalcola le card e verifica che il sito compili.
+# NON pubblica in produzione: i dati vengono committati
+#   - sul branch stesso, se il run parte da un branch di sviluppo;
+#   - sul branch "dati-istat-aggiornamento", se parte da main (Vercel ne crea solo
+#     un'anteprima: si porta in produzione con una PR/merge manuale).
+on:
+  schedule:
+    - cron: "20 5 * * *"   # 06:20 ora italiana d'inverno, 07:20 d'estate (GitHub lo attiva solo sul branch di default)
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Data dell'edizione (AAAA-MM-GG). Vuoto = oggi (Europe/Rome)"
+        required: false
+      stories:
+        description: "Genera anche i video MP4 delle story (artifact)"
+        type: boolean
+        default: false
+  push:
+    branches: [feature/sito-dati-istat]
+    paths: ["pipeline/themes/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: istat-api   # condiviso con i metadati: una sola acquisizione alla volta
+  cancel-in-progress: false
+
+env:
+  DATA_BRANCH: ${{ github.ref_name == github.event.repository.default_branch && 'dati-istat-aggiornamento' || github.ref_name }}
+
+jobs:
+  dati:
+    name: Acquisizione e analisi
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Parti dall'ultimo stato dei dati
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$DATA_BRANCH" != "$GITHUB_REF_NAME" ]; then
+            if git ls-remote --exit-code --heads origin "$DATA_BRANCH" >/dev/null; then
+              git checkout -B "$DATA_BRANCH" "origin/$DATA_BRANCH"
+              git merge --no-edit "origin/$GITHUB_REF_NAME"
+            else
+              git checkout -B "$DATA_BRANCH"
+            fi
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: pipeline/.cache
+          key: istat-http-${{ github.run_id }}
+          restore-keys: istat-http-
+      - run: pip install -r pipeline/requirements.txt pytest
+      - name: Test dei calcoli e del parsing SDMX
+        working-directory: pipeline
+        run: python -m pytest -q tests
+      - name: Acquisizione (1 richiesta ogni 20 s) e pacchetto del giorno
+        working-directory: pipeline
+        timeout-minutes: 60
+        env:
+          EDITION_DATE: ${{ inputs.date }}
+          ISTAT_MIN_INTERVAL: "20"
+          ISTAT_MAX_REQUESTS: "120"
+        run: python -u build.py
+      - name: Salva dati, store e metadati (anche se l'acquisizione è parziale)
+        if: always()
+        run: |
+          git add public/data pipeline/store pipeline/meta || true
+          git diff --cached --quiet && { echo "nessuna modifica"; exit 0; }
+          git commit -m "dati: aggiornamento ISTAT $(TZ=Europe/Rome date +%F)"
+          git pull --no-rebase --no-edit origin "$DATA_BRANCH" 2>/dev/null || true
+          git push origin "HEAD:refs/heads/$DATA_BRANCH"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dati-istat
+          path: public/data
+          if-no-files-found: warn
+          retention-days: 14
+
+  build:
+    name: Verifica build del sito con i nuovi dati
+    needs: dati
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: dati-istat
+          path: public/data
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint && npm run check && npm test
+      - run: npm run build
+
+  stories:
+    name: Video delle story (artifact, facoltativo)
+    needs: build
+    if: inputs.stories == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: dati-istat
+          path: public/data
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci && npm run build
+      - run: |
+          npm i --no-save playwright@1
+          npx playwright install --with-deps chromium
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          npx http-server dist -p 4321 -s &
+          for i in $(seq 1 30); do curl -sf http://localhost:4321/ >/dev/null && break; sleep 1; done
+          node scripts/render-stories.mjs --base http://localhost:4321/ --out dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: story-del-giorno
+          path: dist/stories/media
+          retention-days: 30

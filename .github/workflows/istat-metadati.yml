@@ -1,5 +1,7 @@
-name: Esplora metadati ISTAT
+name: ISTAT · metadati
 
+# Catalogo dataflow, DSD, codelist, concept scheme e disponibilità dei dataset usati.
+# Commit dopo ogni dataflow: se il run si interrompe, quello successivo riprende.
 on:
   workflow_dispatch:
   push:
@@ -10,11 +12,11 @@ permissions:
   contents: write
 
 concurrency:
-  group: istat-api
+  group: istat-api   # mai due run che interrogano ISTAT nello stesso momento
   cancel-in-progress: false
 
 jobs:
-  explore:
+  metadati:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -22,15 +24,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: actions/cache@v4
-        with:
-          path: pipeline/.cache
-          key: istat-http-${{ github.run_id }}
-          restore-keys: istat-http-
-      - run: pip install requests
-      - name: Esplora (commit incrementali)
+      - run: pip install -r pipeline/requirements.txt
+      - name: Metadati SDMX (1 richiesta ogni 20 s)
         working-directory: pipeline
-        timeout-minutes: 50
+        timeout-minutes: 55
+        env:
+          ISTAT_MIN_INTERVAL: "20"
+          ISTAT_MAX_REQUESTS: "140"
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -1,26 +1,25 @@
-"""Esplorazione dei metadati ISTAT (da lanciare raramente, a mano o in CI).
+"""Acquisizione dei metadati ISTAT (catalogo, DSD, codelist, concept scheme, disponibilità).
 
-1. scarica l'elenco dei dataflow (pipeline/meta/dataflows.json) e lo salva subito;
-2. per i dataflow scelti (per id o per parola chiave nel nome, vedi
-   explore_targets.json) scarica la struttura (DSD + codelist) e un campione di
-   dati (ultima osservazione di ogni serie), da cui ricava i codici realmente
-   presenti per ogni dimensione;
-3. con --commit fa commit e push ogni pochi dataflow, così un timeout non fa
-   perdere il lavoro.
-Nota: l'endpoint availableconstraint di ISTAT va spesso in timeout: non lo usiamo.
+Uso:
+  python explore.py                 dataflow di explore_targets.json + quelli usati dai temi
+  python explore.py 22_289 151_874  solo questi
+  python explore.py --commit        commit+push dopo ogni dataflow (in CI): un'interruzione
+                                    non fa perdere il lavoro e il run successivo riprende
+Scrive in pipeline/meta/ (vedi istat/metadata.py) e un riepilogo leggibile
+per dataflow in pipeline/meta/flows/<id>.json. I file ancora validi (TTL) non
+vengono riscaricati.
 """
 from __future__ import annotations
 
 import json
-import re
 import os
 import subprocess
 import sys
-from collections import Counter, defaultdict
+import tomllib
 from pathlib import Path
 
-from istat.client import ACCEPT_CSV, IstatClient
-from istat.sdmx import parse_csv, parse_dataflows, parse_structure
+from istat.client import IstatClient, IstatUnavailable
+from istat.metadata import MetadataError, MetadataStore
 
 ROOT = Path(__file__).parent
 META = ROOT / "meta"
@@ -33,87 +32,57 @@ def commit(msg: str) -> None:
     subprocess.run(["git", "add", str(META)], check=False)
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
         return
-    subprocess.run(["git", "commit", "-qm", msg], check=False)
     br = os.environ.get("GITHUB_REF_NAME", "HEAD")
+    subprocess.run(["git", "commit", "-qm", msg], check=False)
     subprocess.run(["git", "pull", "-q", "--no-rebase", "--no-edit", "origin", br], check=False)
     subprocess.run(["git", "push", "-q", "origin", f"HEAD:{br}"], check=False)
 
 
+def target_flows() -> list[str]:
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if args:
+        return args
+    ids = json.loads((ROOT / "explore_targets.json").read_text(encoding="utf-8")).get("ids", [])
+    for p in sorted((ROOT / "themes").glob("*.toml")):
+        cfg = tomllib.loads(p.read_text(encoding="utf-8"))
+        for fid in [cfg["dataflow"], *(q.get("dataflow") for q in cfg.get("queries", {}).values())]:
+            if fid and fid not in ids:
+                ids.append(fid)
+    return ids
+
+
 def main() -> int:
-    targets = json.loads((ROOT / "explore_targets.json").read_text(encoding="utf-8"))
-    client = IstatClient(ROOT / ".cache", timeout=150, max_retries=1)
-    META.mkdir(exist_ok=True)
-    (META / "flows").mkdir(exist_ok=True)
-
-    flows = parse_dataflows(client.dataflows().text)
-    flows.sort(key=lambda f: f["id"])
-    with open(META / "dataflows.tsv", "w", encoding="utf-8") as fh:
-        for f in flows:
-            fh.write(f"{f['id']}\t{f['dsd']}\t{f['name']}\n")
-    print(f"{len(flows)} dataflow nell'elenco IT1", flush=True)
-    commit("meta: elenco dataflow ISTAT")
-
-    by_id = {f["id"]: f for f in flows}
-    chosen: list[str] = [i for i in targets.get("ids", []) if i in by_id]
-    for kw in targets.get("keywords", []):
-        rx = re.compile(kw, re.I)
-        hits = [f["id"] for f in flows if rx.search(f["name"])]
-        print(f"  /{kw}/ -> {len(hits)}: " + " | ".join(f"{h} {by_id[h]['name'][:60]}" for h in hits[:12]), flush=True)
-        for h in hits[: targets.get("per_keyword", 0)]:
-            if h not in chosen:
-                chosen.append(h)
-    chosen = chosen[: targets.get("max_flows", 30)]
-    print(f"Ispeziono {len(chosen)} dataflow", flush=True)
-
-    for n, fid in enumerate(chosen, 1):
-        out = META / "flows" / f"{fid}.json"
-        if out.exists() and not targets.get("refresh"):
+    # metadati: un solo nuovo tentativo, per non bloccare il run su un endpoint lento
+    client = IstatClient(ROOT / ".cache", max_retries=1, timeout=180)
+    store = MetadataStore(META, client)
+    (META / "flows").mkdir(parents=True, exist_ok=True)
+    flows = store.dataflows()
+    print(f"Catalogo: {len(flows)} dataflow", flush=True)
+    with open(META / "dataflows.tsv", "w", encoding="utf-8") as fh:  # indice leggibile/grep
+        for f in flows.values():
+            fh.write(f"{f['id']}\t{f['version']}\t{f['dsd']}\t{f['name']}\n")
+    commit("meta: catalogo dataflow ISTAT")
+    for fid in target_flows():
+        try:
+            d = store.describe(fid)
+        except IstatUnavailable as e:
+            print(f"  stop: {e}", flush=True)
+            break
+        except MetadataError as e:
+            print(f"  x {fid}: {e}", flush=True)
             continue
-        f = by_id[fid]
-        res: dict = {"flow": f}
-        try:
-            st = parse_structure(client.structure(f["dsd"]).text)
-            res["dimensions"] = [
-                {"id": d["id"], "concept": st["concepts"].get(d["id"], ""), "codelist": d["codelist"]} for d in st["dimensions"]
-            ]
-            names = {d["id"]: st["codelists"].get(d["codelist"] or "", {}) for d in st["dimensions"]}
-        except Exception as e:  # noqa: BLE001
-            res["structure_error"] = str(e)[:300]
-            names = {}
-        try:
-            key = "all"
-            dims = [d["id"] for d in res.get("dimensions", [])]
-            terr = [i for i, d in enumerate(dims) if d in ("REF_AREA", "ITTER107", "TERRITORIO")]
-            if terr:  # campione: Italia + due regioni (codici validi in tutte le versioni NUTS)
-                key = ".".join("IT+ITC1+ITF3+ITC4+ITG1" if i == terr[0] else "" for i in range(len(dims)))
-            try:
-                txt = client.get(f"data/{fid}/{key}", ACCEPT_CSV, {"lastNObservations": "1"}).text
-            except Exception:  # noqa: BLE001
-                if key == "all":
-                    raise
-                key = "all"
-                txt = client.get(f"data/{fid}/all", ACCEPT_CSV, {"lastNObservations": "1"}).text
-            res["sample_key"] = key
-            rows = parse_csv(txt)
-            cols = [c for c in (rows[0].keys() if rows else []) if c.isupper() and c not in ("DATAFLOW", "OBS_VALUE")]
-            vals: dict[str, Counter] = defaultdict(Counter)
-            for r in rows:
-                for c in cols:
-                    vals[c][r.get(c)] += 1
-            res["n_series"] = len(rows)
-            res["columns"] = {
-                c: {k: names.get(c, {}).get(k, "") for k, _ in vals[c].most_common(150)} | ({"…": f"{len(vals[c])} valori"} if len(vals[c]) > 150 else {})
-                for c in cols
-            }
-            res["sample"] = rows[:3]
-        except Exception as e:  # noqa: BLE001
-            res["data_error"] = str(e)[:300]
-        out.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
-        print(f"  {'ok' if 'columns' in res else 'x '} {fid} {f['name'][:70]}", flush=True)
-        if n % 4 == 0:
-            commit(f"meta: struttura di {n} dataflow")
-    commit("meta: esplorazione completata")
-    print(f"richieste HTTP effettuate: {client.requests_made}")
+        (META / "flows" / f"{fid}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+        dims = ", ".join(f"{x['id']}({x['n_available'] if x['n_available'] is not None else x['n_codes']})" for x in d["dimensions"])
+        print(f"  ok {fid} — {d['flow']['name'][:60]} — {dims}", flush=True)
+        commit(f"meta: {fid}")
+        if client.disabled_reason:
+            print(f"  stop: {client.disabled_reason}", flush=True)
+            break
+    for e in store.errors:
+        print(f"  avviso: {e}")
+    print(f"Richieste HTTP: {client.requests_made}")
+    (META / "last_run.json").write_text(json.dumps({"requests": client.requests_made, "errors": store.errors, "log": client.log}, ensure_ascii=False, indent=1), encoding="utf-8")
+    commit("meta: esito esplorazione")
     return 0
 
 

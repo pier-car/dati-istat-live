@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mes:Structure xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
+ <mes:Structures><str:Constraints>
+  <str:ContentConstraint id="CC" agencyID="IT1" version="1.0" type="Actual">
+   <com:Annotations><com:Annotation><com:AnnotationTitle>42</com:AnnotationTitle><com:AnnotationType>sdmx_metrics</com:AnnotationType></com:Annotation></com:Annotations>
+   <str:CubeRegion include="true">
+    <com:KeyValue id="FREQ"><com:Value>A</com:Value></com:KeyValue>
+    <com:KeyValue id="REF_AREA"><com:Value>IT</com:Value><com:Value>ITC1</com:Value></com:KeyValue>
+    <com:KeyValue id="TIME_PERIOD"><com:TimeRange><com:StartPeriod isInclusive="true">2002-01-01T00:00:00</com:StartPeriod><com:EndPeriod isInclusive="true">2025-12-31T23:59:59</com:EndPeriod></com:TimeRange></com:KeyValue>
+   </str:CubeRegion>
+  </str:ContentConstraint>
+ </str:Constraints></mes:Structures>
+</mes:Structure>

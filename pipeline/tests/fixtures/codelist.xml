@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mes:Structure xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
+ <mes:Structures><str:Codelists>
+  <str:Codelist id="CL_ITTER107" agencyID="IT1" version="1.0">
+   <com:Name xml:lang="it">Territorio</com:Name>
+   <str:Code id="IT"><com:Name xml:lang="en">Italy</com:Name><com:Name xml:lang="it">Italia</com:Name></str:Code>
+   <str:Code id="ITC"><com:Name xml:lang="it">Nord-ovest</com:Name><str:Parent><Ref id="IT"/></str:Parent></str:Code>
+   <str:Code id="ITC1"><com:Name xml:lang="it">Piemonte</com:Name><str:Parent><Ref id="ITC"/></str:Parent></str:Code>
+   <str:Code id="ITF3"><com:Name xml:lang="en">Campania</com:Name></str:Code>
+  </str:Codelist>
+ </str:Codelists></mes:Structures>
+</mes:Structure>

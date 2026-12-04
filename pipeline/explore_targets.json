@@ -1,11 +1,8 @@
 {
- "per_keyword": 0,
- "max_flows": 30,
+ "_nota": "Dataflow di cui acquisire i metadati (oltre a quelli usati dai temi in themes/*.toml).",
  "ids": [
   "22_289",
   "22_293_DF_DCIS_INDDEMOG1_1",
-  "25_74",
-  "26_29",
   "167_744",
   "167_745",
   "151_874",
@@ -17,19 +14,10 @@
   "34_201",
   "30_264",
   "29_7",
-  "24_84",
-  "56_190",
-  "172_931",
-  "DF_BES_TERRIT_10",
   "DF_BES_TERRIT_2",
   "DF_BES_TERRIT_4",
   "DF_BES_TERRIT_1",
-  "DF_BES_TERRIT_7",
-  "DF_BES_TERRIT_3",
-  "18_157",
-  "93_1095",
-  "32_221",
-  "26_295"
- ],
- "keywords": []
+  "172_931",
+  "25_326_DF_DCIS_FECONDITA1_5"
+ ]
 }
