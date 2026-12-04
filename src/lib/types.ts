@@ -128,9 +128,16 @@ export interface Card {
     dataflow: string;
     name: string;
     url: string;
-    updated: string;
+    updated: string | null;
     fetched: string;
     stale: boolean;
+    /** ok | stale (download fallito, ultimo dato valido) | old (ultimo periodo datato) */
+    status?: "ok" | "stale" | "old";
+    last_period?: string | null;
+    /** OBS_STATUS = P nell'ultimo periodo */
+    provisional?: boolean;
+    /** unità di misura dalla codelist ISTAT (UNIT_MEASURE), se presente nei dati */
+    unit?: string | null;
   };
 }
 

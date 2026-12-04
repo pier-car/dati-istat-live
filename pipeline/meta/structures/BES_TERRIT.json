@@ -1,0 +1,359 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:34:18Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/datastructure/IT1/BES_TERRIT/1.1",
+  "version": "1.1",
+  "method": "api"
+ },
+ "id": "BES_TERRIT",
+ "agency": "IT1",
+ "version": "1.1",
+ "name": "SIR indicators territorial level",
+ "dimensions": [
+  {
+   "id": "FREQ",
+   "kind": "dimension",
+   "concept": {
+    "id": "FREQ",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_FREQ",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "position": 1
+  },
+  {
+   "id": "REF_AREA",
+   "kind": "dimension",
+   "concept": {
+    "id": "REF_AREA",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_ITTER107",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "position": 2
+  },
+  {
+   "id": "DOMAIN",
+   "kind": "dimension",
+   "concept": {
+    "id": "DOMAIN",
+    "scheme": "SUS_INDICATOR_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_SUS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "position": 3
+  },
+  {
+   "id": "DATA_TYPE",
+   "kind": "dimension",
+   "concept": {
+    "id": "DATA_TYPE",
+    "scheme": "SUS_INDICATOR_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_BES_INDICATOR",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "position": 4
+  },
+  {
+   "id": "SEX",
+   "kind": "dimension",
+   "concept": {
+    "id": "SEX",
+    "scheme": "SUS_INDICATOR_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_SEXISTAT1",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "position": 5
+  },
+  {
+   "id": "EDITION",
+   "kind": "dimension",
+   "concept": {
+    "id": "EDITION",
+    "scheme": "SUS_INDICATOR_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_T_BIS",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "position": 6
+  }
+ ],
+ "time_dimension": {
+  "id": "TIME_PERIOD",
+  "kind": "time",
+  "concept": {
+   "id": "TIME_PERIOD",
+   "scheme": "CROSS_DOMAIN",
+   "agency": "IT1",
+   "version": "1.0"
+  },
+  "codelist": null,
+  "text_format": "ObservationalTimePeriod",
+  "position": 7
+ },
+ "attributes": [
+  {
+   "id": "OBS_STATUS",
+   "kind": "attribute",
+   "concept": {
+    "id": "OBS_STATUS",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_FLAG",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": "observation"
+  },
+  {
+   "id": "NOTE_DS",
+   "kind": "attribute",
+   "concept": {
+    "id": "NOTE_DS",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_DS_NOTE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": "dataset"
+  },
+  {
+   "id": "NOTE_REF_AREA",
+   "kind": "attribute",
+   "concept": {
+    "id": "NOTE_REF_AREA",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_BES_INDICATOR_NOTE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "REF_AREA"
+   ]
+  },
+  {
+   "id": "NOTE_ISTAT_TERR_OFFICIAL_CODE",
+   "kind": "attribute",
+   "concept": {
+    "id": "NOTE_ISTAT_TERR_OFFICIAL_CODE",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_ISTATTERR_NOTE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "REF_AREA"
+   ]
+  },
+  {
+   "id": "NOTE_DATA_TYPE",
+   "kind": "attribute",
+   "concept": {
+    "id": "DATA_TYPE",
+    "scheme": "SUS_INDICATOR_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_BES_INDICATOR_NOTE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "DATA_TYPE"
+   ]
+  },
+  {
+   "id": "NOTE_DATA_TYPE_DESCR",
+   "kind": "attribute",
+   "concept": {
+    "id": "NOTE_DATA_TYPE_DESCR",
+    "scheme": "SUS_INDICATOR_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_BES_INDICATOR_NOTE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "DATA_TYPE"
+   ]
+  },
+  {
+   "id": "NOTE_DATA_TYPE_SOURCE",
+   "kind": "attribute",
+   "concept": {
+    "id": "NOTE_DATA_TYPE_SOURCE",
+    "scheme": "SUS_INDICATOR_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_BES_INDICATOR_NOTE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "DATA_TYPE"
+   ]
+  },
+  {
+   "id": "NOTE_TIME_PERIOD",
+   "kind": "attribute",
+   "concept": {
+    "id": "NOTE_TIME_PERIOD",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_BES_INDICATOR_NOTE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "TIME_PERIOD"
+   ]
+  },
+  {
+   "id": "BASE_PER",
+   "kind": "attribute",
+   "concept": {
+    "id": "BASE_PER",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_BASE_YEAR",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "DATA_TYPE"
+   ]
+  },
+  {
+   "id": "UNIT_MEAS",
+   "kind": "attribute",
+   "concept": {
+    "id": "UNIT_MEAS",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_BES_UNIT_MEASURE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "DATA_TYPE"
+   ]
+  },
+  {
+   "id": "UNIT_MULT",
+   "kind": "attribute",
+   "concept": {
+    "id": "UNIT_MULT",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_UNIT_MULT",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "DATA_TYPE"
+   ]
+  }
+ ],
+ "measure": {
+  "id": "OBS_VALUE",
+  "kind": "measure",
+  "concept": {
+   "id": "OBS_VALUE",
+   "scheme": "CROSS_DOMAIN",
+   "agency": "IT1",
+   "version": "1.0"
+  },
+  "codelist": null,
+  "text_format": null
+ }
+}

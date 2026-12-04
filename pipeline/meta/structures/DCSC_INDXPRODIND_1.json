@@ -1,0 +1,322 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:29:18Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/datastructure/IT1/DCSC_INDXPRODIND_1/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "id": "DCSC_INDXPRODIND_1",
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Indice della produzione industriale",
+ "dimensions": [
+  {
+   "id": "FREQ",
+   "kind": "dimension",
+   "concept": {
+    "id": "FREQ",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_FREQ",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "position": 1
+  },
+  {
+   "id": "REF_AREA",
+   "kind": "dimension",
+   "concept": {
+    "id": "REF_AREA",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_ITTER107",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "position": 2
+  },
+  {
+   "id": "DATA_TYPE",
+   "kind": "dimension",
+   "concept": {
+    "id": "DATA_TYPE",
+    "scheme": "INDCONSTR_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_TIPO_DATO7",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "position": 3
+  },
+  {
+   "id": "ADJUSTMENT",
+   "kind": "dimension",
+   "concept": {
+    "id": "ADJUSTMENT",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_CORREZ",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "position": 4
+  },
+  {
+   "id": "ECON_ACTIVITY_NACE_2007",
+   "kind": "dimension",
+   "concept": {
+    "id": "ECON_ACTIVITY_NACE_2007",
+    "scheme": "INDCONSTR_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_ATECO_2007",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "position": 5
+  }
+ ],
+ "time_dimension": {
+  "id": "TIME_PERIOD",
+  "kind": "time",
+  "concept": {
+   "id": "TIME_PERIOD",
+   "scheme": "CROSS_DOMAIN",
+   "agency": "IT1",
+   "version": "1.0"
+  },
+  "codelist": null,
+  "text_format": "ObservationalTimePeriod",
+  "position": 6
+ },
+ "attributes": [
+  {
+   "id": "OBS_STATUS",
+   "kind": "attribute",
+   "concept": {
+    "id": "OBS_STATUS",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_FLAG",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": "observation"
+  },
+  {
+   "id": "NOTE_DS",
+   "kind": "attribute",
+   "concept": {
+    "id": "NOTE_DS",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_DS_NOTE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": "dataset"
+  },
+  {
+   "id": "NOTE_REF_AREA",
+   "kind": "attribute",
+   "concept": {
+    "id": "NOTE_REF_AREA",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_INDCOSTR_NOTE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "REF_AREA"
+   ]
+  },
+  {
+   "id": "NOTE_DATA_TYPE",
+   "kind": "attribute",
+   "concept": {
+    "id": "NOTE_DATA_TYPE",
+    "scheme": "INDCONSTR_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_INDCOSTR_NOTE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "DATA_TYPE"
+   ]
+  },
+  {
+   "id": "NOTE_ADJUSTMENT",
+   "kind": "attribute",
+   "concept": {
+    "id": "NOTE_ADJUSTMENT",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_INDCOSTR_NOTE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "ADJUSTMENT"
+   ]
+  },
+  {
+   "id": "NOTE_ECON_ACTIVITY_NACE_2007",
+   "kind": "attribute",
+   "concept": {
+    "id": "NOTE_ECON_ACTIVITY_NACE_2007",
+    "scheme": "INDCONSTR_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_INDCOSTR_NOTE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "ECON_ACTIVITY_NACE_2007"
+   ]
+  },
+  {
+   "id": "NOTE_TIME_PERIOD",
+   "kind": "attribute",
+   "concept": {
+    "id": "NOTE_TIME_PERIOD",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_INDCOSTR_NOTE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "TIME_PERIOD"
+   ]
+  },
+  {
+   "id": "BASE_PER",
+   "kind": "attribute",
+   "concept": {
+    "id": "BASE_PER",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_BASE_YEAR",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "DATA_TYPE"
+   ]
+  },
+  {
+   "id": "UNIT_MEAS",
+   "kind": "attribute",
+   "concept": {
+    "id": "UNIT_MEAS",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_UNIT_MEASURE",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "DATA_TYPE"
+   ]
+  },
+  {
+   "id": "UNIT_MULT",
+   "kind": "attribute",
+   "concept": {
+    "id": "UNIT_MULT",
+    "scheme": "CROSS_DOMAIN",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "codelist": {
+    "id": "CL_UNIT_MULT",
+    "agency": "IT1",
+    "version": "1.0"
+   },
+   "text_format": null,
+   "assignment": "Conditional",
+   "attached_to": [
+    "DATA_TYPE"
+   ]
+  }
+ ],
+ "measure": {
+  "id": "OBS_VALUE",
+  "kind": "measure",
+  "concept": {
+   "id": "OBS_VALUE",
+   "scheme": "CROSS_DOMAIN",
+   "agency": "IT1",
+   "version": "1.0"
+  },
+  "codelist": null,
+  "text_format": null
+ }
+}

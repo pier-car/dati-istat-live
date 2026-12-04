@@ -1,0 +1,1456 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:02:42Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_TIPO_DATO15/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Tipo dato",
+ "codes": {
+  "POPSTAT": {
+   "name": "popolazione statistica al 1º gennaio"
+  },
+  "JAN": {
+   "name": "popolazione al 1º gennaio"
+  },
+  "JAN_C": {
+   "name": "popolazione al 1º gennaio ai confini dell'epoca"
+  },
+  "BEG": {
+   "name": "popolazione censita al 1° gennaio"
+  },
+  "LBIRTH": {
+   "name": "nati vivi"
+  },
+  "LBIRTHES": {
+   "name": "stima dei nati vivi"
+  },
+  "LBIRTHESP": {
+   "name": "stima dei nati vivi (valori percentuali)"
+  },
+  "DEATH": {
+   "name": "morti"
+  },
+  "NTGROW": {
+   "name": "saldo naturale"
+  },
+  "REGM": {
+   "name": "immigrati da altro comune"
+  },
+  "REGPROV": {
+   "name": "iscritti  in anagrafe da altre province della regione"
+  },
+  "DEPROV": {
+   "name": "cancellati  in anagrafe per altre province della regione"
+  },
+  "INTPRBL": {
+   "name": "saldo migratorio interno interprovinciale"
+  },
+  "REGOTHR": {
+   "name": "iscritti  in anagrafe da altre regioni"
+  },
+  "DEROTHR": {
+   "name": "cancellati  in anagrafe per altre regioni"
+  },
+  "INTERMBL": {
+   "name": "saldo migratorio interno interregionale"
+  },
+  "DEREGM": {
+   "name": "emigrati per altro comune"
+  },
+  "INTNETMIGR": {
+   "name": "saldo migratorio interno"
+  },
+  "REGOTHC": {
+   "name": "immigrati dall'estero"
+  },
+  "DEREGOTHC": {
+   "name": "emigrati per l'estero"
+  },
+  "INTERTNMIG": {
+   "name": "saldo migratorio estero"
+  },
+  "EINTERTNMIG": {
+   "name": "saldo migratorio estero stimato"
+  },
+  "NETMIGR": {
+   "name": "saldo migratorio"
+  },
+  "TMIGRBL": {
+   "name": "saldo migratorio totale"
+  },
+  "REGOTHREAS": {
+   "name": "iscritti per altri motivi"
+  },
+  "DEROTHREAS": {
+   "name": "cancellati per altri motivi"
+  },
+  "BLOTHREAS": {
+   "name": "saldo per altri motivi"
+  },
+  "NMIGRAT": {
+   "name": "saldo migratorio anagrafico e per altri motivi"
+  },
+  "TREG": {
+   "name": "iscritti  in anagrafe"
+  },
+  "TDEREG": {
+   "name": "cancellati  in anagrafe"
+  },
+  "IDECTR": {
+   "name": "unità in più/meno dovute a variazioni territoriali"
+  },
+  "NETRES": {
+   "name": "saldo residuo"
+  },
+  "TOTBALID": {
+   "name": "saldo totale (incremento o decremento)"
+  },
+  "TOTBALID_CP": {
+   "name": "saldo totale (naturale, migratorio e per altri motivi)"
+  },
+  "ARP_C": {
+   "name": "popolazione residente media ai confini dell'epoca"
+  },
+  "DEC": {
+   "name": "popolazione al 31 dicembre"
+  },
+  "DEC_C": {
+   "name": "popolazione al 31 dicembre ai confini dell'epoca"
+  },
+  "POPEND": {
+   "name": "popolazione fine periodo"
+  },
+  "STADREG_CP": {
+   "name": "aggiustamento statistico da nuova metodologia di calcolo"
+  },
+  "TOTCESTAD_CP": {
+   "name": "saldo censuario totale"
+  },
+  "POPHOUS": {
+   "name": "popolazione residente in famiglia"
+  },
+  "MUNIC": {
+   "name": "comuni"
+  },
+  "RESPOPT": {
+   "name": "popolazione residente"
+  },
+  "RESPOPM": {
+   "name": "popolazione residente - maschi"
+  },
+  "RESPOPF": {
+   "name": "popolazione residente - femmine"
+  },
+  "RESPOPPC": {
+   "name": "popolazione residente (composizione percentuale)"
+  },
+  "DEC_CP": {
+   "name": "popolazione censita al 31 dicembre"
+  },
+  "NUMPRHO": {
+   "name": "numero di famiglie"
+  },
+  "NUMPRHO_CP": {
+   "name": "numero di famiglie al 31 dicembre"
+  },
+  "HOUSMEMB": {
+   "name": "popolazione residente in famiglia"
+  },
+  "HOUSMEMB_CP": {
+   "name": "popolazione censita al 31 dicembre residente in famiglia"
+  },
+  "AVNUHM": {
+   "name": "numero medio di componenti per famiglia"
+  },
+  "AVNUHM_CP": {
+   "name": "numero medio di componenti per famiglia al 31 dicembre"
+  },
+  "NUMCOM": {
+   "name": "numero di convivenze"
+  },
+  "NUMCOM_CP": {
+   "name": "numero di convivenze al 31 dicembre"
+  },
+  "POPCOM": {
+   "name": "popolazione residente in convivenza"
+  },
+  "POPCOM_CP": {
+   "name": "popolazione censita al 31 dicembre residente in convivenza"
+  },
+  "FJAN": {
+   "name": "popolazione censita straniera al 1° gennaio"
+  },
+  "FLBIRTH": {
+   "name": "nati vivi stranieri"
+  },
+  "FDEATH": {
+   "name": "morti stranieri"
+  },
+  "FNATGR": {
+   "name": "saldo naturale degli stranieri"
+  },
+  "FREGM": {
+   "name": "immigrati stranieri da altro comune"
+  },
+  "FDEREGM": {
+   "name": "emigrati stranieri per altro comune"
+  },
+  "FINTRNMIGR": {
+   "name": "saldo migratorio interno degli stranieri"
+  },
+  "FREGOTHC": {
+   "name": "stranieri immigrati dall'estero"
+  },
+  "FDERGOTHC": {
+   "name": "stranieri emigrati per l'estero"
+  },
+  "FINTNMIG": {
+   "name": "saldo migratorio con l'estero degli stranieri"
+  },
+  "EFINTNMIG": {
+   "name": "saldo migratorio con l'estero stimato"
+  },
+  "FNETMIG": {
+   "name": "saldo migratorio stranieri"
+  },
+  "FREGOTHR": {
+   "name": "stranieri iscritti per altri motivi"
+  },
+  "FDEROTHR": {
+   "name": "stranieri cancellati per altri motivi"
+  },
+  "FBLOTHR": {
+   "name": "saldo anagrafico per altri motivi degli stranieri"
+  },
+  "FNMIGRAT": {
+   "name": "saldo migratorio anagrafico e per altri motivi degli stranieri"
+  },
+  "ACQCITIZ": {
+   "name": "acquisizioni della cittadinanza italiana"
+  },
+  "TFREG": {
+   "name": "stranieri iscritti in anagrafe"
+  },
+  "TFDEREG": {
+   "name": "stranieri cancellati in anagrafe"
+  },
+  "FIDECTR": {
+   "name": "unità straniere in più/meno dovute a variazioni territoriali"
+  },
+  "FTOTBAL": {
+   "name": "saldo totale della popolazione straniera (incremento o decremento)"
+  },
+  "FTOTBAL_CP": {
+   "name": "saldo totale della popolazione straniera (naturale, migratorio e per altri motivi)"
+  },
+  "FREGSTAD_CP": {
+   "name": "stranieri-aggiustamento statistico da nuova metodologia di calcolo"
+  },
+  "FTOCESTAD_CP": {
+   "name": "stranieri-saldo censuario totale"
+  },
+  "FDEC": {
+   "name": "popolazione straniera al 31 dicembre"
+  },
+  "FDEC_CP": {
+   "name": "popolazione censita straniera al 31 dicembre"
+  },
+  "FPOPCOM": {
+   "name": "popolazione straniera residente in convivenza"
+  },
+  "FPOPCOM_CP": {
+   "name": "popolazione censita straniera al 31 dicembre residente in convivenza"
+  },
+  "FHOUSMEMB": {
+   "name": "popolazione straniera residente in famiglia"
+  },
+  "FHOUSMEMB_CP": {
+   "name": "popolazione censita straniera al 31 dicembre residente in famiglia"
+  },
+  "FMINORS": {
+   "name": "minorenni stranieri"
+  },
+  "FBORN": {
+   "name": "stranieri nati in italia"
+  },
+  "NHOUSFRM": {
+   "name": "famiglie con almeno uno straniero"
+  },
+  "NOUSFHEAD": {
+   "name": "famiglie con capofamiglia straniero"
+  },
+  "SURVIVORS": {
+   "name": "sopravviventi - lx"
+  },
+  "DEATHS": {
+   "name": "decessi - dx"
+  },
+  "PROBDEATH": {
+   "name": "probabilità di morte (per 1.000) - qx"
+  },
+  "PYLIVED": {
+   "name": "anni vissuti - Lx"
+  },
+  "PROJPROB": {
+   "name": "probabilità prospettiva di sopravvivenza - Px"
+  },
+  "LIFEXP": {
+   "name": "speranza di vita - ex"
+  },
+  "BIRTHRATE": {
+   "name": "tasso di natalità (per mille abitanti)"
+  },
+  "DEATHRATE": {
+   "name": "tasso di mortalità (per mille abitanti)"
+  },
+  "DEATHRATEAGE": {
+   "name": "tasso specifico di mortalità per età (per mille abitanti)"
+  },
+  "GROWTHRATEN": {
+   "name": "crescita naturale (per mille abitanti)"
+  },
+  "MARRATE": {
+   "name": "tasso di nuzialità (per mille abitanti)"
+  },
+  "IMMABRRATE": {
+   "name": "tasso immigratorio dall'estero (per mille abitanti)"
+  },
+  "EMIABRRATE": {
+   "name": "tasso emigratorio per l'estero (per mille abitanti)"
+  },
+  "IMMINTRATE": {
+   "name": "tasso immigratorio dall'interno (per mille abitanti)"
+  },
+  "EMIINTRATE": {
+   "name": "tasso emigratorio per l'interno (per mille abitanti)"
+  },
+  "NMIGRATEIN": {
+   "name": "saldo migratorio interno (per mille abitanti)"
+  },
+  "NMIGRATEAB": {
+   "name": "saldo migratorio con l'estero (per mille abitanti)"
+  },
+  "NMIGRATEOR": {
+   "name": "saldo migratorio per altro motivo (per mille abitanti)"
+  },
+  "TMIGRATE": {
+   "name": "saldo migratorio totale (per mille abitanti)"
+  },
+  "GROWTHRATET": {
+   "name": "tasso di crescita totale (per mille abitanti)"
+  },
+  "TFR": {
+   "name": "numero medio di figli per donna"
+  },
+  "MEANAGECH": {
+   "name": "età media della madre al parto"
+  },
+  "LIFEEXP0M": {
+   "name": "speranza di vita alla nascita - maschi"
+  },
+  "LIFEEXP65M": {
+   "name": "speranza di vita a 65 anni - maschi"
+  },
+  "LIFEEXP0F": {
+   "name": "speranza di vita alla nascita - femmine"
+  },
+  "LIFEEXP65F": {
+   "name": "speranza di vita a 65 anni - femmine"
+  },
+  "LIFEEXP0": {
+   "name": "speranza di vita alla nascita"
+  },
+  "LIFEEXP65": {
+   "name": "speranza di vita a 65 anni"
+  },
+  "LIFEEXP85": {
+   "name": "speranza di vita a 85 anni"
+  },
+  "LIFEEXP0T": {
+   "name": "speranza di vita alla nascita - totale"
+  },
+  "LIFEEXP65T": {
+   "name": "speranza di vita a 65 anni - totale"
+  },
+  "POP014": {
+   "name": "popolazione 0-14 anni (valori percentuali) - al 1° gennaio"
+  },
+  "POP1564": {
+   "name": "popolazione 15-64 anni (valori percentuali) - al 1° gennaio"
+  },
+  "POP65OVER": {
+   "name": "popolazione 65 anni e più (valori percentuali) - al 1° gennaio"
+  },
+  "POP80OVER": {
+   "name": "polazione 80 anni e più (valori percentuali) - al 1° gennaio"
+  },
+  "POP85OVER": {
+   "name": "popolazione 85 anni e più (valori percentuali) - al 1° gennaio"
+  },
+  "DEPENDRATE": {
+   "name": "indice di dipendenza strutturale (valori percentuali) - al 1° gennaio"
+  },
+  "OLDAGEDEPR": {
+   "name": "indice di dipendenza degli anziani (valori percentuali) - al 1° gennaio"
+  },
+  "AGEINDEX": {
+   "name": "indice di vecchiaia (valori percentuali) - al 1° gennaio"
+  },
+  "MEANAGEP": {
+   "name": "età media della popolazione - al 1° gennaio"
+  },
+  "ACQCITIZRATE": {
+   "name": "tasso di acquisizione della cittadinanza italiana (per mille abitanti)"
+  },
+  "RESFOR": {
+   "name": "stranieri residenti"
+  },
+  "PERCFORPOP": {
+   "name": "stranieri residenti (rispetto alla popolazione totale) - valori percentuali"
+  },
+  "RESFORPER": {
+   "name": "stranieri residenti (valori percentuali)"
+  },
+  "RESFORPTHO": {
+   "name": "stranieri residenti (rispetto alla popolazione totale) - valori per mille"
+  },
+  "NOCCDW": {
+   "name": "numero di abitazioni occupate da residenti"
+  },
+  "NCDWNO": {
+   "name": "numero di abitazioni occupate esclusivamente da non residenti o non occupate"
+  },
+  "NCDW": {
+   "name": "numero di abitazioni"
+  },
+  "NOHUURE": {
+   "name": "numero altri tipi di alloggio occupati da residenti"
+  },
+  "NBUILD": {
+   "name": "numero di edifici"
+  },
+  "NRBUILD": {
+   "name": "numero di edifici residenziali"
+  },
+  "MINP": {
+   "name": "comuni con incremento di popolazione"
+  },
+  "MDECP": {
+   "name": "comuni con decremento di popolazione"
+  },
+  "MINPPCO": {
+   "name": "comuni con incremento di popolazione (composizioni percentuali)"
+  },
+  "MDECPPCO": {
+   "name": "comuni con decremento di popolazione (composizioni percentuali)"
+  },
+  "PMIN": {
+   "name": "popolazione nei comuni con incremento di popolazione"
+  },
+  "PMDE": {
+   "name": "popolazione nei comuni con decremento di popolazione"
+  },
+  "PMINPCO": {
+   "name": "popolazione nei comuni con incremento di popolazione (composizioni percentuali)"
+  },
+  "PMDEPCO": {
+   "name": "popolazione nei comuni con decremento di popolazione (composizioni percentuali)"
+  },
+  "MEANAGEDH": {
+   "name": "età media al decesso"
+  },
+  "PROBDEATH0Y": {
+   "name": "probabilità di morte a 0 anni (per mille)"
+  },
+  "LEXISPOINT": {
+   "name": "punto di Lexis"
+  },
+  "TOTFERR": {
+   "name": "tasso di fecondità totale"
+  },
+  "MAVACH": {
+   "name": "età media delle madri al parto"
+  },
+  "ASFR": {
+   "name": "tasso di fecondità specifica per età della madre"
+  },
+  "FAVACH": {
+   "name": "età media dei padri alla nascita del figlio"
+  },
+  "INFLNONEU": {
+   "name": "ingressi nell'anno di cittadini non comunitari"
+  },
+  "RESPER": {
+   "name": "permessi di soggiorno al 1° gennaio"
+  },
+  "MRATE": {
+   "name": "quoziente di mortalità (per 10.000 abitanti)"
+  },
+  "STMRATE": {
+   "name": "tasso standardizzato di mortalità (per 10.000 abitanti)"
+  },
+  "INFMRATE": {
+   "name": "tasso di mortalità infantile (per 1.000 nati vivi)"
+  },
+  "NGS": {
+   "name": "separazioni concesse"
+  },
+  "NCC": {
+   "name": "separazioni concesse dal tribunale"
+  },
+  "NCS": {
+   "name": "separazioni consensuali extragiudiziali"
+  },
+  "NGSSWMA": {
+   "name": "numero di separazioni esaurite con rito consensuale"
+  },
+  "NGSMP": {
+   "name": "separazioni concesse rispetto ai coniugati (valori per centomila)"
+  },
+  "GSSWMAP": {
+   "name": "separazioni esaurite con rito consensuale (valori percentuali)"
+  },
+  "ALMAPS": {
+   "name": "durata media del procedimento di separazione consensuale (in giorni)"
+  },
+  "ALMAPST": {
+   "name": "durata media del procedimento di separazione consensuale in tribunale (in giorni)"
+  },
+  "ALMAPSE": {
+   "name": "durata media del procedimento di separazione consensuale extragiudiziale (in giorni)"
+  },
+  "ALJPS": {
+   "name": "durata media del procedimento di separazione giudiziale (in giorni)"
+  },
+  "SINH": {
+   "name": "tasso di separazione rispetto agli abitanti (valori per mille)"
+  },
+  "AMLDY": {
+   "name": "durata media della convivenza matrimoniale nelle separazioni (anni)"
+  },
+  "AMLDYT": {
+   "name": "durata media della convivenza matrimoniale nelle separazioni concesse dal tribunale (anni)"
+  },
+  "AMLDYE": {
+   "name": "durata media della convivenza matrimoniale nelle separazioni consensuali extragiudiziali (anni)"
+  },
+  "AMLDMASY": {
+   "name": "durata media della convivenza matrimoniale nelle separazioni consensuali (anni)"
+  },
+  "AMLDJSY": {
+   "name": "durata media della convivenza matrimoniale nelle separazioni giudiziali (anni)"
+  },
+  "SCMP": {
+   "name": "separazioni da matrimoni civili (valori percentuali)"
+  },
+  "NSMC": {
+   "name": "separazioni di coppie miste"
+  },
+  "SMCP": {
+   "name": "separazioni di coppie miste (%)"
+  },
+  "SIHUFWFP": {
+   "name": "separazioni con marito italiano per nascita e moglie straniera o italiana per acquisizione (%)"
+  },
+  "SFHUIWFP": {
+   "name": "separazioni con moglie italiana per nascita e marito straniero o italiano per acquisizione (%)"
+  },
+  "SSWMAMCP": {
+   "name": "separazioni esaurite con rito consensuale nelle coppie miste (%)"
+  },
+  "AMDYMCS": {
+   "name": "durata media della convivenza matrimoniale (anni) nelle separazioni di coppie miste"
+  },
+  "SFCMMCP": {
+   "name": "separazioni da matrimoni civili nelle coppie miste (%)"
+  },
+  "SWCHP": {
+   "name": "separazioni con figli nati dall'unione (valori percentuali)"
+  },
+  "SWMCUCP": {
+   "name": "separazioni con figli minori affidati (valori percentuali)"
+  },
+  "SWMOMUCP": {
+   "name": "separazioni con più di un figlio minore affidato (valori percentuali)"
+  },
+  "NMCHUCS": {
+   "name": "figli minori affidati nelle separazioni"
+  },
+  "NMCHUCS_C": {
+   "name": "figli minori affidati nelle separazioni concesse dal tribunale"
+  },
+  "NMCHUCS_E": {
+   "name": "figli minori affidati nelle separazioni consensuali extragiudiziali"
+  },
+  "NMUCTMS": {
+   "name": "figli minori affidati nelle separazioni rispetto ai minori (valori per mille)"
+  },
+  "MUCOMPS": {
+   "name": "figli minori affidati esclusivamente alla madre nelle separazioni (valori percentuali)"
+  },
+  "MUCOFPS": {
+   "name": "figli minori affidati esclusivamente al padre nelle separazioni (valori percentuali)"
+  },
+  "MUJACPS": {
+   "name": "figli minori con affidamento condiviso nelle separazioni (valori percentuali)"
+  },
+  "NSWMS": {
+   "name": "separazioni con assegno al coniuge"
+  },
+  "NSWMST": {
+   "name": "separazioni concesse dal tribunale con assegno al coniuge"
+  },
+  "NSWMSE": {
+   "name": "separazioni consensuali extragiudiziali con assegno al coniuge"
+  },
+  "SWMSP": {
+   "name": "separazioni con assegno al coniuge (%)"
+  },
+  "SWMSPT": {
+   "name": "separazioni concesse dal tribunale con assegno al coniuge (%)"
+  },
+  "SWMSPE": {
+   "name": "separazioni consensuali extragiudiziali con assegno al coniuge (%)"
+  },
+  "MPHUPS": {
+   "name": "separazioni con assegno corrisposto dal marito (%)"
+  },
+  "MPHUPST": {
+   "name": "separazioni concesse dal tribunale con assegno corrisposto dal marito (%)"
+  },
+  "MPHUPSE": {
+   "name": "separazioni consensuali extragiudiziali con assegno corrisposto dal marito (%)"
+  },
+  "FHOAHUS": {
+   "name": "casa assegnata al marito (%)"
+  },
+  "FHOAHUST": {
+   "name": "casa assegnata al marito nelle separazioni concesse dal tribunale (%)"
+  },
+  "FHOAHUSE": {
+   "name": "casa assegnata al marito nelle separazioni consensuali extragiudiziali (%)"
+  },
+  "FHOAWIS": {
+   "name": "casa assegnata alla moglie (%)"
+  },
+  "FHOAWIST": {
+   "name": "casa assegnata alla moglie nelle separazioni concesse dal tribunale (%)"
+  },
+  "FHOAWISE": {
+   "name": "casa assegnata alla moglie nelle separazioni consensuali extragiudiziali (%)"
+  },
+  "FHONAS": {
+   "name": "abitazioni autonome e distinte (%)"
+  },
+  "FHONAST": {
+   "name": "abitazioni autonome e distinte nelle separazioni concesse dal tribunale (%)"
+  },
+  "FHONASE": {
+   "name": "abitazioni autonome e distinte nelle separazioni consensuali extragiudiziali (%)"
+  },
+  "NSWMCH": {
+   "name": "separazioni con assegno ai figli"
+  },
+  "NSWOTH": {
+   "name": "separazioni con mantenimento dei figli diverso da assegno"
+  },
+  "NSWMCHT": {
+   "name": "separazioni concesse dal tribunale con assegno ai figli"
+  },
+  "NSWMOTCH": {
+   "name": "separazioni concesse dal tribunale con mantenimento dei figli diverso da assegno"
+  },
+  "NSWMCHE": {
+   "name": "separazioni consensuali extragiudiziali con assegno ai figli"
+  },
+  "NSWOTCHE": {
+   "name": "separazioni consensuali extragiudiziali con mantenimento dei figli diverso da assegno"
+  },
+  "SWMCHP": {
+   "name": "separazioni con assegno ai figli  (%)"
+  },
+  "SWMOTHCH": {
+   "name": "separazioni con mantenimento dei figli diverso da assegno (%)"
+  },
+  "SWMCHPT": {
+   "name": "separazioni concesse dal tribunale con assegno ai figli (%)"
+  },
+  "SWMOTCHI": {
+   "name": "separazioni concesse dal tribunale con mantenimento dei figli diverso da assegno (%)"
+  },
+  "SWMCHPE": {
+   "name": "separazioni consensuali extragiudiziali con assegno ai figli (%)"
+  },
+  "SWMOTPE": {
+   "name": "separazioni consensuali extragiudiziali con mantenimento dei figli diverso da assegno (%)"
+  },
+  "SWMMCM": {
+   "name": "separazioni con figli minori e assegno (%)"
+  },
+  "SWMOTCM": {
+   "name": "separazioni con mantenimento dei figli minori e diverso da assegno (%)"
+  },
+  "SWMMCMT": {
+   "name": "separazioni concesse dal tribunale con figli minori e assegno (%)"
+  },
+  "SWMOTMAI": {
+   "name": "separazioni concesse dal tribunale con mantenimento dei figli minori diverso da assegno (%)"
+  },
+  "SWMMCME": {
+   "name": "separazioni consensuali extragiudiziali con figli minori e assegno (%)"
+  },
+  "SWMCOMAI": {
+   "name": "separazioni consensuali extragiudiziali con mantenimento dei figli minori diverso da assegno (%)"
+  },
+  "SWMPFH": {
+   "name": "separazioni con assegno ai figli corrisposto dal padre (%)"
+  },
+  "SWMPFHT": {
+   "name": "separazioni concesse dal tribunale con assegno ai figli corrisposto dal padre (%)"
+  },
+  "SWMPFHE": {
+   "name": "separazioni consensuali extragiudiziali con assegno ai figli corrisposto dal padre (%)"
+  },
+  "NGD": {
+   "name": "divorzi concessi"
+  },
+  "NGD_C": {
+   "name": "divorzi concessi dal tribunale"
+  },
+  "NGD_E": {
+   "name": "divorzi consensuali extragiudiziali"
+  },
+  "NDSWMA": {
+   "name": "numero di divorzi esauriti con rito consensuale"
+  },
+  "NGDMP": {
+   "name": "divorzi concessi rispetto ai coniugati (valori per centomila)"
+  },
+  "DSWMAP": {
+   "name": "divorzi esauriti con rito consensuale (valori percentuali)"
+  },
+  "ALMAPD": {
+   "name": "durata media del procedimento di divorzio consensuale (in giorni)"
+  },
+  "ALMAPDT": {
+   "name": "durata media del procedimento di divorzio consensuale in tribunale (in giorni)"
+  },
+  "ALMAPDE": {
+   "name": "durata media del procedimento di divorzio consensuale extragiudiziale (in giorni)"
+  },
+  "ALJPD": {
+   "name": "durata media del procedimento di divorzio giudiziale (in giorni)"
+  },
+  "DRIN": {
+   "name": "tasso di divorzio rispetto agli abitanti (valori per mille)"
+  },
+  "AMDY": {
+   "name": "durata media del matrimonio nei divorzi (anni)"
+  },
+  "AMDYT": {
+   "name": "durata media del matrimonio nei divorzi concessi dal tribunale (anni)"
+  },
+  "AMDYE": {
+   "name": "durata media del matrimonio nei divorzi consensuali extragiudiziali (anni)"
+  },
+  "AMDMADY": {
+   "name": "durata media del matrimonio nei divorzi consensuali (anni)"
+  },
+  "AMDJDY": {
+   "name": "durata media del matrimonio nei divorzi giudiziali (anni)"
+  },
+  "DFCMP": {
+   "name": "divorzi da matrimoni civili (valori percentuali)"
+  },
+  "NDMC": {
+   "name": "divorzi di coppie miste"
+  },
+  "DMCP": {
+   "name": "divorzi di coppie miste (%)"
+  },
+  "IHFWP": {
+   "name": "divorzi con marito italiano per nascita e moglie straniera o italiana per acquisizione nei divorzi (%)"
+  },
+  "FHIWPV": {
+   "name": "divorzi con moglie italiana per nascita e marito straniero o italiano per acquisizione (%)"
+  },
+  "SWMAMCP": {
+   "name": "divorzi esauriti con rito consensuale nelle coppie miste (%)"
+  },
+  "AMDYMCD": {
+   "name": "durata media del matrimonio (anni) nei divorzi di coppie miste"
+  },
+  "DFCMMCPV": {
+   "name": "divorzi da matrimoni civili nelle coppie miste (%)"
+  },
+  "DWCHP": {
+   "name": "divorzi con figli nati dall'unione (valori percentuali)"
+  },
+  "DWMCHCP": {
+   "name": "divorzi con figli minori affidati (valori percentuali)"
+  },
+  "DWMTOMP": {
+   "name": "divorzi con più di un figlio minore affidato (valori percentuali)"
+  },
+  "NMCHUCD": {
+   "name": "figli minori affidati nei divorzi"
+  },
+  "NMCHUCD_C": {
+   "name": "figli minori affidati nei divorzi concessi dal tribunale"
+  },
+  "NMCHUCD_E": {
+   "name": "figli minori affidati nei divorzi consensuali extragiudiziali"
+  },
+  "NMUCTMD": {
+   "name": "figli minori affidati nei divorzi rispetto ai minori (valori per mille)"
+  },
+  "MUCOMPD": {
+   "name": "figli minori affidati esclusivamente alla madre nei divorzi (valori percentuali)"
+  },
+  "MUCOFPD": {
+   "name": "figli minori affidati esclusivamente al padre nei divorzi (valori percentuali)"
+  },
+  "MUJACPD": {
+   "name": "figli minori con affidamento condiviso nei divorzi (valori percentuali)"
+  },
+  "NDWMN": {
+   "name": "divorzi con assegno al coniuge"
+  },
+  "NDWMNT": {
+   "name": "divorzi  concessi dal tribunale con assegno al coniuge"
+  },
+  "NDWMNE": {
+   "name": "divorzi consensuali extragiudiziali con assegno al coniuge"
+  },
+  "DWMNP": {
+   "name": "divorzi con assegno al coniuge (%)"
+  },
+  "DWMNPT": {
+   "name": "divorzi concessi dal tribunale con assegno al coniuge (%)"
+  },
+  "DWMNPE": {
+   "name": "divorzi consensuali extragiudiziali con assegno al coniuge (%)"
+  },
+  "MPHUPD": {
+   "name": "divorzi con assegno corrisposto dal marito (%)"
+  },
+  "MPHUPDT": {
+   "name": "divorzi concessi dal tribunale  con assegno corrisposto dal marito (%)"
+  },
+  "MPHUPDE": {
+   "name": "divorzi consensuali extragiudiziali con assegno corrisposto dal marito (%)"
+  },
+  "FHOAHUD": {
+   "name": "divorzi con casa assegnata al marito (%)"
+  },
+  "FHOAHUDT": {
+   "name": "divorzi concessi dal tribunale con casa assegnata al marito (%)"
+  },
+  "FHOAHUDE": {
+   "name": "divorzi consensuali extragiudiziali con casa assegnata al marito (%)"
+  },
+  "FHOAWID": {
+   "name": "divorzi con casa assegnata alla moglie (%)"
+  },
+  "FHOAWIDT": {
+   "name": "divorzi concessi dal tribunale con casa assegnata alla moglie (%)"
+  },
+  "FHOAWIDE": {
+   "name": "divorzi consensuali extragiudiziali con casa assegnata alla moglie (%)"
+  },
+  "FHONAD": {
+   "name": "divorzi con abitazioni autonome e distinte (%)"
+  },
+  "FHONADT": {
+   "name": "divorzi concessi dal tribunale con abitazioni autonome e distinte (%)"
+  },
+  "FHONADE": {
+   "name": "divorzi consensuali extragiudiziali con abitazioni autonome e distinte (%)"
+  },
+  "NDWMCH": {
+   "name": "divorzi con assegno ai figli"
+  },
+  "DWOTMC": {
+   "name": "divorzi con mantenimento dei figli diverso da assegno"
+  },
+  "NDWMCHT": {
+   "name": "divorzi concessi dal tribunale con assegno ai figli"
+  },
+  "DWOTMAC": {
+   "name": "divorzi concessi dal tribunale con mantenimento dei figli diverso da assegno"
+  },
+  "NDWMCHE": {
+   "name": "divorzi consensuali extragiudiziali con assegno ai figli"
+  },
+  "ECDOTMA": {
+   "name": "divorzi consensuali extragiudiziali con mantenimento  dei figli diverso da assegno"
+  },
+  "DWMACHP": {
+   "name": "divorzi con assegno ai figli (%)"
+  },
+  "DWOTMCP": {
+   "name": "divorzi con mantenimento dei figli diverso da assegno (%)"
+  },
+  "DWMACHPT": {
+   "name": "divorzi concessi dal tribunale con assegno ai figli (%)"
+  },
+  "DGOTMACP": {
+   "name": "divorzi concessi dal tribunale con con mantenimento dei figli diverso da assegno (%)"
+  },
+  "DWMACHPE": {
+   "name": "divorzi consensuali extragiudiziali con assegno ai figli (%)"
+  },
+  "ECDWOTMC": {
+   "name": "divorzi consensuali extragiudiziali con mantenimento dei figli diverso da assegno (%)"
+  },
+  "DWMAMP": {
+   "name": "divorzi con figli minori e assegno (%)"
+  },
+  "DWMCOMP": {
+   "name": "divorzi con mantenimento dei figli minori diverso da assegno (%)"
+  },
+  "DWMAMPT": {
+   "name": "divorzi concessi dal tribunale con figli minori e assegno (%)"
+  },
+  "DGCCMOM": {
+   "name": "divorzi concessi dal tribunale con mantenimento dei figli minori diverso da assegno (%)"
+  },
+  "DWMAMPE": {
+   "name": "divorzi consensuali extragiudiziali con figli minori e assegno (%)"
+  },
+  "ECDMCOM": {
+   "name": "divorzi consensuali extragiudiziali con mantenimento dei figli minori diverso da assegno (%)"
+  },
+  "DWMPF": {
+   "name": "divorzi con assegno ai figli corrisposto dal padre (%)"
+  },
+  "DWMPFT": {
+   "name": "divorzi concessi dal tribunale con assegno ai figli corrisposto dal padre (%)"
+  },
+  "DWMPFE": {
+   "name": "divorzi consensuali extragiudiziali con assegno ai figli corrisposto dal padre (%)"
+  },
+  "UN_MUL": {
+   "name": "Rapporto tra causa iniziale e causa multipla"
+  },
+  "UNDEA": {
+   "name": "Numero di decessi"
+  },
+  "MULDEA": {
+   "name": "Numero di menzioni"
+  },
+  "UNDEAP": {
+   "name": "Numero di decessi (valori percentuali)"
+  },
+  "AVREP": {
+   "name": "Numero medio di patologie"
+  },
+  "UN_MUL_INF": {
+   "name": "Rapporto tra causa iniziale e causa multipla entro il primo anno di vita"
+  },
+  "UNDEA_INF": {
+   "name": "Numero di decessi entro il primo anno di vita"
+  },
+  "MULDEA_INF": {
+   "name": "Numero di menzioni entro il primo anno di vita"
+  },
+  "CORE": {
+   "name": "trasferimenti di residenza"
+  },
+  "CMARRGP_FROM2017": {
+   "name": "matrimoni civili (%)"
+  },
+  "JOWNPP_FROM2017": {
+   "name": "regime di comunione dei beni (%)"
+  },
+  "MARALFSP_FROM2017": {
+   "name": "matrimoni con almeno uno straniero (%)"
+  },
+  "FMRBRGR_FROM2017": {
+   "name": "indice di primo nuzialità  sposi (16-49 anni) - valori per mille"
+  },
+  "FMRBR_FROM2017": {
+   "name": "indice di primo nuzialità  spose (16-49 anni) - valori per mille"
+  },
+  "FMRBRGRALL_FROM2017": {
+   "name": "indice di primo nuzialità  sposi (tutte le età) - valori per mille"
+  },
+  "FMRBRGRALL_110": {
+   "name": "indice di primo nuzialità sposi(tutte le età)-valori per mille secondo il territorio al Censimento 2011(110 province)"
+  },
+  "FMRBRALL_FROM2017": {
+   "name": "indice di primo nuzialità spose(tutte le età)-valori per mille"
+  },
+  "FMRBRALL_110": {
+   "name": "indice di primo nuzialità spose(tutte le età)-valori per mille secondo il territorio al Censimento 2011(110 province)"
+  },
+  "BRGRASM_FROM2017": {
+   "name": "sposi al secondo matrimonio o successivi (%)"
+  },
+  "BRASM_FROM2017": {
+   "name": "spose al secondo matrimonio o successivi (%)"
+  },
+  "NUPT_TOTM_FROM2017": {
+   "name": "tasso di nuzialità  totale sposi-valori per mille"
+  },
+  "NUPT_TOTM_AGE": {
+   "name": "tasso di nuzialità totale sposi(tutte le età)-valori per mille"
+  },
+  "NUPT_TOTW_FROM2017": {
+   "name": "tasso di nuzialità totale spose-valori per mille"
+  },
+  "NUPT_TOTW_AGE": {
+   "name": "tasso di nuzialità totale spose (tutte le età)-valori per mille"
+  },
+  "NUPTRATE_FROM2017": {
+   "name": "quozienti di nuzialità-valori per mille"
+  },
+  "CMARRGP_110": {
+   "name": "matrimoni civili % secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "JOWNPP_110": {
+   "name": "regime di comunione dei beni % secondo il territorio al Censimento 2011(110 province)"
+  },
+  "MARALFSP_110": {
+   "name": "matrimoni con almeno uno straniero % secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "FMRBRGR_110": {
+   "name": "indice di primo nuzialità sposi (16-49 anni) - valori per mille secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "FMRBR_110": {
+   "name": "indice di primo nuzialità spose (16-49 anni) - valori per mille secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "BRGRASM_110": {
+   "name": "sposi al secondo matrimonio o successivi  % secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "BRASM_110": {
+   "name": "spose al secondo matrimonio o successivi  % secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "NUPT_TOTM_110": {
+   "name": "tasso di nuzialità totale sposi (16-49 anni) - valori per mille secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "NUPT_TOTM_TAGE": {
+   "name": "tasso di nuzialità totale sposi (tutte le età) - valori per mille secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "NUPT_TOTW_110": {
+   "name": "tasso di nuzialità totale spose (16-49 anni) - valori per mille secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "NUPT_TOTW_TAGE": {
+   "name": "tasso di nuzialità totale spose (tutte le età) - valori per mille secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "NUPTRATE_110": {
+   "name": "quozienti di nuzialità - valori per mille secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "MAGEMBRGR_110": {
+   "name": "età media al matrimonio sposi (tutte le età) secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "MAGEMBRGR_16_49": {
+   "name": "età media al matrimonio sposi (16-49 anni) secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "MAGEMBR_110": {
+   "name": "età media al matrimonio spose (tutte le età) secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "MAGEMBR_16_49": {
+   "name": "età media al matrimonio spose (16-49 anni) secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "MAGEMBRGR16_49FROM2017": {
+   "name": "età  media al matrimonio sposi (16-49 anni)"
+  },
+  "MAGEMBR16_49FROM2017": {
+   "name": "età  media al matrimonio spose (16-49 anni)"
+  },
+  "MAGEMBRGR_FROM2017": {
+   "name": "età  media al matrimonio sposi (tutte le età)"
+  },
+  "MAGEMBR_FROM2017": {
+   "name": "età  media al matrimonio spose (tutte le età)"
+  },
+  "NUPRATEIND_110": {
+   "name": "quoziente di nuzialità - numero indice base Italia=100 (territorio 2010-2016)"
+  },
+  "NUPRATEIND_FROM2017": {
+   "name": "quoziente di nuzialità  - numero indice base Italia=100"
+  },
+  "PERCCIVMAR_110": {
+   "name": "percentuale di matrimoni civili - numero indice base Italia=100 (territorio 2010-2016)"
+  },
+  "PERCCIVMAR_FROM2017": {
+   "name": "percentuale di matrimoni civili - numero indice base Italia=100"
+  },
+  "CMARRGP_107": {
+   "name": "matrimoni civili % (territorio 2006-2009)"
+  },
+  "JOWNPP_107": {
+   "name": "regime di comunione dei beni  % (territorio 2006-2009)"
+  },
+  "MARALFSP_107": {
+   "name": "matrimoni con almeno uno straniero % (territorio 2006-2009)"
+  },
+  "BRGRASM_107": {
+   "name": "sposi al secondo matrimonio o successivi  % (territorio 2006-2009)"
+  },
+  "BRASM_107": {
+   "name": "spose al secondo matrimonio o successivi  % (territorio 2006-2009)"
+  },
+  "CMARRGP_103": {
+   "name": "matrimoni civili % (territorio 1992-2005)"
+  },
+  "JOWNPP_103": {
+   "name": "regime di comunione dei beni % (territorio 1992-2005)"
+  },
+  "MARALFSP_103": {
+   "name": "matrimoni con almeno uno straniero % (territorio 1992-2005)"
+  },
+  "BRGRASM_103": {
+   "name": "sposi al secondo matrimonio o successivi % (territorio 1992-2005)"
+  },
+  "BRASM_103": {
+   "name": "spose al secondo matrimonio o successivi  % (territorio 1992-2005)"
+  },
+  "LBIRTH_FROM2017": {
+   "name": "nati vivi"
+  },
+  "LBIRTHP_FROM2017": {
+   "name": "nati vivi (%)"
+  },
+  "LBIRTHES_FROM2017": {
+   "name": "stima dei nati vivi"
+  },
+  "LBIRTHESP_FROM2017": {
+   "name": "stima dei nati vivi (%)"
+  },
+  "LBIRTH_110": {
+   "name": "nati vivi (territorio 2010-2016)"
+  },
+  "LBIRTHP_110": {
+   "name": "nati vivi % (territorio 2010-2016)"
+  },
+  "LBIRTHES_110": {
+   "name": "stima dei nati vivi (territorio 2010-2016)"
+  },
+  "LBIRTHESP_110": {
+   "name": "stima dei nati vivi % (territorio 2010-2016)"
+  },
+  "LBIRTH_107": {
+   "name": "nati vivi (territorio 2006-2009)"
+  },
+  "LBIRTHP_107": {
+   "name": "nati vivi % (territorio 2006-2009)"
+  },
+  "LBIRTHES_107": {
+   "name": "stima dei nati vivi (territorio 2006-2009)"
+  },
+  "LBIRTHESP_107": {
+   "name": "stima dei nati vivi % (territorio 2006-2009)"
+  },
+  "LBIRTH_103": {
+   "name": "nati vivi (territorio 1992-2005)"
+  },
+  "LBIRTHP_103": {
+   "name": "nati vivi % (territorio 1992-2005)"
+  },
+  "LBIRTHES_103": {
+   "name": "stima dei nati vivi (territorio 1992-2005)"
+  },
+  "LBIRTHESP_103": {
+   "name": "stima dei nati vivi % (territorio 1992-2005)"
+  },
+  "MARRG_103": {
+   "name": "matrimoni (territorio 1992-2005)"
+  },
+  "MARRG_107": {
+   "name": "matrimoni (territorio 2006-2009)"
+  },
+  "MARRG_110": {
+   "name": "matrimoni secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "MARRG_FROM2017": {
+   "name": "matrimoni"
+  },
+  "MARRGP_103": {
+   "name": "matrimoni % (territorio 1992-2005)"
+  },
+  "MARRGP_107": {
+   "name": "matrimoni % (territorio 2006-2009)"
+  },
+  "MARRGP_110": {
+   "name": "matrimoni % secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "MARRGP_FROM2017": {
+   "name": "matrimoni (%)"
+  },
+  "MARRGPOP_103": {
+   "name": "matrimoni % rispetto al totale dei matrimoni (territorio 1992-2005)"
+  },
+  "MARRGPOP_107": {
+   "name": "matrimoni % rispetto al totale dei matrimoni (territorio 2006-2009)"
+  },
+  "MARRGPOP_110": {
+   "name": "matrimoni % rispetto al totale dei matrimoni secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "MARRGPOP_FROM2017": {
+   "name": "matrimoni (% rispetto al totale dei matrimoni)"
+  },
+  "BRGR_103": {
+   "name": "sposi (territorio 1992-2005)"
+  },
+  "BRGR_107": {
+   "name": "sposi (territorio 2006-2009)"
+  },
+  "BRGR_110": {
+   "name": "sposi secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "BRGR_FROM2017": {
+   "name": "sposi"
+  },
+  "BR_103": {
+   "name": "spose (territorio 1992-2005)"
+  },
+  "BR_107": {
+   "name": "spose (territorio 2006-2009)"
+  },
+  "BR_110": {
+   "name": "spose secondo il territorio al Censimento 2011 (110 province)"
+  },
+  "BR_FROM2017": {
+   "name": "spose"
+  },
+  "CIVILPART": {
+   "name": "unioni civili"
+  },
+  "CIVPARSEX": {
+   "name": "unioni civili per sesso (composizione %)"
+  },
+  "CIVBYSTAT": {
+   "name": "unioni civili per lo stato civile degli uniti (%)"
+  },
+  "CIVILPART_P": {
+   "name": "unioni civili (% sul totale delle unioni civili)"
+  },
+  "CIVILCITIZEN": {
+   "name": "unioni civili (% sul totale delle unioni civili di ciascuna tipologia di coppia)"
+  },
+  "MENPART": {
+   "name": "uniti uomini"
+  },
+  "WOMENPART": {
+   "name": "uniti donne"
+  },
+  "CIVCOMPROP_P": {
+   "name": "unioni civili con regime di comunione dei beni (% sul totale delle unioni civili)"
+  },
+  "CIVILFOREIGN": {
+   "name": "unioni civili con almeno uno straniero (% sul totale delle unioni civili)"
+  },
+  "MENLEAST": {
+   "name": "uomini con almeno un'unione civile/matrimonio (% sul totale degli uniti uomini)"
+  },
+  "WOMENLEAST": {
+   "name": "donne con almeno un'unione civile/matrimonio (% sul totale degli uniti donne)"
+  },
+  "MEANGAP_M": {
+   "name": "differenza media età uniti uomini"
+  },
+  "MEANGAP_W": {
+   "name": "differenza media età uniti donne"
+  },
+  "CIVILPART_T": {
+   "name": "unioni civili per centomila abitanti - valori per centomila"
+  },
+  "MENCIV18_49": {
+   "name": "età media all'unione uomini (18-49 anni)"
+  },
+  "WOMENCIV18_49": {
+   "name": "età media all'unione donne (18-49 anni)"
+  },
+  "MENCIVALAGE": {
+   "name": "età media all'unione uomini (tutte le età)"
+  },
+  "WOMENCIVALAGE": {
+   "name": "età media all'unione donne (tutte le età)"
+  },
+  "POPLIVHOU": {
+   "name": "popolazione che vive in famiglia al 1º gennaio"
+  },
+  "HOUSJAN": {
+   "name": "famiglie al 1° gennaio"
+  },
+  "AVNUMEMB": {
+   "name": "numero medio di componenti familiari"
+  },
+  "NTGROW_REGOF": {
+   "name": "saldo naturale"
+  },
+  "INTNETMIGR_REGOF": {
+   "name": "saldo migratorio interno"
+  },
+  "INTERTNMIG_REGOF": {
+   "name": "saldo migratorio con l'estero"
+  },
+  "SSC_JAN": {
+   "name": "semi-supercentenari al 1º gennaio"
+  },
+  "TREG_TOT": {
+   "name": "iscritti in anagrafe in totale"
+  },
+  "TDEREG_TOT": {
+   "name": "cancellati in anagrafe in totale"
+  },
+  "TFREG_TOT": {
+   "name": "stranieri iscritti in anagrafe in totale"
+  },
+  "TFDEREG_TOT": {
+   "name": "stranieri cancellati in anagrafe in totale"
+  },
+  "LBIRTH_MALE": {
+   "name": "nati vivi maschi"
+  },
+  "LBIRTH_FEMALE": {
+   "name": "nati vive femmine"
+  },
+  "LBIRTH_MALE_FOREIGN": {
+   "name": "nati vivi maschi stranieri"
+  },
+  "LBIRTH_FEMALE_FOREIGN": {
+   "name": "nate vive femmine straniere"
+  },
+  "LBIRTH_FOREIGN": {
+   "name": "nati vivi stranieri"
+  },
+  "BEG_P": {
+   "name": "popolazione inizio periodo"
+  },
+  "STAT_ADJUST": {
+   "name": "aggiustamento statistico"
+  },
+  "TOTAL_BAL": {
+   "name": "saldo totale"
+  },
+  "DEC_CP_P": {
+   "name": "popolazione al 31 dicembre"
+  },
+  "HOUSMEMB_CP_P": {
+   "name": "popolazione residente in famiglia al 31 dicembre"
+  },
+  "POPCOM_CP_P": {
+   "name": "popolazione residente in convivenza al 31 dicembre"
+  },
+  "FSTAT_ADJUST": {
+   "name": "stranieri-aggiustamento statistico"
+  },
+  "FTOTAL_BAL": {
+   "name": "stranieri-saldo totale"
+  },
+  "FDEC_CP_P": {
+   "name": "popolazione straniera al 31 dicembre"
+  },
+  "FHOUSMEMB_CP_P": {
+   "name": "popolazione  straniera residente in famiglia al 31 dicembre"
+  },
+  "FPOPCOM_CP_P": {
+   "name": "popolazione straniera residente in convivenza al 31 dicembre"
+  },
+  "PAF": {
+   "name": "frazione di mortalità attribuibile"
+  },
+  "MRR": {
+   "name": "rapporto tra tassi standardizzati di mortalità"
+  },
+  "JAN_LIVABR": {
+   "name": "popolazione al 1° gennaio"
+  },
+  "BIRTH_ITABR": {
+   "name": "nati"
+  },
+  "DEATH_ITABR": {
+   "name": "morti"
+  },
+  "NTGROW_ITABR": {
+   "name": "saldo naturale"
+  },
+  "ITMOVFROMC": {
+   "name": "trasferiti da altro stato estero"
+  },
+  "ITMOVTOC": {
+   "name": "trasferiti in altro stato estero"
+  },
+  "ITCITFROMIT": {
+   "name": "trasferiti dall'Italia (espatri)"
+  },
+  "ITCITTOIT": {
+   "name": "trasferiti in Italia (rimpatri)"
+  },
+  "ITLABMIGB": {
+   "name": "saldo migratorio"
+  },
+  "ACQCITLIVABR": {
+   "name": "acquisizioni di cittadinanza"
+  },
+  "ITPOPLIVABR": {
+   "name": "popolazione al 31 dicembre"
+  },
+  "ITLABMIGFOR": {
+   "name": "saldo migratorio con gli altri Paesi esteri"
+  },
+  "ITLABMIGITA": {
+   "name": "saldo migratorio con l'Italia"
+  },
+  "ITREGOTHREAS": {
+   "name": "iscritti all'AIRE per altri motivi"
+  },
+  "ITDEROTHREAS": {
+   "name": "cancellati dall'AIRE per altri motivi"
+  },
+  "POPSTART": {
+   "name": "popolazione inizio anno"
+  },
+  "IMUNOTHREG": {
+   "name": "iscritti da comuni di altre regioni"
+  },
+  "IMUNSAMREG": {
+   "name": "iscritti da comuni della stessa regione"
+  },
+  "EMUNOTHREG": {
+   "name": "cancellati per comuni di altre regioni"
+  },
+  "EMUNSAMREG": {
+   "name": "cancellati per comuni della stessa regione"
+  },
+  "POPATEND": {
+   "name": "popolazione fine anno"
+  },
+  "ACTRATE_15_64": {
+   "name": "tasso di attività (15-64 anni)"
+  },
+  "ACTRATE_15_74": {
+   "name": "tasso di attività (15-74 anni)"
+  },
+  "ACTPOP_15_74": {
+   "name": "popolazione attiva che vive in famiglia al 1º gennaio (15-74 anni)"
+  },
+  "INACTPOP_15_74": {
+   "name": "popolazione inattiva che vive in famiglia al 1º gennaio (15-74 anni)"
+  },
+  "POPLIVHOU_15_74": {
+   "name": "popolazione che vive in famiglia al 1º gennaio (15-74 anni)"
+  },
+  "STMRATE_100THO": {
+   "name": "tasso standardizzato di mortalità (per 100.000 abitanti)"
+  },
+  "MRATE_100THO": {
+   "name": "quoziente di mortalità (per 100.000 abitanti)"
+  },
+  "MEDIAN_AGE_DEATH": {
+   "name": "età mediana alla morte"
+  },
+  "MEDIAN_AGE_DEATH_5Y": {
+   "name": "età mediana alla morte (da 5 anni e più)"
+  },
+  "PERDEATH_INF": {
+   "name": "mortalità perinatale (per 1.000 nati)"
+  }
+ }
+}

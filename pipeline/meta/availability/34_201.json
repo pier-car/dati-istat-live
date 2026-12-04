@@ -1,0 +1,31 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:30:58Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/availableconstraint/34_201/.IT./all?mode=available",
+  "version": null,
+  "method": "availableconstraint"
+ },
+ "values": {
+  "FREQ": [
+   "A"
+  ],
+  "REF_AREA": [
+   "IT",
+   "ITCD",
+   "ITE",
+   "ITFG"
+  ],
+  "DATA_TYPE": [
+   "FAM_POVASS_VAL",
+   "INCID_POVASS_FAM",
+   "INCID_POVASS_INDIV",
+   "INDIV_POVASS_VAL"
+  ]
+ },
+ "time_range": {
+  "start": "2005-01-01",
+  "end": "2013-12-31"
+ },
+ "series_count": 36,
+ "key": ".IT."
+}

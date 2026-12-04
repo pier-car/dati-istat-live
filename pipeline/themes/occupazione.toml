@@ -1,0 +1,45 @@
+title = "Occupazione"
+dataflow = "150_872"
+name = "Tasso di occupazione - dati mensili"
+frequency = "mensile"
+dimensions = "sesso, età, dati grezzi/destagionalizzati"
+soggetto = "il tasso di occupazione 15-64 anni"
+freq = "M"
+fmt = { d = 1, u = "%" }
+
+[queries.italia]
+filters = { FREQ = "M", REF_AREA = "IT", DATA_TYPE = "EMP_R", ADJUSTMENT = ["N", "Y"], SEX = ["1", "2", "9"], AGE = "Y15-64" }
+latest = ["EDITION"]
+start = "2004-01"
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+query = "italia"
+filter = { SEX = "9", ADJUSTMENT = "Y" }
+good = "up"
+
+[[cards]]
+kind = "split"
+perspective = "persone"
+query = "italia"
+filter = { ADJUSTMENT = "Y" }
+split_dim = "SEX"
+a = "1"
+a_label = "Uomini"
+b = "2"
+b_label = "Donne"
+
+[[cards]]
+kind = "projection"
+perspective = "proiezioni"
+query = "italia"
+filter = { SEX = "9", ADJUSTMENT = "Y" }
+fit_years = 10
+
+[[cards]]
+kind = "seasonal"
+perspective = "tempo"
+slug = "stagioni"
+query = "italia"
+filter = { SEX = "9", ADJUSTMENT = "N" }

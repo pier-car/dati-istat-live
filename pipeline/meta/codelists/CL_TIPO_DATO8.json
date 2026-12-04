@@ -1,0 +1,256 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:31:38Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_TIPO_DATO8/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Tipo dato",
+ "codes": {
+  "FAMIGLIE_POV": {
+   "name": "Famiglie povere"
+  },
+  "POV_ASSOLUTA": {
+   "name": "Povertà assoluta"
+  },
+  "INCID_POVASS_FAM": {
+   "name": "incidenza di povertà assoluta familiare (% di famiglie in poverta assoluta)",
+   "parent": "FAMIGLIE_POV"
+  },
+  "FAM_POVASS": {
+   "name": "famiglie in povertà assoluta (composizione % per area di residenza)",
+   "parent": "FAMIGLIE_POV"
+  },
+  "INTENS_POVASS_FAM": {
+   "name": "intensità di povertà assoluta familiare (differenza % dalla soglia di povertà)",
+   "parent": "FAMIGLIE_POV"
+  },
+  "FAM_POVASS_VAL": {
+   "name": "famiglie in povertà assoluta (migliaia)",
+   "parent": "FAMIGLIE_POV"
+  },
+  "FAM_VAL_PERC_POV": {
+   "name": "famiglie per fascia di povertà (composizione %)",
+   "parent": "FAMIGLIE_POV"
+  },
+  "FAM_VAL_PERC": {
+   "name": "famiglie (composizione %)"
+  },
+  "FAM_VAL_PERC_QUA": {
+   "name": "famiglie per quinto di spesa (composizione %)"
+  },
+  "INCID_POVREL_FAM": {
+   "name": "incidenza di povertà relativa familiare (% di famiglie in povertà relativa)",
+   "parent": "FAMIGLIE_POV"
+  },
+  "FAM_POVREL": {
+   "name": "famiglie in povertà relativa (composizione % per area di residenza )",
+   "parent": "FAMIGLIE_POV"
+  },
+  "INTENS_POVREL_FAM": {
+   "name": "intensità di povertà relativa familiare (differenza % dalla soglia di povertà)",
+   "parent": "FAMIGLIE_POV"
+  },
+  "FAM_POVREL_VAL": {
+   "name": "famiglie in povertà relativa (migliaia)",
+   "parent": "FAMIGLIE_POV"
+  },
+  "INDIVIDUI_POV": {
+   "name": "Individui poveri"
+  },
+  "POV_RELATIVA": {
+   "name": "Povertà relativa"
+  },
+  "INCID_POVASS_INDIV": {
+   "name": "incidenza di povertà assoluta individuale (% di persone che vivono in famiglie in povertà assoluta sui residenti)",
+   "parent": "INDIVIDUI_POV"
+  },
+  "INDIV_POVASS": {
+   "name": "individui in povertà assoluta (composizione % per area di residenza)",
+   "parent": "INDIVIDUI_POV"
+  },
+  "INDIV_POVASS_VAL": {
+   "name": "individui in povertà assoluta (migliaia)",
+   "parent": "INDIVIDUI_POV"
+  },
+  "INCID_POVREL_INDIV": {
+   "name": "incidenza di povertà relativa individuale (% di persone che vivono in famiglie in povertà relativa sui residenti)",
+   "parent": "INDIVIDUI_POV"
+  },
+  "INDIV_POVREL": {
+   "name": "individui in povertà relativa (composizione % per area di residenza)",
+   "parent": "INDIVIDUI_POV"
+  },
+  "INDIV_POVREL_VAL": {
+   "name": "individui in povertà relativa (migliaia)",
+   "parent": "INDIVIDUI_POV"
+  },
+  "SOGLIA_POVREL": {
+   "name": "soglia di povertà relativa (spesa mensile in euro)"
+  },
+  "SOGLIA_POVASS": {
+   "name": "soglia mensile di povertà assoluta"
+  },
+  "DISUG_CONSUMI_GINI": {
+   "name": "indice di concentrazione di Gini (valori medi)"
+  },
+  "DISUG_CONSUMI_ID": {
+   "name": "rapporto interquintilico (valori medi)"
+  },
+  "FAM_COMPORT": {
+   "name": "famiglie per comportamento di spesa"
+  },
+  "FAM_LUOGHI": {
+   "name": "famiglie per luogo di acquisto"
+  },
+  "FAM_SPEFF_ABB": {
+   "name": "famiglie con spesa per abbigliamento e calzature"
+  },
+  "FAM_SPEFF_ABITAZ": {
+   "name": "famiglie con spesa per utenze e servizi dell'abitazione"
+  },
+  "FAM_SPEFF_BENDUR": {
+   "name": "famiglie con spesa per acquisto di beni durevoli"
+  },
+  "FAM_SPEFF_GIORN": {
+   "name": "famiglie con spesa per acquisto di giornali e libri"
+  },
+  "FAM_SPEFF_PASTI": {
+   "name": "famiglie con spesa per pasti e consumazioni"
+  },
+  "FAM_SPEFF_SANIT": {
+   "name": "famiglie con spesa per servizi sanitari"
+  },
+  "FAM_SPEFF_TRASPRIV": {
+   "name": "famiglie con spesa per mezzi di trasporto privati"
+  },
+  "FAM_SPEFF_TRASPUBB": {
+   "name": "famiglie con spesa per mezzi di trasporto pubblici"
+  },
+  "SPESA_EFF_ABB": {
+   "name": "famiglie che hanno effettuato la spesa per abbigliamento e calzature"
+  },
+  "SPESA_EFF_ABITAZ": {
+   "name": "famiglie che hanno effettuato la spesa per utenze e servizi dell'abitazione"
+  },
+  "SPESA_EFF_BENDUR": {
+   "name": "famiglie che hanno effettuato la spesa per beni durevoli"
+  },
+  "SPESA_EFF_FAM": {
+   "name": "famiglie che hanno effettuato la spesa per alcune voci di spesa"
+  },
+  "SPESA_EFF_GIORN": {
+   "name": "famiglie che hanno effettuato la spesa per giornali e libri"
+  },
+  "SPESA_EFF_PASTI": {
+   "name": "famiglie che hanno effettuato la spesa per consumazioni fuori casa"
+  },
+  "SPESA_EFF_SANIT": {
+   "name": "famiglie che hanno effettuato la spesa per beni e servizi sanitari"
+  },
+  "SPESA_EFF_TRASPRIV": {
+   "name": "famiglie che hanno effettuato la spesa per mezzi di trasporto privati"
+  },
+  "SPESA_EFF_TRASPUBB": {
+   "name": "famiglie che hanno effettuato la spesa per mezzi di trasporto pubblici"
+  },
+  "SPESA_MEDIA": {
+   "name": "spesa media mensile familiare (in euro correnti)"
+  },
+  "SPESA_QUINTO": {
+   "name": "quinto di spesa della famiglia"
+  },
+  "ABITAZ_AFFOLL_MED": {
+   "name": "indice di affollamento delle abitazioni (numero medio di componenti per un'abitazione di 100 metri quadri)"
+  },
+  "ABITAZ_PROBLEMI": {
+   "name": "famiglie con problemi nell'abitazione (per 100 famiglie con le stesse caratteristiche)"
+  },
+  "ABITAZ_SPESA_M": {
+   "name": "spesa media mensile per abitazione (in euro)"
+  },
+  "ABITAZ_SPESA_REDD": {
+   "name": "spesa media mensile per abitazioni (per 100 euro di reddito medio mensile)"
+  },
+  "DISUG_REDDNET_GINI": {
+   "name": "Indice di Gini"
+  },
+  "FAM_ARR_SPESA": {
+   "name": "famiglie che dichiarano di avere arretrati per alcune voci di spesa (per 100 famiglie che hanno effettuato la spesa)"
+  },
+  "FAM_FONTE_REDD": {
+   "name": "famiglie per fonte principale di reddito (valore percentuale)"
+  },
+  "FAM_GIUD_CARICO": {
+   "name": "famiglie che giudicano troppo onerose alcune spese per l'abitazione (per 100 famiglie che hanno effettuato la spesa)"
+  },
+  "FAM_GIUD_FINEMESE": {
+   "name": "famiglie per reddito considerato il minimo sufficiente per arrivare a fine mese senza difficoltà (composizione percentuale)"
+  },
+  "FAM_GIUD_PERCEP": {
+   "name": "famiglie che arrivano e che non arrivano a fine mese (composizione percentuale)"
+  },
+  "FAM_NO_BENDUR": {
+   "name": "famiglie che dichiarano di non potere acquistare alcuni beni durevoli (per 100 famiglie)"
+  },
+  "FAM_NO_SOLDI": {
+   "name": "famiglie che dichiarano di non avere soldi in alcuni periodi dell'anno per alcune spese (per 100 famiglie)"
+  },
+  "FAM_RISP": {
+   "name": "famiglie che non riescono a risparmiare (per 100 famiglie)"
+  },
+  "REDD_MEDIANO_FAM": {
+   "name": "reddito mediano annuale delle famiglie (in euro)"
+  },
+  "REDD_MEDIO_FAM": {
+   "name": "reddito medio annuale delle famiglie (in euro)"
+  },
+  "REDD_QUINTO": {
+   "name": "famiglie per quinto di reddito equivalente  (per 100 famiglie con le stesse caratteristiche)"
+  },
+  "FAM_SPESE_IMPR": {
+   "name": "famiglie che non riescono a far fronte a spese impreviste (per 100 famiglie)"
+  },
+  "FAM_NO_PERMETTERSI": {
+   "name": "Famiglie che non possono permettersi alcune spese (per 100 famiglie)"
+  },
+  "ZONA_RES_PROBLEMI": {
+   "name": "presenza di problemi nella zona di residenza delle famiglie"
+  },
+  "FAM_TITOLO_GODIM_ABITAZ": {
+   "name": "titolo di godimento dell'abitazione"
+  },
+  "REDD_QUINTO_STESSO": {
+   "name": "famiglie per quinto di reddito equivalente  (per 100 famiglie appartenenti allo stesso quinto di reddito equivalente)"
+  },
+  "PCT_POV_ESCL": {
+   "name": "Persone a rischio povertà o esclusione sociale"
+  },
+  "PCT_RISK_POV": {
+   "name": "Persone a rischio di povertà"
+  },
+  "PCT_SEV_MAT_DEP": {
+   "name": "Persone in condizioni di grave deprivazione materiale (4 su 9 sintomi)"
+  },
+  "PCT_MAT_DEP": {
+   "name": "Persone in condizioni di deprivazione materiale (3 su 9 sintomi)"
+  },
+  "PCT_LOW_INT": {
+   "name": "Persone in famiglie con molto bassa intensità lavorativa"
+  },
+  "PCT_POV_SOC_EXCL_EU2030": {
+   "name": "Persone a rischio di povertà o di esclusione sociale - Europa 2030"
+  },
+  "PCT_SEV_MAT_SOC_DEP_MOD13_EU2030": {
+   "name": "Persone in condizione di grave deprivazione materiale e sociale (7 su 13 sintomi) - Europa 2030"
+  },
+  "PCT_MAT_SOC_DEP_MOD13_EU2030": {
+   "name": "Persone in condizioni di deprivazione materiale e sociale (5 su 13 sintomi) - Europa 2030"
+  },
+  "PCT_LOW_WORK_INT_EU2030": {
+   "name": "Persone in famiglie a bassa intensità di lavoro - Europa 2030"
+  }
+ }
+}

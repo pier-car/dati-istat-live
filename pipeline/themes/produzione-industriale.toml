@@ -1,0 +1,41 @@
+title = "Industria"
+dataflow = "115_333"
+name = "Indice della produzione industriale"
+frequency = "mensile"
+dimensions = "settore (Ateco), dati grezzi/corretti/destagionalizzati"
+soggetto = "la produzione industriale (indice 2021=100)"
+freq = "M"
+fmt = { d = 1 }
+
+[queries.italia]
+filters = { FREQ = "M", REF_AREA = "IT", DATA_TYPE = "IND_PROD_21", ADJUSTMENT = ["N", "W", "Y"], ECON_ACTIVITY_NACE_2007 = ["0020", "0040", "0050", "0080", "0090"] }
+start = "2005-01"
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+query = "italia"
+filter = { ADJUSTMENT = "Y", ECON_ACTIVITY_NACE_2007 = "0020" }
+
+[[cards]]
+kind = "seasonal"
+perspective = "relazioni"
+query = "italia"
+filter = { ADJUSTMENT = "N", ECON_ACTIVITY_NACE_2007 = "0020" }
+
+[[cards]]
+kind = "split"
+perspective = "normalizzazioni"
+query = "italia"
+filter = { ADJUSTMENT = "Y" }
+split_dim = "ECON_ACTIVITY_NACE_2007"
+a = "0050"
+a_label = "Beni strumentali"
+b = "0080"
+b_label = "Beni di consumo"
+
+[[cards]]
+kind = "projection"
+perspective = "proiezioni"
+query = "italia"
+filter = { ADJUSTMENT = "Y", ECON_ACTIVITY_NACE_2007 = "0020" }

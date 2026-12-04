@@ -1,25 +1,23 @@
 {
-  "per_keyword": 2,
-  "max_flows": 40,
-  "ids": [],
-  "keywords": [
-    "popolazione residente.*gennaio",
-    "bilancio demografico",
-    "fecondit",
-    "prezzi al consumo.*intera collettivit",
-    "armonizzat",
-    "disoccupa",
-    "tasso di occupazione",
-    "esercizi ricettivi",
-    "incidenti stradali",
-    "produzione industriale",
-    "commercio estero|esportazion",
-    "reddit",
-    "povert",
-    "abbandon|laureat|livello di istruzione",
-    "energia elettrica|consumi di energia",
-    "rifiuti|emission",
-    "fiducia",
-    "decessi|mortalit"
-  ]
+ "_nota": "Dataflow di cui acquisire i metadati (oltre a quelli usati dai temi in themes/*.toml).",
+ "ids": [
+  "22_289",
+  "22_293_DF_DCIS_INDDEMOG1_1",
+  "167_744",
+  "167_745",
+  "151_874",
+  "151_914",
+  "150_872",
+  "122_54",
+  "41_287",
+  "115_333",
+  "34_201",
+  "30_264",
+  "29_7",
+  "DF_BES_TERRIT_2",
+  "DF_BES_TERRIT_4",
+  "DF_BES_TERRIT_1",
+  "172_931",
+  "25_326_DF_DCIS_FECONDITA1_5"
+ ]
 }

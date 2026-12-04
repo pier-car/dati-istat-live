@@ -1,0 +1,328 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:13:16Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_TIPO_DATO_FOL/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Tipo dato",
+ "codes": {
+  "EMP": {
+   "name": "occupati 15 anni e oltre (migliaia)"
+  },
+  "UNEMP": {
+   "name": "persone in cerca di occupazione 15 anni e oltre (migliaia)"
+  },
+  "FOR": {
+   "name": "forze di lavoro 15 anni e oltre (migliaia)"
+  },
+  "INAC": {
+   "name": "inattivi (migliaia)"
+  },
+  "EMP_R": {
+   "name": "tasso di occupazione"
+  },
+  "UNEM_R": {
+   "name": "tasso di disoccupazione"
+  },
+  "ACT_R": {
+   "name": "tasso di attività"
+  },
+  "INAC_R": {
+   "name": "tasso di inattività"
+  },
+  "HOUS": {
+   "name": "numero di famiglie (in migliaia)"
+  },
+  "ACT_AV": {
+   "name": "numero di ore settimanali effettivamente lavorate pro-capite"
+  },
+  "US_AV": {
+   "name": "numero di ore settimanali abitualmente lavorate pro-capite"
+  },
+  "POP_15": {
+   "name": "popolazione 15 anni e oltre (migliaia)"
+  },
+  "ADD": {
+   "name": "forze lavoro potenziali 15-74 anni (in migliaia)"
+  },
+  "ADD_P": {
+   "name": "forze lavoro potenziali 15-74 anni (su 100 forze lavoro 15-74 anni)"
+  },
+  "AVAIL": {
+   "name": "persone che non cercano ma disponibili a lavorare 15-74 anni (in migliaia)"
+  },
+  "AVAIL_P": {
+   "name": "persone che non cercano ma disponibili 15-74 anni (su 100 forze lavoro 15-74 anni)"
+  },
+  "NO_AVAIL": {
+   "name": "persone che cercano lavoro ma non immediatamente disponibili 15-74 anni (in migliaia)"
+  },
+  "NO_AVAIL_P": {
+   "name": "persone che cercano lavoro ma non immediatamente disponibili 15-74 anni (su 100 forze lavoro 15-74 anni)"
+  },
+  "UND": {
+   "name": "sottoccupati 15 anni e oltre (in migliaia)"
+  },
+  "UND_P": {
+   "name": "sottoccupati 15 anni e oltre (su 100 forze lavoro 15 anni e oltre)"
+  },
+  "NO_PART": {
+   "name": "sottoccupati 15 anni e oltre (su 100 occupati 15 anni e oltre)"
+  },
+  "NO_PART_R": {
+   "name": "tasso di mancata partecipazione 15-74 anni"
+  },
+  "INV": {
+   "name": "occupati con part time involontario 15 anni e oltre (in migliaia)"
+  },
+  "INV_P": {
+   "name": "tasso di part time involontario 15 anni e oltre (su 100 occupati part-time 15 anni e oltre)"
+  },
+  "NEET": {
+   "name": "giovani Neet di 15-34 anni (non occupati e non in istruzione) - migliaia"
+  },
+  "NEET_I": {
+   "name": "incidenza dei giovani Neet di 15-34 anni (non occupati e non in istruzione)"
+  },
+  "UNEM_T": {
+   "name": "incidenza delle persone in cerca di occupazione 15-24 anni sulla popolazione 15-24 anni"
+  },
+  "UNEM_TI": {
+   "name": "incidenza delle persone in cerca di occupazione 15 anni e oltre sulla popolazione"
+  },
+  "EAR": {
+   "name": "giovani dai 18 ai 24 anni d'età che abbandonano prematuramente gli studi (in migliaia)"
+  },
+  "EART": {
+   "name": "giovani dai 18 ai 24 anni d'età che abbandonano prematuramente gli studi"
+  },
+  "POP": {
+   "name": "popolazione 0 anni e più (in migliaia)"
+  },
+  "HH_TOTAL": {
+   "name": "totale famiglie"
+  },
+  "HH_YEMP": {
+   "name": "famiglie con almeno un occupato",
+   "parent": "HH_TOTAL"
+  },
+  "HH_2EMP": {
+   "name": "famiglie con 2 o più occupati",
+   "parent": "HH_YEMP"
+  },
+  "HH_2PEMP": {
+   "name": "famiglie con 2 o più occupati tutti permanenti/autonomi",
+   "parent": "HH_2EMP"
+  },
+  "HH_2PTEMP": {
+   "name": "famiglie con 2 o più occupati sia permanenti/autonomi sia a termine/collaboratori",
+   "parent": "HH_2EMP"
+  },
+  "HH_2TEMP": {
+   "name": "famiglie con 2 o più occupati tutti a termine/collaboratori",
+   "parent": "HH_2EMP"
+  },
+  "HH_1EMP": {
+   "name": "famiglie con 1 occupato",
+   "parent": "HH_YEMP"
+  },
+  "HH_1MEMP": {
+   "name": "famiglie con 1 occupato maschio",
+   "parent": "HH_1EMP"
+  },
+  "HH_1FEMP": {
+   "name": "famiglie con 1 occupata femmina",
+   "parent": "HH_1EMP"
+  },
+  "HH_1PEMPFT": {
+   "name": "famiglie con 1 occupato permanente/autonomo full-time",
+   "parent": "HH_1EMP"
+  },
+  "HH_1PEMPPT": {
+   "name": "famiglie con 1 occupato permanente/autonomo part-time",
+   "parent": "HH_1EMP"
+  },
+  "HH_1TEMPFT": {
+   "name": "famiglie con 1 occupato a termine/collaboratore full-time",
+   "parent": "HH_1EMP"
+  },
+  "HH_1TEMPPT": {
+   "name": "famiglie con 1 occupato a termine/collaboratore part-time",
+   "parent": "HH_1EMP"
+  },
+  "HH_NOEMP": {
+   "name": "famiglie senza occupati",
+   "parent": "HH_TOTAL"
+  },
+  "HH_ATL_1LF": {
+   "name": "famiglie con almeno un componente appartenente alle forze lavoro"
+  },
+  "HH_ATL_0LF": {
+   "name": "famiglie senza componenti appartenenti alle forze lavoro (tutti inattivi)"
+  },
+  "HH_FLEMP": {
+   "name": "famiglie con tutte le forze di lavoro occupate",
+   "parent": "HH_ATL_1LF"
+  },
+  "HH_NOEMPFLU": {
+   "name": "famiglie con tutte le forze di lavoro disoccupate",
+   "parent": "HH_ATL_1LF"
+  },
+  "COUPF_TOTAL": {
+   "name": "coppie"
+  },
+  "C_BTH_EMP": {
+   "name": "entrambi i partner occupati",
+   "parent": "COUPF_TOTAL"
+  },
+  "C_BTH_FT": {
+   "name": "entrambi i partner occupati full-time",
+   "parent": "C_BTH_EMP"
+  },
+  "C_BTH_PT": {
+   "name": "entrambi i partner occupati part-time",
+   "parent": "C_BTH_EMP"
+  },
+  "C_MFT_WPT": {
+   "name": "uomo occupato full-time, donna occupata part-time",
+   "parent": "C_BTH_EMP"
+  },
+  "C_MPT_WFT": {
+   "name": "uomo occupato part-time, donna occupata full-time",
+   "parent": "C_BTH_EMP"
+  },
+  "C_1EMP": {
+   "name": "un solo partner occupato",
+   "parent": "COUPF_TOTAL"
+  },
+  "C_1M_EMP": {
+   "name": "solo l'uomo occupato",
+   "parent": "C_1EMP"
+  },
+  "C_MEMP_WNSK_NAV": {
+   "name": "uomo occupato, donna non cerca non disponibile",
+   "parent": "C_1M_EMP"
+  },
+  "C_MEMP_WR": {
+   "name": "uomo occupato, donna con pensione da lavoro",
+   "parent": "C_1M_EMP"
+  },
+  "C_MEMP_WNR": {
+   "name": "uomo occupato, donna senza pensione da lavoro",
+   "parent": "C_1M_EMP"
+  },
+  "C_MEMP_WUN_PANR": {
+   "name": "uomo occupato, donna in cerca di lavoro o forza di lavoro potenziale (senza pensione da lavoro)",
+   "parent": "C_MEMP_WNR"
+  },
+  "C_MEMP_WNSK_NAVNR": {
+   "name": "uomo occupato, donna non cerca non disponibile (senza pensione da lavoro)",
+   "parent": "C_MEMP_WNR"
+  },
+  "C_MEMP_WNSK_NAVR": {
+   "name": "uomo occupato, donna non cerca non disponibile (con pensione da lavoro)",
+   "parent": "C_MEMP_WNSK_NAV"
+  },
+  "C_1M_FT": {
+   "name": "solo l'uomo occupato full-time",
+   "parent": "C_1M_EMP"
+  },
+  "C_1M_PT": {
+   "name": "solo l'uomo occupato part-time",
+   "parent": "C_1M_EMP"
+  },
+  "C_1W_EMP": {
+   "name": "solo la donna occupata",
+   "parent": "C_1EMP"
+  },
+  "C_WEMP_MR": {
+   "name": "donna occupata, uomo con pensione da lavoro",
+   "parent": "C_1W_EMP"
+  },
+  "C_WEMP_MNR": {
+   "name": "donna occupata, uomo senza pensione da lavoro",
+   "parent": "C_1W_EMP"
+  },
+  "C_WEMP_MUN_PANR": {
+   "name": "donna occupata, uomo in cerca di lavoro o forza di lavoro potenziale (senza pensione da lavoro)",
+   "parent": "C_WEMP_MNR"
+  },
+  "C_WEMP_MNSK_NAV": {
+   "name": "donna occupata, uomo non cerca non disponibile o di 75 anni o più",
+   "parent": "C_1W_EMP"
+  },
+  "C_WEMP_MNSK_NAVNR": {
+   "name": "donna occupata, uomo non cerca non disponibile (senza pensione da lavoro)",
+   "parent": "C_WEMP_MNR"
+  },
+  "C_WEMP_MNSK_NAVR": {
+   "name": "donna occupata, uomo non cerca non disponibile o di 75 anni o più (con pensione da lavoro)",
+   "parent": "C_WEMP_MNSK_NAV"
+  },
+  "C_1W_FT": {
+   "name": "solo la donna occupata full-time",
+   "parent": "C_1W_EMP"
+  },
+  "C_1W_PT": {
+   "name": "solo la donna occupata part-time",
+   "parent": "C_1W_EMP"
+  },
+  "BTH_NO_EMP": {
+   "name": "entrambi i partner non occupati",
+   "parent": "COUPF_TOTAL"
+  },
+  "BTH_NEMP_ALT1R": {
+   "name": "entrambi i partner non occupati, con almeno una pensione da lavoro",
+   "parent": "BTH_NO_EMP"
+  },
+  "BTH_NEMP_NR": {
+   "name": "entrambi i partner non occupati, senza pensioni da lavoro",
+   "parent": "BTH_NO_EMP"
+  },
+  "BTH_NEMP_NR_ALT1UPA": {
+   "name": "entrambi i partner non occupati, senza pensioni da lavoro e almeno uno in cerca di lavoro o forza di lavoro potenziale",
+   "parent": "BTH_NEMP_NR"
+  },
+  "BTH_NEMP_NR_NUPA": {
+   "name": "entrambi i partner non occupati, senza pensioni da lavoro e nessuno dei due in cerca di lavoro o forza di lavoro potenziale",
+   "parent": "BTH_NEMP_NR"
+  },
+  "FOR_Y25-64": {
+   "name": "forze di lavoro 25-64 anni (migliaia)"
+  },
+  "EMP_Y25-64": {
+   "name": "occupati 25-64 anni (migliaia)",
+   "parent": "FOR_Y25-64"
+  },
+  "UNEMP_Y25-64": {
+   "name": "disoccupati 25-64 anni (migliaia)",
+   "parent": "FOR_Y25-64"
+  },
+  "INAC_Y25-64": {
+   "name": "inattivi 25-64 anni (migliaia)"
+  },
+  "ADD_Y25-64": {
+   "name": "forze lavoro potenziali 25-64 anni (migliaia)",
+   "parent": "INAC_Y25-64"
+  },
+  "NO_SK_NO_AVAIL": {
+   "name": "persone che non cercano lavoro e non disponibili 25-64 anni (migliaia)",
+   "parent": "INAC_Y25-64"
+  },
+  "EMP_R_Y25-64": {
+   "name": "tasso di occupazione 25-64 anni"
+  },
+  "UNEM_R_Y25-64": {
+   "name": "tasso di disoccupazione 25-64 anni"
+  },
+  "ACT_R_Y25-64": {
+   "name": "tasso di attività 25-64 anni"
+  },
+  "NO_PART_Y25-64": {
+   "name": "tasso di mancata partecipazione 25-64 anni"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:15:35Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_CITTADINANZA/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Cittadinanza",
+ "codes": {
+  "ITL": {
+   "name": "italiano-a"
+  },
+  "FRG": {
+   "name": "straniero-a"
+  },
+  "EU27": {
+   "name": "di paese dell'Unione europea a 27"
+  },
+  "EU27_NOITL": {
+   "name": "di paese dell'Unione europea (Italia esclusa)"
+  },
+  "EXTEU27": {
+   "name": "di paese extra Unione europea a 27 paesi"
+  },
+  "APO": {
+   "name": "apolide"
+  },
+  "FRGAPO": {
+   "name": "straniero-a/apolide"
+  },
+  "TOTAL": {
+   "name": "totale"
+  }
+ }
+}

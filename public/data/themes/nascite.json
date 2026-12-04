@@ -1,0 +1,668 @@
+{
+ "id": "nascite",
+ "title": "Nascite",
+ "cards": [
+  {
+   "id": "nascite-tempo",
+   "theme": "nascite",
+   "themeTitle": "Nascite",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+    "name": "Indicatori demografici",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "unit": null
+   },
+   "value": 1.14,
+   "valueFmt": {
+    "d": 2
+   },
+   "valueNote": "2025",
+   "title": "Mai così in basso: il numero medio di figli per donna al minimo storico",
+   "reading": "Il numero medio di figli per donna scende a 1,14 (2025): il valore più basso dal 2002, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2002",
+     "2003",
+     "2004",
+     "2005",
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "fmt": {
+     "d": 2
+    },
+    "series": [
+     {
+      "name": "Il numero medio di figli per donna",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        1.27
+       ],
+       [
+        1,
+        1.29
+       ],
+       [
+        2,
+        1.34
+       ],
+       [
+        3,
+        1.33
+       ],
+       [
+        4,
+        1.37
+       ],
+       [
+        5,
+        1.39
+       ],
+       [
+        6,
+        1.44
+       ],
+       [
+        7,
+        1.44
+       ],
+       [
+        8,
+        1.44
+       ],
+       [
+        9,
+        1.42
+       ],
+       [
+        10,
+        1.42
+       ],
+       [
+        11,
+        1.39
+       ],
+       [
+        12,
+        1.38
+       ],
+       [
+        13,
+        1.36
+       ],
+       [
+        14,
+        1.36
+       ],
+       [
+        15,
+        1.34
+       ],
+       [
+        16,
+        1.31
+       ],
+       [
+        17,
+        1.27
+       ],
+       [
+        18,
+        1.24
+       ],
+       [
+        19,
+        1.25
+       ],
+       [
+        20,
+        1.24
+       ],
+       [
+        21,
+        1.2
+       ],
+       [
+        22,
+        1.18
+       ],
+       [
+        23,
+        1.14
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 6,
+      "v": 1.44,
+      "label": "max 2008"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: il numero medio di figli per donna dal 2002 al 2025. Ultimo valore 1,14; massimo 1,44 (2008), minimo 1,14 (2025).",
+   "table": {
+    "head": [
+     "Periodo",
+     "Il numero medio di figli per donna"
+    ],
+    "rows": [
+     [
+      "2002",
+      "1,27"
+     ],
+     [
+      "2003",
+      "1,29"
+     ],
+     [
+      "2004",
+      "1,34"
+     ],
+     [
+      "2005",
+      "1,33"
+     ],
+     [
+      "2006",
+      "1,37"
+     ],
+     [
+      "2007",
+      "1,39"
+     ],
+     [
+      "2008",
+      "1,44"
+     ],
+     [
+      "2009",
+      "1,44"
+     ],
+     [
+      "2010",
+      "1,44"
+     ],
+     [
+      "2011",
+      "1,42"
+     ],
+     [
+      "2012",
+      "1,42"
+     ],
+     [
+      "2013",
+      "1,39"
+     ],
+     [
+      "2014",
+      "1,38"
+     ],
+     [
+      "2015",
+      "1,36"
+     ],
+     [
+      "2016",
+      "1,36"
+     ],
+     [
+      "2017",
+      "1,34"
+     ],
+     [
+      "2018",
+      "1,31"
+     ],
+     [
+      "2019",
+      "1,27"
+     ],
+     [
+      "2020",
+      "1,24"
+     ],
+     [
+      "2021",
+      "1,25"
+     ],
+     [
+      "2022",
+      "1,24"
+     ],
+     [
+      "2023",
+      "1,20"
+     ],
+     [
+      "2024",
+      "1,18"
+     ],
+     [
+      "2025",
+      "1,14"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2025"
+  },
+  {
+   "id": "nascite-territorio",
+   "theme": "nascite",
+   "themeTitle": "Nascite",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+    "name": "Indicatori demografici",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "unit": null
+   },
+   "value": 1.6470588235294117,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Trentino-Alto Adige su Sardegna",
+   "title": "Trentino-Alto Adige contro Sardegna: 1,6 volte tanto",
+   "reading": "Il numero medio di figli per donna va da 0,85 in Sardegna a 1,40 in Trentino-Alto Adige (2025). Media italiana: 1,14.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 1.1,
+     "aosta-valley": 1.12,
+     "liguria": 1.11,
+     "lombardy": 1.16,
+     "veneto": 1.16,
+     "friuli-venezia-giulia": 1.15,
+     "emilia-romagna": 1.14,
+     "trentino-south-tyrol": 1.4,
+     "tuscany": 1.08,
+     "umbria": 1.06,
+     "marche": 1.11,
+     "lazio": 1.05,
+     "abruzzo": 1.07,
+     "molise": 1.02,
+     "campania": 1.22,
+     "apulia": 1.11,
+     "basilicata": 1.08,
+     "calabria": 1.19,
+     "sicily": 1.23,
+     "sardinia": 0.85
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 2
+    },
+    "legend": "Il numero medio di figli per donna",
+    "callouts": [
+     "trentino-south-tyrol",
+     "sardinia"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per il numero medio di figli per donna (2025): massimo Trentino-Alto Adige 1,40, minimo Sardegna 0,85.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Trentino-Alto Adige",
+      "1,40"
+     ],
+     [
+      "Sicilia",
+      "1,23"
+     ],
+     [
+      "Campania",
+      "1,22"
+     ],
+     [
+      "Calabria",
+      "1,19"
+     ],
+     [
+      "Lombardia",
+      "1,16"
+     ],
+     [
+      "Veneto",
+      "1,16"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "1,15"
+     ],
+     [
+      "Emilia-Romagna",
+      "1,14"
+     ],
+     [
+      "Valle d'Aosta",
+      "1,12"
+     ],
+     [
+      "Liguria",
+      "1,11"
+     ],
+     [
+      "Marche",
+      "1,11"
+     ],
+     [
+      "Puglia",
+      "1,11"
+     ],
+     [
+      "Piemonte",
+      "1,10"
+     ],
+     [
+      "Toscana",
+      "1,08"
+     ],
+     [
+      "Basilicata",
+      "1,08"
+     ],
+     [
+      "Abruzzo",
+      "1,07"
+     ],
+     [
+      "Umbria",
+      "1,06"
+     ],
+     [
+      "Lazio",
+      "1,05"
+     ],
+     [
+      "Molise",
+      "1,02"
+     ],
+     [
+      "Sardegna",
+      "0,85"
+     ],
+     [
+      "Italia",
+      "1,14"
+     ]
+    ]
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2025"
+  },
+  {
+   "id": "nascite-disuguaglianza",
+   "theme": "nascite",
+   "themeTitle": "Nascite",
+   "perspective": "disuguaglianza",
+   "perspectiveLabel": "Disuguaglianze",
+   "source": {
+    "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+    "name": "Indicatori demografici",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "unit": null
+   },
+   "value": 0.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 20"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "2015–2025: chi è cambiato di più",
+   "reading": "Dal 2015 al 2025 il numero medio di figli per donna è salito in 0 regioni su 20. Variazione massima: Basilicata (−0,10); minima: Lazio (−0,31).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2015",
+    "bLabel": "2025",
+    "fmt": {
+     "d": 2
+    },
+    "items": [
+     {
+      "label": "Basilicata",
+      "a": 1.18,
+      "b": 1.08
+     },
+     {
+      "label": "Calabria",
+      "a": 1.31,
+      "b": 1.19
+     },
+     {
+      "label": "Campania",
+      "a": 1.35,
+      "b": 1.22
+     },
+     {
+      "label": "Puglia",
+      "a": 1.26,
+      "b": 1.11
+     },
+     {
+      "label": "Sicilia",
+      "a": 1.38,
+      "b": 1.23
+     },
+     {
+      "label": "Molise",
+      "a": 1.18,
+      "b": 1.02
+     },
+     {
+      "label": "Sardegna",
+      "a": 1.11,
+      "b": 0.85
+     },
+     {
+      "label": "Piemonte",
+      "a": 1.37,
+      "b": 1.1
+     },
+     {
+      "label": "Valle d'Aosta",
+      "a": 1.41,
+      "b": 1.12
+     },
+     {
+      "label": "Lombardia",
+      "a": 1.45,
+      "b": 1.16
+     },
+     {
+      "label": "Emilia-Romagna",
+      "a": 1.43,
+      "b": 1.14
+     },
+     {
+      "label": "Lazio",
+      "a": 1.36,
+      "b": 1.05
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: il numero medio di figli per donna per regione nel 2015 e nel 2025.",
+   "table": {
+    "head": [
+     "Regione",
+     "2015",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Basilicata",
+      "1,18",
+      "1,08"
+     ],
+     [
+      "Calabria",
+      "1,31",
+      "1,19"
+     ],
+     [
+      "Campania",
+      "1,35",
+      "1,22"
+     ],
+     [
+      "Puglia",
+      "1,26",
+      "1,11"
+     ],
+     [
+      "Sicilia",
+      "1,38",
+      "1,23"
+     ],
+     [
+      "Molise",
+      "1,18",
+      "1,02"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "1,33",
+      "1,15"
+     ],
+     [
+      "Liguria",
+      "1,32",
+      "1,11"
+     ],
+     [
+      "Abruzzo",
+      "1,29",
+      "1,07"
+     ],
+     [
+      "Veneto",
+      "1,39",
+      "1,16"
+     ],
+     [
+      "Toscana",
+      "1,31",
+      "1,08"
+     ],
+     [
+      "Umbria",
+      "1,29",
+      "1,06"
+     ],
+     [
+      "Marche",
+      "1,34",
+      "1,11"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "1,64",
+      "1,40"
+     ],
+     [
+      "Sardegna",
+      "1,11",
+      "0,85"
+     ],
+     [
+      "Piemonte",
+      "1,37",
+      "1,10"
+     ],
+     [
+      "Valle d'Aosta",
+      "1,41",
+      "1,12"
+     ],
+     [
+      "Lombardia",
+      "1,45",
+      "1,16"
+     ],
+     [
+      "Emilia-Romagna",
+      "1,43",
+      "1,14"
+     ],
+     [
+      "Lazio",
+      "1,36",
+      "1,05"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2015 e 2025. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2025"
+  }
+ ]
+}

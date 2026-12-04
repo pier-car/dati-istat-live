@@ -1,0 +1,88 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:35:18Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_SUS_DOMAIN/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Domini per indicatori di sostenibilità",
+ "codes": {
+  "BES_01": {
+   "name": "Salute"
+  },
+  "BES_02": {
+   "name": "Istruzione e formazione"
+  },
+  "BES_03": {
+   "name": "Lavoro e conciliazione dei tempi di vita"
+  },
+  "BES_04": {
+   "name": "Benessere economico"
+  },
+  "BES_05": {
+   "name": "Relazioni sociali"
+  },
+  "BES_06": {
+   "name": "Politica e istituzioni"
+  },
+  "BES_07": {
+   "name": "Sicurezza"
+  },
+  "BES_08": {
+   "name": "Benessere soggettivo"
+  },
+  "BES_09": {
+   "name": "Paesaggio e patrimonio culturale"
+  },
+  "BES_10": {
+   "name": "Ambiente"
+  },
+  "BES_11": {
+   "name": "Innovazione, ricerca e creatività"
+  },
+  "BES_12": {
+   "name": "Qualità dei servizi"
+  },
+  "COMP_FRAG_INDEX_DECILE": {
+   "name": "Indice composito di fragilità comunale - (decile)"
+  },
+  "HIGH_EMISS_MOTOR_RATE": {
+   "name": "Tasso di motorizzazione ad alta emissione"
+  },
+  "UNDIF_COLL_URBAN_WASTE": {
+   "name": "Raccolta indifferenziata dei rifiuti urbani per abitante"
+  },
+  "PROTECTED_NAT_AREAS": {
+   "name": "Aree protette"
+  },
+  "LANDSLIDE_HAZARD_ZONES": {
+   "name": "Superficie a rischio di frane"
+  },
+  "LAND_CONSUMPTION": {
+   "name": "Consumo del suolo"
+  },
+  "INDEX_ACCES_ESSENT_SERVICES": {
+   "name": "Indice di accessibilità ai servizi essenziali"
+  },
+  "POP_DEPEN_INDEX_ADJ": {
+   "name": "Indice di dipendenza della popolazione aggiustato"
+  },
+  "POP_25_64_UNDER_DIP_LOW_SEC_EDU": {
+   "name": "Popolazione di età compresa fra 25 e 64 anni con titolo di studio non oltre la licenza di scuola media inferiore o di avviamento professionale"
+  },
+  "EMPL_RATE_20_64": {
+   "name": "Tasso di occupazione (20-64 anni)"
+  },
+  "POP_GROWTH_RATE": {
+   "name": "Tasso di incremento della popolazione"
+  },
+  "DENS_LU_IND_SERV_VENTILE": {
+   "name": "Densità delle unità locali dell’industria e dei servizi - (ventile)"
+  },
+  "PERSEMP_LU_LOW_PRO_INDSERV_VENTILE": {
+   "name": "Addetti in unità locali a bassa produttività di settore per l’industria e i servizi - (ventile)"
+  }
+ }
+}

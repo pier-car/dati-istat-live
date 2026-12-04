@@ -1,0 +1,285 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:15:15Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_TITOLO_STUDIO/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Titolo di studio",
+ "codes": {
+  "1": {
+   "name": "nessun titolo di studio"
+  },
+  "22": {
+   "name": "analfabeta"
+  },
+  "23": {
+   "name": "alfabeta privo di titolo di studio"
+  },
+  "3": {
+   "name": "licenza di scuola elementare, nessun titolo di studio"
+  },
+  "2": {
+   "name": "licenza di scuola elementare"
+  },
+  "4": {
+   "name": "licenza di scuola media"
+  },
+  "12": {
+   "name": "licenza di scuola elementare e media"
+  },
+  "13": {
+   "name": "nessun titolo di studio, licenza di scuola elementare e media"
+  },
+  "5": {
+   "name": "diploma 2-3 anni (qualifica professionale)"
+  },
+  "14": {
+   "name": "diploma di qualifica (2-3 anni) agrario",
+   "parent": "5"
+  },
+  "15": {
+   "name": "diploma di qualifica (2-3 anni) diverso da agrario",
+   "parent": "5"
+  },
+  "29": {
+   "name": "licenza di scuola media inferiore o di avviamento professionale"
+  },
+  "6": {
+   "name": "diploma 4-5 anni (maturità)"
+  },
+  "16": {
+   "name": "diploma di scuola media superiore  agrario",
+   "parent": "6"
+  },
+  "30": {
+   "name": "diploma di scuola secondaria superiore (2-3 anni)"
+  },
+  "25": {
+   "name": "diploma di istruzione secondaria superiore (scolastica ed extrascolastica) che non permette l'accesso all'università"
+  },
+  "17": {
+   "name": "diploma di scuola media superiore diverso da agrario",
+   "parent": "6"
+  },
+  "7": {
+   "name": "diploma"
+  },
+  "27": {
+   "name": "diploma di scuola secondaria superiore o di accademia"
+  },
+  "31": {
+   "name": "diploma di scuola secondaria superiore (4-5 anni)"
+  },
+  "32": {
+   "name": "diploma di scuola secondaria superiore"
+  },
+  "67": {
+   "name": "diploma di 2-3 anni (qualifica professionale) o diploma di scuola secondaria superiore (4-5  anni)"
+  },
+  "9": {
+   "name": "laurea"
+  },
+  "24": {
+   "name": "diploma secondario (5 anni) e post secondario"
+  },
+  "68": {
+   "name": "titolo universitario"
+  },
+  "21": {
+   "name": "laurea o diploma universitario"
+  },
+  "18": {
+   "name": "laurea o diploma universitario agrario",
+   "parent": "9"
+  },
+  "19": {
+   "name": "laurea o diploma universitario non agrario",
+   "parent": "9"
+  },
+  "10": {
+   "name": "post-laurea"
+  },
+  "11": {
+   "name": "laurea e post-laurea"
+  },
+  "28": {
+   "name": "laurea o diploma universitario o diploma accademico"
+  },
+  "20": {
+   "name": "non indicato"
+  },
+  "34": {
+   "name": "diploma terziario non universitario del vecchio ordinamento e diplomi A.F.A.M."
+  },
+  "35": {
+   "name": "diploma di istituto professionale"
+  },
+  "36": {
+   "name": "diploma di scuola magistrale"
+  },
+  "37": {
+   "name": "diploma di istituto d'arte"
+  },
+  "38": {
+   "name": "diploma di istituto tecnico"
+  },
+  "39": {
+   "name": "diploma di istituto magistrale"
+  },
+  "40": {
+   "name": "diploma di liceo (classico, scientifico, ecc.)"
+  },
+  "41": {
+   "name": "diploma di accademia di belle arti etc. conservatorio vecchio ordinamento"
+  },
+  "76": {
+   "name": "diploma universitario (2-3 anni) del vecchio ordinamento/laurea di I livello"
+  },
+  "42": {
+   "name": "diploma universitario (2-3 anni) del vecchio ordinamento (incluse le scuole dirette e a fini speciali o parauniversitarie)"
+  },
+  "75": {
+   "name": "diploma universitario (2-3 anni) del vecchio ordinamento/laurea di primo livello"
+  },
+  "43": {
+   "name": "diploma accademico A.F.A.M. I livello"
+  },
+  "44": {
+   "name": "laurea triennale"
+  },
+  "45": {
+   "name": "laurea triennale o A.F.A.M. di I livello"
+  },
+  "46": {
+   "name": "diploma accademico A.F.A.M. II livello"
+  },
+  "47": {
+   "name": "laurea (4-6 anni) o A.F.A.M. di II livello"
+  },
+  "48": {
+   "name": "laurea (4-6 anni) del vecchio ordinamento, laurea specialistica o magistrale a ciclo unico del nuovo ordinamento, laurea biennale specialistica (di II livello) del nuovo ordinamento"
+  },
+  "49": {
+   "name": "dottorato di ricerca",
+   "parent": "48"
+  },
+  "50": {
+   "name": "titoli universitari"
+  },
+  "57": {
+   "name": "titoli di studio post-laurea o post-diploma A.F.A.M."
+  },
+  "58": {
+   "name": "nessun titolo di studio post-laurea o post-diploma A.F.A.M."
+  },
+  "59": {
+   "name": "master I livello"
+  },
+  "60": {
+   "name": "master II livello"
+  },
+  "61": {
+   "name": "scuola di specializzazione"
+  },
+  "62": {
+   "name": "dottorato di ricerca"
+  },
+  "8": {
+   "name": "diploma e oltre"
+  },
+  "66": {
+   "name": "altro tipo di qualifica"
+  },
+  "69": {
+   "name": "altro corso di laurea"
+  },
+  "70": {
+   "name": "master universitario di primo o secondo livello"
+  },
+  "71": {
+   "name": "dottorato di ricerca o specializzazione post-laurea"
+  },
+  "72": {
+   "name": "laurea di I livello"
+  },
+  "73": {
+   "name": "laurea di II livello"
+  },
+  "99": {
+   "name": "totale"
+  },
+  "NED": {
+   "name": "nessun titolo di studio"
+  },
+  "IL": {
+   "name": "analfabeti",
+   "parent": "NED"
+  },
+  "LBNA": {
+   "name": "alfabeti privi di titolo di studio",
+   "parent": "NED"
+  },
+  "PSE": {
+   "name": "licenza di scuola elementare"
+  },
+  "NP": {
+   "name": "licenza di scuola elementare, nessun titolo di studio"
+  },
+  "LSE": {
+   "name": "licenza di scuola media inferiore o di avviamento professionale"
+  },
+  "NPL": {
+   "name": "nessun titolo di studio, licenza di scuola elementare e media"
+  },
+  "USG": {
+   "name": "diploma di maturità / diploma di istruzione secondaria di II grado di 4-5 anni (che permette l’iscrizione all’università)"
+  },
+  "USE_IF": {
+   "name": "diploma di istruzione secondaria di II grado o di qualifica professionale (corso di 3-4 anni) compresi IFTS"
+  },
+  "BL": {
+   "name": "diploma di tecnico superiore ITS o titolo di studio terziario di primo livello"
+  },
+  "ML_RDD": {
+   "name": "titolo di studio terziario di secondo livello e dottorato di ricerca"
+  },
+  "ML": {
+   "name": "titolo di studio terziario di secondo livello",
+   "parent": "ML_RDD"
+  },
+  "CLF_ML": {
+   "name": "laurea o diploma universitario"
+  },
+  "RDD": {
+   "name": "dottorato di ricerca/diploma accademico di formazione alla ricerca",
+   "parent": "ML_RDD"
+  },
+  "BL_ML_RDD": {
+   "name": "titolo universitario o accademico"
+  },
+  "BMRD": {
+   "name": "laurea, diploma universitario, diploma ITS, diploma accademico, dottorato di ricerca"
+  },
+  "NRP": {
+   "name": "non indicato"
+  },
+  "ALL": {
+   "name": "totale"
+  },
+  "UNAV": {
+   "name": "non disponibile"
+  },
+  "VQUAL": {
+   "name": "corsi professionali"
+  },
+  "OTH_TERED": {
+   "name": "altro titolo universitario"
+  },
+  "OTH": {
+   "name": "altro"
+  }
+ }
+}

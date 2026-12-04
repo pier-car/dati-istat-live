@@ -1,0 +1,1273 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:09:27Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_PRICE_NOTE/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Prezzi note",
+ "codes": {
+  "ATECO_2007__771_N1": {
+   "name": "Periodo della base IV trimestre 2020=100"
+  },
+  "COICOP__00XAP_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__00XEFOOD_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__01114_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011142_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011143_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__01115_N1": {
+   "name": "Dicembre 2014=100"
+  },
+  "COICOP__011150_N1": {
+   "name": "Dicembre 2014=100"
+  },
+  "COICOP__011161_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__01118_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011180_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011211_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__01125_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011250_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__01127_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011271_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__01128_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011281_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011314_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__01141_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011410_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011441_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011442_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011443_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011611_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011612_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011614_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011615_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011616_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011617_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011618_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011619_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__01163_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011630_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011711_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011712_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011713_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011714_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011715_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011716_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__01172_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011720_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__01173_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011731_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011732_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__01191_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011910_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__01192_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011920_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__01194_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__011940_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__012221_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__02111_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__02133_N1": {
+   "name": "Dicembre 2014=100"
+  },
+  "COICOP__021330_N1": {
+   "name": "Dicembre 2014=100"
+  },
+  "COICOP__0311_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2005."
+  },
+  "COICOP__03121_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__031211_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__031212_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__031213_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__031215_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__031216_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__03122_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__031221_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__031222_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__031223_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__031225_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__031226_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__03123_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__031231_N1": {
+   "name": "Dicembre 2012=100"
+  },
+  "COICOP__031311_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__03211_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__032111_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__03212_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__032122_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__04111_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__041112_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__04112_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__041120_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__0454_N1": {
+   "name": "Dicembre 2007=100"
+  },
+  "COICOP__05111_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__051110_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__05112_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__051120_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__05113_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__051130_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__05114_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__051140_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__05117_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__051173_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__05202_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__052022_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__05203_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__052032_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__05312_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__053120_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__05313_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__053130_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__05314_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__053140_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__05322_N1": {
+   "name": "Dicembre 2013=100"
+  },
+  "COICOP__053220_N1": {
+   "name": "Dicembre 2013=100"
+  },
+  "COICOP__054011_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__054012_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__05521_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__05611_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__056122_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__056124_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__06122_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__061220_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__06131_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__061310_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__0623_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__06233_N1": {
+   "name": "Dicembre 2014=100"
+  },
+  "COICOP__062330_N1": {
+   "name": "Dicembre 2014=100"
+  },
+  "COICOP__07111_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__071111_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__07112_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__071121_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__072111_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__07213_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2014"
+  },
+  "COICOP__072130_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2014"
+  },
+  "COICOP__072321_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__07241_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__072410_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__07242_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__072420_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__0732_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__07321_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__073211_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__073212_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__07332_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__0735_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__07350_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__073500_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__08301_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__083010_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__08303_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__083030_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09111_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__091110_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09112_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__091120_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09119_N1": {
+   "name": "Dicembre 2011=100"
+  },
+  "COICOP__091191_N1": {
+   "name": "Dicembre 2011=100"
+  },
+  "COICOP__091311_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__091312_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09132_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__091320_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09141_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__091410_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__0915_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2013"
+  },
+  "COICOP__09150_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2013"
+  },
+  "COICOP__091500_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2013"
+  },
+  "COICOP__0921_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09311_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__093112_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09312_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__093120_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09321_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__093211_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__093212_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09331_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__093310_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09332_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__093320_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09333_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__093330_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__093422_N1": {
+   "name": "Dicembre 2012=100"
+  },
+  "COICOP__0941_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09411_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__094112_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__094113_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09412_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__0942_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09421_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09422_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__094221_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__094222_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09511_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__095110_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09513_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__095130_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09514_N1": {
+   "name": "Dicembre 2011=100"
+  },
+  "COICOP__095141_N1": {
+   "name": "Dicembre 2011=100"
+  },
+  "COICOP__09541_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__095410_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__09600_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2011"
+  },
+  "COICOP__096000_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2011"
+  },
+  "COICOP__09601_N1": {
+   "name": "Dicembre 2011=100"
+  },
+  "COICOP__096010_N1": {
+   "name": "Dicembre 2011=100"
+  },
+  "COICOP__09602_N1": {
+   "name": "Dicembre 2011=100"
+  },
+  "COICOP__096020_N1": {
+   "name": "Dicembre 2011=100"
+  },
+  "COICOP__101_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__1010_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__11111_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__11114_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__111141_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__11121_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__111210_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__11122_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__111220_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__11201_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__112012_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__12112_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__12121_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__121210_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__12131_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__121310_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__12132_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__121322_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__121331_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__121332_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__121333_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__123212_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__12322_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__123220_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__12323_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__123230_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__1253_N1": {
+   "name": "Dicembre 2006=100"
+  },
+  "COICOP__AP_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__APGOODS_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__APGOODSXAPE_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP__GOODSXAP_N1": {
+   "name": "Dicembre 2010=100"
+  },
+  "COICOP_2015__01114_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__01131_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__011310_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__01133_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__01141_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__011410_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__01142_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__011420_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__01163_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__011630_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__0311_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2005."
+  },
+  "COICOP_2015__03123_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__04324_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__043240_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__0454_N1": {
+   "name": "Dicembre 2007=100"
+  },
+  "COICOP_2015__05111_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__05403_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__054030_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__062311_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__062312_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__07111_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__07112_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__071120_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__072412_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__07342_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__073421_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__08304_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__083040_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__09332_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__09411_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__09412_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__094120_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__11111_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__111111_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__111114_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__11112_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__11203_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__112030_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__12132_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__121321_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__121322_N1": {
+   "name": "Dicembre 2015=100"
+  },
+  "COICOP_2015__1253_N1": {
+   "name": "base Dic.2006=100"
+  },
+  "COICOP_2015__1253_N2": {
+   "name": "Dicembre 2006=100"
+  },
+  "COICOP_NIC__0101020102_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2007."
+  },
+  "COICOP_NIC__0202010101_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2006"
+  },
+  "COICOP_NIC__0202010102_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2006"
+  },
+  "COICOP_NIC__030101_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2005"
+  },
+  "COICOP_NIC__03010302_N1": {
+   "name": "L'indice è stato calcolato fino a Dicembre 2007."
+  },
+  "COICOP_NIC__040404_N1": {
+   "name": "Dicembre 2004=100"
+  },
+  "COICOP_NIC__040504_N1": {
+   "name": "Dicembre 2007=100"
+  },
+  "COICOP_NIC__05050201_N1": {
+   "name": "Tale voce è presente nel paniere dal 1999."
+  },
+  "COICOP_NIC__07010101_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2004"
+  },
+  "COICOP_NIC__07010102_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2004"
+  },
+  "COICOP_NIC__07010103_N1": {
+   "name": "base 2005=100"
+  },
+  "COICOP_NIC__07010104_N1": {
+   "name": "base 2005=100"
+  },
+  "COICOP_NIC__07010401_N1": {
+   "name": "L'indice è stato calcolato fino a Dicembre 2006."
+  },
+  "COICOP_NIC__07030401_N1": {
+   "name": "L'indice è stato calcolato fino a Dicembre 2004."
+  },
+  "COICOP_NIC__07030402_N1": {
+   "name": "L'indice è stato calcolato fino a Dicembre 2004."
+  },
+  "COICOP_NIC__09020109_N1": {
+   "name": "Tale voce è presente nel paniere dal 1999."
+  },
+  "COICOP_NIC__09030401_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2005"
+  },
+  "COICOP_NIC__100101_N1": {
+   "name": "Dicembre 2001=100"
+  },
+  "COICOP_NIC__100105_N1": {
+   "name": "Dicembre 2006=100"
+  },
+  "COICOP_NIC__12030203_N1": {
+   "name": "L'indice è stato calcolato fino a Dicembre 2009."
+  },
+  "COICOP_NIC__120503_N1": {
+   "name": "Dicembre 2006=100"
+  },
+  "COICOP_NIC__120601_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2000"
+  },
+  "COICOP_NIC__120602_N1": {
+   "name": "L'indice di tale voce è stato calcolato fino a Dicembre 2005"
+  },
+  "COICOP_NIC__120603_N1": {
+   "name": "Dicembre 2005=100"
+  },
+  "COICOP_NIC__120703_N1": {
+   "name": "Dicembre 1999=100"
+  },
+  "ITTER107__ITC12_N1": {
+   "name": "Vercelli: da gennaio 1996 a dicembre 2004: base 1995 Da gennaio 2006 a dicembre 2010: base dicembre 2005"
+  },
+  "ITTER107__ITC12_N2": {
+   "name": "Vercelli: da Gennaio 1999 a Dicembre 2004: base Dicembre 1998 Da Gennaio 2006 a Dicembre 2010: base Dicembre 2005"
+  },
+  "ITTER107__ITC13_N1": {
+   "name": "Biella: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2001Biella: base Dicembre 2000"
+  },
+  "ITTER107__ITC14_N1": {
+   "name": "Verbano–Cusio–Ossola: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2004Verbano–Cusio–Ossola: da Gennaio 2004 a Dicembre 2004: base Dicembre 2003 Da Gennaio 2006 a Dicembre 2010: base Dicembre 2005"
+  },
+  "ITTER107__ITC17_N1": {
+   "name": "Asti:  partecipa alla rilevazione dei prezzi al consumo fino a Dicembre 2012"
+  },
+  "ITTER107__ITC31_N1": {
+   "name": "Imperia: da gennaio 1996 a dicembre 2001: base 1995 Da gennaio 2003 a dicembre 2010: base dicembre 2002"
+  },
+  "ITTER107__ITC31_N2": {
+   "name": "Imperia: Dicembre 2010=100"
+  },
+  "ITTER107__ITC31_N3": {
+   "name": "Imperia: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2003Imperia: base Dicembre 2002"
+  },
+  "ITTER107__ITC32_N1": {
+   "name": "Savona:  partecipa alla rilevazione dei prezzi al consumo fino a Dicembre 2012Savona: Dicembre 2010=100Savona: Pur essendo gli indici espressi in base dicembre 2010=100, sono resi disponibili specifici coefficienti di raccordo, ottenuti dividendo per 100, l'indice di dicembre 2010 espresso nella precedente base di riferimento"
+  },
+  "ITTER107__ITC32_N2": {
+   "name": "Savona:  partecipa alla rilevazione dei prezzi al consumo fino a Dicembre 2012Savona: Dicembre 2015=100Savona: Pur essendo gli indici espressi in base dicembre 2010=100, sono resi disponibili specifici coefficienti di raccordo, ottenuti dividendo per 100, l'indice di dicembre 2010 espresso nella precedente base di riferimento"
+  },
+  "ITTER107__ITC32_N3": {
+   "name": "Savona:  partecipa alla rilevazione dei prezzi al consumo fino a Dicembre 2012Savona: Pur essendo gli indici espressi in base dicembre 2015=100, sono resi disponibili specifici coefficienti di raccordo, ottenuti dividendo per 100, l'indice di dicembre 2010 espresso nella precedente base di riferimento"
+  },
+  "ITTER107__ITC34_N1": {
+   "name": "La Spezia: Dicembre 2015=100"
+  },
+  "ITTER107__ITC43_N1": {
+   "name": "Lecco: Dicembre 2010=100Lecco: Pur essendo gli indici espressi in base dicembre 2010=100, sono resi disponibili specifici coefficienti di raccordo, ottenuti dividendo per 100, l'indice di dicembre 2010 espresso nella precedente base di riferimento"
+  },
+  "ITTER107__ITC43_N2": {
+   "name": "Lecco: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2005Lecco: base Dicembre 2004"
+  },
+  "ITTER107__ITC44_N1": {
+   "name": "Sondrio:  partecipa alla rilevazione dei prezzi al consumo fino a dicembre 2007Sondrio: da gennaio 1996 a dicembre 2005: base 1995 Da gennaio 2007 a dicembre 2007: base dicembre 2006"
+  },
+  "ITTER107__ITC44_N2": {
+   "name": "Sondrio:  partecipa alla rilevazione dei prezzi al consumo fino a Dicembre 2007Sondrio: da Gennaio 1999 a Dicembre 2005: base Dicembre 1998 Da Gennaio 2007 a Dicembre 2007: base Dicembre 2006"
+  },
+  "ITTER107__ITC49_N1": {
+   "name": "Lodi: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2005Lodi: base Dicembre 2004"
+  },
+  "ITTER107__ITD32_N1": {
+   "name": "Vicenza: da gennaio 1996 a dicembre 2001: base 1995 Da gennaio 2003 a dicembre 2010: base dicembre 2002"
+  },
+  "ITTER107__ITD32_N2": {
+   "name": "Vicenza: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2003Vicenza: da Gennaio 2003 a Dicembre 2010: base Dicembre 2002"
+  },
+  "ITTER107__ITD33_N1": {
+   "name": "Belluno: Dicembre 2010=100Belluno: Pur essendo gli indici espressi in base dicembre 2010=100, sono resi disponibili specifici coefficienti di raccordo, ottenuti dividendo per 100, l'indice di dicembre 2010 espresso nella precedente base di riferimento"
+  },
+  "ITTER107__ITD34_N1": {
+   "name": "Treviso: Dicembre 2015=100"
+  },
+  "ITTER107__ITD34_N2": {
+   "name": "Treviso: Dicembre 2015=101"
+  },
+  "ITTER107__ITD41_N1": {
+   "name": "Pordenone: Dicembre 2015=100"
+  },
+  "ITTER107__ITD43_N1": {
+   "name": "Gorizia: da gennaio 1996 a dicembre 1999: base 1995 Da gennaio 2004 a dicembre 2010: base dicembre 2003"
+  },
+  "ITTER107__ITD43_N2": {
+   "name": "Gorizia: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2004Gorizia: base Dicembre 2003"
+  },
+  "ITTER107__ITD59_N1": {
+   "name": "Rimini: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2003Rimini:  base Dicembre 2002"
+  },
+  "ITTER107__ITE11_N1": {
+   "name": "Massa Carrara: Dicembre 2010=100"
+  },
+  "ITTER107__ITE11_N2": {
+   "name": "Massa Carrara: Dicembre 2015=100"
+  },
+  "ITTER107__ITE11_N3": {
+   "name": "Massa–Carrara: da gennaio 1996 a dicembre 1999: base 1995 Da gennaio 2001 a dicembre 2010: base dicembre 2000"
+  },
+  "ITTER107__ITE11_N4": {
+   "name": "Massa–Carrara: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2001Massa–Carrara: da Gennaio 2001 a Dicembre 2010: base Dicembre 2000"
+  },
+  "ITTER107__ITE16_N1": {
+   "name": "Livorno: da gennaio 1996 a dicembre 2004: base 1995 Da gennaio 2006 a dicembre 2007: base dicembre 2005Da gennaio 2008 a dicembre 2010: base dicembre 2007"
+  },
+  "ITTER107__ITE16_N2": {
+   "name": "Livorno: da Gennaio 1999 a Dicembre 2004: base Dicembre 1998 Da Gennaio 2006 a Dicembre 2007: base Dicembre 2005Da Gennaio 2008 a Dicembre 2010: base Dicembre 2007"
+  },
+  "ITTER107__ITE17_N1": {
+   "name": "Pisa: Dicembre 2015=100"
+  },
+  "ITTER107__ITE19_N1": {
+   "name": "Siena: Da Gennaio 2011 a Dicembre 2011: base Dicembre 2010  Da Gennaio 2013: base Dicembre 2012"
+  },
+  "ITTER107__ITE19_N2": {
+   "name": "Siena: Da Gennaio 2011 a Dicembre 2011: base Dicembre 2010  Da Gennaio 2013: base Dicembre 2012  Da Gennaio 2016: base Dicembre 2015"
+  },
+  "ITTER107__ITE33_N1": {
+   "name": "Macerata: da gennaio 1996 a dicembre 2005: base 1995 Da gennaio 2007 a dicembre 2010: base dicembre 2006"
+  },
+  "ITTER107__ITE33_N2": {
+   "name": "Macerata: da Gennaio 1999 a Dicembre 2005: base Dicembre 1998 Da Gennaio 2007 a Dicembre 2010: base Dicembre 2006"
+  },
+  "ITTER107__ITE42_N1": {
+   "name": "Rieti: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2003 a Dicembre 2003Rieti:  base Dicembre 2002"
+  },
+  "ITTER107__ITE44_N1": {
+   "name": "Latina: partecipa alla rilevazione dei prezzi al consumo fino a Dicembre 2004"
+  },
+  "ITTER107__ITF11_N1": {
+   "name": "L'Aquila: Dicembre 2010=100"
+  },
+  "ITTER107__ITF11_N2": {
+   "name": "L'Aquila: partecipa alla rilevazione dei prezzi al consumo fino a Marzo 2009"
+  },
+  "ITTER107__ITF12_N1": {
+   "name": "Teramo: da gennaio 1996 a dicembre 2004: base 1995 Da gennaio 2009 a dicembre 2010: base dicembre 2008"
+  },
+  "ITTER107__ITF12_N2": {
+   "name": "Teramo: da Gennaio 1999 a Dicembre 2004: base Dicembre 1998 Da Gennaio 2009 a Dicembre 2010: base Dicembre 2008"
+  },
+  "ITTER107__ITF12_N3": {
+   "name": "Teramo: Dicembre 2010=100"
+  },
+  "ITTER107__ITF12_N4": {
+   "name": "Teramo: Dicembre 2015=100"
+  },
+  "ITTER107__ITF13_N1": {
+   "name": "Pescara: da gennaio 1996 a dicembre 2008: base 1995 Da gennaio 2009 a dicembre 2010: base dicembre 2008"
+  },
+  "ITTER107__ITF13_N2": {
+   "name": "Pescara: da Gennaio 1999 a Dicembre 2008: base Dicembre 1998 Da Gennaio 2009 a Dicembre 2010: base Dicembre 2008"
+  },
+  "ITTER107__ITF13_N3": {
+   "name": "Pescara: Dicembre 2010=100Pescara: Pur essendo gli indici espressi in base dicembre 2010=100, sono resi disponibili specifici coefficienti di raccordo, ottenuti dividendo per 100, l'indice di dicembre 2010 espresso nella precedente base di riferimento"
+  },
+  "ITTER107__ITF13_N4": {
+   "name": "Pescara: Dicembre 2015=100Pescara: Pur essendo gli indici espressi in base dicembre 2010=100, sono resi disponibili specifici coefficienti di raccordo, ottenuti dividendo per 100, l'indice di dicembre 2010 espresso nella precedente base di riferimento"
+  },
+  "ITTER107__ITF14_N1": {
+   "name": "Chieti: partecipa alla rilevazione dei prezzi al consumo fino a Dicembre 2006"
+  },
+  "ITTER107__ITF2_N1": {
+   "name": "Molise:  partecipa alla rilevazione dei prezzi al consumo fino a Dicembre 2013"
+  },
+  "ITTER107__ITF22_N1": {
+   "name": "Campobasso:  partecipa alla rilevazione dei prezzi al consumo fino a Dicembre 2013"
+  },
+  "ITTER107__ITF31_N1": {
+   "name": "Caserta: Dicembre 2015=100"
+  },
+  "ITTER107__ITF31_N2": {
+   "name": "Caserta: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2004Caserta:  base Dicembre 2003"
+  },
+  "ITTER107__ITF32_N1": {
+   "name": "Benevento: Dicembre 2010=100"
+  },
+  "ITTER107__ITF32_N2": {
+   "name": "Benevento: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2003Benevento: da Gennaio 2003 a Dicembre 2007: base Dicembre 2002 Da Gennaio 2008 a Dicembre 2008: base Dicembre 2007 Da Gennaio 2009 a Dicembre 2010: base Dicembre 2008"
+  },
+  "ITTER107__ITF34_N1": {
+   "name": "Avellino: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2005Avellino: da Gennaio 2005 a Dicembre 2005: base Dicembre 2004 Da Gennaio 2008 a Dicembre 2010: base Dicembre 2007"
+  },
+  "ITTER107__ITF35_N1": {
+   "name": "Salerno:  partecipa alla rilevazione dei prezzi al consumo fino a Dicembre 2012"
+  },
+  "ITTER107__ITF35_N2": {
+   "name": "Salerno:  partecipa alla rilevazione dei prezzi al consumo fino a Dicembre 2012Salerno: Dicembre 2010=100"
+  },
+  "ITTER107__ITF35_N3": {
+   "name": "Salerno:  partecipa alla rilevazione dei prezzi al consumo fino a Dicembre 2012Salerno: Dicembre 2015=100"
+  },
+  "ITTER107__ITF35_N4": {
+   "name": "Salerno: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2006 a Dicembre 2008Salerno: da Gennaio 2006 a Dicembre 2007: base Dicembre 2005 Da Gennaio 2008 a Dicembre 2008: base Dicembre 2007"
+  },
+  "ITTER107__ITF41_N1": {
+   "name": "Foggia: partecipa alla rilevazione dei prezzi al consumo fino a Dicembre 2007"
+  },
+  "ITTER107__ITF43_N1": {
+   "name": "Taranto:  partecipa alla rilevazione dei prezzi al consumo da Gennaio 2004 a Dicembre 2007Taranto:  da Gennaio 2004 a Dicembre 2007: base Dicembre 2003"
+  },
+  "ITTER107__ITF43_N2": {
+   "name": "Taranto:  partecipa alla rilevazione dei prezzi al consumo fino a dicembre 2007Taranto: da gennaio 1996 a dicembre 1999: base 1995 Da gennaio 2004 a dicembre 2007: base dicembre 2003"
+  },
+  "ITTER107__ITF44_N1": {
+   "name": "Brindisi: Dicembre 2010=100Brindisi: In data 23 novembre 2012, l'indice del mese di agosto 2011 è stato depubblicato. Per tale mese, l'indice non doveva essere diffuso a causa dell'incompletezza della rilevazione."
+  },
+  "ITTER107__ITF44_N2": {
+   "name": "Brindisi: Dicembre 2015=100Brindisi: In data 23 novembre 2012, l'indice del mese di agosto 2011 è stato depubblicato. Per tale mese, l'indice non doveva essere diffuso a causa dell'incompletezza della rilevazione."
+  },
+  "ITTER107__ITF52_N1": {
+   "name": "Matera:  partecipa alla rilevazione dei prezzi al consumo fino a Dicembre 2013"
+  },
+  "ITTER107__ITF52_N2": {
+   "name": "Matera: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2005Matera: base Dicembre 2004"
+  },
+  "ITTER107__ITF63_N1": {
+   "name": "Catanzaro: Dicembre 2010=100"
+  },
+  "ITTER107__ITF63_N2": {
+   "name": "Catanzaro: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2008Catanzaro: base Dicembre 2007"
+  },
+  "ITTER107__ITG11_N1": {
+   "name": "Trapani: Dicembre 2010=100Trapani: Pur essendo gli indici espressi in base dicembre 2010=100, sono resi disponibili specifici coefficienti di raccordo, ottenuti dividendo per 100, l'indice di dicembre 2010 espresso nella precedente base di riferimento"
+  },
+  "ITTER107__ITG11_N2": {
+   "name": "Trapani: Dicembre 2015=100Trapani: Pur essendo gli indici espressi in base dicembre 2015=100, sono resi disponibili specifici coefficienti di raccordo, ottenuti dividendo per 100, l'indice di dicembre 2010 espresso nella precedente base di riferimento"
+  },
+  "ITTER107__ITG13_N1": {
+   "name": "Messina: Dicembre 2010=100"
+  },
+  "ITTER107__ITG13_N2": {
+   "name": "Messina: partecipa alla rilevazione dei prezzi al consumo fino a dicembre 1998"
+  },
+  "ITTER107__ITG15_N1": {
+   "name": "Caltanissetta: partecipa alla rilevazione dei prezzi al consumo da Gennaio 2006Caltanissetta:  base Dicembre 2005"
+  },
+  "ITTER107__ITG17_N1": {
+   "name": "Catania: Dicembre 2010=100"
+  },
+  "ITTER107__ITG25_N1": {
+   "name": "Sassari: da gennaio 1996 a dicembre 2004: base 1995 Da gennaio 2006 a dicembre 2010: base dicembre 2005"
+  },
+  "ITTER107__ITG25_N2": {
+   "name": "Sassari: da Gennaio 1999 a Dicembre 2004: base Dicembre 1998 Da Gennaio 2006 a Dicembre 2010: base Dicembre 2005"
+  },
+  "MERCATO__T_N1": {
+   "name": "Il 30 dicembre 2016, alle ore 10:00, le serie storiche, relative al periodo 2000–2001, sono state sostituite."
+  },
+  "MISURA1__6_N1": {
+   "name": "La variazione percentuale tra l'indice di un mese e l'indice del mese immediatamente precedente è pari al loro rapporto, moltiplicato per 100, meno 100; il risultato finale è arrotondato a 1 decimale. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi).Comunicato stampa[(http://www.istat.it/it/prezzi).]"
+  },
+  "MISURA1__6_N2": {
+   "name": "La variazione percentuale tra l'indice di un mese e l'indice del mese immediatamente precedente è pari al loro rapporto, moltiplicato per 100, meno 100; il risultato finale è arrotondato a 1 decimale. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi).Comunicato stampa[http://www.istat.it/it/prezzi]"
+  },
+  "MISURA1__6_N3": {
+   "name": "Le variazioni percentuali congiunturale degli indici di gennaio 2011, con l'aggiornamento della base di riferimento all'anno 2010, sono calcolate utilizzando i coefficienti di raccordo con gli indici espressi nella base precedente. La base precedente è 1995=100 per i dati nazionali e Dicembre 1998=100 per i quelli sub–nazionali. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi).Comunicato stampa[http://www.istat.it/it/prezzi]"
+  },
+  "MISURA1__6_N4": {
+   "name": "Le variazioni percentuali congiunturale degli indici di gennaio 2016, con l'aggiornamento della base di riferimento all'anno 2015, sono calcolate utilizzando i coefficienti di raccordo con gli indici espressi nella base precedente. La base precedente è 2010=100. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi).Comunicato stampa[http://www.istat.it/it/prezzi]"
+  },
+  "MISURA1__7_N1": {
+   "name": "La variazione percentuale tra l'indice di un mese e l'indice del corrispondente mese dell'anno precedente è pari al loro rapporto, moltiplicato per 100, meno 100; il risultato finale è arrotondato a 1 decimale. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi).Comunicato stampa[(http://www.istat.it/it/prezzi).]"
+  },
+  "MISURA1__7_N2": {
+   "name": "La variazione percentuale tra l'indice di un mese e l'indice del corrispondente mese dell'anno precedente è pari al loro rapporto, moltiplicato per 100, meno 100; il risultato finale è arrotondato a 1 decimale. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi).Comunicato stampa[http://www.istat.it/it/prezzi]"
+  },
+  "MISURA1__7_N3": {
+   "name": "Le variazioni percentuali congiunturale degli indici di gennaio 2016, con l'aggiornamento della base di riferimento all'anno 2015, sono calcolate utilizzando i coefficienti di raccordo con gli indici espressi nella base precedente. La base precedente è 2010=100. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi).Comunicato stampa[http://www.istat.it/it/prezzi]"
+  },
+  "MISURA1__7_N4": {
+   "name": "Le variazioni percentuali tendenziali degli indici mensili dell'anno 2011, con l'aggiornamento della base di riferimento all'anno 2010, sono calcolate utilizzando i coefficienti di raccordo con gli indici espressi nella base precedente. La base precedente è 1995=100 per i dati nazionali e Dicembre 1998=100 per i quelli sub–nazionali. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi).Comunicato stampa[http://www.istat.it/it/prezzi]"
+  },
+  "MISURA1__7_N5": {
+   "name": "Le variazioni percentuali tendenziali degli indici mensili dell'anno 2016, con l'aggiornamento della base di riferimento all'anno 2015, sono calcolate utilizzando i coefficienti di raccordo con gli indici espressi nella base precedente. La base precedente è 2010=100. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi).Comunicato stampa[http://www.istat.it/it/prezzi]"
+  },
+  "MISURA1__8_N1": {
+   "name": "In data 11 aprile 2016, le variazioni percentuali medie annue dell'IPCA a tassazione costante in base 2015=100 sono state caricate nuovamente su I.Stat. Queste variazioni sono calcolate a partire dagli indici mensili slittati nella nuova base di riferimento (2015=100): le differenze rispetto a quelle disponibili prima dell'11 aprile sono esclusivamente dovute a ragioni di arrotondamento dei decimali degli indici mensili espressi nella nuova base e utilizzati per il calcolo.La variazione percentuale media annua dell'indice IPCA–TC è calcolata mediante il rapporto tra la somma degli indici mensili degli anni messi a confronto, per 100 meno 100; il risultato finale arrotondato a 1 decimale. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi).Comunicato stampa[(http://www.istat.it/it/prezzi).]"
+  },
+  "MISURA1__8_N2": {
+   "name": "In data 8 aprile 2016, le variazioni percentuali medie annue dell'IPCA in base 2015=100 sono state caricate nuovamente su I.Stat. Queste variazioni sono calcolate a partire dagli indici mensili slittati nella nuova base di riferimento (2015=100): le differenze rispetto a quelle disponibili prima dell'8 aprile sono esclusivamente dovute a ragioni di arrotondamento dei decimali degli indici mensili espressi nella nuova base e utilizzati per il calcolo.La variazione percentuale media annua dell'indice IPCA è calcolata mediante il rapporto tra la somma degli indici mensili degli anni messi a confronto, per 100 meno 100; il risultato finale arrotondato a 1 decimale. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi)Comunicato stampa[http://www.istat.it/it/prezzi]"
+  },
+  "MISURA1__8_N3": {
+   "name": "La variazione percentuale media annua dell'indice IPCA è calcolata mediante il rapporto tra la somma degli indici mensili degli anni messi a confronto, per 100 meno 100; il risultato finale arrotondato a 1 decimale. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi).Comunicato stampa[http://www.istat.it/it/prezzi]"
+  },
+  "MISURA1__8_N4": {
+   "name": "La variazione percentuale media annua dell'indice IPCA–TC è calcolata mediante il rapporto tra la somma degli indici mensili degli anni messi a confronto, per 100 meno 100; il risultato finale arrotondato a 1 decimale. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi).Comunicato stampa[(http://www.istat.it/it/prezzi).]"
+  },
+  "MISURA1__8_N5": {
+   "name": "La variazione percentuale media annua per il 2011, con l'aggiornamento della base di riferimento all'anno 2010 (base precedente 1995), sono calcolate utilizzando il corrispondente coefficiente di raccordo. Si veda la Nota metodologica allegata al Comunicato stampa (http://www.istat.it/it/prezzi)Comunicato stampa[http://www.istat.it/it/prezzi]"
+  },
+  "MISURA1__8_N6": {
+   "name": "Le variazioni percentuali tendenziali degli indici mensili dell'anno 2011, con l'aggiornamento della base di riferimento all'anno 2010, sono calcolate utilizzando i coefficienti di raccordo con gli indici espressi nella base precedente. La base precedente è 1995=100 per i dati nazionali e Dicembre 1998=100 per i quelli sub–nazionali. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi).Comunicato stampa[http://www.istat.it/it/prezzi]"
+  },
+  "MISURA1__8_N7": {
+   "name": "Le variazioni percentuali tendenziali degli indici mensili dell'anno 2016, con l'aggiornamento della base di riferimento all'anno 2015, sono calcolate utilizzando i coefficienti di raccordo con gli indici espressi nella base precedente. La base precedente è 2010=100. Si veda la Nota metodologica allegata al Comunicato stampa presente nell'area Prezzi del sito web dell'Istituto (http://www.istat.it/it/prezzi).Comunicato stampa[http://www.istat.it/it/prezzi]"
+  },
+  "TIPO_DATO2__42_N1": {
+   "name": "In data 8 aprile 2016, le variazioni percentuali medie annue dell'IPCA in base 2015=100 sono state caricate nuovamente su I.Stat. Queste variazioni sono calcolate a partire dagli indici mensili slittati nella nuova base di riferimento (2015=100): le differenze rispetto a quelle disponibili prima dell'8 aprile sono esclusivamente dovute a ragioni di arrotondamento dei decimali degli indici mensili espressi nella nuova base e utilizzati per il calcolo."
+  },
+  "TIPO_DATO2__58_N1": {
+   "name": "In data 11 aprile 2016, le variazioni percentuali medie annue dell'IPCA a tassazione costante in base 2015=100 sono state caricate nuovamente su I.Stat. Queste variazioni sono calcolate a partire dagli indici mensili slittati nella nuova base di riferimento (2015=100): le differenze rispetto a quelle disponibili prima dell'11 aprile sono esclusivamente dovute a ragioni di arrotondamento dei decimali degli indici mensili espressi nella nuova base e utilizzati per il calcolo."
+  },
+  "TIPO_DATO7__CONS_CST_N1": {
+   "name": "indice del costo di costruzione di un fabbricato residenziale – dati mensili – base 2005=100: numero indice che misura la variazione nel tempo del costo di costruzione di un fabbricato residenziale"
+  },
+  "TIPO_DATO7__CONS_CST1_N1": {
+   "name": "indice del costo di costruzione di un fabbricato residenziale – dati mensili – base 2010=100: numero indice che misura la variazione nel tempo del costo di costruzione di un fabbricato residenziale"
+  },
+  "TIPO_DATO7__CONS_CST2_N1": {
+   "name": "indice del costo di costruzione di un fabbricato residenziale – dati mensili – base 2015=100: numero indice che misura la variazione nel tempo del costo di costruzione di un fabbricato residenziale A partire dai dati del mese di gennaio 2019 si continua il rilascio dell'indice generale; l'informazione a livello di gruppo di costo non è più diffusa"
+  },
+  "TIPO_DATO7__CONS_CSTROAD_N1": {
+   "name": "Indice del costo di costruzione di un tronco stradale con tratto in galleria:  numero indice che misura la variazione nel tempo del costo di costruzione di un tronco stradale con tratto in galleria"
+  },
+  "TIPO_DATO7__CONS_CSTROAD1_N1": {
+   "name": "Indice del costo di costruzione di un tronco stradale senza tratto in galleria:numero indice che misura la variazione nel tempo del costo di costruzione di un tronco stradale senza tratto in galleria"
+  },
+  "TIPO_DATO7__CONS_CSTROAD10_N1": {
+   "name": "Indice del costo di costruzione di un tronco stradale senza tratto in galleria:numero indice che misura la variazione nel tempo del costo di costruzione di un tronco stradale senza tratto in galleria"
+  },
+  "TIPO_DATO7__CONS_CSTROAD11_N1": {
+   "name": "Indice del costo di costruzione di una strada in trincea: numero indice che misura la variazione nel tempo del costo di costruzione di una strada in trincea"
+  },
+  "TIPO_DATO7__CONS_CSTROAD12_N1": {
+   "name": "Indice del costo di costruzione di una strada in rilevato:numero indice che misura la variazione nel tempo del costo di costruzione di una strada in rilevato"
+  },
+  "TIPO_DATO7__CONS_CSTROAD13_N1": {
+   "name": "Indice del costo di costruzione di un viadotto:numero indice che misura la variazione nel tempo del costo di costruzione di un viadotto"
+  },
+  "TIPO_DATO7__CONS_CSTROAD14_N1": {
+   "name": "Indice del costo di costruzione di opere di imbocco:numero indice che misura la variazione nel tempo del costo di costruzione di opere di imbocco"
+  },
+  "TIPO_DATO7__CONS_CSTROAD15_N1": {
+   "name": "Indice del costo di costruzione di una galleria tipo 1 (in condizioni normali):numero indice che misura la variazione nel tempo del costo di costruzione di una galleria tipo 1"
+  },
+  "TIPO_DATO7__CONS_CSTROAD16_N1": {
+   "name": "Indice del costo di costruzione di una galleria tipo 2 (in condizioni buone):numero indice che misura la variazione nel tempo del costo di costruzione di una galleria tipo 2 (in condizioni buone)"
+  },
+  "TIPO_DATO7__CONS_CSTROAD17_N1": {
+   "name": "Indice del costo di costruzione di una galleria tipo 3 (in condizioni difficili):numero indice che misura la variazione nel tempo del costo di costruzione di una galleria tipo 3 (in condizioni difficili)"
+  },
+  "TIPO_DATO7__CONS_CSTROAD2_N1": {
+   "name": "Indice del costo di costruzione di una strada in trincea: numero indice che misura la variazione nel tempo del costo di costruzione di una strada in trincea"
+  },
+  "TIPO_DATO7__CONS_CSTROAD3_N1": {
+   "name": "Indice del costo di costruzione di una strada in rilevato:numero indice che misura la variazione nel tempo del costo di costruzione di una strada in rilevato"
+  },
+  "TIPO_DATO7__CONS_CSTROAD4_N1": {
+   "name": "Indice del costo di costruzione di un viadotto:numero indice che misura la variazione nel tempo del costo di costruzione di un viadotto"
+  },
+  "TIPO_DATO7__CONS_CSTROAD5_N1": {
+   "name": "Indice del costo di costruzione di opere di imbocco:numero indice che misura la variazione nel tempo del costo di costruzione di opere di imbocco"
+  },
+  "TIPO_DATO7__CONS_CSTROAD6_N1": {
+   "name": "Indice del costo di costruzione di una galleria tipo 1 (in condizioni normali):numero indice che misura la variazione nel tempo del costo di costruzione di una galleria tipo 1"
+  },
+  "TIPO_DATO7__CONS_CSTROAD7_N1": {
+   "name": "Indice del costo di costruzione di una galleria tipo 2 (in condizioni buone):numero indice che misura la variazione nel tempo del costo di costruzione di una galleria tipo 2 (in condizioni buone)"
+  },
+  "TIPO_DATO7__CONS_CSTROAD8_N1": {
+   "name": "Indice del costo di costruzione di una galleria tipo 3 (in condizioni difficili):numero indice che misura la variazione nel tempo del costo di costruzione di una galleria tipo 3 (in condizioni difficili)"
+  },
+  "TIPO_DATO7__CONS_CSTROAD9_N1": {
+   "name": "Indice del costo di costruzione di un tronco stradale con tratto in galleria:  numero indice che misura la variazione nel tempo del costo di costruzione di un tronco stradale con tratto in galleria  A partire dai dati del mese di gennaio 2019 si continua il rilascio dell'indice generale; l'informazione a livello di gruppo di costo non è più diffusa"
+  },
+  "TIPO_DATO7__IND_IMPPRIC_N1": {
+   "name": "Indice dei prezzi all’importazione  – dati mensili – base 2015=100: Numero indice che misura le variazioni nel tempo dei prezzi dei prodotti industriali acquistati sul mercato estero, area euro e area non euro, dalle imprese industriali e commerciali residenti in Italia."
+  },
+  "TIPO_DATO7__IND_PRIC_N1": {
+   "name": "indice dei prezzi alla produzione dei prodotti industriali – dati mensili – base 2005=100: numero indice che misura le variazioni nel tempo dei prezzi dei prodotti fabbricati dalle imprese industriali residenti in Italia e venduti direttamente sul mercato italiano ed estero"
+  },
+  "TIPO_DATO7__IND_PRIC1_N1": {
+   "name": "indice dei prezzi alla produzione dei prodotti industriali – dati mensili – base 2010=100: numero indice che misura le variazioni nel tempo dei prezzi dei prodotti fabbricati dalle imprese industriali residenti in Italia e venduti direttamente sul mercato italiano ed estero"
+  },
+  "TIPO_DATO7__IND_PRIC2_N1": {
+   "name": "Indice dei prezzi alla produzione dell'industria – dati mensili – base 2015=100: numero indice che misura le variazioni nel tempo dei prezzi dei prodotti fabbricati dalle imprese industriali residenti in Italia e venduti direttamente sul mercato italiano ed estero."
+  },
+  "TIPO_DATO7__SERV_PRIC_N1": {
+   "name": "indice dei prezzi alla produzione dei servizi – dati trimestrali – base 2006=100: numero indice che misura l'evoluzione trimestrale dei prezzi dei servizi venduti da imprese residenti in Italia ad altre imprese e alla Pubblica Amministrazione"
+  },
+  "TIPO_DATO7__SERV_PRIC1_N1": {
+   "name": "indice dei prezzi alla produzione dei servizi – dati trimestrali – base 2010=100: numero indice che misura l'evoluzione trimestrale dei prezzi dei servizi venduti da imprese residenti in Italia ad altre imprese e alla Pubblica Amministrazione"
+  },
+  "TIPO_DATO7__CONS_CST2_2021_N1": {
+   "name": "indice del costo di costruzione di un fabbricato residenziale - dati mensili - base 2021=100: numero indice che misura la variazione nel tempo del costo di costruzione di un fabbricato residenziale"
+  },
+  "TIPO_DATO7__CONS_CST_CAP_2021_N1": {
+   "name": "indice del costo di costruzione di un capannone industriale - dati mensili - base 2021=100: numero indice che misura la variazione nel tempo del costo di costruzione di un capannone industriale"
+  },
+  "TIPO_DATO7__CONS_PRIC_2021_N1": {
+   "name": "Indici dei prezzi alla produzione delle costruzioni - dati mensili - Base 2021=100"
+  },
+  "TIPO_DATO7__IND_PRIC_2021_N1": {
+   "name": "indice dei prezzi alla produzione dell'industria - dati mensili - base 2021=100: numero indice che misura le variazioni nel tempo dei prezzi dei prodotti fabbricati dalle imprese industriali residenti in Italia e venduti direttamente sul mercato italiano ed estero"
+  }
+ }
+}

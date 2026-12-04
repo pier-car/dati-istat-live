@@ -1,9 +1,9 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 
-// SITE e BASE arrivano dal workflow di GitHub Pages (actions/configure-pages);
-// in locale il sito gira alla radice.
-const site = process.env.SITE_URL || "http://localhost:4321";
+// URL pubblico: SITE_URL esplicito, altrimenti quello fornito da Vercel; in locale localhost.
+const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
+const site = process.env.SITE_URL || (vercel ? `https://${vercel}` : "http://localhost:4321");
 const base = process.env.BASE_PATH || "/";
 
 export default defineConfig({

@@ -1,0 +1,2642 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:25:59Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_ISO/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Classificazione geopolitica",
+ "codes": {
+  "GEO": {
+   "name": "Geopolitical entity (declaring)"
+  },
+  "1": {
+   "name": "European Economic Area (EEA) and European Free Trade Association (EFTA)"
+  },
+  "2": {
+   "name": "Candidate countries"
+  },
+  "3": {
+   "name": "Remaining European countries"
+  },
+  "4": {
+   "name": "Other entities/aggregates"
+  },
+  "ALL": {
+   "name": "tutte le voci"
+  },
+  "WORLD": {
+   "name": "Mondo",
+   "parent": "ALL"
+  },
+  "WRL_X_ITA": {
+   "name": "Paesi esteri",
+   "parent": "WORLD"
+  },
+  "WRL_X_REP": {
+   "name": "Totale mondo eccetto Paese dichiarante",
+   "parent": "WORLD"
+  },
+  "EUR": {
+   "name": "Europa",
+   "parent": "WORLD"
+  },
+  "AL": {
+   "name": "Albania",
+   "parent": "EUR"
+  },
+  "AD": {
+   "name": "Andorra",
+   "parent": "EUR"
+  },
+  "AT": {
+   "name": "Austria",
+   "parent": "EUR"
+  },
+  "BE": {
+   "name": "Belgio",
+   "parent": "EUR"
+  },
+  "X2": {
+   "name": "Belgio e Lussemburgo",
+   "parent": "EUR"
+  },
+  "BY": {
+   "name": "Bielorussia",
+   "parent": "EUR"
+  },
+  "BA": {
+   "name": "Bosnia-Erzegovina",
+   "parent": "EUR"
+  },
+  "BG": {
+   "name": "Bulgaria",
+   "parent": "EUR"
+  },
+  "CZ": {
+   "name": "Ceca, Repubblica",
+   "parent": "EUR"
+  },
+  "X62": {
+   "name": "Cecoslovacchia",
+   "parent": "EUR"
+  },
+  "CY": {
+   "name": "Cipro",
+   "parent": "EUR"
+  },
+  "HR": {
+   "name": "Croazia",
+   "parent": "EUR"
+  },
+  "DK": {
+   "name": "Danimarca",
+   "parent": "EUR"
+  },
+  "EE": {
+   "name": "Estonia",
+   "parent": "EUR"
+  },
+  "FO": {
+   "name": "Faroe",
+   "parent": "EUR"
+  },
+  "FI": {
+   "name": "Finlandia",
+   "parent": "EUR"
+  },
+  "AX": {
+   "name": "Aland, Isole",
+   "parent": "FI"
+  },
+  "RS_ME": {
+   "name": "Ex Serbia e Montenegro (prima del 2006) / Totale componenti di ex Serbia e Montenegro",
+   "parent": "EUR"
+  },
+  "FR": {
+   "name": "Francia",
+   "parent": "EUR"
+  },
+  "FRA": {
+   "name": "Dipartimenti d'oltremare (FR)",
+   "parent": "EUR"
+  },
+  "GP": {
+   "name": "Guadalupa",
+   "parent": "FRA"
+  },
+  "GF": {
+   "name": "Guiana Francese",
+   "parent": "FRA"
+  },
+  "MQ": {
+   "name": "Martinica",
+   "parent": "FRA"
+  },
+  "RE": {
+   "name": "Riunione",
+   "parent": "FRA"
+  },
+  "DE": {
+   "name": "Germania",
+   "parent": "EUR"
+  },
+  "GI": {
+   "name": "Gibilterra",
+   "parent": "EUR"
+  },
+  "GR": {
+   "name": "Grecia",
+   "parent": "EUR"
+  },
+  "GG": {
+   "name": "Guernsey",
+   "parent": "EUR"
+  },
+  "GG_JE": {
+   "name": "Guernsey e Jersey (isole del Canale)",
+   "parent": "EUR"
+  },
+  "IE": {
+   "name": "Irlanda",
+   "parent": "EUR"
+  },
+  "IS": {
+   "name": "Islanda",
+   "parent": "EUR"
+  },
+  "IT": {
+   "name": "Italia",
+   "parent": "EUR"
+  },
+  "IT_CAP": {
+   "name": "Roma",
+   "parent": "IT"
+  },
+  "ITCD": {
+   "name": "Nord",
+   "parent": "IT"
+  },
+  "ITC-E": {
+   "name": "Nord-Ovest, Nord-Est, Centro (IT)",
+   "parent": "IT"
+  },
+  "ITC": {
+   "name": "Nord-Ovest",
+   "parent": "IT"
+  },
+  "ITC1": {
+   "name": "Piemonte",
+   "parent": "ITC"
+  },
+  "ITC2": {
+   "name": "Valle d'Aosta / Vallée d'Aoste",
+   "parent": "ITC"
+  },
+  "ITC3": {
+   "name": "Liguria",
+   "parent": "ITC"
+  },
+  "ITC4": {
+   "name": "Lombardia",
+   "parent": "ITC"
+  },
+  "ITD": {
+   "name": "Nord-Est",
+   "parent": "IT"
+  },
+  "ITDA": {
+   "name": "Trentino Alto Adige",
+   "parent": "ITD"
+  },
+  "ITD1_D2": {
+   "name": "Province Autonome Bolzano/Bozen and Trento",
+   "parent": "ITDA"
+  },
+  "ITD1": {
+   "name": "Provincia Autonoma Bolzano / Bozen",
+   "parent": "ITD1_D2"
+  },
+  "ITD2": {
+   "name": "Provincia Autonoma Trento",
+   "parent": "ITD1_D2"
+  },
+  "ITD3": {
+   "name": "Veneto",
+   "parent": "ITD"
+  },
+  "ITD4": {
+   "name": "Friuli-Venezia Giulia",
+   "parent": "ITD"
+  },
+  "ITD5": {
+   "name": "Emilia-Romagna",
+   "parent": "ITD"
+  },
+  "ITE": {
+   "name": "Centro (IT)",
+   "parent": "IT"
+  },
+  "ITE1": {
+   "name": "Toscana",
+   "parent": "ITE"
+  },
+  "ITE2": {
+   "name": "Umbria",
+   "parent": "ITE"
+  },
+  "ITE3": {
+   "name": "Marche",
+   "parent": "ITE"
+  },
+  "ITE4": {
+   "name": "Lazio",
+   "parent": "ITE"
+  },
+  "ITF_G": {
+   "name": "Sud, Isole",
+   "parent": "IT"
+  },
+  "ITF": {
+   "name": "Sud",
+   "parent": "IT"
+  },
+  "ITF1": {
+   "name": "Abruzzo",
+   "parent": "ITF"
+  },
+  "ITF2": {
+   "name": "Molise",
+   "parent": "ITF"
+  },
+  "ITF3": {
+   "name": "Campania",
+   "parent": "ITF"
+  },
+  "ITF4": {
+   "name": "Puglia",
+   "parent": "ITF"
+  },
+  "ITF5": {
+   "name": "Basilicata",
+   "parent": "ITF"
+  },
+  "ITF6": {
+   "name": "Calabria",
+   "parent": "ITF"
+  },
+  "ITG": {
+   "name": "Isole",
+   "parent": "IT"
+  },
+  "ITG1": {
+   "name": "Sicilia",
+   "parent": "ITG"
+  },
+  "ITG2": {
+   "name": "Sardegna",
+   "parent": "ITG"
+  },
+  "ITNI": {
+   "name": "Regione non indicata",
+   "parent": "IT"
+  },
+  "IT_NAL": {
+   "name": "Italy, not allocated",
+   "parent": "IT"
+  },
+  "ITX": {
+   "name": "Not regionalised NUTS 1",
+   "parent": "IT"
+  },
+  "ITXX": {
+   "name": "Not regionalised NUTS 2",
+   "parent": "ITX"
+  },
+  "ITZ": {
+   "name": "Extra-Regio NUTS 1",
+   "parent": "IT"
+  },
+  "ITZZ": {
+   "name": "Extra-Regio NUTS 2",
+   "parent": "ITZ"
+  },
+  "JE": {
+   "name": "Jersey",
+   "parent": "EUR"
+  },
+  "X95": {
+   "name": "Kosovo",
+   "parent": "EUR"
+  },
+  "XK": {
+   "name": "Kosovo (sotto la Risoluzione del Consiglio di Sicurezza delle Nazioni Unite 1244/99)",
+   "parent": "EUR"
+  },
+  "LV": {
+   "name": "Lettonia",
+   "parent": "EUR"
+  },
+  "X_RNC_LV": {
+   "name": "Riconosciuti non-cittadini (Lettonia)",
+   "parent": "EUR"
+  },
+  "LI": {
+   "name": "Liechtenstein",
+   "parent": "EUR"
+  },
+  "LT": {
+   "name": "Lituania",
+   "parent": "EUR"
+  },
+  "LU": {
+   "name": "Lussemburgo",
+   "parent": "EUR"
+  },
+  "MK": {
+   "name": "Macedonia, Ex Repubblica Jugoslava di",
+   "parent": "EUR"
+  },
+  "MT": {
+   "name": "Malta",
+   "parent": "EUR"
+  },
+  "IM": {
+   "name": "Man, Isola di",
+   "parent": "EUR"
+  },
+  "MD": {
+   "name": "Moldova",
+   "parent": "EUR"
+  },
+  "MC": {
+   "name": "Monaco",
+   "parent": "EUR"
+  },
+  "ME": {
+   "name": "Montenegro",
+   "parent": "EUR"
+  },
+  "NO": {
+   "name": "Norvegia",
+   "parent": "EUR"
+  },
+  "NL": {
+   "name": "Paesi Bassi",
+   "parent": "EUR"
+  },
+  "PL": {
+   "name": "Polonia",
+   "parent": "EUR"
+  },
+  "PT": {
+   "name": "Portogallo",
+   "parent": "EUR"
+  },
+  "UK": {
+   "name": "Regno unito",
+   "parent": "EUR"
+  },
+  "RO": {
+   "name": "Romania",
+   "parent": "EUR"
+  },
+  "RU": {
+   "name": "Russia",
+   "parent": "EUR"
+  },
+  "SM": {
+   "name": "San Marino",
+   "parent": "EUR"
+  },
+  "VA": {
+   "name": "Santa Sede (Stato della Città del Vaticano)",
+   "parent": "EUR"
+  },
+  "X94": {
+   "name": "Serbia e Montenegro",
+   "parent": "EUR"
+  },
+  "RS": {
+   "name": "Serbia, Repubblica di",
+   "parent": "EUR"
+  },
+  "X94_95": {
+   "name": "Serbia/Kosovo/Montenegro",
+   "parent": "EUR"
+  },
+  "SK": {
+   "name": "Slovacchia",
+   "parent": "EUR"
+  },
+  "SI": {
+   "name": "Slovenia",
+   "parent": "EUR"
+  },
+  "ES": {
+   "name": "Spagna",
+   "parent": "EUR"
+  },
+  "X20": {
+   "name": "Canarie, Isole",
+   "parent": "EUR"
+  },
+  "SJ": {
+   "name": "Svalbard (arcipelago delle)",
+   "parent": "EUR"
+  },
+  "SE": {
+   "name": "Svezia",
+   "parent": "EUR"
+  },
+  "CH": {
+   "name": "Svizzera",
+   "parent": "EUR"
+  },
+  "CH_LI": {
+   "name": "Switzerland and Liechtenstein",
+   "parent": "EUR"
+  },
+  "TR": {
+   "name": "Turchia",
+   "parent": "EUR"
+  },
+  "UA": {
+   "name": "Ucraina",
+   "parent": "EUR"
+  },
+  "HU": {
+   "name": "Ungheria",
+   "parent": "EUR"
+  },
+  "CZ_SK": {
+   "name": "Ex-Cecoslovacchia (prima del 1992) / Totale componenti dell'ex-Cecoslovacchia",
+   "parent": "EUR"
+  },
+  "EX_YU": {
+   "name": "Ex-Yugoslavia (prima del 1992) / Componenti totali dell'ex-Repubblica di Yugoslavia",
+   "parent": "EUR"
+  },
+  "X90": {
+   "name": "Iugoslavia",
+   "parent": "EUR"
+  },
+  "EX_YU_OTH": {
+   "name": "Altri Paesi dell'ex-Yugoslavia (prima del 1992)",
+   "parent": "EUR"
+  },
+  "EX_SU": {
+   "name": "Unione Sovietica",
+   "parent": "EUR"
+  },
+  "EX_SU_EUR": {
+   "name": "Repubbliche europee dell'ex Unione Sovietica",
+   "parent": "EUR"
+  },
+  "EX_SU_OTH": {
+   "name": "Other countries of former Soviet Union (before 1991)",
+   "parent": "EUR"
+  },
+  "EU": {
+   "name": "Unione europea",
+   "parent": "EUR"
+  },
+  "EU28": {
+   "name": "Unione europea (28 paesi)",
+   "parent": "EU"
+  },
+  "EU27": {
+   "name": "Unione europea (27 paesi)",
+   "parent": "EU"
+  },
+  "EU25": {
+   "name": "Unione europea (25 paesi)",
+   "parent": "EU"
+  },
+  "EU15": {
+   "name": "Unione europea (15 paesi)",
+   "parent": "EU"
+  },
+  "NMS13": {
+   "name": "New Member States (13 countries)",
+   "parent": "EU"
+  },
+  "NMS12": {
+   "name": "New Member States (12 countries)",
+   "parent": "EU"
+  },
+  "NMS2": {
+   "name": "New Member States (2 countries)",
+   "parent": "EU"
+  },
+  "NMS10": {
+   "name": "New Member States (10 countries)",
+   "parent": "EU"
+  },
+  "EU12": {
+   "name": "European Community (12 countries, including former GDR)",
+   "parent": "EU"
+  },
+  "EU10": {
+   "name": "European Community (10 countries)",
+   "parent": "EU"
+  },
+  "EU9": {
+   "name": "European Community (9 countries)",
+   "parent": "EU"
+  },
+  "EU6": {
+   "name": "European Community (6 founder countries)",
+   "parent": "EU"
+  },
+  "EA": {
+   "name": "Area euro",
+   "parent": "EU"
+  },
+  "EA19": {
+   "name": "Uem19",
+   "parent": "EA"
+  },
+  "EA18": {
+   "name": "Uem18",
+   "parent": "EA"
+  },
+  "EA17": {
+   "name": "Uem17",
+   "parent": "EA"
+  },
+  "EA16": {
+   "name": "Uem16",
+   "parent": "EA"
+  },
+  "EA15": {
+   "name": "Euro area (15 countries)",
+   "parent": "EA"
+  },
+  "EA13": {
+   "name": "Euro area (13 countries)",
+   "parent": "EA"
+  },
+  "EA12": {
+   "name": "Euro area (12 countries)",
+   "parent": "EA"
+  },
+  "EA11": {
+   "name": "Euro area (11 countries)",
+   "parent": "EA"
+  },
+  "UK_OCT": {
+   "name": "British overseas countries and territories",
+   "parent": "EU"
+  },
+  "BLEU": {
+   "name": "Belgo-Luxembourg Economic Union",
+   "parent": "EU"
+  },
+  "BNL": {
+   "name": "Benelux Countries",
+   "parent": "EU"
+  },
+  "BAL": {
+   "name": "Baltic countries",
+   "parent": "EU"
+  },
+  "EU27_NEA17": {
+   "name": "EU-27 countries not in EA17 (10 countries)",
+   "parent": "EU"
+  },
+  "NMS_NEA17": {
+   "name": "New Member States not in EA17 (8 countries)",
+   "parent": "EU"
+  },
+  "EU27_NEA16": {
+   "name": "EU-27 countries not in EA16 (11 countries)",
+   "parent": "EU"
+  },
+  "NMS_NEA16": {
+   "name": "New Member States not in EA16 (8 countries)",
+   "parent": "EU"
+  },
+  "EU27_NEA15": {
+   "name": "EU-27 countries not in EA15 (12 countries)",
+   "parent": "EU"
+  },
+  "EU27_NEA13": {
+   "name": "EU-27 countries not in EA13 (14 countries)",
+   "parent": "EU"
+  },
+  "EU25_NEA12": {
+   "name": "EU-25 countries not in EA12 (13 countries)",
+   "parent": "EU"
+  },
+  "EU_OTH": {
+   "name": "Altri Paesi Ue",
+   "parent": "EU"
+  },
+  "EU28_OTH": {
+   "name": "Altri Paesi Ue 28 (aggregato che cambia in base al contesto)",
+   "parent": "EU"
+  },
+  "EU27_OTH": {
+   "name": "Altri Paesi Ue 27 (aggregato che cambia in base al contesto)",
+   "parent": "EU"
+  },
+  "EU25_OTH": {
+   "name": "Altri Paesi Ue 25",
+   "parent": "EU"
+  },
+  "EU15_OTH": {
+   "name": "Altri Paesi Ue 15",
+   "parent": "EU"
+  },
+  "INT_EU": {
+   "name": "Intra-EU",
+   "parent": "EU"
+  },
+  "INT_EU28": {
+   "name": "Intra-EU-28",
+   "parent": "INT_EU"
+  },
+  "INT_EU27": {
+   "name": "Intra-EU-27",
+   "parent": "INT_EU"
+  },
+  "INT_EU25": {
+   "name": "Intra-EU-25",
+   "parent": "INT_EU"
+  },
+  "INT_EU15": {
+   "name": "Intra-EU-15",
+   "parent": "INT_EU"
+  },
+  "INT_NMS10": {
+   "name": "Intra-New Member States (10 countries)",
+   "parent": "INT_EU"
+  },
+  "INT_NMS12": {
+   "name": "Intra-New Member States (12 countries)",
+   "parent": "INT_EU"
+  },
+  "INT_EU_NAL": {
+   "name": "Intra-EU, not allocated",
+   "parent": "INT_EU"
+  },
+  "INT_EU28_NAL": {
+   "name": "Intra-EU-28, not allocated",
+   "parent": "INT_EU"
+  },
+  "INT_EU27_NAL": {
+   "name": "Intra-EU-27, not allocated",
+   "parent": "INT_EU"
+  },
+  "INT_EU25_NAL": {
+   "name": "Intra-EU-25, not allocated",
+   "parent": "INT_EU"
+  },
+  "INT_EU15_NAL": {
+   "name": "Intra-EU-15, not allocated",
+   "parent": "INT_EU"
+  },
+  "EU_FOR": {
+   "name": "Paesi Ue eccetto Italia",
+   "parent": "EU"
+  },
+  "EU28_FOR": {
+   "name": "Paesi Ue 28 eccetto Italia",
+   "parent": "EU_FOR"
+  },
+  "EU27_FOR": {
+   "name": "Paesi Ue 27 eccetto Italia",
+   "parent": "EU_FOR"
+  },
+  "EU25_FOR": {
+   "name": "Paesi Ue 25 eccetto Italia",
+   "parent": "EU_FOR"
+  },
+  "EU15_FOR": {
+   "name": "Paesi Ue 15 eccetto Italia",
+   "parent": "EU_FOR"
+  },
+  "EU12_FOR": {
+   "name": "EU12-countries except declaring country",
+   "parent": "EU_FOR"
+  },
+  "X_EEA_EFTA": {
+   "name": "European Economic Area (EEA) and European Free Trade Association (EFTA)",
+   "parent": "EUR"
+  },
+  "EEA": {
+   "name": "European Economic Area",
+   "parent": "X_EEA_EFTA"
+  },
+  "EEA31": {
+   "name": "European Economic Area (EU-28 plus IS, LI, NO)",
+   "parent": "EEA"
+  },
+  "EEA30": {
+   "name": "European Economic Area (EU-27 plus IS, LI, NO)",
+   "parent": "EEA"
+  },
+  "EEA28": {
+   "name": "European Economic Area (EU-25 plus IS, LI, NO)",
+   "parent": "EEA"
+  },
+  "EEA18": {
+   "name": "European Economic Area (EU-15 plus IS, LI, NO)",
+   "parent": "EEA"
+  },
+  "EEA_X_LI": {
+   "name": "European Economic Area except Liechtenstein",
+   "parent": "EEA"
+  },
+  "EEA_NEU": {
+   "name": "European Economic Area countries except the EU-countries",
+   "parent": "EEA"
+  },
+  "EEA18_OTH": {
+   "name": "Other European Economic Area countries (18 countries)",
+   "parent": "EEA"
+  },
+  "EEA_FOR": {
+   "name": "EEA-countries except declaring country",
+   "parent": "EEA"
+  },
+  "EFTA": {
+   "name": "European Free Trade Association",
+   "parent": "X_EEA_EFTA"
+  },
+  "EFTA7": {
+   "name": "European Free Trade Association (7 countries)",
+   "parent": "EFTA"
+  },
+  "EFTA_OTH": {
+   "name": "Other European Free Trade Association countries",
+   "parent": "EFTA"
+  },
+  "X_CC": {
+   "name": "Paesi candidati",
+   "parent": "EUR"
+  },
+  "CC5_15": {
+   "name": "Candidate countries from 2015 (5 countries)",
+   "parent": "X_CC"
+  },
+  "CC5_10": {
+   "name": "Candidate countries from 2010 (5 countries)",
+   "parent": "X_CC"
+  },
+  "CC4_10": {
+   "name": "Candidate countries from 2010 (4 countries)",
+   "parent": "X_CC"
+  },
+  "CC3_07": {
+   "name": "Candidate countries in 2007 (3 countries)",
+   "parent": "X_CC"
+  },
+  "CC5_06": {
+   "name": "Candidate countries in 2006 (5 countries)",
+   "parent": "X_CC"
+  },
+  "CC4_05": {
+   "name": "Candidate countries in 2005 (4 countries)",
+   "parent": "X_CC"
+  },
+  "EUR_C_E": {
+   "name": "Europa centro-orientale",
+   "parent": "EUR"
+  },
+  "EUR_C_E_07": {
+   "name": "Central and Eastern Europe except new Member States from 2007",
+   "parent": "EUR_C_E"
+  },
+  "EUR_C_E_04": {
+   "name": "Central and Eastern Europe except new Member States from 2004",
+   "parent": "EUR_C_E"
+  },
+  "EUR_C_E_OTH": {
+   "name": "Other Central and Eastern European countries",
+   "parent": "EUR"
+  },
+  "WBC": {
+   "name": "WBC - Western Balkan Countries (aggregate changing according to the context)",
+   "parent": "EUR"
+  },
+  "CEEC": {
+   "name": "Central and Eastern European countries except European former CIS Republics (aggregate changing according to the context)",
+   "parent": "EUR"
+  },
+  "NCL": {
+   "name": "Not classifiable according to current borders",
+   "parent": "EUR"
+  },
+  "NCL_OTH": {
+   "name": "Other entity not classifiable",
+   "parent": "EUR"
+  },
+  "EXT": {
+   "name": "Countries other than EU-27, EFTA and Candidate countries",
+   "parent": "EUR"
+  },
+  "HDC_EXT": {
+   "name": "Highly developed countries (other than EU-27, EFTA and Candidate countries)",
+   "parent": "EUR"
+  },
+  "MDC_EXT": {
+   "name": "Medium developed countries (other than EU-27, EFTA and Candidate countries)",
+   "parent": "EUR"
+  },
+  "LDC_EXT": {
+   "name": "Less developed countries (other than EU-27, EFTA and Candidate countries)",
+   "parent": "EUR"
+  },
+  "EXT_EU": {
+   "name": "Extra Ue",
+   "parent": "EUR"
+  },
+  "EXT_EU28": {
+   "name": "Extra Ue 28",
+   "parent": "EXT_EU"
+  },
+  "EXT_EU27": {
+   "name": "Extra Ue 27",
+   "parent": "EXT_EU"
+  },
+  "EXT_EU25": {
+   "name": "Extra Ue 25",
+   "parent": "EXT_EU"
+  },
+  "EXT_EU15": {
+   "name": "Extra Ue 15",
+   "parent": "EXT_EU"
+  },
+  "EXT_EU12": {
+   "name": "Extra Ue 12",
+   "parent": "EXT_EU"
+  },
+  "EXT_EA": {
+   "name": "Extra-Euro area",
+   "parent": "EUR"
+  },
+  "EXT_EA19": {
+   "name": "Extra-Euro area-19",
+   "parent": "EXT_EA"
+  },
+  "EXT_EA18": {
+   "name": "Extra-Euro area-18",
+   "parent": "EXT_EA"
+  },
+  "EXT_EA17": {
+   "name": "Extra-Euro area-17",
+   "parent": "EXT_EA"
+  },
+  "EXT_EA16": {
+   "name": "Extra-Euro area-16",
+   "parent": "EXT_EA"
+  },
+  "EXT_EA15": {
+   "name": "Extra-Euro area-15",
+   "parent": "EXT_EA"
+  },
+  "EXT_EA13": {
+   "name": "Extra-Euro area-13",
+   "parent": "EXT_EA"
+  },
+  "EXT_EA12": {
+   "name": "Extra-Euro area-12",
+   "parent": "EXT_EA"
+  },
+  "EXT_EA11": {
+   "name": "Extra-Euro area-11",
+   "parent": "EXT_EA"
+  },
+  "EXT_EU_NAL": {
+   "name": "Extra-EU, not allocated",
+   "parent": "EUR"
+  },
+  "EXT_EU28_NAL": {
+   "name": "Extra-EU-28, not allocated",
+   "parent": "EXT_EU_NAL"
+  },
+  "EXT_EU27_NAL": {
+   "name": "Extra-EU-27, not allocated",
+   "parent": "EXT_EU_NAL"
+  },
+  "EXT_EU25_NAL": {
+   "name": "Extra EU-25, not allocated",
+   "parent": "EXT_EU_NAL"
+  },
+  "EXT_EU15_NAL": {
+   "name": "Extra-EU-15, not allocated",
+   "parent": "EXT_EU_NAL"
+  },
+  "NEU": {
+   "name": "Paesi non Ue",
+   "parent": "EUR"
+  },
+  "NEU_HDI_H": {
+   "name": "Non-EU countries with high Human Development Index (HDI)",
+   "parent": "EUR"
+  },
+  "NEU_HDI_M": {
+   "name": "Non-EU countries with medium Human Development Index (HDI)",
+   "parent": "EUR"
+  },
+  "NEU_HDI_L": {
+   "name": "Non-EU countries with low Human Development Index (HDI)",
+   "parent": "EUR"
+  },
+  "NEU28_FOR": {
+   "name": "Non EU28-countries nor declaring country",
+   "parent": "EUR"
+  },
+  "NEU27_FOR": {
+   "name": "Non EU27-countries nor declaring country",
+   "parent": "EUR"
+  },
+  "EUR_NEU": {
+   "name": "Paesi europei non Ue",
+   "parent": "EUR"
+  },
+  "XEUR_NEU_OTH": {
+   "name": "Altri paesi europei non Ue (aggregato che cambia in base al contesto)",
+   "parent": "EUR_NEU"
+  },
+  "EUR_NEU28": {
+   "name": "Paesi europei non Ue 28",
+   "parent": "EUR_NEU"
+  },
+  "XEUR_NEU28_OTH": {
+   "name": "Altri paesi europei non Ue 28 (aggregato che cambia in base al contesto)",
+   "parent": "EUR_NEU28"
+  },
+  "EUPSA": {
+   "name": "Paesi Unione europea a sviluppo avanzato",
+   "parent": "EUR"
+  },
+  "EUPFPM": {
+   "name": "Paesi Unione europea a forte pressione migratoria",
+   "parent": "EUR"
+  },
+  "PSA": {
+   "name": "Paesi extra Unione europea a sviluppo avanzato",
+   "parent": "EUR"
+  },
+  "PFPM": {
+   "name": "Paesi extra Unione europea a forte pressione migratoria",
+   "parent": "EUR"
+  },
+  "EUR_NEU27": {
+   "name": "Paesi europei non Ue 27",
+   "parent": "EUR_NEU"
+  },
+  "XEUR_NEU27_OTH": {
+   "name": "Altri paesi europei non Ue 27 (aggregato che cambia in base al contesto)",
+   "parent": "EUR_NEU27"
+  },
+  "EUR_NEU25": {
+   "name": "Paesi europei non Ue 25",
+   "parent": "EUR_NEU"
+  },
+  "XEUR_NEU25_OTH": {
+   "name": "Altri paesi europei non Ue 25 (aggregato che cambia in base al contesto)",
+   "parent": "EUR_NEU25"
+  },
+  "EUR_NEU15": {
+   "name": "Paesi europei non Ue 15",
+   "parent": "EUR_NEU"
+  },
+  "XEUR_NEU15_OTH": {
+   "name": "Altri paesi europei non Ue 15 (aggregato che cambia in base al contesto)",
+   "parent": "EUR_NEU15"
+  },
+  "EUR_FOR": {
+   "name": "Europa eccetto Italia",
+   "parent": "EUR"
+  },
+  "EUR_OTH": {
+   "name": "Altri paesi europei",
+   "parent": "EUR"
+  },
+  "WRL_X_EUR": {
+   "name": "Paesi extra europei",
+   "parent": "WORLD"
+  },
+  "AFR": {
+   "name": "Africa",
+   "parent": "WORLD"
+  },
+  "DZ": {
+   "name": "Algeria",
+   "parent": "AFR"
+  },
+  "AO": {
+   "name": "Angola",
+   "parent": "AFR"
+  },
+  "BJ": {
+   "name": "Benin (ex Dahomey)",
+   "parent": "AFR"
+  },
+  "BW": {
+   "name": "Botswana",
+   "parent": "AFR"
+  },
+  "BF": {
+   "name": "Burkina Faso (ex Alto Volta)",
+   "parent": "AFR"
+  },
+  "BI": {
+   "name": "Burundi",
+   "parent": "AFR"
+  },
+  "CM": {
+   "name": "Camerun",
+   "parent": "AFR"
+  },
+  "CV": {
+   "name": "Capo Verde",
+   "parent": "AFR"
+  },
+  "CF": {
+   "name": "Centrafricana, Repubblica",
+   "parent": "AFR"
+  },
+  "X22": {
+   "name": "Ceuta e Melilla",
+   "parent": "AFR"
+  },
+  "ES630": {
+   "name": "Ceuta",
+   "parent": "AFR"
+  },
+  "X23": {
+   "name": "Melilla",
+   "parent": "AFR"
+  },
+  "TD": {
+   "name": "Ciad",
+   "parent": "AFR"
+  },
+  "KM": {
+   "name": "Comore",
+   "parent": "AFR"
+  },
+  "CG": {
+   "name": "Congo (Repubblica del)",
+   "parent": "AFR"
+  },
+  "CD": {
+   "name": "Congo, Repubblica democratica del (ex Zaire)",
+   "parent": "AFR"
+  },
+  "CI": {
+   "name": "Costa d'Avorio",
+   "parent": "AFR"
+  },
+  "EG": {
+   "name": "Egitto",
+   "parent": "AFR"
+  },
+  "ER": {
+   "name": "Eritrea",
+   "parent": "AFR"
+  },
+  "ET": {
+   "name": "Etiopia",
+   "parent": "AFR"
+  },
+  "GA": {
+   "name": "Gabon",
+   "parent": "AFR"
+  },
+  "GM": {
+   "name": "Gambia",
+   "parent": "AFR"
+  },
+  "GH": {
+   "name": "Ghana",
+   "parent": "AFR"
+  },
+  "DJ": {
+   "name": "Gibuti",
+   "parent": "AFR"
+  },
+  "GN": {
+   "name": "Guinea",
+   "parent": "AFR"
+  },
+  "GQ": {
+   "name": "Guinea equatoriale",
+   "parent": "AFR"
+  },
+  "GW": {
+   "name": "Guinea-Bissau",
+   "parent": "AFR"
+  },
+  "KE": {
+   "name": "Kenya",
+   "parent": "AFR"
+  },
+  "LS": {
+   "name": "Lesotho",
+   "parent": "AFR"
+  },
+  "LR": {
+   "name": "Liberia",
+   "parent": "AFR"
+  },
+  "LY": {
+   "name": "Libia",
+   "parent": "AFR"
+  },
+  "MG": {
+   "name": "Madagascar",
+   "parent": "AFR"
+  },
+  "MW": {
+   "name": "Malawi",
+   "parent": "AFR"
+  },
+  "ML": {
+   "name": "Mali",
+   "parent": "AFR"
+  },
+  "MA": {
+   "name": "Marocco",
+   "parent": "AFR"
+  },
+  "MR": {
+   "name": "Mauritania",
+   "parent": "AFR"
+  },
+  "MU": {
+   "name": "Mauritius",
+   "parent": "AFR"
+  },
+  "YT": {
+   "name": "Mayotte",
+   "parent": "AFR"
+  },
+  "MZ": {
+   "name": "Mozambico",
+   "parent": "AFR"
+  },
+  "NA": {
+   "name": "Namibia",
+   "parent": "AFR"
+  },
+  "NE": {
+   "name": "Niger",
+   "parent": "AFR"
+  },
+  "NG": {
+   "name": "Nigeria",
+   "parent": "AFR"
+  },
+  "RW": {
+   "name": "Ruanda",
+   "parent": "AFR"
+  },
+  "EH": {
+   "name": "Sahara Occidentale",
+   "parent": "AFR"
+  },
+  "SH": {
+   "name": "Sant'Elena",
+   "parent": "AFR"
+  },
+  "ST": {
+   "name": "São Tomé e Príncipe",
+   "parent": "AFR"
+  },
+  "SN": {
+   "name": "Senegal",
+   "parent": "AFR"
+  },
+  "SC": {
+   "name": "Seychelles",
+   "parent": "AFR"
+  },
+  "SL": {
+   "name": "Sierra Leone",
+   "parent": "AFR"
+  },
+  "SO": {
+   "name": "Somalia",
+   "parent": "AFR"
+  },
+  "SS": {
+   "name": "South Sudan",
+   "parent": "AFR"
+  },
+  "ZA": {
+   "name": "Sud Africa",
+   "parent": "AFR"
+  },
+  "SD": {
+   "name": "Sudan",
+   "parent": "AFR"
+  },
+  "XSD_S": {
+   "name": "Sud Sudan, Repubblica del",
+   "parent": "AFR"
+  },
+  "SZ": {
+   "name": "eSwatini",
+   "parent": "AFR"
+  },
+  "TZ": {
+   "name": "Tanzania",
+   "parent": "AFR"
+  },
+  "TG": {
+   "name": "Togo",
+   "parent": "AFR"
+  },
+  "TN": {
+   "name": "Tunisia",
+   "parent": "AFR"
+  },
+  "X96": {
+   "name": "Tunisia-Marocco-Algeria",
+   "parent": "AFR"
+  },
+  "UG": {
+   "name": "Uganda",
+   "parent": "AFR"
+  },
+  "ZM": {
+   "name": "Zambia",
+   "parent": "AFR"
+  },
+  "ZW": {
+   "name": "Zimbabwe (ex Rhodesia)",
+   "parent": "AFR"
+  },
+  "X1017": {
+   "name": "Africa settentrionale",
+   "parent": "AFR"
+  },
+  "AFR_N": {
+   "name": "Africa settentrionale",
+   "parent": "AFR"
+  },
+  "AFR_W": {
+   "name": "Africa occidentale",
+   "parent": "AFR"
+  },
+  "AFR_E": {
+   "name": "Africa orientale",
+   "parent": "AFR"
+  },
+  "AFR_C_S": {
+   "name": "Africa centro-meridionale",
+   "parent": "AFR"
+  },
+  "AFR_C": {
+   "name": "Africa centrale",
+   "parent": "AFR"
+  },
+  "AFR_S": {
+   "name": "Africa meridionale",
+   "parent": "AFR"
+  },
+  "AFRMED": {
+   "name": "Paesi dell'Africa mediterranea (Libia, Tunisia, Algeria, Marocco)",
+   "parent": "AFR"
+  },
+  "AFR_N_OTH": {
+   "name": "Altri Paesi dell'Africa settentrionale",
+   "parent": "AFR"
+  },
+  "AFR_W_OTH": {
+   "name": "Altri Paesi dell'Africa occidentale",
+   "parent": "AFR"
+  },
+  "AFR_E_OTH": {
+   "name": "Altri Paesi dell'Africa orientale",
+   "parent": "AFR"
+  },
+  "AFR_C_OTH": {
+   "name": "Altri Paesi dell'Africa centrale",
+   "parent": "AFR"
+  },
+  "AFR_S_OTH": {
+   "name": "Altri Paesi dell'Africa meridionale",
+   "parent": "AFR"
+  },
+  "X1018": {
+   "name": "Altri paesi africani",
+   "parent": "AFR"
+  },
+  "AFR_OTH": {
+   "name": "Altri paesi africani",
+   "parent": "AFR"
+  },
+  "ASI": {
+   "name": "Asia",
+   "parent": "WORLD"
+  },
+  "AF": {
+   "name": "Afghanistan",
+   "parent": "ASI"
+  },
+  "SA": {
+   "name": "Arabia Saudita",
+   "parent": "ASI"
+  },
+  "AM": {
+   "name": "Armenia",
+   "parent": "ASI"
+  },
+  "AZ": {
+   "name": "Azerbaigian",
+   "parent": "ASI"
+  },
+  "BH": {
+   "name": "Bahrain",
+   "parent": "ASI"
+  },
+  "BD": {
+   "name": "Bangladesh",
+   "parent": "ASI"
+  },
+  "BT": {
+   "name": "Bhutan",
+   "parent": "ASI"
+  },
+  "BN": {
+   "name": "Brunei Darussalam",
+   "parent": "ASI"
+  },
+  "KH": {
+   "name": "Cambogia",
+   "parent": "ASI"
+  },
+  "CN_X_HK": {
+   "name": "Cina (eccetto Hong Kong)",
+   "parent": "ASI"
+  },
+  "CN": {
+   "name": "Cina",
+   "parent": "ASI"
+  },
+  "KR": {
+   "name": "Corea del sud",
+   "parent": "ASI"
+  },
+  "KP": {
+   "name": "Corea, Repubblica Popolare Democratica (Corea del Nord)",
+   "parent": "ASI"
+  },
+  "AE": {
+   "name": "Emirati Arabi Uniti",
+   "parent": "ASI"
+  },
+  "PH": {
+   "name": "Filippine",
+   "parent": "ASI"
+  },
+  "EX_YE": {
+   "name": "Ex-Yemen del Sud (prima del 1990)",
+   "parent": "ASI"
+  },
+  "EX_YD": {
+   "name": "Ex-Yemen del Sud (prima del 1990)",
+   "parent": "ASI"
+  },
+  "GE": {
+   "name": "Georgia",
+   "parent": "ASI"
+  },
+  "JP": {
+   "name": "Giappone",
+   "parent": "ASI"
+  },
+  "JO": {
+   "name": "Giordania",
+   "parent": "ASI"
+  },
+  "HK": {
+   "name": "Hong Kong",
+   "parent": "ASI"
+  },
+  "HK_97": {
+   "name": "Hong Kong fino al 1997 (UK)",
+   "parent": "ASI"
+  },
+  "IN": {
+   "name": "India",
+   "parent": "ASI"
+  },
+  "ID": {
+   "name": "Indonesia",
+   "parent": "ASI"
+  },
+  "IR": {
+   "name": "Iran, Repubblica islamica dell'",
+   "parent": "ASI"
+  },
+  "IQ": {
+   "name": "Iraq",
+   "parent": "ASI"
+  },
+  "IL": {
+   "name": "Israele",
+   "parent": "ASI"
+  },
+  "KZ": {
+   "name": "Kazakhstan",
+   "parent": "ASI"
+  },
+  "KG": {
+   "name": "Kirghizistan",
+   "parent": "ASI"
+  },
+  "KW": {
+   "name": "Kuwait",
+   "parent": "ASI"
+  },
+  "LA": {
+   "name": "Laos",
+   "parent": "ASI"
+  },
+  "LB": {
+   "name": "Libano",
+   "parent": "ASI"
+  },
+  "MO": {
+   "name": "Macao",
+   "parent": "ASI"
+  },
+  "MY": {
+   "name": "Malaysia",
+   "parent": "ASI"
+  },
+  "MV": {
+   "name": "Maldive",
+   "parent": "ASI"
+  },
+  "MN": {
+   "name": "Mongolia",
+   "parent": "ASI"
+  },
+  "MM": {
+   "name": "Myanmar (Ex Birmania)",
+   "parent": "ASI"
+  },
+  "NP": {
+   "name": "Nepal",
+   "parent": "ASI"
+  },
+  "IO": {
+   "name": "Oceano Indiano, Territorio britannico dell'",
+   "parent": "ASI"
+  },
+  "OM": {
+   "name": "Oman",
+   "parent": "ASI"
+  },
+  "PK": {
+   "name": "Pakistan",
+   "parent": "ASI"
+  },
+  "QA": {
+   "name": "Qatar",
+   "parent": "ASI"
+  },
+  "SG": {
+   "name": "Singapore",
+   "parent": "ASI"
+  },
+  "SY": {
+   "name": "Siria",
+   "parent": "ASI"
+  },
+  "LK": {
+   "name": "Sri Lanka (ex Ceylon)",
+   "parent": "ASI"
+  },
+  "TJ": {
+   "name": "Tagikistan",
+   "parent": "ASI"
+  },
+  "TW": {
+   "name": "Taiwan (ex Formosa)",
+   "parent": "ASI"
+  },
+  "PS": {
+   "name": "Territori dell'Autonomia Palestinese",
+   "parent": "ASI"
+  },
+  "TH": {
+   "name": "Thailandia",
+   "parent": "ASI"
+  },
+  "TL": {
+   "name": "Timor-Leste",
+   "parent": "ASI"
+  },
+  "TM": {
+   "name": "Turkmenistan",
+   "parent": "ASI"
+  },
+  "UZ": {
+   "name": "Uzbekistan",
+   "parent": "ASI"
+  },
+  "VN": {
+   "name": "Vietnam",
+   "parent": "ASI"
+  },
+  "YE": {
+   "name": "Yemen",
+   "parent": "ASI"
+  },
+  "ASI_W_IR": {
+   "name": "Asia occidentale (incluso Iran)",
+   "parent": "ASI"
+  },
+  "ASI_W": {
+   "name": "Asia occidentale",
+   "parent": "ASI"
+  },
+  "XOTH1_ASI": {
+   "name": "Altri Paesi ex Urss (Azerbaigian e Armenia)",
+   "parent": "ASI_W"
+  },
+  "ASI_NME": {
+   "name": "Vicino e Medio Oriente (aggregato che cambia dipendentemente dal contesto)",
+   "parent": "ASI_W"
+  },
+  "ASI_G": {
+   "name": "Paesi del Golfo Persico",
+   "parent": "ASI_W"
+  },
+  "ASI_W_OTH": {
+   "name": "Altri Paesi del medio oriente (Arabia Saudita, Barhein, Emirati Arabi Uniti, Giordania, Irak, Iran, Kuwait, Oman, Quatar, Siria, Yemen)",
+   "parent": "ASI"
+  },
+  "EX_SU_ASI": {
+   "name": "Repubbliche asiatiche dell'ex Unione Sovietica",
+   "parent": "ASI_W_OTH"
+  },
+  "ASI_E": {
+   "name": "Asia orientale",
+   "parent": "ASI"
+  },
+  "ASI_E_OTH": {
+   "name": "Altri Paesi dell'Asia Orientale",
+   "parent": "ASI"
+  },
+  "XASI_C_S": {
+   "name": "Asia centro-meridionale",
+   "parent": "ASI"
+  },
+  "XOTH2_ASI": {
+   "name": "Altri Paesi ex Urss (Kirghizistan, Tagikistan e Turkmenistan)",
+   "parent": "XASI_C_S"
+  },
+  "ASI_C": {
+   "name": "Asia centrale",
+   "parent": "ASI"
+  },
+  "ASI_S": {
+   "name": "Asia del Sud",
+   "parent": "ASI"
+  },
+  "ASI_S_E": {
+   "name": "Asia del Sud-Est",
+   "parent": "ASI"
+  },
+  "X1023": {
+   "name": "Medio Oriente",
+   "parent": "ASI"
+  },
+  "ASI_S_OTH": {
+   "name": "Altri Paesi dell'Asia del Sud",
+   "parent": "ASI"
+  },
+  "ASI_S_E_OTH": {
+   "name": "Altri Paesi dell'Asia del Sud-Est",
+   "parent": "ASI"
+  },
+  "ASI_OTH": {
+   "name": "Altri Paesi dell'Asia",
+   "parent": "ASI"
+  },
+  "AME": {
+   "name": "America",
+   "parent": "WORLD"
+  },
+  "AI": {
+   "name": "Anguilla",
+   "parent": "AME"
+  },
+  "AG": {
+   "name": "Antigua e Barbuda",
+   "parent": "AME"
+  },
+  "AN": {
+   "name": "Antille Olandesi",
+   "parent": "AME"
+  },
+  "AR": {
+   "name": "Argentina",
+   "parent": "AME"
+  },
+  "AW": {
+   "name": "Aruba",
+   "parent": "AME"
+  },
+  "BS": {
+   "name": "Bahamas",
+   "parent": "AME"
+  },
+  "BB": {
+   "name": "Barbados",
+   "parent": "AME"
+  },
+  "BZ": {
+   "name": "Belize",
+   "parent": "AME"
+  },
+  "BM": {
+   "name": "Bermuda",
+   "parent": "AME"
+  },
+  "BO": {
+   "name": "Bolivia",
+   "parent": "AME"
+  },
+  "BQ": {
+   "name": "Bonaire, Sint Eustatius e Saba",
+   "parent": "AME"
+  },
+  "BR": {
+   "name": "Brasile",
+   "parent": "AME"
+  },
+  "CA": {
+   "name": "Canada",
+   "parent": "AME"
+  },
+  "CA_US": {
+   "name": "Canada e Stati Uniti",
+   "parent": "AME"
+  },
+  "KY": {
+   "name": "Cayman, Isole (UK)",
+   "parent": "AME"
+  },
+  "CL": {
+   "name": "Cile",
+   "parent": "AME"
+  },
+  "CP": {
+   "name": "Clipperton (FR)",
+   "parent": "AME"
+  },
+  "CO": {
+   "name": "Colombia",
+   "parent": "AME"
+  },
+  "CR": {
+   "name": "Costa Rica",
+   "parent": "AME"
+  },
+  "CU": {
+   "name": "Cuba",
+   "parent": "AME"
+  },
+  "CW": {
+   "name": "Curaçao",
+   "parent": "AME"
+  },
+  "DM": {
+   "name": "Dominica",
+   "parent": "AME"
+  },
+  "DO": {
+   "name": "Dominicana, Repubblica",
+   "parent": "AME"
+  },
+  "EC": {
+   "name": "Ecuador",
+   "parent": "AME"
+  },
+  "SV": {
+   "name": "El Salvador",
+   "parent": "AME"
+  },
+  "FK": {
+   "name": "Falkland (Malvine), Isole",
+   "parent": "AME"
+  },
+  "JM": {
+   "name": "Giamaica",
+   "parent": "AME"
+  },
+  "GD": {
+   "name": "Grenada",
+   "parent": "AME"
+  },
+  "GL": {
+   "name": "Groenlandia",
+   "parent": "AME"
+  },
+  "GT": {
+   "name": "Guatemala",
+   "parent": "AME"
+  },
+  "GY": {
+   "name": "Guyana",
+   "parent": "AME"
+  },
+  "HT": {
+   "name": "Haiti",
+   "parent": "AME"
+  },
+  "HN": {
+   "name": "Honduras",
+   "parent": "AME"
+  },
+  "MX": {
+   "name": "Messico",
+   "parent": "AME"
+  },
+  "MS": {
+   "name": "Montserrat",
+   "parent": "AME"
+  },
+  "AME_N_CRB": {
+   "name": "America del Nord e Caraibi",
+   "parent": "AME"
+  },
+  "NI": {
+   "name": "Nicaragua",
+   "parent": "AME"
+  },
+  "PA": {
+   "name": "Panama",
+   "parent": "AME"
+  },
+  "PY": {
+   "name": "Paraguay",
+   "parent": "AME"
+  },
+  "PE": {
+   "name": "Perù",
+   "parent": "AME"
+  },
+  "PR": {
+   "name": "Portorico",
+   "parent": "AME"
+  },
+  "BL": {
+   "name": "Saint Barthélemy",
+   "parent": "AME"
+  },
+  "KN": {
+   "name": "Saint Kitts e Nevis",
+   "parent": "AME"
+  },
+  "LC": {
+   "name": "Santa Lucia",
+   "parent": "AME"
+  },
+  "MF": {
+   "name": "Saint Martin",
+   "parent": "AME"
+  },
+  "VC": {
+   "name": "Saint Vincent e Grenadine",
+   "parent": "AME"
+  },
+  "PM": {
+   "name": "Saint-Pierre e Miquelon",
+   "parent": "AME"
+  },
+  "SX": {
+   "name": "Sint Maarten",
+   "parent": "AME"
+  },
+  "US": {
+   "name": "Stati Uniti",
+   "parent": "AME"
+  },
+  "SR": {
+   "name": "Suriname",
+   "parent": "AME"
+  },
+  "TT": {
+   "name": "Trinidad e Tobago",
+   "parent": "AME"
+  },
+  "TC": {
+   "name": "Turks e Caicos, Isole",
+   "parent": "AME"
+  },
+  "UY": {
+   "name": "Uruguay",
+   "parent": "AME"
+  },
+  "VE": {
+   "name": "Venezuela",
+   "parent": "AME"
+  },
+  "VI": {
+   "name": "Vergini americane, Isole",
+   "parent": "AME"
+  },
+  "VG": {
+   "name": "Vergini britanniche, Isole",
+   "parent": "AME"
+  },
+  "AME_N": {
+   "name": "America settentrionale",
+   "parent": "AME"
+  },
+  "AME_N_OTH": {
+   "name": "Altri Paesi Nordamericani",
+   "parent": "AME"
+  },
+  "AME_X_N": {
+   "name": "Caraibi e Centro e Sud America",
+   "parent": "AME"
+  },
+  "AME_C_CRB": {
+   "name": "America Centrale e Caraibi",
+   "parent": "AME"
+  },
+  "CRB": {
+   "name": "Caraibi",
+   "parent": "AME"
+  },
+  "X461": {
+   "name": "Isole Vergini britanniche e Montserrat",
+   "parent": "CRB"
+  },
+  "CRB_OTH": {
+   "name": "Altri Paesi Caraibici",
+   "parent": "AME"
+  },
+  "AME_C_S": {
+   "name": "America centro-meridionale",
+   "parent": "AME"
+  },
+  "AME_LAT": {
+   "name": "Paesi dell'America Latina",
+   "parent": "AME"
+  },
+  "AME_C": {
+   "name": "America centrale",
+   "parent": "AME"
+  },
+  "AME_C_OTH": {
+   "name": "Altri Paesi dell'America centrale",
+   "parent": "AME"
+  },
+  "AME_S": {
+   "name": "Sud America",
+   "parent": "AME"
+  },
+  "AME_S_OTH": {
+   "name": "Altri Paesi dell'America Latina (Bolivia, Cile, Colombia, Guyana, Ecuador, Perù, Paraguay, Suriname, Uruguay)",
+   "parent": "AME"
+  },
+  "AME_C_S_OTH": {
+   "name": "Altri Paesi dell'America centro-meridionale",
+   "parent": "AME"
+  },
+  "AME_X_N_OTH": {
+   "name": "Altri Paesi Caraibici e del Centro e Sud America",
+   "parent": "AME"
+  },
+  "AME_OTH": {
+   "name": "Altri Paesi dell'America (aggregato che cambia in base al contesto)",
+   "parent": "AME"
+  },
+  "OCE": {
+   "name": "Oceania",
+   "parent": "WORLD"
+  },
+  "AU": {
+   "name": "Australia",
+   "parent": "OCE"
+  },
+  "CX": {
+   "name": "Christmas, Isola (AU)",
+   "parent": "OCE"
+  },
+  "CC": {
+   "name": "Cocos (Keeling), Isole (AU)",
+   "parent": "OCE"
+  },
+  "CK": {
+   "name": "Cook, Isole (NZ)",
+   "parent": "OCE"
+  },
+  "FJ": {
+   "name": "Figi",
+   "parent": "OCE"
+  },
+  "GU": {
+   "name": "Guam (US)",
+   "parent": "OCE"
+  },
+  "HM": {
+   "name": "Heard e McDonald, Isole (AU)",
+   "parent": "OCE"
+  },
+  "UM": {
+   "name": "Isole minori lontane dagli Stati Uniti (US)",
+   "parent": "OCE"
+  },
+  "KI": {
+   "name": "Kiribati",
+   "parent": "OCE"
+  },
+  "MP": {
+   "name": "Marianne settentrionali, Isole (US)",
+   "parent": "OCE"
+  },
+  "MH": {
+   "name": "Marshall, Isole",
+   "parent": "OCE"
+  },
+  "FM": {
+   "name": "Micronesia, Stati Federati di",
+   "parent": "OCE"
+  },
+  "NR": {
+   "name": "Nauru",
+   "parent": "OCE"
+  },
+  "NU": {
+   "name": "Niue (NZ)",
+   "parent": "OCE"
+  },
+  "NF": {
+   "name": "Norfolk, Isola (AU)",
+   "parent": "OCE"
+  },
+  "NC": {
+   "name": "Nuova Caledonia (FR)",
+   "parent": "OCE"
+  },
+  "NZ": {
+   "name": "Nuova Zelanda",
+   "parent": "OCE"
+  },
+  "PW": {
+   "name": "Palau",
+   "parent": "OCE"
+  },
+  "PG": {
+   "name": "Papua Nuova Guinea",
+   "parent": "OCE"
+  },
+  "PN": {
+   "name": "Pitcairn, Isole (UK)",
+   "parent": "OCE"
+  },
+  "PF": {
+   "name": "Polinesia Francese (FR)",
+   "parent": "OCE"
+  },
+  "SB": {
+   "name": "Salomone, Isole",
+   "parent": "OCE"
+  },
+  "WS": {
+   "name": "Samoa",
+   "parent": "OCE"
+  },
+  "AS": {
+   "name": "Samoa americane (US)",
+   "parent": "OCE"
+  },
+  "TK": {
+   "name": "Tokelau (NZ)",
+   "parent": "OCE"
+  },
+  "TO": {
+   "name": "Tonga",
+   "parent": "OCE"
+  },
+  "TV": {
+   "name": "Tuvalu",
+   "parent": "OCE"
+  },
+  "VU": {
+   "name": "Vanuatu",
+   "parent": "OCE"
+  },
+  "WF": {
+   "name": "Wallis e Futuna (FR)",
+   "parent": "OCE"
+  },
+  "AU_NZ": {
+   "name": "Australia e Nuova Zelanda",
+   "parent": "OCE"
+  },
+  "MEL": {
+   "name": "Melanesia",
+   "parent": "OCE"
+  },
+  "MIC": {
+   "name": "Micronesia",
+   "parent": "OCE"
+  },
+  "POL": {
+   "name": "Polynesia",
+   "parent": "OCE"
+  },
+  "X810": {
+   "name": "Oceania americana",
+   "parent": "OCE"
+  },
+  "X802": {
+   "name": "Oceania australiana",
+   "parent": "OCE"
+  },
+  "X814": {
+   "name": "Oceania neozelandese",
+   "parent": "OCE"
+  },
+  "OCE_OTH": {
+   "name": "Altri Paesi dell'Oceania",
+   "parent": "OCE"
+  },
+  "XOCE_OCE_OTH": {
+   "name": "Oceania e altri territori",
+   "parent": "OCE"
+  },
+  "ASI_OCE_OTH": {
+   "name": "Altri Paesi dell'Oceania (aggregato che cambia dipendentemente dal contesto)",
+   "parent": "WORLD"
+  },
+  "AQ": {
+   "name": "Antartide",
+   "parent": "WORLD"
+  },
+  "BV": {
+   "name": "Bouvet, Isola (NO)",
+   "parent": "AQ"
+  },
+  "GS": {
+   "name": "Georgia del Sud e Sandwich del Sud, Isole (UK)",
+   "parent": "AQ"
+  },
+  "TF": {
+   "name": "Terre australi francesi (FR)",
+   "parent": "AQ"
+  },
+  "ORG": {
+   "name": "International Organizations",
+   "parent": "WORLD"
+  },
+  "X958": {
+   "name": "Paesi e territori non specificati",
+   "parent": "ORG"
+  },
+  "X960": {
+   "name": "Paesi e territori non specificati (extra Ue)",
+   "parent": "ORG"
+  },
+  "X959": {
+   "name": "Paesi e territori non specificati (intra Ue)",
+   "parent": "ORG"
+  },
+  "X977": {
+   "name": "Paesi e territori non specificati per ragioni commerciali o militari",
+   "parent": "ORG"
+  },
+  "X979": {
+   "name": "Paesi e territori non specificati per ragioni commerciali o militari (extra Ue)",
+   "parent": "ORG"
+  },
+  "X978": {
+   "name": "Paesi e territori non specificati per ragioni commerciali o militari (intra Ue)",
+   "parent": "ORG"
+  },
+  "X890": {
+   "name": "Regioni Polari",
+   "parent": "ORG"
+  },
+  "X1008": {
+   "name": "Asean",
+   "parent": "ORG"
+  },
+  "ASEAN": {
+   "name": "Association of Southeast Asian Nations",
+   "parent": "ORG"
+  },
+  "X1011": {
+   "name": "Mercosur",
+   "parent": "ORG"
+  },
+  "MERCOSUR": {
+   "name": "Southern Common Market",
+   "parent": "ORG"
+  },
+  "X1012": {
+   "name": "Opec",
+   "parent": "ORG"
+  },
+  "OPEC": {
+   "name": "Organisation of Petroleum Exporting Countries",
+   "parent": "ORG"
+  },
+  "X1042": {
+   "name": "Eda",
+   "parent": "ORG"
+  },
+  "X1048": {
+   "name": "Brics",
+   "parent": "ORG"
+  },
+  "X1049": {
+   "name": "Apec",
+   "parent": "ORG"
+  },
+  "APEC": {
+   "name": "Asia-Pacific Economic Cooperation",
+   "parent": "ORG"
+  },
+  "X1010": {
+   "name": "Comunità Andina",
+   "parent": "ORG"
+  },
+  "X2005": {
+   "name": "Cefta",
+   "parent": "ORG"
+  },
+  "X2007": {
+   "name": "Sacu",
+   "parent": "ORG"
+  },
+  "X2035": {
+   "name": "NIEs",
+   "parent": "ORG"
+  },
+  "X955": {
+   "name": "Alto mare",
+   "parent": "ORG"
+  },
+  "X2028": {
+   "name": "Area del Mediterraneo",
+   "parent": "ORG"
+  },
+  "X950": {
+   "name": "Provviste e dotazioni di bordo",
+   "parent": "ORG"
+  },
+  "X952": {
+   "name": "Provviste e dotazioni di bordo (extra Ue)",
+   "parent": "ORG"
+  },
+  "X951": {
+   "name": "Provviste e dotazioni di bordo (intra Ue)",
+   "parent": "ORG"
+  },
+  "X962": {
+   "name": "Punti e depositi franchi",
+   "parent": "ORG"
+  },
+  "ACP_AFR": {
+   "name": "African ACP states",
+   "parent": "ORG"
+  },
+  "AFDB": {
+   "name": "African Development Bank",
+   "parent": "ORG"
+  },
+  "ACP": {
+   "name": "African, Caribbean and Pacific Group of States, signatories of the Partnership Agreement (Cotonou agreement)",
+   "parent": "ORG"
+  },
+  "EU_BDG": {
+   "name": "All EU institutions financed via the EU Budget",
+   "parent": "ORG"
+  },
+  "CAN": {
+   "name": "Andean Community of Nations",
+   "parent": "ORG"
+  },
+  "ASDB": {
+   "name": "Asian Development Bank",
+   "parent": "ORG"
+  },
+  "NIC_S2A": {
+   "name": "Asian NICs of the second wave of industrialization",
+   "parent": "ORG"
+  },
+  "BIS": {
+   "name": "Bank for International Settlements",
+   "parent": "ORG"
+  },
+  "ACP_CRB": {
+   "name": "Caribbean ACP states",
+   "parent": "ORG"
+  },
+  "CARICOM": {
+   "name": "Caribbean Community",
+   "parent": "ORG"
+  },
+  "CEMAC": {
+   "name": "Central African Economic and Monetary Community",
+   "parent": "ORG"
+  },
+  "COR": {
+   "name": "Committee of the Regions",
+   "parent": "ORG"
+  },
+  "COMESA": {
+   "name": "Common Market for Eastern and Southern Africa",
+   "parent": "ORG"
+  },
+  "CIS": {
+   "name": "Commonwealth of Independent States (Former Soviet Union except BAL)",
+   "parent": "ORG"
+  },
+  "NIC_S1": {
+   "name": "Core Newly Industrializing Countries",
+   "parent": "ORG"
+  },
+  "CONS": {
+   "name": "Council of the European Union",
+   "parent": "ORG"
+  },
+  "CURIA": {
+   "name": "Court of Justice",
+   "parent": "ORG"
+  },
+  "DAC": {
+   "name": "Development assistance committee (DAC)",
+   "parent": "ORG"
+  },
+  "DAE": {
+   "name": "Dynamic Asian economies (DAEs)",
+   "parent": "ORG"
+  },
+  "ECCAS": {
+   "name": "Economic Community of Central African States",
+   "parent": "ORG"
+  },
+  "ECOWAS": {
+   "name": "Economic Community of West African States",
+   "parent": "ORG"
+  },
+  "EURONEXT": {
+   "name": "Euronext from 01/2001: Amsterdam-Brussels-Paris; from 02/2002: + Lisbon",
+   "parent": "ORG"
+  },
+  "EBRD": {
+   "name": "European Bank for Reconstruction and Development",
+   "parent": "ORG"
+  },
+  "ECB": {
+   "name": "European Central Bank",
+   "parent": "ORG"
+  },
+  "ECSC": {
+   "name": "European Coal and Steel Community",
+   "parent": "ORG"
+  },
+  "COMM": {
+   "name": "European Commission",
+   "parent": "ORG"
+  },
+  "ECA": {
+   "name": "European Court of Auditors",
+   "parent": "ORG"
+  },
+  "EDF": {
+   "name": "European Development Fund",
+   "parent": "ORG"
+  },
+  "EESC": {
+   "name": "European Economic and Social Committee",
+   "parent": "ORG"
+  },
+  "EHEA": {
+   "name": "European Higher Education Area (Bologna Process)",
+   "parent": "ORG"
+  },
+  "EIB": {
+   "name": "European Investment Bank",
+   "parent": "ORG"
+  },
+  "EIF": {
+   "name": "European Investment Fund",
+   "parent": "ORG"
+  },
+  "EMCF": {
+   "name": "European Monetary Cooperation Fund",
+   "parent": "ORG"
+  },
+  "EMI": {
+   "name": "European Monetary Institute",
+   "parent": "ORG"
+  },
+  "PARL": {
+   "name": "European Parliament",
+   "parent": "ORG"
+  },
+  "ESA": {
+   "name": "European Space Agency",
+   "parent": "ORG"
+  },
+  "EU_NSI": {
+   "name": "Eurostat",
+   "parent": "ORG"
+  },
+  "FEMIP": {
+   "name": "Facility for Euro-Mediterranean Investment and Partnership",
+   "parent": "ORG"
+  },
+  "FAO": {
+   "name": "Food and Agricultural Organisation (FAO)",
+   "parent": "ORG"
+  },
+  "EUI": {
+   "name": "Institutions and bodies of the European Union",
+   "parent": "ORG"
+  },
+  "IDB": {
+   "name": "Inter-American Development Bank",
+   "parent": "ORG"
+  },
+  "IAEA": {
+   "name": "International Atomic Energy Agency (IAEA)",
+   "parent": "ORG"
+  },
+  "IBRD": {
+   "name": "International Bank for Reconstruction and Development",
+   "parent": "ORG"
+  },
+  "IDA": {
+   "name": "International Development Association",
+   "parent": "ORG"
+  },
+  "IFC": {
+   "name": "International Finance Corporation (IFC)",
+   "parent": "ORG"
+  },
+  "IFAD": {
+   "name": "International Fund for Agricultural Development (IFAD)",
+   "parent": "ORG"
+  },
+  "ILO": {
+   "name": "International Labour Organisation (ILO)",
+   "parent": "ORG"
+  },
+  "IMF": {
+   "name": "International Monetary Fund",
+   "parent": "ORG"
+  },
+  "ITU": {
+   "name": "International Telecommunication Union (ITU)",
+   "parent": "ORG"
+  },
+  "IF": {
+   "name": "Investment Facility",
+   "parent": "ORG"
+  },
+  "NIC_S2LA": {
+   "name": "Latin American NICs of the second wave of industrialization",
+   "parent": "ORG"
+  },
+  "LDC": {
+   "name": "Least developed countries",
+   "parent": "ORG"
+  },
+  "LMIC": {
+   "name": "Lower middle income countries",
+   "parent": "ORG"
+  },
+  "LMIC_X_CN": {
+   "name": "Lower middle income countries (except China)",
+   "parent": "ORG"
+  },
+  "MAGR": {
+   "name": "Maghreb",
+   "parent": "ORG"
+  },
+  "MACR": {
+   "name": "Mashrek",
+   "parent": "ORG"
+  },
+  "MED": {
+   "name": "Mediterranean Basin Countries",
+   "parent": "ORG"
+  },
+  "EURMED": {
+   "name": "Mediterranean countries in the Euro-Mediterranean Partnership",
+   "parent": "ORG"
+  },
+  "MADCT": {
+   "name": "More advanced developing countries and territories",
+   "parent": "ORG"
+  },
+  "MIGA": {
+   "name": "Multilateral Investment Guarantee Agency (MIGA)",
+   "parent": "ORG"
+  },
+  "ORG_NEUR": {
+   "name": "Non European International Organizations",
+   "parent": "ORG"
+  },
+  "OMX": {
+   "name": "Nordic and Baltic marketplace",
+   "parent": "ORG"
+  },
+  "NAFTA": {
+   "name": "North American Free Trade Agreement",
+   "parent": "ORG"
+  },
+  "OFFSHO": {
+   "name": "Offshore financial centers",
+   "parent": "ORG"
+  },
+  "OECD": {
+   "name": "Organisation for Economic Co-operation and Development",
+   "parent": "ORG"
+  },
+  "EUB_OTH": {
+   "name": "Other EU institutions financed via the EU Budget",
+   "parent": "ORG"
+  },
+  "OLIC": {
+   "name": "Other low income countries",
+   "parent": "ORG"
+  },
+  "EUB_MNR": {
+   "name": "Other small EU Institutions financed via the EU Budget",
+   "parent": "ORG"
+  },
+  "ACP_PAC": {
+   "name": "Pacific ACP states",
+   "parent": "ORG"
+  },
+  "ALA": {
+   "name": "Partner Countries in Asia and Latin America",
+   "parent": "ORG"
+  },
+  "PALOP": {
+   "name": "Portuguese-speaking African Countries",
+   "parent": "ORG"
+  },
+  "SADC": {
+   "name": "Southern African Development Community",
+   "parent": "ORG"
+  },
+  "UNICEF": {
+   "name": "United Nations Children's Fund (UNICEF)",
+   "parent": "ORG"
+  },
+  "UNESCO": {
+   "name": "United Nations Educational, Scientific and Cultural Organisation (UNESCO)",
+   "parent": "ORG"
+  },
+  "UNHCR": {
+   "name": "United Nations High Commissioner for Refugees, Office of the (UNHCR)",
+   "parent": "ORG"
+  },
+  "UNO": {
+   "name": "United Nations Organization",
+   "parent": "ORG"
+  },
+  "UNO_OTH": {
+   "name": "United Nations Organization except IMF, WTO, IBRD, IDA",
+   "parent": "ORG"
+  },
+  "UNRWA": {
+   "name": "United Nations Relief and Works Agency for Palestine Refugees in the Near East (UNRWA)",
+   "parent": "ORG"
+  },
+  "UMIC": {
+   "name": "Upper middle income countries",
+   "parent": "ORG"
+  },
+  "UEMOA": {
+   "name": "West African Economic and Monetary Union",
+   "parent": "ORG"
+  },
+  "WHO": {
+   "name": "World Health Organisation (WHO)",
+   "parent": "ORG"
+  },
+  "WTO": {
+   "name": "World Trade Organization",
+   "parent": "ORG"
+  },
+  "ORG_OTH": {
+   "name": "Other International Organizations",
+   "parent": "ORG"
+  },
+  "FOR": {
+   "name": "Paesi esteri",
+   "parent": "WORLD"
+  },
+  "INR": {
+   "name": "In the same region",
+   "parent": "WORLD"
+  },
+  "NAT": {
+   "name": "Declaring country",
+   "parent": "WORLD"
+  },
+  "OUTR": {
+   "name": "In another region",
+   "parent": "WORLD"
+  },
+  "OUT_C": {
+   "name": "Outside any country",
+   "parent": "WORLD"
+  },
+  "THIRD_OTH": {
+   "name": "Other third countries",
+   "parent": "WORLD"
+  },
+  "OTH": {
+   "name": "Altri",
+   "parent": "WORLD"
+  },
+  "X777": {
+   "name": "Altri paesi",
+   "parent": "WORLD"
+  },
+  "WRL_REST": {
+   "name": "Resto del mondo",
+   "parent": "WORLD"
+  },
+  "WRL_NAL": {
+   "name": "World - not allocated",
+   "parent": "WORLD"
+  },
+  "NAL": {
+   "name": "Non allocato",
+   "parent": "WORLD"
+  },
+  "NAP": {
+   "name": "Not applicable",
+   "parent": "WORLD"
+  },
+  "XNRP_WRL_X_ITA": {
+   "name": "Paese estero non indicato",
+   "parent": "WORLD"
+  },
+  "NRP": {
+   "name": "Non Indicato",
+   "parent": "WORLD"
+  },
+  "NSP": {
+   "name": "Paesi e territori non specificati",
+   "parent": "WORLD"
+  },
+  "UNK": {
+   "name": "Unknown",
+   "parent": "WORLD"
+  },
+  "TOTAL": {
+   "name": "Totale",
+   "parent": "WORLD"
+  },
+  "999": {
+   "name": "Apolide",
+   "parent": "ALL"
+  },
+  "EU27_FOR_2020": {
+   "name": "Paesi Ue 27 eccetto Italia (dal 2020)",
+   "parent": "EU_FOR"
+  },
+  "EUR_NEU27_2020": {
+   "name": "Paesi europei non Ue 27 (dal 2020)",
+   "parent": "EUR_NEU"
+  },
+  "XEUR_NEU27_OTH_2020": {
+   "name": "Altri paesi europei non Ue 27 dal 2020 (aggregato che cambia in base al contesto)",
+   "parent": "EUR_NEU27_2020"
+  },
+  "IT_COM_LOCAL": {
+   "name": "comune di localizzazione dell’impresa"
+  },
+  "IT_COMREG_OTH": {
+   "name": "altri comuni della stessa regione"
+  },
+  "IT_REG_OTH": {
+   "name": "altre regioni d’Italia"
+  },
+  "RU_UA": {
+   "name": "paesi europei in aree di crisi (Russia, Ucraina)"
+  },
+  "X1047_X_RU": {
+   "name": "altri paesi dell’area BRIC (Brasile, India, Cina)"
+  }
+ }
+}

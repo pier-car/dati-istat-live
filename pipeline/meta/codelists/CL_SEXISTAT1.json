@@ -1,0 +1,37 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:03:01Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_SEXISTAT1/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Sesso",
+ "codes": {
+  "1": {
+   "name": "maschi"
+  },
+  "2": {
+   "name": "femmine"
+  },
+  "3": {
+   "name": "non indicato"
+  },
+  "9": {
+   "name": "totale"
+  },
+  "M": {
+   "name": "maschi"
+  },
+  "F": {
+   "name": "femmine"
+  },
+  "NRP": {
+   "name": "non indicato"
+  },
+  "T": {
+   "name": "totale"
+  }
+ }
+}

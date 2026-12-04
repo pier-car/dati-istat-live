@@ -1,0 +1,148 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:31:58Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_HOUCOND_NOTE/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Condizioni economiche delle famiglie e disuguaglianze - Note",
+ "codes": {
+  "COICOP_EUSILC1__2_N1": {
+   "name": "Per le sole famiglie che pagano l'affitto"
+  },
+  "COICOP_EUSILC1__3_N1": {
+   "name": "Per le sole famiglie che pagano il mutuo"
+  },
+  "COICOP_EUSILC1__4_N1": {
+   "name": "Per le sole famiglie che hanno debiti diversi dal mutuo"
+  },
+  "COICOP_EUSILC2__2_N1": {
+   "name": "Per le sole famiglie che pagano l'affitto o che pagano il mutuo"
+  },
+  "COICOP_EUSILC2__3_N1": {
+   "name": "Per le sole famiglie che hanno debiti diversi dal mutuo"
+  },
+  "CONDIZIONE_DICH4__OTHER1_N1": {
+   "name": "altro indipendente include: lavoratore in proprio, socio di cooperativa, coadiuvante nell'azienda di un familiare, collaboratore coordinato e continuativo (con o senza progetto), prestatore d'opera occasionale"
+  },
+  "CONDIZIONE_DICH4__WRK_N1": {
+   "name": "operaio e assimilato include: capo operaio, operaio subalterno, assimilati, apprendisti, lavorante a domicilio per conto di imprese"
+  },
+  "CORREZ__Y_N1": {
+   "name": "Le serie correnti dei climi di seguito elencati non sono affette da stagionalità: clima di fiducia - totale Italia, Nord Ovest, Centro, Mezzogiorno; clima personale - totale Italia e tutte le ripartizioni; clima economico - totale Italia, Nord Ovest, Centro, Mezzogiorno; clima corrente - totale Italia, Nord Ovest, Centro, Mezzogiorno; clima futuro -totale Italia, Nord Ovest, Centro, Mezzogiorno. Le serie correnti dei saldi mensili sono destagionalizzate solo a livello nazionale; di seguito le serie non affette da stagionalità: attese sulla situazione economica della famiglia; attese sulla situazione economica dell'Italia; giudizi sul bilancio familiare; giudizi sui prezzi; attese sui prezzi; opportunità attuale all'acquisto di beni durevoli; intenzioni future di acquisto di beni durevoli; opportunità attuale al risparmio; possibilità future di risparmio. Sezione Serie precedenti (le serie si interrompono a dicembre 2020): le serie dei climi di seguito elencati non sono affette da stagionalità: clima di fiducia - Centro; clima personale - totale Italia e tutte le ripartizioni; clima economico - Centro; clima corrente - totale Italia e tutte le ripartizioni con esclusione del Nord Est; clima futuro - Centro. Le serie dei saldi mensili sono destagionalizzate solo a livello nazionale; di seguito le serie non affette da stagionalità: attese sulla situazione economica della famiglia; giudizi sui prezzi; attese sui prezzi; opportunità attuale all'acquisto di beni durevoli; intenzioni future di acquisto di beni durevoli; opportunità attuale al risparmio; possibilità future di risparmio."
+  },
+  "MISURA1__16_N1": {
+   "name": "L'indice di Gini è calcolato su base familiare, attribuendo a ogni famiglia il proprio reddito equivalente."
+  },
+  "TIPO_DATO_MEF__AGGINCF_N1": {
+   "name": "Il reddito complessivo è dato dalla somma dei redditi lordi (es. fabbricati, lavoro dipendente, pensione, lavoro autonomo, ecc.)"
+  },
+  "TIPO_DATO_MEF__AGGINCR_N1": {
+   "name": "Il reddito complessivo è dato dalla somma dei redditi lordi (es. fabbricati, lavoro dipendente, pensione, lavoro autonomo, ecc.)"
+  },
+  "TIPO_DATO_MEF__NTAXP_N1": {
+   "name": "Il numero delle dichiarazioni (uguale al numero dei contribuenti) può essere superiore al numero di frequenze del reddito complessivo perché ci possono essere contribuenti con reddito lordo pari a zero, comunque obbligati a presentare dichiarazione."
+  },
+  "TIPO_DATO_MEF__TAXABINCF_N1": {
+   "name": "La frequenza del reddito imponibile può essere diversa da quella del reddito complessivo per effetto di: a) presenza di deduzioni maggiori del reddito complessivo; b) presenza di redditi lordi minori di zero."
+  },
+  "TIPO_DATO_MEF__TAXABINCR_N1": {
+   "name": "Il reddito imponibile è pari al reddito complessivo al netto delle deduzioni. L'importo è preso in considerazione solo se maggiore di zero."
+  },
+  "TIPO_DATO8__FAM_SPESE_IMPR_N1": {
+   "name": "Il valore delle spese impreviste per ciascun anno di indagine è pari a 1/12 della soglia di rischio di povertà calcolata nell'indagine di due anni precedenti, ossia:valore delle spese impreviste:2006 euro 6002007 euro 7002008 euro 7502009 euro 7502010 euro 8002011 euro 8002012 euro 8002013 euro 800"
+  },
+  "TIPOLOGIA_FAMILIARE1__10_N1": {
+   "name": "Viene considerata come persona di riferimento la donna della coppia"
+  },
+  "TIPOLOGIA_FAMILIARE1__7_N1": {
+   "name": "Viene considerata come persona di riferimento la donna della coppia"
+  },
+  "TIP_FAM__ALL_NNAT_N1": {
+   "name": "Attenzione: nella release dei dati 2014 antecedente al 26 luglio 2016, alla modalità \"famiglie di soli stranieri\" erano stati erroneamente attribuiti i valori della modalità \"famiglie miste\"."
+  },
+  "TIP_FAM__NAT_FR_HH_N1": {
+   "name": "Attenzione: nella release dei dati 2014 antecedente al 26 luglio 2016, alla modalità \"famiglie miste\" erano stati erroneamente attribuiti i valori della modalità \"famiglie di soli stranieri\"."
+  },
+  "TIPO_DATO8__DISUG_CONSUMI_GINI_N1": {
+   "name": "Il coefficiente di concentrazione di Gini assume valori compresi tra 0 (tutte le famiglie hanno lo stesso livello di spesa totale equivalente) e 1 (massima disuguaglianza o concentrazione)."
+  },
+  "TIPO_DATO19__16_5_WE_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO19__16_4_WE_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO19__16_3_WE_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO19__16_2_WE_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO19__16_1_WE_N2": {
+   "name": "NON IN USO La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO19__16_1_WE_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO19__16_S_WE_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO8__PCT_POV_SOC_EXCL_EU2030_N1": {
+   "name": "Per rispondere alle nuove esigenze della Strategia Europa 2030, a partire dall'indagine 2022 viene diffuso il nuovo indicatore ''Rischio di povertà o di esclusione sociale - Europa 2030'' in sostituzione del vecchio indicatore ''Rischio di povertà o di esclusione sociale''. I due indicatori non sono tra loro confrontabili."
+  },
+  "TIPO_DATO8__PCT_SEV_MAT_SOC_DEP_MOD13_EU2030_N1": {
+   "name": "Per rispondere alle nuove esigenze della Strategia Europa 2030, a partire dall'indagine 2022 viene diffuso il nuovo indicatore ''Grave deprivazione materiale e sociale - Europa 2030'' in sostituzione del vecchio indicatore ''Grave deprivazione materiale''. I due indicatori non sono tra loro confrontabili."
+  },
+  "TIPO_DATO8__PCT_MAT_SOC_DEP_MOD13_EU2030_N1": {
+   "name": "Per rispondere alle nuove esigenze della Strategia Europa 2030, a partire dall'indagine 2022 viene diffuso il nuovo indicatore ''Deprivazione materiale e sociale - Europa 2030'' in sostituzione del vecchio indicatore ''Deprivazione materiale''. I due indicatori non sono tra loro confrontabili."
+  },
+  "TIPO_DATO8__PCT_LOW_WORK_INT_EU2030_N1": {
+   "name": "Per rispondere alle nuove esigenze della Strategia Europa 2030, a partire dall'indagine 2022 viene diffuso il nuovo indicatore ''Bassa intensità di lavoro - Europa 2030'' in sostituzione del vecchio indicatore ''Bassa intensità di lavoro''. I due indicatori non sono tra loro confrontabili."
+  },
+  "TIPO_DATO8__PCT_POV_ESCL_N1": {
+   "name": "Per rispondere alle nuove esigenze della Strategia Europa 2030, a partire dall'indagine 2022 l'indicatore ''Rischio di povertà o di esclusione sociale'' non verrà più diffuso poiché sostituito dal nuovo indicatore ''Rischio di povertà o di esclusione sociale - Europa 2030''. I due indicatori non sono tra loro confrontabili."
+  },
+  "TIPO_DATO8__PCT_SEV_MAT_DEP_N1": {
+   "name": "Per rispondere alle nuove esigenze della Strategia Europa 2030, a partire dall'indagine 2022 l'indicatore ''Grave deprivazione materiale'' non verrà più diffuso poiché sostituito dal nuovo indicatore ''Grave deprivazione materiale e sociale - Europa 2030''. I due indicatori non sono tra loro confrontabili."
+  },
+  "TIPO_DATO8__PCT_MAT_DEP_N1": {
+   "name": "Per rispondere alle nuove esigenze della Strategia Europa 2030, a partire dall'indagine 2022 l'indicatore ''Deprivazione materiale'' non verrà più diffuso poiché sostituito dal nuovo indicatore ''Deprivazione materiale e sociale - Europa 2030''. I due indicatori non sono tra loro confrontabili."
+  },
+  "TIPO_DATO8__PCT_LOW_INT_N1": {
+   "name": "Per rispondere alle nuove esigenze della Strategia Europa 2030, a partire dall'indagine 2022 l'indicatore ''Bassa intensità di lavoro'' non verrà più diffuso poiché sostituito dal nuovo indicatore ''Bassa intensità di lavoro - Europa 2030''. I due indicatori non sono tra loro confrontabili."
+  },
+  "CORREZ__Y_N2": {
+   "name": "Si segnala che a partire dalla pubblicazione dei dati riferiti a gennaio 2024, tutte le serie storiche dei climi in base 2021=100 e  quelle dei saldi saranno pubblicate solo in forma grezza in quanto non si rileva più una componente stagionale significativa. Le serie dei climi in base 2010=100 interrotte a dicembre 2023, non affette da stagionalità sono le seguenti: clima di fiducia - totale Italia, Nord Ovest, Centro, Mezzogiorno; clima personale - totale Italia e tutte le ripartizioni; clima economico - totale Italia, Nord Ovest, Centro, Mezzogiorno; clima corrente - totale Italia, Nord Ovest, Centro, Mezzogiorno; clima futuro -totale Italia, Nord Ovest, Centro, Mezzogiorno. SEZIONE SERIE PRECEDENTI (serie interrotte a dicembre 2020): le seguenti serie dei climi in base 2010=100 non sono affette da stagionalità: clima di fiducia - Centro; clima personale - totale Italia e tutte le ripartizioni; clima economico - Centro; clima corrente - totale Italia e tutte le ripartizioni con esclusione del Nord Est; clima futuro - Centro. Le serie dei saldi mensili sono destagionalizzate solo a livello nazionale; di seguito le serie non affette da stagionalità: attese sulla situazione economica della famiglia; giudizi sui prezzi; attese sui prezzi; opportunità attuale all'acquisto di beni durevoli; intenzioni future di acquisto di beni durevoli; opportunità attuale al risparmio; possibilità future di risparmio."
+  },
+  "TIME_PERIOD__2024_N1": {
+   "name": "Le stime 2024 sono state prodotte utilizzando, per il secondo semestre dell’anno, i microdati rilevati nello stesso periodo del 2023, aggiornati sulla base di informazioni provenienti da altre fonti (in primis Contabilità Nazionale)."
+  },
+  "TIPO_DATO8__SPESA_MEDIA_N1": {
+   "name": "valori in euro correnti"
+  },
+  "TIPO_DATO8__SPESA_MEDIA_N2": {
+   "name": "dal 1997 al 2000 i valori sono espressi in lire"
+  },
+  "TIPO_DATO19__13_S_WE_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO19__13_1_WE_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO19__13_2_WE_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO19__13_3_WE_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO19__13_4_WE_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  },
+  "TIPO_DATO19__13_5_WE_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di gennaio 2026"
+  }
+ }
+}

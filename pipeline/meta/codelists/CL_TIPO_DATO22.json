@@ -1,0 +1,34 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:28:18Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_TIPO_DATO22/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Tipo dato",
+ "codes": {
+  "KILLINJ": {
+   "name": "morti e feriti"
+  },
+  "VEHICINV": {
+   "name": "veicoli coinvolti in incidenti stradali"
+  },
+  "ROADACC": {
+   "name": "incidenti stradali con lesioni alle persone"
+  },
+  "VEHICNEW": {
+   "name": "veicoli nuovi di fabbrica"
+  },
+  "VEHICFLEET": {
+   "name": "parco veicolare"
+  },
+  "KILLEDINDX": {
+   "name": "morti in incidenti stradali - rispetto al totale degli incidenti (valori per cento)"
+  },
+  "INJUREDINDX": {
+   "name": "feriti in incidenti stradali - rispetto al totale degli incidenti (valori per cento)"
+  }
+ }
+}

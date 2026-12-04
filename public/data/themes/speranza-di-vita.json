@@ -1,0 +1,918 @@
+{
+ "id": "speranza-di-vita",
+ "title": "Speranza di vita",
+ "cards": [
+  {
+   "id": "speranza-di-vita-tempo",
+   "theme": "speranza-di-vita",
+   "themeTitle": "Speranza di vita",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+    "name": "Indicatori demografici",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "unit": null
+   },
+   "value": 83.7,
+   "valueFmt": {
+    "d": 1,
+    "u": " anni"
+   },
+   "valueNote": "2025",
+   "title": "Mai così in alto: la speranza di vita alla nascita tocca il record",
+   "reading": "La speranza di vita alla nascita vale 83,7 anni (2025): il valore più alto dal 2002, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2002",
+     "2003",
+     "2004",
+     "2005",
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "fmt": {
+     "d": 1,
+     "u": " anni"
+    },
+    "series": [
+     {
+      "name": "La speranza di vita alla nascita",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        80.0
+       ],
+       [
+        1,
+        80.0
+       ],
+       [
+        2,
+        80.7
+       ],
+       [
+        3,
+        80.7
+       ],
+       [
+        4,
+        81.1
+       ],
+       [
+        5,
+        81.2
+       ],
+       [
+        6,
+        81.3
+       ],
+       [
+        7,
+        81.4
+       ],
+       [
+        8,
+        81.8
+       ],
+       [
+        9,
+        82.0
+       ],
+       [
+        10,
+        82.0
+       ],
+       [
+        11,
+        82.3
+       ],
+       [
+        12,
+        82.6
+       ],
+       [
+        13,
+        82.3
+       ],
+       [
+        14,
+        82.8
+       ],
+       [
+        15,
+        82.6
+       ],
+       [
+        16,
+        82.9
+       ],
+       [
+        17,
+        83.2
+       ],
+       [
+        18,
+        82.1
+       ],
+       [
+        19,
+        82.5
+       ],
+       [
+        20,
+        82.6
+       ],
+       [
+        21,
+        83.0
+       ],
+       [
+        22,
+        83.5
+       ],
+       [
+        23,
+        83.7
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 0,
+      "v": 80.0,
+      "label": "min 2002"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la speranza di vita alla nascita dal 2002 al 2025. Ultimo valore 83,7 anni; massimo 83,7 anni (2025), minimo 80,0 anni (2002).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La speranza di vita alla nascita"
+    ],
+    "rows": [
+     [
+      "2002",
+      "80,0 anni"
+     ],
+     [
+      "2003",
+      "80,0 anni"
+     ],
+     [
+      "2004",
+      "80,7 anni"
+     ],
+     [
+      "2005",
+      "80,7 anni"
+     ],
+     [
+      "2006",
+      "81,1 anni"
+     ],
+     [
+      "2007",
+      "81,2 anni"
+     ],
+     [
+      "2008",
+      "81,3 anni"
+     ],
+     [
+      "2009",
+      "81,4 anni"
+     ],
+     [
+      "2010",
+      "81,8 anni"
+     ],
+     [
+      "2011",
+      "82,0 anni"
+     ],
+     [
+      "2012",
+      "82,0 anni"
+     ],
+     [
+      "2013",
+      "82,3 anni"
+     ],
+     [
+      "2014",
+      "82,6 anni"
+     ],
+     [
+      "2015",
+      "82,3 anni"
+     ],
+     [
+      "2016",
+      "82,8 anni"
+     ],
+     [
+      "2017",
+      "82,6 anni"
+     ],
+     [
+      "2018",
+      "82,9 anni"
+     ],
+     [
+      "2019",
+      "83,2 anni"
+     ],
+     [
+      "2020",
+      "82,1 anni"
+     ],
+     [
+      "2021",
+      "82,5 anni"
+     ],
+     [
+      "2022",
+      "82,6 anni"
+     ],
+     [
+      "2023",
+      "83,0 anni"
+     ],
+     [
+      "2024",
+      "83,5 anni"
+     ],
+     [
+      "2025",
+      "83,7 anni"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2025"
+  },
+  {
+   "id": "speranza-di-vita-persone",
+   "theme": "speranza-di-vita",
+   "themeTitle": "Speranza di vita",
+   "perspective": "persone",
+   "perspectiveLabel": "Fra le persone",
+   "source": {
+    "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+    "name": "Indicatori demografici",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "unit": null
+   },
+   "value": 4.0,
+   "valueFmt": {
+    "d": 1,
+    "u": " anni"
+   },
+   "valueNote": "di distanza fra uomini e donne",
+   "title": "Uomini e Donne: la distanza si accorcia",
+   "reading": "La speranza di vita alla nascita: uomini 81,7 anni, donne 85,7 anni (2025). Nel 2002 la distanza era 5,8 anni, oggi è 4,0 anni.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2002",
+     "2003",
+     "2004",
+     "2005",
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "fmt": {
+     "d": 1,
+     "u": " anni"
+    },
+    "series": [
+     {
+      "name": "Uomini",
+      "c": 1,
+      "pts": [
+       [
+        0,
+        77.2
+       ],
+       [
+        1,
+        77.2
+       ],
+       [
+        2,
+        77.9
+       ],
+       [
+        3,
+        78.1
+       ],
+       [
+        4,
+        78.4
+       ],
+       [
+        5,
+        78.6
+       ],
+       [
+        6,
+        78.8
+       ],
+       [
+        7,
+        78.9
+       ],
+       [
+        8,
+        79.3
+       ],
+       [
+        9,
+        79.6
+       ],
+       [
+        10,
+        79.7
+       ],
+       [
+        11,
+        80.0
+       ],
+       [
+        12,
+        80.3
+       ],
+       [
+        13,
+        80.1
+       ],
+       [
+        14,
+        80.6
+       ],
+       [
+        15,
+        80.5
+       ],
+       [
+        16,
+        80.8
+       ],
+       [
+        17,
+        81.1
+       ],
+       [
+        18,
+        79.8
+       ],
+       [
+        19,
+        80.3
+       ],
+       [
+        20,
+        80.6
+       ],
+       [
+        21,
+        81.0
+       ],
+       [
+        22,
+        81.5
+       ],
+       [
+        23,
+        81.7
+       ]
+      ]
+     },
+     {
+      "name": "Donne",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        83.0
+       ],
+       [
+        1,
+        82.8
+       ],
+       [
+        2,
+        83.6
+       ],
+       [
+        3,
+        83.5
+       ],
+       [
+        4,
+        83.9
+       ],
+       [
+        5,
+        83.9
+       ],
+       [
+        6,
+        84.0
+       ],
+       [
+        7,
+        84.0
+       ],
+       [
+        8,
+        84.3
+       ],
+       [
+        9,
+        84.5
+       ],
+       [
+        10,
+        84.5
+       ],
+       [
+        11,
+        84.8
+       ],
+       [
+        12,
+        85.0
+       ],
+       [
+        13,
+        84.5
+       ],
+       [
+        14,
+        85.1
+       ],
+       [
+        15,
+        84.9
+       ],
+       [
+        16,
+        85.2
+       ],
+       [
+        17,
+        85.4
+       ],
+       [
+        18,
+        84.5
+       ],
+       [
+        19,
+        84.8
+       ],
+       [
+        20,
+        84.8
+       ],
+       [
+        21,
+        85.1
+       ],
+       [
+        22,
+        85.6
+       ],
+       [
+        23,
+        85.7
+       ]
+      ]
+     }
+    ]
+   },
+   "alt": "Due linee: la speranza di vita alla nascita per uomini e donne dal 2002 al 2025.",
+   "table": {
+    "head": [
+     "Periodo",
+     "Uomini",
+     "Donne"
+    ],
+    "rows": [
+     [
+      "2002",
+      "77,2 anni",
+      "83,0 anni"
+     ],
+     [
+      "2003",
+      "77,2 anni",
+      "82,8 anni"
+     ],
+     [
+      "2004",
+      "77,9 anni",
+      "83,6 anni"
+     ],
+     [
+      "2005",
+      "78,1 anni",
+      "83,5 anni"
+     ],
+     [
+      "2006",
+      "78,4 anni",
+      "83,9 anni"
+     ],
+     [
+      "2007",
+      "78,6 anni",
+      "83,9 anni"
+     ],
+     [
+      "2008",
+      "78,8 anni",
+      "84,0 anni"
+     ],
+     [
+      "2009",
+      "78,9 anni",
+      "84,0 anni"
+     ],
+     [
+      "2010",
+      "79,3 anni",
+      "84,3 anni"
+     ],
+     [
+      "2011",
+      "79,6 anni",
+      "84,5 anni"
+     ],
+     [
+      "2012",
+      "79,7 anni",
+      "84,5 anni"
+     ],
+     [
+      "2013",
+      "80,0 anni",
+      "84,8 anni"
+     ],
+     [
+      "2014",
+      "80,3 anni",
+      "85,0 anni"
+     ],
+     [
+      "2015",
+      "80,1 anni",
+      "84,5 anni"
+     ],
+     [
+      "2016",
+      "80,6 anni",
+      "85,1 anni"
+     ],
+     [
+      "2017",
+      "80,5 anni",
+      "84,9 anni"
+     ],
+     [
+      "2018",
+      "80,8 anni",
+      "85,2 anni"
+     ],
+     [
+      "2019",
+      "81,1 anni",
+      "85,4 anni"
+     ],
+     [
+      "2020",
+      "79,8 anni",
+      "84,5 anni"
+     ],
+     [
+      "2021",
+      "80,3 anni",
+      "84,8 anni"
+     ],
+     [
+      "2022",
+      "80,6 anni",
+      "84,8 anni"
+     ],
+     [
+      "2023",
+      "81,0 anni",
+      "85,1 anni"
+     ],
+     [
+      "2024",
+      "81,5 anni",
+      "85,6 anni"
+     ],
+     [
+      "2025",
+      "81,7 anni",
+      "85,7 anni"
+     ]
+    ]
+   },
+   "method": "Valori pubblicati da ISTAT per uomini e donne; distanza = differenza assoluta nello stesso periodo.",
+   "period": "2025"
+  },
+  {
+   "id": "speranza-di-vita-territorio",
+   "theme": "speranza-di-vita",
+   "themeTitle": "Speranza di vita",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
+    "name": "Indicatori demografici",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-04",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "unit": null
+   },
+   "value": 1.38200541688677,
+   "valueFmt": {
+    "d": 1,
+    "u": " anni",
+    "sign": true
+   },
+   "valueNote": "Nord meno Mezzogiorno",
+   "title": "Nord 84,2 anni, Mezzogiorno 82,8 anni: la classifica regione per regione",
+   "reading": "In testa Trentino-Alto Adige, in fondo Campania. Fra Nord e Mezzogiorno ci sono 1,4 anni di differenza (2025).",
+   "viz": {
+    "type": "bars",
+    "fmt": {
+     "d": 1,
+     "u": " anni"
+    },
+    "items": [
+     {
+      "label": "Trentino-Alto Adige",
+      "v": 84.8,
+      "hl": true
+     },
+     {
+      "label": "Veneto",
+      "v": 84.4,
+      "hl": false
+     },
+     {
+      "label": "Marche",
+      "v": 84.4,
+      "hl": false
+     },
+     {
+      "label": "Lombardia",
+      "v": 84.3,
+      "hl": false
+     },
+     {
+      "label": "Toscana",
+      "v": 84.3,
+      "hl": false
+     },
+     {
+      "label": "Emilia-Romagna",
+      "v": 84.2,
+      "hl": false
+     },
+     {
+      "label": "Friuli-Venezia Giulia",
+      "v": 84.1,
+      "hl": false
+     },
+     {
+      "label": "Umbria",
+      "v": 84.1,
+      "hl": false
+     },
+     {
+      "label": "Valle d'Aosta",
+      "v": 83.7,
+      "hl": false
+     },
+     {
+      "label": "Liguria",
+      "v": 83.7,
+      "hl": false
+     },
+     {
+      "label": "Abruzzo",
+      "v": 83.7,
+      "hl": false
+     },
+     {
+      "label": "Piemonte",
+      "v": 83.6,
+      "hl": false
+     },
+     {
+      "label": "Lazio",
+      "v": 83.6,
+      "hl": false
+     },
+     {
+      "label": "Puglia",
+      "v": 83.5,
+      "hl": false
+     },
+     {
+      "label": "Basilicata",
+      "v": 83.1,
+      "hl": false
+     },
+     {
+      "label": "Sardegna",
+      "v": 83.1,
+      "hl": false
+     },
+     {
+      "label": "Calabria",
+      "v": 82.9,
+      "hl": false
+     },
+     {
+      "label": "Molise",
+      "v": 82.6,
+      "hl": false
+     },
+     {
+      "label": "Sicilia",
+      "v": 82.6,
+      "hl": false
+     },
+     {
+      "label": "Campania",
+      "v": 82.1,
+      "hl": true
+     }
+    ],
+    "ref": {
+     "v": 83.7,
+     "label": "Italia"
+    }
+   },
+   "alt": "Barre orizzontali: la speranza di vita alla nascita nelle 20 regioni (2025), da Trentino-Alto Adige a Campania.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Trentino-Alto Adige",
+      "84,8 anni"
+     ],
+     [
+      "Veneto",
+      "84,4 anni"
+     ],
+     [
+      "Marche",
+      "84,4 anni"
+     ],
+     [
+      "Lombardia",
+      "84,3 anni"
+     ],
+     [
+      "Toscana",
+      "84,3 anni"
+     ],
+     [
+      "Emilia-Romagna",
+      "84,2 anni"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "84,1 anni"
+     ],
+     [
+      "Umbria",
+      "84,1 anni"
+     ],
+     [
+      "Valle d'Aosta",
+      "83,7 anni"
+     ],
+     [
+      "Liguria",
+      "83,7 anni"
+     ],
+     [
+      "Abruzzo",
+      "83,7 anni"
+     ],
+     [
+      "Piemonte",
+      "83,6 anni"
+     ],
+     [
+      "Lazio",
+      "83,6 anni"
+     ],
+     [
+      "Puglia",
+      "83,5 anni"
+     ],
+     [
+      "Basilicata",
+      "83,1 anni"
+     ],
+     [
+      "Sardegna",
+      "83,1 anni"
+     ],
+     [
+      "Calabria",
+      "82,9 anni"
+     ],
+     [
+      "Molise",
+      "82,6 anni"
+     ],
+     [
+      "Sicilia",
+      "82,6 anni"
+     ],
+     [
+      "Campania",
+      "82,1 anni"
+     ],
+     [
+      "Italia",
+      "83,7 anni"
+     ]
+    ]
+   },
+   "method": "Classifica delle regioni nell'ultimo periodo. Nord = 8 regioni settentrionali, Mezzogiorno = 8 regioni del Sud e Isole; medie di ripartizione ponderate per popolazione.",
+   "period": "2025"
+  }
+ ]
+}

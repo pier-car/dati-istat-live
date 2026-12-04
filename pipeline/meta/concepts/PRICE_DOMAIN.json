@@ -1,0 +1,36 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:08:07Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/conceptscheme/IT1/PRICE_DOMAIN/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "PRICE_DOMAIN",
+ "concepts": {
+  "COICOP_REV_ISTAT": "COICOP Rev. Istat",
+  "DATA_TYPE": "Indicatore",
+  "E_COICOP_REV_ISTAT": "ECOICOP Rev. Istat",
+  "ECON_ACTIVITY_NACE_2007": "Attività economica (ATECO 2007)",
+  "GROUP_CATEGORY_COST": "Gruppo e categoria di costo",
+  "MARKET": "Mercato di riferimento",
+  "MEASURE": "Misura",
+  "PURCHASES_DWELLINGS": "Abitazioni compravendute",
+  "NOTE_COICOP_REV_ISTAT": "COICOP Rev. Istat",
+  "NOTE_DATA_TYPE": "Indicatore",
+  "NOTE_E_COICOP_REV_ISTAT": "ECOICOP Rev. Istat",
+  "NOTE_ECON_ACTIVITY_NACE_2007": "Attività economica (ATECO 2007)",
+  "NOTE_GROUP_CATEGORY_COST": "Gruppo e categoria di costo",
+  "NOTE_MARKET": "Mercato di riferimento",
+  "NOTE_MEASURE": "Misura",
+  "NOTE_PURCHASES_DWELLINGS": "Abitazioni compravendute",
+  "HOM_TYPE_PROC": "Tipologia omogenea di lavorazioni",
+  "NOTE_HOM_TYPE_PROC": "Tipologia omogenea di lavorazioni",
+  "HOM_TYPE_WORK": "Tipologie omogenee di lavorazioni",
+  "NOTE_HOM_TYPE_WORK": "Tipologie Omogenee di Lavorazioni",
+  "COICOP_REV_ISTAT_2025": "NS",
+  "ECOICOP_2": "ECOICOP 2",
+  "NOTE_ECOICOP_2": "ECOICOP 2"
+ }
+}

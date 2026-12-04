@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mes:Structure xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
+ <mes:Structures><str:Concepts>
+  <str:ConceptScheme id="CS_TEST" agencyID="IT1" version="1.0"><com:Name xml:lang="it">Concetti</com:Name>
+   <str:Concept id="ITTER107"><com:Name xml:lang="it">Territorio</com:Name></str:Concept>
+   <str:Concept id="SEX"><com:Name xml:lang="it">Sesso</com:Name></str:Concept>
+  </str:ConceptScheme>
+ </str:Concepts></mes:Structures>
+</mes:Structure>

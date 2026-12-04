@@ -1,0 +1,34 @@
+title = "Fiducia"
+dataflow = "30_264"
+name = "Fiducia dei consumatori"
+frequency = "mensile"
+dimensions = "età, dati grezzi/destagionalizzati"
+soggetto = "il clima di fiducia dei consumatori (indice 2021=100)"
+freq = "M"
+fmt = { d = 1 }
+
+[queries.italia]
+filters = { FREQ = "M", REF_AREA = "IT", DATA_TYPE = "COF_21_WE", ADJUSTMENT = ["N", "Y"], AGE = ["TOTAL", "Y_UN29", "Y_GE65"], SEX = "9", EDU_LEV_HIGHEST = "99", LABPROF_STATUS_A_FID = "99" }
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+query = "italia"
+filter = { ADJUSTMENT = "Y", AGE = "TOTAL" }
+
+[[cards]]
+kind = "split"
+perspective = "persone"
+query = "italia"
+filter = { ADJUSTMENT = "N" }
+split_dim = "AGE"
+a = "Y_UN29"
+a_label = "Fino a 29 anni"
+b = "Y_GE65"
+b_label = "65 anni e più"
+
+[[cards]]
+kind = "seasonal"
+perspective = "relazioni"
+query = "italia"
+filter = { ADJUSTMENT = "N", AGE = "TOTAL" }

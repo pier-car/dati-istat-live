@@ -1,0 +1,163 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:03:41Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_STATCIV2/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Stato civile",
+ "codes": {
+  "1": {
+   "name": "nubile/celibe"
+  },
+  "2": {
+   "name": "coniugata/o"
+  },
+  "11": {
+   "name": "separata/o di fatto"
+  },
+  "12": {
+   "name": "separata/o legalmente"
+  },
+  "10": {
+   "name": "coniugata/o o separata/o legalmente"
+  },
+  "3": {
+   "name": "divorziata/o"
+  },
+  "4": {
+   "name": "vedova/o"
+  },
+  "5": {
+   "name": "divorziata/o o coniugata/o"
+  },
+  "6": {
+   "name": "divorziata/o o vedova/o"
+  },
+  "9": {
+   "name": "separata/o o divorziata/o o vedova/o"
+  },
+  "7": {
+   "name": "separata/o o divorziata/o"
+  },
+  "8": {
+   "name": "non dichiarato per la privacy"
+  },
+  "14": {
+   "name": "separata/o di fatto, separata/o legalmente, divorziata/o, vedova/o"
+  },
+  "15": {
+   "name": "unito/a civilmente"
+  },
+  "16": {
+   "name": "già in unione civile (per decesso del partner)"
+  },
+  "17": {
+   "name": "già in unione civile (per scioglimento unione)"
+  },
+  "98": {
+   "name": "non indicato"
+  },
+  "99": {
+   "name": "totale"
+  },
+  "SINB": {
+   "name": "celibe/nubile"
+  },
+  "SIN": {
+   "name": "celibe/nubile"
+  },
+  "MAR": {
+   "name": "coniugato"
+  },
+  "SEP": {
+   "name": "separato di fatto da matrimonio"
+  },
+  "MAR_SEP": {
+   "name": "coniugato (inclusi i separati di fatto da matrimonio)"
+  },
+  "FSEP": {
+   "name": "separato legalmente da matrimonio"
+  },
+  "SEP_FSEP": {
+   "name": "separato di fatto/legalmente da matrimonio"
+  },
+  "MAR_FSEP": {
+   "name": "coniugato, separato legalmente"
+  },
+  "MAR_SEPC": {
+   "name": "coniugato non coabitante con il coniuge (inclusi i separati di fatto)"
+  },
+  "MARS": {
+   "name": "coniugato (inclusi i separati di fatto), separato legalmente da matrimonio"
+  },
+  "DIV": {
+   "name": "divorziato da matrimonio"
+  },
+  "SFD": {
+   "name": "separato di fatto/legalmente, divorziato da matrimonio"
+  },
+  "WID": {
+   "name": "vedovo da matrimonio"
+  },
+  "FDW": {
+   "name": "separato legalmente, divorziato, vedovo da matrimonio"
+  },
+  "SFDW": {
+   "name": "separato di fatto/legalmente, divorziato, vedovo da matrimonio"
+  },
+  "SSCIV": {
+   "name": "unito civilmente"
+  },
+  "MAR_SSCIV": {
+   "name": "coniugato, unito civilmente"
+  },
+  "SEPCIV": {
+   "name": "separato di fatto da unione civile"
+  },
+  "SSCIV_SEPCIV": {
+   "name": "unito civilmente (inclusi i separati di fatto da unione civile)"
+  },
+  "MAR2": {
+   "name": "coniugato, unito civilmente, separato da matrimonio/unione civile"
+  },
+  "DIVSSCIV": {
+   "name": "divorziato da unione civile"
+  },
+  "DIV2": {
+   "name": "divorziato da matrimonio/unione civile"
+  },
+  "SFD2": {
+   "name": "separato di fatto/legalmente da matrimonio, divorziato da matrimonio/unione civile"
+  },
+  "WIDSSCIV": {
+   "name": "vedovo da unione civile"
+  },
+  "WID2": {
+   "name": "vedovo da matrimonio/unione civile"
+  },
+  "DIV2_WID2": {
+   "name": "divorziato da matrimonio/unione civile, vedovo da matrimonio/unione civile"
+  },
+  "SFDW2": {
+   "name": "separato di fatto/legalmente da matrimonio, divorziato da matrimonio, vedovo da matrimonio/unione civile"
+  },
+  "NMNS": {
+   "name": "non più coniugato, non più in unione civile"
+  },
+  "NRPP": {
+   "name": "non dichiarato per la privacy"
+  },
+  "NRP": {
+   "name": "non indicato"
+  },
+  "ALL": {
+   "name": "totale"
+  },
+  "UNAV": {
+   "name": "non disponibile"
+  }
+ }
+}

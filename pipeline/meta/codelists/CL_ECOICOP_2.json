@@ -1,0 +1,3606 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:11:06Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_ECOICOP_2/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "CL_ECOICOP_2",
+ "codes": {
+  "OR0": {
+   "name": "ECOICOP2"
+  },
+  "00": {
+   "name": "indice generale",
+   "parent": "OR0"
+  },
+  "01": {
+   "name": "Prodotti alimentari e bevande analcoliche",
+   "parent": "OR0"
+  },
+  "011": {
+   "name": "Prodotti Alimentari",
+   "parent": "01"
+  },
+  "0111": {
+   "name": "Cereali e prodotti a base di cereali",
+   "parent": "011"
+  },
+  "01111": {
+   "name": "Cereali",
+   "parent": "0111"
+  },
+  "011111": {
+   "name": "Frumento",
+   "parent": "01111"
+  },
+  "011112": {
+   "name": "Riso",
+   "parent": "01111"
+  },
+  "011114": {
+   "name": "Orzo",
+   "parent": "01111"
+  },
+  "011119": {
+   "name": "Altri Cereali",
+   "parent": "01111"
+  },
+  "01112": {
+   "name": "Farina di cereali",
+   "parent": "0111"
+  },
+  "011121": {
+   "name": "Farina di grano",
+   "parent": "01112"
+  },
+  "011129": {
+   "name": "Altre farine",
+   "parent": "01112"
+  },
+  "01113": {
+   "name": "Pane e prodotti da forno",
+   "parent": "0111"
+  },
+  "011131": {
+   "name": "Pane",
+   "parent": "01113"
+  },
+  "011139": {
+   "name": "Altri prodotti da forno",
+   "parent": "01113"
+  },
+  "01114": {
+   "name": "Cereali per colazione",
+   "parent": "0111"
+  },
+  "011140": {
+   "name": "Cereali per colazione",
+   "parent": "01114"
+  },
+  "01115": {
+   "name": "Maccheroni, tagliatelle, cuscus e paste alimentari simili",
+   "parent": "0111"
+  },
+  "011150": {
+   "name": "Pasta secca, pasta fresca e couscous",
+   "parent": "01115"
+  },
+  "01119": {
+   "name": "Altri prodotti a base di cereali",
+   "parent": "0111"
+  },
+  "011190": {
+   "name": "Altri prodotti a base di cereali",
+   "parent": "01119"
+  },
+  "0112": {
+   "name": "Animali vivi e carni e altre parti di animali terrestri macellati",
+   "parent": "011"
+  },
+  "01122": {
+   "name": "Carne, fresca, refrigerata o congelata",
+   "parent": "0112"
+  },
+  "011221": {
+   "name": "Carne di bovino, fresche, refrigerate o congelate",
+   "parent": "01122"
+  },
+  "011222": {
+   "name": "Carne suina, fresche, refrigerate o congelate",
+   "parent": "01122"
+  },
+  "011223": {
+   "name": "Carne ovina e caprina, fresche, refrigerate o congelate",
+   "parent": "01122"
+  },
+  "011224": {
+   "name": "Carne di pollame, fresche, refrigerate o congelate",
+   "parent": "01122"
+  },
+  "011225": {
+   "name": "Carni di lepre e coniglio fresche, refrigerate o congelate",
+   "parent": "01122"
+  },
+  "011226": {
+   "name": "Carni equine, fresche, refrigerate o congelate",
+   "parent": "01122"
+  },
+  "01123": {
+   "name": "Carne, essiccata, salata, in salamoia o affumicata",
+   "parent": "0112"
+  },
+  "011231": {
+   "name": "Salumi al banco",
+   "parent": "01123"
+  },
+  "011232": {
+   "name": "Salumi in confezione",
+   "parent": "01123"
+  },
+  "01124": {
+   "name": "Frattaglie, sangue e altre parti di animali macellati, freschi, refrigerati o congelati, essiccati, salati, in salamoia o affumicati",
+   "parent": "0112"
+  },
+  "011240": {
+   "name": "Interiora o frattaglie",
+   "parent": "01124"
+  },
+  "01125": {
+   "name": "Preparazioni di carne, frattaglie, sangue e altre parti di animali macellati",
+   "parent": "0112"
+  },
+  "011251": {
+   "name": "Salsicce e prodotti simili di carne, frattaglie o sangue",
+   "parent": "01125"
+  },
+  "011252": {
+   "name": "Carne in scatola",
+   "parent": "01125"
+  },
+  "011259": {
+   "name": "Altre preparazioni di carne, frattaglie o sangue n.c.a.",
+   "parent": "01125"
+  },
+  "0113": {
+   "name": "Pesci e altri prodotti ittici",
+   "parent": "011"
+  },
+  "01131": {
+   "name": "Pesci, vivi, freschi, refrigerati o surgelati",
+   "parent": "0113"
+  },
+  "011311": {
+   "name": "Pesci d'acqua dolce, vivi, freschi, refrigerati o congelati",
+   "parent": "01131"
+  },
+  "011312": {
+   "name": "Salmonidi, vivi, freschi, refrigerati o congelati",
+   "parent": "01131"
+  },
+  "011313": {
+   "name": "Pesci piatti, vivi, freschi, refrigerati o congelati",
+   "parent": "01131"
+  },
+  "011314": {
+   "name": "Gadiformi, vivi, freschi, refrigerati o congelati",
+   "parent": "01131"
+  },
+  "011315": {
+   "name": "Tonni, tonnetti striati o palamita, vivi, freschi, refrigerati o congelati",
+   "parent": "01131"
+  },
+  "011316": {
+   "name": "Altri pesci pelagici, vivi, freschi, refrigerati o congelati",
+   "parent": "01131"
+  },
+  "011319": {
+   "name": "Altri pesci, vivi, freschi, refrigerati o congelati",
+   "parent": "01131"
+  },
+  "011310": {
+   "name": "Pesci, vivi, freschi, refrigerati o surgelati",
+   "parent": "01131"
+  },
+  "01132": {
+   "name": "Pesci, secchi, salati, in salamoia o affumicati",
+   "parent": "0113"
+  },
+  "011321": {
+   "name": "Salmonidi affumicati",
+   "parent": "01132"
+  },
+  "011322": {
+   "name": "Gadiformi, secchi, salati o in salamoia",
+   "parent": "01132"
+  },
+  "011329": {
+   "name": "Altri pesci, secchi, salati, in salamoia, affumicati",
+   "parent": "01132"
+  },
+  "01133": {
+   "name": "Preparazioni a base di pesci",
+   "parent": "0113"
+  },
+  "011331": {
+   "name": "Tonni, tonnetti striati o bonito striato, preparati o conservati",
+   "parent": "01133"
+  },
+  "011332": {
+   "name": "Altri pesci pelagici, preparati o conservati",
+   "parent": "01133"
+  },
+  "011333": {
+   "name": "Caviale e sostituti del caviale (succedanei)",
+   "parent": "01133"
+  },
+  "01134": {
+   "name": "Altri prodotti ittici, vivi, freschi, refrigerati o surgelati",
+   "parent": "0113"
+  },
+  "011341": {
+   "name": "Gamberetti e gamberi, vivi, freschi, refrigerati o congelati",
+   "parent": "01134"
+  },
+  "011342": {
+   "name": "Altri crostacei vivi, freschi, refrigerati o congelati",
+   "parent": "01134"
+  },
+  "011343": {
+   "name": "Bivalvi vivi, freschi, refrigerati o congelati",
+   "parent": "01134"
+  },
+  "011344": {
+   "name": "Cefalopodi, vivi, freschi, refrigerati o congelati",
+   "parent": "01134"
+  },
+  "011340": {
+   "name": "Altri prodotti ittici, vivi, freschi, refrigerati o surgelati",
+   "parent": "01134"
+  },
+  "01135": {
+   "name": "Altri prodotti ittici, secchi, salati, in salamoia o affumicati",
+   "parent": "0113"
+  },
+  "011351": {
+   "name": "Altri frutti di mare, secchi, salati, in salamoia o affumicati",
+   "parent": "01135"
+  },
+  "01136": {
+   "name": "Altre preparazioni a base di prodotti ittici",
+   "parent": "0113"
+  },
+  "011360": {
+   "name": "Altre preparazioni a base di prodotti ittici",
+   "parent": "01136"
+  },
+  "0114": {
+   "name": "Latte, altri prodotti lattiero-caseari e uova",
+   "parent": "011"
+  },
+  "01141": {
+   "name": "Latte crudo e intero",
+   "parent": "0114"
+  },
+  "011411": {
+   "name": "Latte crudo e intero di bovini",
+   "parent": "01141"
+  },
+  "011413": {
+   "name": "Latte crudo e intero di ovini e caprini",
+   "parent": "01141"
+  },
+  "01142": {
+   "name": "Latte scremato",
+   "parent": "0114"
+  },
+  "011420": {
+   "name": "Latte scremato",
+   "parent": "01142"
+  },
+  "01143": {
+   "name": "Altri tipi di latte e panna",
+   "parent": "0114"
+  },
+  "011431": {
+   "name": "Latte condensato o evaporato",
+   "parent": "01143"
+  },
+  "011433": {
+   "name": "Panna",
+   "parent": "01143"
+  },
+  "01144": {
+   "name": "Latte di origine non animale",
+   "parent": "0114"
+  },
+  "011441": {
+   "name": "Latte di origine non animale",
+   "parent": "01144"
+  },
+  "01145": {
+   "name": "Formaggi",
+   "parent": "0114"
+  },
+  "011450": {
+   "name": "Formaggi",
+   "parent": "01145"
+  },
+  "01146": {
+   "name": "Yogurt e prodotti simili",
+   "parent": "0114"
+  },
+  "011460": {
+   "name": "Yogurt e prodotti simili",
+   "parent": "01146"
+  },
+  "01147": {
+   "name": "Dessert e bevande a base di latte",
+   "parent": "0114"
+  },
+  "011471": {
+   "name": "Dessert a base di latte",
+   "parent": "01147"
+  },
+  "011472": {
+   "name": "Bevande a base di latte",
+   "parent": "01147"
+  },
+  "011470": {
+   "name": "Dessert e bevande a base di latte",
+   "parent": "01147"
+  },
+  "01148": {
+   "name": "Uova",
+   "parent": "0114"
+  },
+  "011481": {
+   "name": "Uova di gallina e di altri uccelli in guscio, fresche",
+   "parent": "01148"
+  },
+  "01149": {
+   "name": "Altri prodotti lattiero-caseari",
+   "parent": "0114"
+  },
+  "011490": {
+   "name": "Altri prodotti lattiero-caseari",
+   "parent": "01149"
+  },
+  "0115": {
+   "name": "Oli e grassi",
+   "parent": "011"
+  },
+  "01151": {
+   "name": "Oli vegetali",
+   "parent": "0115"
+  },
+  "011511": {
+   "name": "Olio di Semi Girasole",
+   "parent": "01151"
+  },
+  "011513": {
+   "name": "Olio di oliva",
+   "parent": "01151"
+  },
+  "011515": {
+   "name": "Olio di Semi Arachide",
+   "parent": "01151"
+  },
+  "011517": {
+   "name": "Olio di Semi Mais",
+   "parent": "01151"
+  },
+  "011519": {
+   "name": "Altri oli vegetali",
+   "parent": "01151"
+  },
+  "01152": {
+   "name": "Burro ed altre materie grasse provenienti dal latte",
+   "parent": "0115"
+  },
+  "011521": {
+   "name": "Burro",
+   "parent": "01152"
+  },
+  "01153": {
+   "name": "Margarina e preparati affini",
+   "parent": "0115"
+  },
+  "011530": {
+   "name": "Margarina",
+   "parent": "01153"
+  },
+  "0116": {
+   "name": "Frutta e frutta a guscio",
+   "parent": "011"
+  },
+  "01161": {
+   "name": "Datteri, fichi e frutta tropicale, freschi",
+   "parent": "0116"
+  },
+  "011612": {
+   "name": "Banane",
+   "parent": "01161"
+  },
+  "011617": {
+   "name": "Ananas",
+   "parent": "01161"
+  },
+  "011619": {
+   "name": "Altri frutti tropicali",
+   "parent": "01161"
+  },
+  "01162": {
+   "name": "Agrumi, freschi",
+   "parent": "0116"
+  },
+  "011621": {
+   "name": "Pompelmi",
+   "parent": "01162"
+  },
+  "011622": {
+   "name": "Limoni e lime",
+   "parent": "01162"
+  },
+  "011623": {
+   "name": "Arance",
+   "parent": "01162"
+  },
+  "011624": {
+   "name": "Mandarini e clementine",
+   "parent": "01162"
+  },
+  "01163": {
+   "name": "Frutta a nocciolo e pomacee, fresche",
+   "parent": "0116"
+  },
+  "011631": {
+   "name": "Mele",
+   "parent": "01163"
+  },
+  "011632": {
+   "name": "Pere",
+   "parent": "01163"
+  },
+  "011633": {
+   "name": "Albicocche",
+   "parent": "01163"
+  },
+  "011634": {
+   "name": "Ciliegie",
+   "parent": "01163"
+  },
+  "011635": {
+   "name": "Pesche e nettarine",
+   "parent": "01163"
+  },
+  "011636": {
+   "name": "Prugne e susine",
+   "parent": "01163"
+  },
+  "01164": {
+   "name": "Bacche, fresche",
+   "parent": "0116"
+  },
+  "011645": {
+   "name": "Fragole",
+   "parent": "01164"
+  },
+  "011649": {
+   "name": "Altri frutti a bacche",
+   "parent": "01164"
+  },
+  "01165": {
+   "name": "Altra frutta, fresca",
+   "parent": "0116"
+  },
+  "011651": {
+   "name": "Uva",
+   "parent": "01165"
+  },
+  "011652": {
+   "name": "Kiwi",
+   "parent": "01165"
+  },
+  "011653": {
+   "name": "Poponi - meloni",
+   "parent": "01165"
+  },
+  "011654": {
+   "name": "Cocomeri - angurie",
+   "parent": "01165"
+  },
+  "01166": {
+   "name": "Frutta, surgelata",
+   "parent": "0116"
+  },
+  "011660": {
+   "name": "Frutta, surgelata",
+   "parent": "01166"
+  },
+  "01167": {
+   "name": "Frutta, secca e disidratata",
+   "parent": "0116"
+  },
+  "011671": {
+   "name": "Frutta, secca e disidratata",
+   "parent": "01167"
+  },
+  "01168": {
+   "name": "Frutta a guscio, con guscio o sgusciata",
+   "parent": "0116"
+  },
+  "011681": {
+   "name": "Frutta a guscio, con guscio o sgusciata",
+   "parent": "01168"
+  },
+  "01169": {
+   "name": "Frutta e frutta a guscio, macinata e in altre preparazioni",
+   "parent": "0116"
+  },
+  "011692": {
+   "name": "Frutta in scatola",
+   "parent": "01169"
+  },
+  "0117": {
+   "name": "Ortaggi, tuberi, banane plantano, banane da cucina e legumi",
+   "parent": "011"
+  },
+  "01171": {
+   "name": "Ortaggi a foglia o a stelo, freschi o refrigerati",
+   "parent": "0117"
+  },
+  "011711": {
+   "name": "Asparagi",
+   "parent": "01171"
+  },
+  "011712": {
+   "name": "Cavoli, freschi o refrigerati",
+   "parent": "01171"
+  },
+  "011713": {
+   "name": "Cavolfiori e broccoli, freschi o refrigerati",
+   "parent": "01171"
+  },
+  "011714": {
+   "name": "Insalata e cicoria, fresche o refrigerate",
+   "parent": "01171"
+  },
+  "011715": {
+   "name": "Spinaci, freschi o refrigerati",
+   "parent": "01171"
+  },
+  "011716": {
+   "name": "Carciofi",
+   "parent": "01171"
+  },
+  "011719": {
+   "name": "Altre verdure a foglia e stelo",
+   "parent": "01171"
+  },
+  "01172": {
+   "name": "Ortaggi a frutto, freschi o refrigerati",
+   "parent": "0117"
+  },
+  "011721": {
+   "name": "Peperoni, freschi o refrigerati",
+   "parent": "01172"
+  },
+  "011722": {
+   "name": "Altri vegetali coltivati per frutti",
+   "parent": "01172"
+  },
+  "011723": {
+   "name": "Melanzane",
+   "parent": "01172"
+  },
+  "011724": {
+   "name": "Pomodori, freschi o refrigerati",
+   "parent": "01172"
+  },
+  "011725": {
+   "name": "Zucchine e zucche, fresche o refrigerate",
+   "parent": "01172"
+  },
+  "01173": {
+   "name": "Legumi da granella verdi, freschi o refrigerati",
+   "parent": "0117"
+  },
+  "011731": {
+   "name": "Piselli",
+   "parent": "01173"
+  },
+  "011732": {
+   "name": "Fagiolini freschi o refrigerati",
+   "parent": "01173"
+  },
+  "01174": {
+   "name": "Altri ortaggi, freschi o refrigerati",
+   "parent": "0117"
+  },
+  "011741": {
+   "name": "Carote e rape,  fresche o refrigerate",
+   "parent": "01174"
+  },
+  "011742": {
+   "name": "Agli, freschi o refrigerati",
+   "parent": "01174"
+  },
+  "011743": {
+   "name": "Cipolle e scalogni, freschi o refrigerati",
+   "parent": "01174"
+  },
+  "011744": {
+   "name": "Porri e altre verdure agliacee, fresche o refrigerate",
+   "parent": "01174"
+  },
+  "011745": {
+   "name": "Funghi e tartufi, freschi o refrigerati",
+   "parent": "01174"
+  },
+  "011749": {
+   "name": "Altri ortaggi n.c.a., freschi o refrigerati",
+   "parent": "01174"
+  },
+  "01175": {
+   "name": "Tuberi, banane plantano e banane da cucina, freschi o refrigerati",
+   "parent": "0117"
+  },
+  "011751": {
+   "name": "Patate",
+   "parent": "01175"
+  },
+  "01176": {
+   "name": "Legumi",
+   "parent": "0117"
+  },
+  "011761": {
+   "name": "Legumi secchi",
+   "parent": "01176"
+  },
+  "01177": {
+   "name": "Altri ortaggi, tuberi, banane plantano e banane da cucina, secchi e disidratati",
+   "parent": "0117"
+  },
+  "011770": {
+   "name": "Funghi secchi",
+   "parent": "01177"
+  },
+  "01178": {
+   "name": "Ortaggi, tuberi, banane plantano e banane da cucina, surgelati",
+   "parent": "0117"
+  },
+  "011780": {
+   "name": "Ortaggi, tuberi, banane plantano e banane da cucina, surgelati",
+   "parent": "01178"
+  },
+  "01179": {
+   "name": "Ortaggi, tuberi, banane plantano, banane da cucina e legumi, macinati e in altre preparazioni",
+   "parent": "0117"
+  },
+  "011792": {
+   "name": "Verdure in scatola",
+   "parent": "01179"
+  },
+  "011793": {
+   "name": "Olive in scatola",
+   "parent": "01179"
+  },
+  "011794": {
+   "name": "Patate fritte, congelate",
+   "parent": "01179"
+  },
+  "011799": {
+   "name": "Altri ortaggi, legumi e tuberi conservati o lavorati",
+   "parent": "01179"
+  },
+  "0118": {
+   "name": "Zucchero, dolciumi e dessert",
+   "parent": "011"
+  },
+  "01181": {
+   "name": "Zucchero di canna e zucchero di barbabietola",
+   "parent": "0118"
+  },
+  "011811": {
+   "name": "Zucchero di canna e zucchero di barbabietola",
+   "parent": "01181"
+  },
+  "01182": {
+   "name": "Altri zuccheri e surrogati dello zucchero",
+   "parent": "0118"
+  },
+  "011820": {
+   "name": "Altri zuccheri e surrogati dello zucchero",
+   "parent": "01182"
+  },
+  "01183": {
+   "name": "Confetture, marmellate, gelatine, puree e paste di frutta e miele",
+   "parent": "0118"
+  },
+  "011831": {
+   "name": "Miele",
+   "parent": "01183"
+  },
+  "011839": {
+   "name": "Confetture, marmellate, gelatine, puree e paste di frutta",
+   "parent": "01183"
+  },
+  "01184": {
+   "name": "Puree, burri e paste di frutta a guscio",
+   "parent": "0118"
+  },
+  "011840": {
+   "name": "Puree, burri e paste di frutta a guscio",
+   "parent": "01184"
+  },
+  "01185": {
+   "name": "Cioccolato, cacao e prodotti alimentari a base di cacao",
+   "parent": "0118"
+  },
+  "011851": {
+   "name": "Cioccolato, incluso cioccolato bianco",
+   "parent": "01185"
+  },
+  "011853": {
+   "name": "Cacao in polvere",
+   "parent": "01185"
+  },
+  "011859": {
+   "name": "Altri alimenti a base di cacao e preparazioni per dessert a base di cacao",
+   "parent": "01185"
+  },
+  "01186": {
+   "name": "Ghiaccioli, gelati e sorbetti",
+   "parent": "0118"
+  },
+  "011860": {
+   "name": "Ghiaccioli, gelati e sorbetti",
+   "parent": "01186"
+  },
+  "01189": {
+   "name": "Altri prodotti di confetteria a base di zucchero e dessert n.c.a.",
+   "parent": "0118"
+  },
+  "011891": {
+   "name": "Altri prodotti di confetteria a base di zucchero e dessert n.c.a.",
+   "parent": "01189"
+  },
+  "0119": {
+   "name": "Alimenti pronti e altri prodotti alimentari",
+   "parent": "011"
+  },
+  "01191": {
+   "name": "Alimenti pronti",
+   "parent": "0119"
+  },
+  "011911": {
+   "name": "Piatti precotti a base di pasta e cereali",
+   "parent": "01191"
+  },
+  "011912": {
+   "name": "Piatti precotti a base di carne e pesce",
+   "parent": "01191"
+  },
+  "011913": {
+   "name": "Insalate composte e piatti preparati a base di verdure",
+   "parent": "01191"
+  },
+  "011914": {
+   "name": "Panini, pizze, quiche, torte di carne o di pesce, surgelati o meno",
+   "parent": "01191"
+  },
+  "011916": {
+   "name": "Zuppe pronte",
+   "parent": "01191"
+  },
+  "011919": {
+   "name": "Altri piatti e pasti pronti preparati n.a.c.",
+   "parent": "01191"
+  },
+  "01192": {
+   "name": "Alimenti per bambini",
+   "parent": "0119"
+  },
+  "011921": {
+   "name": "Latte per bambini",
+   "parent": "01192"
+  },
+  "011922": {
+   "name": "Cereali e farine di riso per bambini per i pasti dei bambini",
+   "parent": "01192"
+  },
+  "011923": {
+   "name": "Cibo omogeneizzato per bambini",
+   "parent": "01192"
+  },
+  "011929": {
+   "name": "Altri cibi per bambini",
+   "parent": "01192"
+  },
+  "011920": {
+   "name": "Alimenti per bambini",
+   "parent": "01192"
+  },
+  "01193": {
+   "name": "Sale, condimenti e salse",
+   "parent": "0119"
+  },
+  "011931": {
+   "name": "Sale",
+   "parent": "01193"
+  },
+  "011939": {
+   "name": "Altre salse e condimenti",
+   "parent": "01193"
+  },
+  "01194": {
+   "name": "Spezie, erbe aromatiche e semi",
+   "parent": "0119"
+  },
+  "011940": {
+   "name": "Spezie, erbe aromatiche e semi",
+   "parent": "01194"
+  },
+  "01199": {
+   "name": "Altri prodotti alimentari n.c.a.",
+   "parent": "0119"
+  },
+  "011990": {
+   "name": "Lieviti e altri preparati alimentari",
+   "parent": "01199"
+  },
+  "012": {
+   "name": "Bevande analcoliche",
+   "parent": "01"
+  },
+  "0121": {
+   "name": "Succhi di frutta e di verdura",
+   "parent": "012"
+  },
+  "01210": {
+   "name": "Succhi di frutta e di verdura",
+   "parent": "0121"
+  },
+  "012100": {
+   "name": "Succhi di frutta e verdura",
+   "parent": "01210"
+  },
+  "0122": {
+   "name": "Caffè e succedanei del caffè",
+   "parent": "012"
+  },
+  "01220": {
+   "name": "Caffè e succedanei del caffè",
+   "parent": "0122"
+  },
+  "012201": {
+   "name": "Caffè",
+   "parent": "01220"
+  },
+  "012202": {
+   "name": "Succedanei del caffè",
+   "parent": "01220"
+  },
+  "0123": {
+   "name": "Tè, mate e altri prodotti di origine vegetale per infusione",
+   "parent": "012"
+  },
+  "01230": {
+   "name": "Tè, mate e altri prodotti di origine vegetale per infusione",
+   "parent": "0123"
+  },
+  "012300": {
+   "name": "Tè, mate e altri prodotti di origine vegetale per infusione",
+   "parent": "01230"
+  },
+  "0125": {
+   "name": "Acqua",
+   "parent": "012"
+  },
+  "01250": {
+   "name": "Acqua",
+   "parent": "0125"
+  },
+  "012500": {
+   "name": "Acque minerali",
+   "parent": "01250"
+  },
+  "0126": {
+   "name": "Bibite analcoliche",
+   "parent": "012"
+  },
+  "01260": {
+   "name": "Bibite analcoliche",
+   "parent": "0126"
+  },
+  "012600": {
+   "name": "Bibite analcoliche",
+   "parent": "01260"
+  },
+  "0129": {
+   "name": "Altre bevande analcoliche",
+   "parent": "012"
+  },
+  "01290": {
+   "name": "Altre bevande analcoliche",
+   "parent": "0129"
+  },
+  "012900": {
+   "name": "Altre bevande analcoliche",
+   "parent": "01290"
+  },
+  "0124": {
+   "name": "Bevande a base di cacao",
+   "parent": "012"
+  },
+  "01240": {
+   "name": "Bevande a base di cacao",
+   "parent": "0124"
+  },
+  "02": {
+   "name": "Bevande alcoliche, tabacco e droghe",
+   "parent": "OR0"
+  },
+  "021": {
+   "name": "Bevande alcoliche",
+   "parent": "02"
+  },
+  "0211": {
+   "name": "Alcolici e liquori",
+   "parent": "021"
+  },
+  "02110": {
+   "name": "Alcolici e liquori",
+   "parent": "0211"
+  },
+  "021101": {
+   "name": "Liquori",
+   "parent": "02110"
+  },
+  "021102": {
+   "name": "Superalcolici",
+   "parent": "02110"
+  },
+  "0212": {
+   "name": "Vini",
+   "parent": "021"
+  },
+  "02121": {
+   "name": "Vini da uve",
+   "parent": "0212"
+  },
+  "021211": {
+   "name": "Vini da uve",
+   "parent": "02121"
+  },
+  "0213": {
+   "name": "Birre",
+   "parent": "021"
+  },
+  "02130": {
+   "name": "Birre",
+   "parent": "0213"
+  },
+  "021301": {
+   "name": "Birre lager",
+   "parent": "02130"
+  },
+  "021302": {
+   "name": "Birre a basso contenuto di alcol e non alcoliche",
+   "parent": "02130"
+  },
+  "0219": {
+   "name": "Altre bevande alcoliche",
+   "parent": "021"
+  },
+  "02190": {
+   "name": "Altre bevande alcoliche",
+   "parent": "0219"
+  },
+  "021901": {
+   "name": "Altre bevande alcoliche",
+   "parent": "02190"
+  },
+  "023": {
+   "name": "Tabacco",
+   "parent": "02"
+  },
+  "0230": {
+   "name": "Tabacco",
+   "parent": "023"
+  },
+  "02301": {
+   "name": "Sigarette",
+   "parent": "0230"
+  },
+  "023011": {
+   "name": "Sigarette",
+   "parent": "02301"
+  },
+  "02302": {
+   "name": "Sigari",
+   "parent": "0230"
+  },
+  "023021": {
+   "name": "Sigari e sigaretti",
+   "parent": "02302"
+  },
+  "02309": {
+   "name": "Altri prodotti del tabacco",
+   "parent": "0230"
+  },
+  "023091": {
+   "name": "Altri prodotti del tabacco",
+   "parent": "02309"
+  },
+  "03": {
+   "name": "Abbigliamento e calzature",
+   "parent": "OR0"
+  },
+  "031": {
+   "name": "Abbigliamento",
+   "parent": "03"
+  },
+  "0312": {
+   "name": "Indumenti",
+   "parent": "031"
+  },
+  "03121": {
+   "name": "Indumenti per uomo o ragazzo",
+   "parent": "0312"
+  },
+  "031211": {
+   "name": "Cappotti, giacconi e giacche uomo",
+   "parent": "03121"
+  },
+  "031212": {
+   "name": "Abiti completi e pantaloni uomo",
+   "parent": "03121"
+  },
+  "031213": {
+   "name": "Pullover, Camicie, t-shirt, polo uomo",
+   "parent": "03121"
+  },
+  "031214": {
+   "name": "Altro abbigliamento uomo per il tempo libero",
+   "parent": "03121"
+  },
+  "031215": {
+   "name": "Abbigliamento intimo e calze uomo",
+   "parent": "03121"
+  },
+  "031216": {
+   "name": "Cappotti e giacche bambino (3-13 anni)",
+   "parent": "03121"
+  },
+  "031217": {
+   "name": "Altri indumenti per bambino (3-13 anni)",
+   "parent": "03121"
+  },
+  "031218": {
+   "name": "Abbigliamento intimo e calze bambino (3-13 anni)",
+   "parent": "03121"
+  },
+  "03122": {
+   "name": "Indumenti per donna o ragazza",
+   "parent": "0312"
+  },
+  "031221": {
+   "name": "Cappotti, giacconi e giacche donna",
+   "parent": "03122"
+  },
+  "031222": {
+   "name": "Abiti completi, tailleur, vestiti, gonne e pantaloni",
+   "parent": "03122"
+  },
+  "031223": {
+   "name": "Pullover, Camicie e t-shirt donna",
+   "parent": "03122"
+  },
+  "031224": {
+   "name": "Altro abbigliamento donna per il tempo libero",
+   "parent": "03122"
+  },
+  "031225": {
+   "name": "Abbigliamento intimo e calze donna",
+   "parent": "03122"
+  },
+  "031226": {
+   "name": "Cappotti e giacche bambina (3-13 anni)",
+   "parent": "03122"
+  },
+  "031227": {
+   "name": "Altri indumenti per bambina (3-13 anni)",
+   "parent": "03122"
+  },
+  "031228": {
+   "name": "Abbigliamento intimo e calze bambina (3-13 anni)",
+   "parent": "03122"
+  },
+  "03123": {
+   "name": "Indumenti per neonato (di età inferiore a 2 anni)",
+   "parent": "0312"
+  },
+  "031231": {
+   "name": "Indumenti per neonati (0-2 anni)",
+   "parent": "03123"
+  },
+  "03124": {
+   "name": "Uniformi scolastiche",
+   "parent": "0312"
+  },
+  "031241": {
+   "name": "Uniformi scolastiche",
+   "parent": "03124"
+  },
+  "0313": {
+   "name": "Altri articoli di abbigliamento e accessori per l'abbigliamento",
+   "parent": "031"
+  },
+  "03131": {
+   "name": "Altri articoli di abbigliamento",
+   "parent": "0313"
+  },
+  "031311": {
+   "name": "Altri articoli d'abbigliamento",
+   "parent": "03131"
+  },
+  "03132": {
+   "name": "Accessori per l'abbigliamento",
+   "parent": "0313"
+  },
+  "031321": {
+   "name": "Accessori per l'abbigliamento",
+   "parent": "03132"
+  },
+  "0314": {
+   "name": "Pulizia, riparazione, confezione e noleggio di capi d'abbigliamento",
+   "parent": "031"
+  },
+  "03141": {
+   "name": "Pulizia di capi d'abbigliamento",
+   "parent": "0314"
+  },
+  "031411": {
+   "name": "Servizi di lavanderia abiti",
+   "parent": "03141"
+  },
+  "03142": {
+   "name": "Riparazione, confezione e noleggio di capi d'abbigliamento",
+   "parent": "0314"
+  },
+  "031421": {
+   "name": "Riparazione e noleggio abiti",
+   "parent": "03142"
+  },
+  "0311": {
+   "name": "Tessuti per abbigliamento",
+   "parent": "031"
+  },
+  "03110": {
+   "name": "Materiali per abbigliamento",
+   "parent": "0311"
+  },
+  "032": {
+   "name": "Calzature",
+   "parent": "03"
+  },
+  "0321": {
+   "name": "Scarpe e altre calzature",
+   "parent": "032"
+  },
+  "03211": {
+   "name": "Calzature per uomo",
+   "parent": "0321"
+  },
+  "032111": {
+   "name": "Calzature per uomo",
+   "parent": "03211"
+  },
+  "03212": {
+   "name": "Calzature per donna",
+   "parent": "0321"
+  },
+  "032121": {
+   "name": "Calzature per donna",
+   "parent": "03212"
+  },
+  "03213": {
+   "name": "Calzature per neonato e per bambino",
+   "parent": "0321"
+  },
+  "032131": {
+   "name": "Calzature per neonati e per bambini",
+   "parent": "03213"
+  },
+  "0322": {
+   "name": "Pulizia, riparazione e noleggio di calzature",
+   "parent": "032"
+  },
+  "03220": {
+   "name": "Pulizia, riparazione e noleggio di calzature",
+   "parent": "0322"
+  },
+  "032201": {
+   "name": "Riparazione calzature",
+   "parent": "03220"
+  },
+  "04": {
+   "name": "Abitazione, acqua, elettricità, gas e altri combustibili",
+   "parent": "OR0"
+  },
+  "041": {
+   "name": "Canoni di affitto effettivamente pagati per l'abitazione",
+   "parent": "04"
+  },
+  "0411": {
+   "name": "Canoni di affitto effettivamente pagati dagli inquilini per la prima casa",
+   "parent": "041"
+  },
+  "04110": {
+   "name": "Canoni di affitto effettivamente pagati dagli inquilini per la prima casa",
+   "parent": "0411"
+  },
+  "041101": {
+   "name": "Affitti reali per l'abitazione principale",
+   "parent": "04110"
+  },
+  "043": {
+   "name": "Manutenzione, riparazioni e sicurezza dell'abitazione",
+   "parent": "04"
+  },
+  "0431": {
+   "name": "Attrezzature e prodotti di sicurezza per la manutenzione e la riparazione dell'abitazione",
+   "parent": "043"
+  },
+  "04311": {
+   "name": "Prodotti per la manutenzione e la riparazione dell'abitazione",
+   "parent": "0431"
+  },
+  "043111": {
+   "name": "Prodotti per la manutenzione e la riparazione dell'abitazione",
+   "parent": "04311"
+  },
+  "04312": {
+   "name": "Apparecchiature di sicurezza",
+   "parent": "0431"
+  },
+  "043121": {
+   "name": "Apparecchiature di sicurezza",
+   "parent": "04312"
+  },
+  "0432": {
+   "name": "Servizi per la manutenzione, la riparazione e la sicurezza dell'abitazione",
+   "parent": "043"
+  },
+  "04320": {
+   "name": "Servizi per la manutenzione, la riparazione e la sicurezza dell'abitazione",
+   "parent": "0432"
+  },
+  "043201": {
+   "name": "Servizi di idraulici",
+   "parent": "04320"
+  },
+  "043202": {
+   "name": "Servizi di elettricisti",
+   "parent": "04320"
+  },
+  "043203": {
+   "name": "Servizi per la manutenzione del sistema di riscaldamento",
+   "parent": "04320"
+  },
+  "043204": {
+   "name": "Servizi di pittori",
+   "parent": "04320"
+  },
+  "043205": {
+   "name": "Servizi di carpentieri",
+   "parent": "04320"
+  },
+  "043206": {
+   "name": "Altri servizi per la manutenzione, la riparazione e la sicurezza dell'abitazione",
+   "parent": "04320"
+  },
+  "044": {
+   "name": "Distribuzione d'acqua e servizi vari connessi con l'abitazione",
+   "parent": "04"
+  },
+  "0441": {
+   "name": "Distribuzione d'acqua",
+   "parent": "044"
+  },
+  "04411": {
+   "name": "Distribuzione d'acqua attraverso sistemi di reti",
+   "parent": "0441"
+  },
+  "044111": {
+   "name": "Fornitura acqua",
+   "parent": "04411"
+  },
+  "0442": {
+   "name": "Raccolta dei rifiuti",
+   "parent": "044"
+  },
+  "04420": {
+   "name": "Raccolta dei rifiuti",
+   "parent": "0442"
+  },
+  "044201": {
+   "name": "Raccolta rifiuti",
+   "parent": "04420"
+  },
+  "0443": {
+   "name": "Raccolta delle acque di scarico",
+   "parent": "044"
+  },
+  "04431": {
+   "name": "Raccolta delle acque di scarico attraverso sistemi fognari",
+   "parent": "0443"
+  },
+  "044311": {
+   "name": "Raccolta delle acque di scarico attraverso sistemi fognari",
+   "parent": "04431"
+  },
+  "0444": {
+   "name": "Altri servizi per l'abitazione",
+   "parent": "044"
+  },
+  "04441": {
+   "name": "Spese condominiali",
+   "parent": "0444"
+  },
+  "044411": {
+   "name": "Spese condominiali",
+   "parent": "04441"
+  },
+  "045": {
+   "name": "Elettricità, gas e altri combustibili",
+   "parent": "04"
+  },
+  "0451": {
+   "name": "Elettricità",
+   "parent": "045"
+  },
+  "04510": {
+   "name": "Elettricità",
+   "parent": "0451"
+  },
+  "045101": {
+   "name": "Elettricità mercato tutelato",
+   "parent": "04510"
+  },
+  "045102": {
+   "name": "Elettricità mercato libero",
+   "parent": "04510"
+  },
+  "045100": {
+   "name": "Elettricità",
+   "parent": "04510"
+  },
+  "0452": {
+   "name": "Gas",
+   "parent": "045"
+  },
+  "04521": {
+   "name": "Gas naturale distribuito tramite rete",
+   "parent": "0452"
+  },
+  "045211": {
+   "name": "Gas naturale distribuito tramite rete",
+   "parent": "04521"
+  },
+  "045212": {
+   "name": "Gas di città e gas naturale mercato libero",
+   "parent": "04521"
+  },
+  "045210": {
+   "name": "Gas naturale distribuito tramite rete",
+   "parent": "04521"
+  },
+  "04522": {
+   "name": "Idrocarburi liquefatti",
+   "parent": "0452"
+  },
+  "045221": {
+   "name": "Idrocarburi liquidi",
+   "parent": "04522"
+  },
+  "0453": {
+   "name": "Combustibili liquidi",
+   "parent": "045"
+  },
+  "04530": {
+   "name": "Combustibili liquidi",
+   "parent": "0453"
+  },
+  "045301": {
+   "name": "Gasolio per riscaldamento",
+   "parent": "04530"
+  },
+  "0454": {
+   "name": "Combustibili solidi",
+   "parent": "045"
+  },
+  "04542": {
+   "name": "Legna da ardere, anche sotto forma di pellet e mattonelle",
+   "parent": "0454"
+  },
+  "045421": {
+   "name": "Legna da ardere, anche sotto forma di pellet e mattonelle",
+   "parent": "04542"
+  },
+  "04543": {
+   "name": "Carbone di legna",
+   "parent": "0454"
+  },
+  "045431": {
+   "name": "Carbone di legna",
+   "parent": "04543"
+  },
+  "05": {
+   "name": "Arredamenti, apparecchi per uso domestico e manutenzione corrente dell'abitazione",
+   "parent": "OR0"
+  },
+  "051": {
+   "name": "Mobili, arredamenti e tappeti",
+   "parent": "05"
+  },
+  "0511": {
+   "name": "Mobili, arredamenti e tappeti",
+   "parent": "051"
+  },
+  "05111": {
+   "name": "Mobili per la casa",
+   "parent": "0511"
+  },
+  "051111": {
+   "name": "Mobili per soggiorno e sala da pranzo",
+   "parent": "05111"
+  },
+  "051112": {
+   "name": "Mobili per bambini e ragazzi",
+   "parent": "05111"
+  },
+  "051113": {
+   "name": "Mobili per camera da letto",
+   "parent": "05111"
+  },
+  "051114": {
+   "name": "Mobili per cucina",
+   "parent": "05111"
+  },
+  "051115": {
+   "name": "Mobili per bagno",
+   "parent": "05111"
+  },
+  "051116": {
+   "name": "Altri mobili e arredi",
+   "parent": "05111"
+  },
+  "05112": {
+   "name": "Mobili da giardino e da campeggio",
+   "parent": "0511"
+  },
+  "051121": {
+   "name": "Mobili da giardino",
+   "parent": "05112"
+  },
+  "05113": {
+   "name": "Articoli per l'illuminazione",
+   "parent": "0511"
+  },
+  "051131": {
+   "name": "Articoli per l'illuminazione",
+   "parent": "05113"
+  },
+  "05114": {
+   "name": "Arredamenti e tappeti",
+   "parent": "0511"
+  },
+  "051141": {
+   "name": "Arredamenti e tappeti",
+   "parent": "05114"
+  },
+  "0512": {
+   "name": "Riparazione, installazione e noleggio di mobili, arredamenti e tappeti",
+   "parent": "051"
+  },
+  "05120": {
+   "name": "Riparazione, installazione e noleggio di mobili, arredamenti e tappeti",
+   "parent": "0512"
+  },
+  "051201": {
+   "name": "Riparazione, installazione e noleggio di mobili, arredamenti e tappeti",
+   "parent": "05120"
+  },
+  "052": {
+   "name": "Tessili per la casa",
+   "parent": "05"
+  },
+  "0521": {
+   "name": "Tessili per la casa",
+   "parent": "052"
+  },
+  "05211": {
+   "name": "Tessuti per arredamento e tendaggi",
+   "parent": "0521"
+  },
+  "052111": {
+   "name": "Tessuti per arredamento e tendaggi",
+   "parent": "05211"
+  },
+  "05212": {
+   "name": "Biancheria da letto e oggetti letterecci",
+   "parent": "0521"
+  },
+  "052121": {
+   "name": "Cuscini, trapunte, piumoni e copriletto",
+   "parent": "05212"
+  },
+  "052122": {
+   "name": "Lenzuola, federe e copripiumini",
+   "parent": "05212"
+  },
+  "05213": {
+   "name": "Biancheria da tavola e da bagno",
+   "parent": "0521"
+  },
+  "052131": {
+   "name": "Biancheria da tavola",
+   "parent": "05213"
+  },
+  "052132": {
+   "name": "Biancheria da bagno",
+   "parent": "05213"
+  },
+  "05219": {
+   "name": "Altri tessili per la casa",
+   "parent": "0521"
+  },
+  "052191": {
+   "name": "Altri tessili per la casa",
+   "parent": "05219"
+  },
+  "053": {
+   "name": "Elettrodomestici",
+   "parent": "05"
+  },
+  "0531": {
+   "name": "Grandi elettrodomestici e altri grandi apparecchi domestici",
+   "parent": "053"
+  },
+  "05311": {
+   "name": "Grandi apparecchi da cucina",
+   "parent": "0531"
+  },
+  "053111": {
+   "name": "Grandi apparecchi da cucina",
+   "parent": "05311"
+  },
+  "05312": {
+   "name": "Grandi apparecchi da lavanderia",
+   "parent": "0531"
+  },
+  "053121": {
+   "name": "Lavatrici e asciugatrici",
+   "parent": "05312"
+  },
+  "05313": {
+   "name": "Apparecchi per riscaldamento e condizionatori d'aria",
+   "parent": "0531"
+  },
+  "053131": {
+   "name": "Apparecchi per riscaldamento e condizionatori d'aria",
+   "parent": "05313"
+  },
+  "05314": {
+   "name": "Apparecchi per la pulizia della casa",
+   "parent": "0531"
+  },
+  "053141": {
+   "name": "Apparecchi per la pulizia della casa",
+   "parent": "05314"
+  },
+  "0532": {
+   "name": "Piccoli elettrodomestici",
+   "parent": "053"
+  },
+  "05321": {
+   "name": "Piccoli apparecchi per la cottura e la lavorazione degli alimenti",
+   "parent": "0532"
+  },
+  "053211": {
+   "name": "Apparecchi per la lavorazione degli alimenti",
+   "parent": "05321"
+  },
+  "05322": {
+   "name": "Piccoli apparecchi per la preparazione di bevande",
+   "parent": "0532"
+  },
+  "053221": {
+   "name": "Piccoli apparecchi per la preparazione di bevande",
+   "parent": "05322"
+  },
+  "05329": {
+   "name": "Altri piccoli elettrodomestici",
+   "parent": "0532"
+  },
+  "053291": {
+   "name": "Altri piccoli elettrodomestici",
+   "parent": "05329"
+  },
+  "0533": {
+   "name": "Riparazione, installazione e noleggio di elettrodomestici",
+   "parent": "053"
+  },
+  "05330": {
+   "name": "Riparazione, installazione e noleggio di elettrodomestici",
+   "parent": "0533"
+  },
+  "053301": {
+   "name": "Riparazione, installazione e noleggio di elettrodomestici",
+   "parent": "05330"
+  },
+  "054": {
+   "name": "Oggetti di vetro, stoviglie e utensili domestici",
+   "parent": "05"
+  },
+  "0540": {
+   "name": "Oggetti di vetro, stoviglie e utensili domestici",
+   "parent": "054"
+  },
+  "05401": {
+   "name": "Oggetti di vetro, di cristallo, di ceramica e di porcellana",
+   "parent": "0540"
+  },
+  "054011": {
+   "name": "Piatti, ciotole, scodelle e altre stoviglie",
+   "parent": "05401"
+  },
+  "054012": {
+   "name": "Bicchieri, tazze e tazzine",
+   "parent": "05401"
+  },
+  "05402": {
+   "name": "Coltelleria, posateria e argenteria",
+   "parent": "0540"
+  },
+  "054021": {
+   "name": "Coltelleria, posateria e argenteria",
+   "parent": "05402"
+  },
+  "05403": {
+   "name": "Utensili e articoli da cucina",
+   "parent": "0540"
+  },
+  "054031": {
+   "name": "Utensili da cucina non elettrici e articoli domestici non elettrici",
+   "parent": "05403"
+  },
+  "055": {
+   "name": "Utensili e attrezzature per la casa e il giardino",
+   "parent": "05"
+  },
+  "0551": {
+   "name": "Utensili e attrezzature a motore",
+   "parent": "055"
+  },
+  "05510": {
+   "name": "Utensili e attrezzature a motore",
+   "parent": "0551"
+  },
+  "055101": {
+   "name": "Utensili ed attrezzature a motore per la casa ed il giardino",
+   "parent": "05510"
+  },
+  "0552": {
+   "name": "Utensili a mano e accessori vari",
+   "parent": "055"
+  },
+  "05521": {
+   "name": "Utensili a mano",
+   "parent": "0552"
+  },
+  "055211": {
+   "name": "Piccoli utensili",
+   "parent": "05521"
+  },
+  "05522": {
+   "name": "Accessori vari",
+   "parent": "0552"
+  },
+  "055222": {
+   "name": "Piccoli accessori elettrici",
+   "parent": "05522"
+  },
+  "056": {
+   "name": "Beni e servizi per la manutenzione corrente dell'abitazione",
+   "parent": "05"
+  },
+  "0561": {
+   "name": "Beni non durevoli per l'abitazione",
+   "parent": "056"
+  },
+  "05611": {
+   "name": "Prodotti per la pulizia e la manutenzione dell'abitazione",
+   "parent": "0561"
+  },
+  "056111": {
+   "name": "Prodotti per la pulizia e la manutenzione della casa",
+   "parent": "05611"
+  },
+  "05619": {
+   "name": "Altri beni non durevoli per l'abitazione",
+   "parent": "0561"
+  },
+  "056191": {
+   "name": "Altri beni non durevoli per l'abitazione",
+   "parent": "05619"
+  },
+  "0562": {
+   "name": "Servizi domestici e per l'abitazione",
+   "parent": "056"
+  },
+  "05621": {
+   "name": "Servizi domestici forniti da personale retribuito",
+   "parent": "0562"
+  },
+  "056211": {
+   "name": "Servizi domestici di pulizia e lavanderia di personale retribuito",
+   "parent": "05621"
+  },
+  "05629": {
+   "name": "Altri servizi per l'abitazione",
+   "parent": "0562"
+  },
+  "056291": {
+   "name": "Servizi di lavanderia per articoli tessili della casa e pulizia tappeti",
+   "parent": "05629"
+  },
+  "06": {
+   "name": "Sanità",
+   "parent": "OR0"
+  },
+  "061": {
+   "name": "Prodotti medicinali e sanitari",
+   "parent": "06"
+  },
+  "0611": {
+   "name": "Medicinali",
+   "parent": "061"
+  },
+  "06111": {
+   "name": "Medicinali, vaccini e altri preparati farmaceutici",
+   "parent": "0611"
+  },
+  "061111": {
+   "name": "Medicinali",
+   "parent": "06111"
+  },
+  "061112": {
+   "name": "Integratori",
+   "parent": "06111"
+  },
+  "0612": {
+   "name": "Prodotti medicali",
+   "parent": "061"
+  },
+  "06121": {
+   "name": "Prodotti di diagnostica medica",
+   "parent": "0612"
+  },
+  "061211": {
+   "name": "Prodotti di diagnostica medica",
+   "parent": "06121"
+  },
+  "06122": {
+   "name": "Dispositivi di prevenzione e protezione",
+   "parent": "0612"
+  },
+  "061221": {
+   "name": "Dispositivi di prevenzione e protezione",
+   "parent": "06122"
+  },
+  "06123": {
+   "name": "Dispositivi di automedicazione",
+   "parent": "0612"
+  },
+  "061231": {
+   "name": "Dispositivi di automedicazione",
+   "parent": "06123"
+  },
+  "0613": {
+   "name": "Prodotti di assistenza",
+   "parent": "061"
+  },
+  "06131": {
+   "name": "Prodotti di assistenza per la vista",
+   "parent": "0613"
+  },
+  "061311": {
+   "name": "Prodotti di assistenza per la vista",
+   "parent": "06131"
+  },
+  "06132": {
+   "name": "Prodotti di assistenza per l'udito e la comunicazione",
+   "parent": "0613"
+  },
+  "061321": {
+   "name": "Prodotti di assistenza per l'udito e la comunicazione",
+   "parent": "06132"
+  },
+  "06133": {
+   "name": "Prodotti di assistenza per la mobilità e la vita quotidiana",
+   "parent": "0613"
+  },
+  "061331": {
+   "name": "Prodotti di assistenza per la mobilità e la vita quotidiana",
+   "parent": "06133"
+  },
+  "0614": {
+   "name": "Riparazione, noleggio e manutenzione di prodotti medicali e di assistenza",
+   "parent": "061"
+  },
+  "06140": {
+   "name": "Riparazione, noleggio e manutenzione di prodotti medicali e di assistenza",
+   "parent": "0614"
+  },
+  "061401": {
+   "name": "Riparazione, noleggio e manutenzione di prodotti medicali e di assistenza",
+   "parent": "06140"
+  },
+  "062": {
+   "name": "Servizi di cure ambulatoriali",
+   "parent": "06"
+  },
+  "0621": {
+   "name": "Servizi di prevenzione sanitaria",
+   "parent": "062"
+  },
+  "06219": {
+   "name": "Altri servizi di prevenzione sanitaria",
+   "parent": "0621"
+  },
+  "062191": {
+   "name": "Servizi di prevenzione medici specialistici",
+   "parent": "06219"
+  },
+  "062192": {
+   "name": "Accertamenti specialistici",
+   "parent": "06219"
+  },
+  "0622": {
+   "name": "Servizi dentistici ambulatoriali",
+   "parent": "062"
+  },
+  "06221": {
+   "name": "Servizi dentistici di prevenzione",
+   "parent": "0622"
+  },
+  "062211": {
+   "name": "Servizi dentistici di prevenzione",
+   "parent": "06221"
+  },
+  "06229": {
+   "name": "Altri servizi dentistici ambulatoriali",
+   "parent": "0622"
+  },
+  "062291": {
+   "name": "Servizi dentistici",
+   "parent": "06229"
+  },
+  "0623": {
+   "name": "Altri servizi di cure ambulatoriali",
+   "parent": "062"
+  },
+  "06231": {
+   "name": "Servizi di cura e riabilitazione ambulatoriale",
+   "parent": "0623"
+  },
+  "062311": {
+   "name": "Medicina specialistica ambulatoriale e interventi in day hospital",
+   "parent": "06231"
+  },
+  "062312": {
+   "name": "Altri servizi sanitari ambulatoriali",
+   "parent": "06231"
+  },
+  "06232": {
+   "name": "Servizi di cure ambulatoriali a lungo termine (S)",
+   "parent": "0623"
+  },
+  "062320": {
+   "name": "Servizi di cure ambulatoriali a lungo termine (S)",
+   "parent": "06232"
+  },
+  "063": {
+   "name": "Servizi di cure ospedaliere",
+   "parent": "06"
+  },
+  "0631": {
+   "name": "Servizi di cura e riabilitazione ospedaliera",
+   "parent": "063"
+  },
+  "06310": {
+   "name": "Servizi di cura e riabilitazione ospedaliera",
+   "parent": "0631"
+  },
+  "063101": {
+   "name": "Servizi di cura e riabilitazione ospedaliera",
+   "parent": "06310"
+  },
+  "064": {
+   "name": "Altri servizi sanitari",
+   "parent": "06"
+  },
+  "0641": {
+   "name": "Servizi di diagnostica per immagini e di medicina di laboratorio",
+   "parent": "064"
+  },
+  "06410": {
+   "name": "Servizi di diagnostica per immagini e di medicina di laboratorio",
+   "parent": "0641"
+  },
+  "064101": {
+   "name": "Accertamenti di laboratorio",
+   "parent": "06410"
+  },
+  "064102": {
+   "name": "Accertamenti specialistici",
+   "parent": "06410"
+  },
+  "0642": {
+   "name": "Servizi di trasporto di emergenza di pazienti e soccorso di emergenza",
+   "parent": "064"
+  },
+  "06420": {
+   "name": "Servizi di trasporto di emergenza di pazienti e soccorso di emergenza",
+   "parent": "0642"
+  },
+  "064201": {
+   "name": "Trasporto con ambulanza privata",
+   "parent": "06420"
+  },
+  "07": {
+   "name": "Trasporti",
+   "parent": "OR0"
+  },
+  "071": {
+   "name": "Acquisto di veicoli",
+   "parent": "07"
+  },
+  "0711": {
+   "name": "Automobili",
+   "parent": "071"
+  },
+  "07111": {
+   "name": "Automobili nuove",
+   "parent": "0711"
+  },
+  "071111": {
+   "name": "Automobili nuove diesel",
+   "parent": "07111"
+  },
+  "071112": {
+   "name": "Automobili nuove benzina",
+   "parent": "07111"
+  },
+  "071113": {
+   "name": "Automobili nuove ibride elettriche ed elettriche",
+   "parent": "07111"
+  },
+  "071110": {
+   "name": "Automobili nuove",
+   "parent": "07111"
+  },
+  "07112": {
+   "name": "Automobili usate",
+   "parent": "0711"
+  },
+  "071121": {
+   "name": "Automobili usate diesel",
+   "parent": "07112"
+  },
+  "071122": {
+   "name": "Automobili usate benzina",
+   "parent": "07112"
+  },
+  "071123": {
+   "name": "Automobili usate ibride elettriche ed elettriche",
+   "parent": "07112"
+  },
+  "071120": {
+   "name": "Automobili usate",
+   "parent": "07112"
+  },
+  "0712": {
+   "name": "Motocicli",
+   "parent": "071"
+  },
+  "07120": {
+   "name": "Motocicli",
+   "parent": "0712"
+  },
+  "071201": {
+   "name": "Motocicli",
+   "parent": "07120"
+  },
+  "071202": {
+   "name": "Ciclomotori",
+   "parent": "07120"
+  },
+  "0713": {
+   "name": "Biciclette",
+   "parent": "071"
+  },
+  "07130": {
+   "name": "Biciclette",
+   "parent": "0713"
+  },
+  "071301": {
+   "name": "Biciclette e monopattini",
+   "parent": "07130"
+  },
+  "072": {
+   "name": "Utilizzazione di mezzi personali di trasporto",
+   "parent": "07"
+  },
+  "0721": {
+   "name": "Componenti e accessori per mezzi personali di trasporto",
+   "parent": "072"
+  },
+  "07211": {
+   "name": "Pneumatici",
+   "parent": "0721"
+  },
+  "072111": {
+   "name": "Pneumatici auto",
+   "parent": "07211"
+  },
+  "072112": {
+   "name": "Altri pneumatici",
+   "parent": "07211"
+  },
+  "07212": {
+   "name": "Componenti per mezzi personali di trasporto",
+   "parent": "0721"
+  },
+  "072121": {
+   "name": "Pezzi di ricambio per auto",
+   "parent": "07212"
+  },
+  "07213": {
+   "name": "Accessori per mezzi personali di trasporto",
+   "parent": "0721"
+  },
+  "072131": {
+   "name": "Accessori per mezzi personali di trasporto relativi  alla sicurezza",
+   "parent": "07213"
+  },
+  "0722": {
+   "name": "Carburanti e lubrificanti per mezzi personali di trasporto",
+   "parent": "072"
+  },
+  "07221": {
+   "name": "Carburante diesel",
+   "parent": "0722"
+  },
+  "072211": {
+   "name": "Gasolio per mezzi di trasporto",
+   "parent": "07221"
+  },
+  "07222": {
+   "name": "Benzina",
+   "parent": "0722"
+  },
+  "072221": {
+   "name": "Benzina",
+   "parent": "07222"
+  },
+  "07223": {
+   "name": "Altri carburanti per mezzi personali di trasporto",
+   "parent": "0722"
+  },
+  "072231": {
+   "name": "Altri carburanti per mezzi personali di trasporto",
+   "parent": "07223"
+  },
+  "07224": {
+   "name": "Lubrificanti",
+   "parent": "0722"
+  },
+  "072241": {
+   "name": "Lubrificanti",
+   "parent": "07224"
+  },
+  "0723": {
+   "name": "Manutenzione e riparazione di mezzi personali di trasporto",
+   "parent": "072"
+  },
+  "07230": {
+   "name": "Manutenzione e riparazione di mezzi personali di trasporto",
+   "parent": "0723"
+  },
+  "072301": {
+   "name": "Manutenzione e riparazione mezzi di trasporto privati",
+   "parent": "07230"
+  },
+  "0724": {
+   "name": "Altri servizi relativi ai mezzi personali di trasporto",
+   "parent": "072"
+  },
+  "07241": {
+   "name": "Servizi di parcheggio",
+   "parent": "0724"
+  },
+  "072411": {
+   "name": "Affitto garage, posti auto",
+   "parent": "07241"
+  },
+  "072412": {
+   "name": "Parcheggi",
+   "parent": "07241"
+  },
+  "07242": {
+   "name": "Pedaggi",
+   "parent": "0724"
+  },
+  "072421": {
+   "name": "Pedaggi",
+   "parent": "07242"
+  },
+  "07243": {
+   "name": "Corsi di guida, esami, patenti e controlli tecnici",
+   "parent": "0724"
+  },
+  "072431": {
+   "name": "Autoscuole e revisione auto",
+   "parent": "07243"
+  },
+  "07244": {
+   "name": "Noleggio di mezzi personali di trasporto senza autista",
+   "parent": "0724"
+  },
+  "072441": {
+   "name": "Noleggio mezzi di trasporto e sharing",
+   "parent": "07244"
+  },
+  "073": {
+   "name": "Servizi di trasporto passeggeri",
+   "parent": "07"
+  },
+  "0731": {
+   "name": "Trasporto di passeggeri su rotaia",
+   "parent": "073"
+  },
+  "07311": {
+   "name": "Trasporto ferroviario di passeggeri",
+   "parent": "0731"
+  },
+  "073111": {
+   "name": "Trasporto ferroviario di passeggeri",
+   "parent": "07311"
+  },
+  "0732": {
+   "name": "Trasporto di passeggeri su strada",
+   "parent": "073"
+  },
+  "07321": {
+   "name": "Trasporto di passeggeri su autobus e pullman",
+   "parent": "0732"
+  },
+  "073211": {
+   "name": "Trasporto urbano e suburbano di passeggeri su autobus",
+   "parent": "07321"
+  },
+  "073212": {
+   "name": "Trasporto extraurbano passeggeri su autobus",
+   "parent": "07321"
+  },
+  "07322": {
+   "name": "Trasporto di passeggeri su taxi e veicoli noleggiati con autista",
+   "parent": "0732"
+  },
+  "073221": {
+   "name": "Trasporto passeggeri su taxi",
+   "parent": "07322"
+  },
+  "0733": {
+   "name": "Trasporto aereo di passeggeri",
+   "parent": "073"
+  },
+  "07331": {
+   "name": "Trasporto aereo di passeggeri, nazionale",
+   "parent": "0733"
+  },
+  "073311": {
+   "name": "Voli nazionali",
+   "parent": "07331"
+  },
+  "07332": {
+   "name": "Trasporto aereo di passeggeri, internazionale",
+   "parent": "0733"
+  },
+  "073321": {
+   "name": "Voli europei",
+   "parent": "07332"
+  },
+  "073322": {
+   "name": "Voli intercontinentali",
+   "parent": "07332"
+  },
+  "0734": {
+   "name": "Trasporto marittimo e per vie d'acqua interne di passeggeri",
+   "parent": "073"
+  },
+  "07340": {
+   "name": "Trasporto marittimo e per vie d'acqua interne di passeggeri",
+   "parent": "0734"
+  },
+  "073401": {
+   "name": "Trasporto marittimo",
+   "parent": "07340"
+  },
+  "073402": {
+   "name": "Trasporto per vie d'acqua interne",
+   "parent": "07340"
+  },
+  "0735": {
+   "name": "Trasporto multimodale di passeggeri",
+   "parent": "073"
+  },
+  "07350": {
+   "name": "Trasporto multimodale di passeggeri",
+   "parent": "0735"
+  },
+  "073501": {
+   "name": "Trasporto multimodale passeggeri",
+   "parent": "07350"
+  },
+  "074": {
+   "name": "Servizi di trasporto merci",
+   "parent": "07"
+  },
+  "0741": {
+   "name": "Servizi postali e di corriere",
+   "parent": "074"
+  },
+  "07411": {
+   "name": "Trattamento della corrispondenza",
+   "parent": "0741"
+  },
+  "074111": {
+   "name": "Servizi di movimentazione lettere",
+   "parent": "07411"
+  },
+  "07412": {
+   "name": "Servizi di corriere e di consegna dei pacchi",
+   "parent": "0741"
+  },
+  "074121": {
+   "name": "Servizi di corriere e di consegna dei pacchi",
+   "parent": "07412"
+  },
+  "0749": {
+   "name": "Altri tipi di trasporto merci",
+   "parent": "074"
+  },
+  "07491": {
+   "name": "Servizi di trasloco e immagazzinaggio",
+   "parent": "0749"
+  },
+  "074911": {
+   "name": "Servizi di trasloco e immagazzinaggio",
+   "parent": "07491"
+  },
+  "07492": {
+   "name": "Consegna delle merci",
+   "parent": "0749"
+  },
+  "074921": {
+   "name": "Servizio di consegna pasti da asporto",
+   "parent": "07492"
+  },
+  "074922": {
+   "name": "Servizio di consegna mobili",
+   "parent": "07492"
+  },
+  "074923": {
+   "name": "Servizi di consegna grandi apparecchi elettrici",
+   "parent": "07492"
+  },
+  "08": {
+   "name": "Informazione e comunicazione",
+   "parent": "OR0"
+  },
+  "081": {
+   "name": "Apparecchiature per l'informazione e la comunicazione",
+   "parent": "08"
+  },
+  "0811": {
+   "name": "Apparecchi per la telefonia fissa",
+   "parent": "081"
+  },
+  "08110": {
+   "name": "Apparecchi per la telefonia fissa",
+   "parent": "0811"
+  },
+  "081101": {
+   "name": "Apparecchi per la telefonia fissa",
+   "parent": "08110"
+  },
+  "0812": {
+   "name": "Apparecchi per la telefonia mobile",
+   "parent": "081"
+  },
+  "08120": {
+   "name": "Apparecchi per la telefonia mobile",
+   "parent": "0812"
+  },
+  "081201": {
+   "name": "Apparecchi per la telefonia mobile",
+   "parent": "08120"
+  },
+  "0813": {
+   "name": "Apparecchi per il trattamento dell'informazione",
+   "parent": "081"
+  },
+  "08131": {
+   "name": "Computer, laptop e tablet",
+   "parent": "0813"
+  },
+  "081311": {
+   "name": "Computer desktop",
+   "parent": "08131"
+  },
+  "081312": {
+   "name": "Computer portatile, palmare e tablet",
+   "parent": "08131"
+  },
+  "08132": {
+   "name": "Periferiche e relative componenti di consumo",
+   "parent": "0813"
+  },
+  "081321": {
+   "name": "Periferiche e relative componenti di consumo",
+   "parent": "08132"
+  },
+  "0814": {
+   "name": "Apparecchi per la ricezione, la registrazione e la riproduzione di suoni e immagini",
+   "parent": "081"
+  },
+  "08140": {
+   "name": "Apparecchi per la ricezione, la registrazione e la riproduzione di suoni e immagini",
+   "parent": "0814"
+  },
+  "081401": {
+   "name": "Apparecchi per la ricezione, registrazione e riproduzione di suoni",
+   "parent": "08140"
+  },
+  "081402": {
+   "name": "Apparecchi per la ricezione, registrazione e riproduzione di immagini e suoni",
+   "parent": "08140"
+  },
+  "081403": {
+   "name": "Altri apparecchi per la ricezione, registrazione e riproduzione di suoni e immagini",
+   "parent": "08140"
+  },
+  "0815": {
+   "name": "Supporti di registrazione non registrati",
+   "parent": "081"
+  },
+  "08150": {
+   "name": "Supporti di registrazione non registrati",
+   "parent": "0815"
+  },
+  "081501": {
+   "name": "Altri supporti per la registrazione",
+   "parent": "08150"
+  },
+  "0819": {
+   "name": "Altri accessori e apparecchiature per l'informazione e la comunicazione",
+   "parent": "081"
+  },
+  "08191": {
+   "name": "Altre apparecchiature per l'informazione e la comunicazione",
+   "parent": "0819"
+  },
+  "081911": {
+   "name": "Altre apparecchiature per l'informazione e la comunicazione",
+   "parent": "08191"
+  },
+  "08192": {
+   "name": "Altri accessori per l'informazione e la comunicazione",
+   "parent": "0819"
+  },
+  "081921": {
+   "name": "Altri accessori per l'informazione e la comunicazione",
+   "parent": "08192"
+  },
+  "082": {
+   "name": "Software, esclusi i giochi",
+   "parent": "08"
+  },
+  "0820": {
+   "name": "Software, esclusi i giochi",
+   "parent": "082"
+  },
+  "08200": {
+   "name": "Software, esclusi i giochi",
+   "parent": "0820"
+  },
+  "082001": {
+   "name": "Software, esclusi i giochi",
+   "parent": "08200"
+  },
+  "083": {
+   "name": "Servizi d'informazione e comunicazione",
+   "parent": "08"
+  },
+  "0831": {
+   "name": "Servizi di comunicazione fissa",
+   "parent": "083"
+  },
+  "08310": {
+   "name": "Servizi di comunicazione fissa",
+   "parent": "0831"
+  },
+  "083101": {
+   "name": "Servizi di telefonia fissa",
+   "parent": "08310"
+  },
+  "0832": {
+   "name": "Servizi di comunicazione mobile",
+   "parent": "083"
+  },
+  "08320": {
+   "name": "Servizi di comunicazione mobile",
+   "parent": "0832"
+  },
+  "083201": {
+   "name": "Servizi di telefonia mobile",
+   "parent": "08320"
+  },
+  "0833": {
+   "name": "Servizi di connessione a Internet e servizi di archiviazione online",
+   "parent": "083"
+  },
+  "08330": {
+   "name": "Servizi di connessione a Internet e servizi di archiviazione online",
+   "parent": "0833"
+  },
+  "083301": {
+   "name": "Connessione internet ed altri servizi",
+   "parent": "08330"
+  },
+  "0834": {
+   "name": "Pacchetti di servizi di telecomunicazione",
+   "parent": "083"
+  },
+  "08340": {
+   "name": "Pacchetti di servizi di telecomunicazione",
+   "parent": "0834"
+  },
+  "083401": {
+   "name": "Servizi di telecomunicazione bundle",
+   "parent": "08340"
+  },
+  "0835": {
+   "name": "Riparazione e noleggio di apparecchiature per l'informazione e la comunicazione",
+   "parent": "083"
+  },
+  "08350": {
+   "name": "Riparazione e noleggio di apparecchiature per l'informazione e la comunicazione",
+   "parent": "0835"
+  },
+  "083501": {
+   "name": "Riparazione di apparecchiature telefoniche o telefax",
+   "parent": "08350"
+  },
+  "0839": {
+   "name": "Altri servizi d'informazione e comunicazione",
+   "parent": "083"
+  },
+  "08392": {
+   "name": "Abbonamenti ai servizi di streaming audiovisivo e noleggio di contenuti audiovisivi",
+   "parent": "0839"
+  },
+  "083921": {
+   "name": "Abbonamenti pay tv",
+   "parent": "08392"
+  },
+  "08391": {
+   "name": "Canone tv",
+   "parent": "0839"
+  },
+  "083910": {
+   "name": "Canone tv",
+   "parent": "08391"
+  },
+  "09": {
+   "name": "Ricreazione, sport e cultura",
+   "parent": "OR0"
+  },
+  "091": {
+   "name": "Beni ricreativi durevoli",
+   "parent": "09"
+  },
+  "0911": {
+   "name": "Apparecchi fotografici e cinematografici e strumenti ottici",
+   "parent": "091"
+  },
+  "09111": {
+   "name": "Macchine fotografiche e videocamere",
+   "parent": "0911"
+  },
+  "091111": {
+   "name": "Macchine fotografiche e videocamere",
+   "parent": "09111"
+  },
+  "09112": {
+   "name": "Accessori per attrezzature fotografiche e cinematografiche",
+   "parent": "0911"
+  },
+  "0912": {
+   "name": "Grandi beni ricreativi durevoli",
+   "parent": "091"
+  },
+  "09121": {
+   "name": "Autocaravan, caravan e rimorchi",
+   "parent": "0912"
+  },
+  "091211": {
+   "name": "Autocaravan, caravan e rimorchi",
+   "parent": "09121"
+  },
+  "09123": {
+   "name": "Imbarcazioni, yacht, motori fuoribordo e altri articoli per sport acquatici",
+   "parent": "0912"
+  },
+  "091231": {
+   "name": "Imbarcazioni, motori fuoribordo ed equipaggiamento per imbarcazioni",
+   "parent": "09123"
+  },
+  "09129": {
+   "name": "Altri grandi beni ricreativi durevoli",
+   "parent": "0912"
+  },
+  "092": {
+   "name": "Altri beni ricreativi",
+   "parent": "09"
+  },
+  "0921": {
+   "name": "Giochi, giocattoli e articoli per il tempo libero",
+   "parent": "092"
+  },
+  "09211": {
+   "name": "Computer per videogiochi, console, applicazioni e software per videogiochi",
+   "parent": "0921"
+  },
+  "092111": {
+   "name": "Giochi elettronici",
+   "parent": "09211"
+  },
+  "09212": {
+   "name": "Altri giochi, giocattoli e articoli per il tempo libero",
+   "parent": "0921"
+  },
+  "092121": {
+   "name": "Giochi tradizionali",
+   "parent": "09212"
+  },
+  "092122": {
+   "name": "Giocattoli",
+   "parent": "09212"
+  },
+  "0922": {
+   "name": "Articoli sportivi, per campeggio e per attività ricreative all'aperto",
+   "parent": "092"
+  },
+  "09221": {
+   "name": "Articoli sportivi",
+   "parent": "0922"
+  },
+  "092211": {
+   "name": "Articoli sportivi",
+   "parent": "09221"
+  },
+  "09222": {
+   "name": "Articoli per campeggio e per attività ricreative all'aperto",
+   "parent": "0922"
+  },
+  "092221": {
+   "name": "Articoli per campeggio",
+   "parent": "09222"
+  },
+  "093": {
+   "name": "Prodotti per il giardino e animali da compagnia",
+   "parent": "09"
+  },
+  "0931": {
+   "name": "Prodotti per il giardino, piante e fiori",
+   "parent": "093"
+  },
+  "09311": {
+   "name": "Prodotti per il giardino",
+   "parent": "0931"
+  },
+  "093111": {
+   "name": "Articoli per giardinaggio",
+   "parent": "09311"
+  },
+  "09312": {
+   "name": "Piante, semi e fiori",
+   "parent": "0931"
+  },
+  "093121": {
+   "name": "Piante",
+   "parent": "09312"
+  },
+  "093122": {
+   "name": "Fiori",
+   "parent": "09312"
+  },
+  "0932": {
+   "name": "Animali da compagnia e prodotti per animali da compagnia",
+   "parent": "093"
+  },
+  "09322": {
+   "name": "Prodotti per animali da compagnia e altri animali domestici",
+   "parent": "0932"
+  },
+  "093221": {
+   "name": "Alimenti per cani e gatti",
+   "parent": "09322"
+  },
+  "093222": {
+   "name": "Altri prodotti per animali domestici",
+   "parent": "09322"
+  },
+  "09321": {
+   "name": "Animali da compagnia",
+   "parent": "0932"
+  },
+  "094": {
+   "name": "Servizi ricreativi",
+   "parent": "09"
+  },
+  "0944": {
+   "name": "Noleggio e riparazione di articoli sportivi, per campeggio e per attività ricreative all'aperto",
+   "parent": "094"
+  },
+  "09440": {
+   "name": "Noleggio e riparazione di articoli sportivi, per campeggio e per attività ricreative all'aperto",
+   "parent": "0944"
+  },
+  "094401": {
+   "name": "Stabilimenti balneari",
+   "parent": "09440"
+  },
+  "0945": {
+   "name": "Servizi veterinari e altri servizi per animali da compagnia",
+   "parent": "094"
+  },
+  "09450": {
+   "name": "Servizi veterinari e altri servizi per animali da compagnia",
+   "parent": "0945"
+  },
+  "094501": {
+   "name": "Servizi veterinari per animali domestici",
+   "parent": "09450"
+  },
+  "094502": {
+   "name": "Altri servizi per animali domestici",
+   "parent": "09450"
+  },
+  "0946": {
+   "name": "Servizi ricreativi e sportivi",
+   "parent": "094"
+  },
+  "09461": {
+   "name": "Servizi ricreativi e per il tempo libero",
+   "parent": "0946"
+  },
+  "094611": {
+   "name": "Parchi di divertimento",
+   "parent": "09461"
+  },
+  "094612": {
+   "name": "Ingresso in discoteca",
+   "parent": "09461"
+  },
+  "09462": {
+   "name": "Servizi connessi alla pratica sportiva",
+   "parent": "0946"
+  },
+  "094621": {
+   "name": "Servizi connessi alla pratica sportiva",
+   "parent": "09462"
+  },
+  "09463": {
+   "name": "Servizi connessi alla fruizione come spettatore di eventi sportivi",
+   "parent": "0946"
+  },
+  "094631": {
+   "name": "Manifestazioni sportive",
+   "parent": "09463"
+  },
+  "0947": {
+   "name": "Giochi, lotterie e scommesse",
+   "parent": "094"
+  },
+  "09470": {
+   "name": "Giochi, lotterie e scommesse",
+   "parent": "0947"
+  },
+  "094701": {
+   "name": "Giochi, lotterie e scommesse",
+   "parent": "09470"
+  },
+  "095": {
+   "name": "Beni culturali",
+   "parent": "09"
+  },
+  "0951": {
+   "name": "Strumenti musicali",
+   "parent": "095"
+  },
+  "09510": {
+   "name": "Strumenti musicali",
+   "parent": "0951"
+  },
+  "095101": {
+   "name": "Strumenti musicali",
+   "parent": "09510"
+  },
+  "0952": {
+   "name": "Media audiovisivi",
+   "parent": "095"
+  },
+  "09520": {
+   "name": "Media audiovisivi",
+   "parent": "0952"
+  },
+  "095201": {
+   "name": "Supporti con registrazioni di suoni, immagini e video",
+   "parent": "09520"
+  },
+  "096": {
+   "name": "Servizi culturali",
+   "parent": "09"
+  },
+  "0961": {
+   "name": "Servizi forniti da cinema, teatri e sale da concerto",
+   "parent": "096"
+  },
+  "09610": {
+   "name": "Servizi forniti da cinema, teatri e sale da concerto",
+   "parent": "0961"
+  },
+  "096101": {
+   "name": "Cinema",
+   "parent": "09610"
+  },
+  "096102": {
+   "name": "Teatri e teatri lirici",
+   "parent": "09610"
+  },
+  "0962": {
+   "name": "Servizi forniti da musei, biblioteche e siti culturali",
+   "parent": "096"
+  },
+  "09620": {
+   "name": "Servizi forniti da musei, biblioteche e siti culturali",
+   "parent": "0962"
+  },
+  "096201": {
+   "name": "Musei, monumenti storici",
+   "parent": "09620"
+  },
+  "096202": {
+   "name": "Parchi nazionali, giardini zoologici e giardini botanici",
+   "parent": "09620"
+  },
+  "0963": {
+   "name": "Servizi fotografici",
+   "parent": "096"
+  },
+  "09630": {
+   "name": "Servizi fotografici",
+   "parent": "0963"
+  },
+  "096301": {
+   "name": "Servizi per la fotografia",
+   "parent": "09630"
+  },
+  "0969": {
+   "name": "Altri servizi culturali",
+   "parent": "096"
+  },
+  "09690": {
+   "name": "Altri servizi culturali",
+   "parent": "0969"
+  },
+  "096901": {
+   "name": "Altri servizi culturali",
+   "parent": "09690"
+  },
+  "097": {
+   "name": "Giornali, libri e articoli di cartoleria",
+   "parent": "09"
+  },
+  "0971": {
+   "name": "Libri",
+   "parent": "097"
+  },
+  "09711": {
+   "name": "Libri didattici e libri di testo",
+   "parent": "0971"
+  },
+  "097111": {
+   "name": "Libri didattici e libri di testo",
+   "parent": "09711"
+  },
+  "09719": {
+   "name": "Altri libri",
+   "parent": "0971"
+  },
+  "097191": {
+   "name": "Narrativa",
+   "parent": "09719"
+  },
+  "097192": {
+   "name": "Altri libri non scolastici diversi da quelli di narrativa",
+   "parent": "09719"
+  },
+  "097193": {
+   "name": "Libri elettronici",
+   "parent": "09719"
+  },
+  "0972": {
+   "name": "Giornali e periodici",
+   "parent": "097"
+  },
+  "09721": {
+   "name": "Giornali",
+   "parent": "0972"
+  },
+  "097211": {
+   "name": "Giornali",
+   "parent": "09721"
+  },
+  "09722": {
+   "name": "Riviste e periodici",
+   "parent": "0972"
+  },
+  "097221": {
+   "name": "Riviste e periodici",
+   "parent": "09722"
+  },
+  "0974": {
+   "name": "Articoli di cartoleria e materiale da disegno",
+   "parent": "097"
+  },
+  "09740": {
+   "name": "Articoli di cartoleria e materiale da disegno",
+   "parent": "0974"
+  },
+  "097401": {
+   "name": "Articoli di cartoleria",
+   "parent": "09740"
+  },
+  "097402": {
+   "name": "Altri articoli di cancelleria e materiale da disegno",
+   "parent": "09740"
+  },
+  "098": {
+   "name": "\"Viaggi \"\"tutto compreso\"\"\"",
+   "parent": "09"
+  },
+  "0980": {
+   "name": "\"Viaggi \"\"tutto compreso\"\"\"",
+   "parent": "098"
+  },
+  "09800": {
+   "name": "\"Viaggi \"\"tutto compreso\"\"\"",
+   "parent": "0980"
+  },
+  "098001": {
+   "name": "Pacchetti vacanza nazionali",
+   "parent": "09800"
+  },
+  "098002": {
+   "name": "Pacchetti vacanza internazionali",
+   "parent": "09800"
+  },
+  "10": {
+   "name": "Servizi di istruzione",
+   "parent": "OR0"
+  },
+  "101": {
+   "name": "Istruzione prescolastica ed elementare",
+   "parent": "10"
+  },
+  "1010": {
+   "name": "Istruzione prescolastica ed elementare",
+   "parent": "101"
+  },
+  "10101": {
+   "name": "Istruzione prescolastica",
+   "parent": "1010"
+  },
+  "101011": {
+   "name": "Istruzione prescolastica",
+   "parent": "10101"
+  },
+  "10102": {
+   "name": "Istruzione elementare",
+   "parent": "1010"
+  },
+  "101021": {
+   "name": "Istruzione elementare",
+   "parent": "10102"
+  },
+  "102": {
+   "name": "Istruzione secondaria",
+   "parent": "10"
+  },
+  "1020": {
+   "name": "Istruzione secondaria",
+   "parent": "102"
+  },
+  "10200": {
+   "name": "Istruzione secondaria",
+   "parent": "1020"
+  },
+  "102001": {
+   "name": "Istruzione secondaria",
+   "parent": "10200"
+  },
+  "104": {
+   "name": "Istruzione universitaria",
+   "parent": "10"
+  },
+  "1040": {
+   "name": "Istruzione universitaria",
+   "parent": "104"
+  },
+  "10400": {
+   "name": "Istruzione universitaria",
+   "parent": "1040"
+  },
+  "104001": {
+   "name": "Istruzione universitaria",
+   "parent": "10400"
+  },
+  "105": {
+   "name": "Istruzione non definita per livello",
+   "parent": "10"
+  },
+  "1050": {
+   "name": "Istruzione non definita per livello",
+   "parent": "105"
+  },
+  "10509": {
+   "name": "Altri tipi di istruzione non definiti per livello",
+   "parent": "1050"
+  },
+  "105091": {
+   "name": "Corsi d'istruzione e formazione non definibili per livello",
+   "parent": "10509"
+  },
+  "11": {
+   "name": "Servizi di ristoranti e servizi di alloggio",
+   "parent": "OR0"
+  },
+  "111": {
+   "name": "Servizi di ristorazione e di vendita di bevande",
+   "parent": "11"
+  },
+  "1111": {
+   "name": "Ristoranti, bar e simili",
+   "parent": "111"
+  },
+  "11111": {
+   "name": "Ristoranti, bar e simili - con servizio completo",
+   "parent": "1111"
+  },
+  "111111": {
+   "name": "Ristoranti",
+   "parent": "11111"
+  },
+  "111112": {
+   "name": "Pizzerie",
+   "parent": "11111"
+  },
+  "111113": {
+   "name": "Self service",
+   "parent": "11111"
+  },
+  "111114": {
+   "name": "Bar",
+   "parent": "11111"
+  },
+  "111115": {
+   "name": "Consumazioni di prodotti di gelateria e pasticceria",
+   "parent": "11111"
+  },
+  "11112": {
+   "name": "Ristoranti, bar e simili - con servizio ridotto",
+   "parent": "1111"
+  },
+  "111121": {
+   "name": "Fast food e servizi di ristorazione take away",
+   "parent": "11112"
+  },
+  "111122": {
+   "name": "Distributori automatici",
+   "parent": "11112"
+  },
+  "111123": {
+   "name": "Consumazioni di prodotti di gastronomia",
+   "parent": "11112"
+  },
+  "111124": {
+   "name": "Food delivery",
+   "parent": "11112"
+  },
+  "1112": {
+   "name": "Mense, caffetterie e refettori",
+   "parent": "111"
+  },
+  "11121": {
+   "name": "Mense e caffetterie di università, scuole e scuole dell'infanzia",
+   "parent": "1112"
+  },
+  "111211": {
+   "name": "Mense scolastiche e di altri istituti di istruzione",
+   "parent": "11121"
+  },
+  "11129": {
+   "name": "Altri tipi di mense, caffetterie e refettori",
+   "parent": "1112"
+  },
+  "111291": {
+   "name": "Mense aziendali",
+   "parent": "11129"
+  },
+  "112": {
+   "name": "Servizi di alloggio",
+   "parent": "11"
+  },
+  "1120": {
+   "name": "Servizi di alloggio",
+   "parent": "112"
+  },
+  "11201": {
+   "name": "Alberghi, motel, pensioni e simili",
+   "parent": "1120"
+  },
+  "112011": {
+   "name": "Alberghi e motel",
+   "parent": "11201"
+  },
+  "112012": {
+   "name": "Pensioni e simili",
+   "parent": "11201"
+  },
+  "11202": {
+   "name": "Villaggi vacanze, campeggi, ostelli della gioventù e simili",
+   "parent": "1120"
+  },
+  "112021": {
+   "name": "Villaggi vacanze, campeggi, ostelli della gioventù e simili",
+   "parent": "11202"
+  },
+  "11203": {
+   "name": "Servizi di alloggio di internati, università e altri istituti di istruzione",
+   "parent": "1120"
+  },
+  "112031": {
+   "name": "Servizi di alloggio in altre strutture",
+   "parent": "11203"
+  },
+  "11209": {
+   "name": "Altri servizi di alloggio",
+   "parent": "1120"
+  },
+  "12": {
+   "name": "Servizi finanziari e assicurativi",
+   "parent": "OR0"
+  },
+  "121": {
+   "name": "Servizi assicurativi",
+   "parent": "12"
+  },
+  "1212": {
+   "name": "Servizi assicurativi connessi alla salute",
+   "parent": "121"
+  },
+  "12120": {
+   "name": "Servizi assicurativi connessi alla salute",
+   "parent": "1212"
+  },
+  "121201": {
+   "name": "Servizi assicurativi privati connessi alla salute",
+   "parent": "12120"
+  },
+  "1213": {
+   "name": "Servizi assicurativi connessi alle abitazioni",
+   "parent": "121"
+  },
+  "12130": {
+   "name": "Servizi assicurativi connessi alle abitazioni",
+   "parent": "1213"
+  },
+  "121301": {
+   "name": "Servizi assicurativi connessi all'abitazione",
+   "parent": "12130"
+  },
+  "1214": {
+   "name": "Servizi assicurativi connessi ai mezzi di trasporto",
+   "parent": "121"
+  },
+  "12141": {
+   "name": "Servizi assicurativi connessi ai mezzi personali di trasporto",
+   "parent": "1214"
+  },
+  "121411": {
+   "name": "Assicurazioni sui mezzi di trasporto",
+   "parent": "12141"
+  },
+  "122": {
+   "name": "Servizi finanziari",
+   "parent": "12"
+  },
+  "1222": {
+   "name": "Oneri espliciti imposti dagli istituti di deposito",
+   "parent": "122"
+  },
+  "12220": {
+   "name": "Oneri espliciti imposti dagli istituti di deposito",
+   "parent": "1222"
+  },
+  "122201": {
+   "name": "Spese bancarie e finanziarie",
+   "parent": "12220"
+  },
+  "13": {
+   "name": "Assistenza alla persona, protezione sociale e beni e servizi vari",
+   "parent": "OR0"
+  },
+  "131": {
+   "name": "Cura della persona",
+   "parent": "13"
+  },
+  "1311": {
+   "name": "Apparecchi elettrici per la cura della persona",
+   "parent": "131"
+  },
+  "13111": {
+   "name": "Acquisto di apparecchi elettrici per la cura della persona",
+   "parent": "1311"
+  },
+  "131111": {
+   "name": "Apparecchi elettrici per la cura della persona",
+   "parent": "13111"
+  },
+  "1312": {
+   "name": "Altri apparecchi, articoli e prodotti per la cura della persona",
+   "parent": "131"
+  },
+  "13120": {
+   "name": "Altri apparecchi, articoli e prodotti per la cura della persona",
+   "parent": "1312"
+  },
+  "131201": {
+   "name": "Apparecchi non elettrici",
+   "parent": "13120"
+  },
+  "131202": {
+   "name": "Prodotti per l'igiene personale",
+   "parent": "13120"
+  },
+  "131203": {
+   "name": "Prodotti per la cura personale",
+   "parent": "13120"
+  },
+  "131204": {
+   "name": "Prodotti di bellezza",
+   "parent": "13120"
+  },
+  "1313": {
+   "name": "Saloni di parrucchiere e istituti di bellezza",
+   "parent": "131"
+  },
+  "13131": {
+   "name": "Servizi di parrucchiere",
+   "parent": "1313"
+  },
+  "131311": {
+   "name": "Servizi di parrucchiere per uomo e bambino",
+   "parent": "13131"
+  },
+  "131312": {
+   "name": "Servizi di parrucchiere per donna",
+   "parent": "13131"
+  },
+  "13132": {
+   "name": "Trattamenti di bellezza",
+   "parent": "1313"
+  },
+  "131321": {
+   "name": "Trattamenti di bellezza",
+   "parent": "13132"
+  },
+  "132": {
+   "name": "Altri effetti personali",
+   "parent": "13"
+  },
+  "1321": {
+   "name": "Gioielli e orologi",
+   "parent": "132"
+  },
+  "13211": {
+   "name": "Acquisto di gioielli e orologi",
+   "parent": "1321"
+  },
+  "132111": {
+   "name": "Gioielleria",
+   "parent": "13211"
+  },
+  "132112": {
+   "name": "Orologeria",
+   "parent": "13211"
+  },
+  "1329": {
+   "name": "Altri effetti personali n.c.a.",
+   "parent": "132"
+  },
+  "13291": {
+   "name": "Articoli da viaggio, articoli per bambini e altri effetti personali n.c.a.",
+   "parent": "1329"
+  },
+  "132911": {
+   "name": "Articoli da viaggio",
+   "parent": "13291"
+  },
+  "132912": {
+   "name": "Articoli per bambini",
+   "parent": "13291"
+  },
+  "132913": {
+   "name": "Altri effetti personali n.a.c.",
+   "parent": "13291"
+  },
+  "13292": {
+   "name": "Riparazione e noleggio di altri effetti personali",
+   "parent": "1329"
+  },
+  "133": {
+   "name": "Protezione sociale",
+   "parent": "13"
+  },
+  "1330": {
+   "name": "Protezione sociale",
+   "parent": "133"
+  },
+  "13301": {
+   "name": "Servizi di custodia dei bambini",
+   "parent": "1330"
+  },
+  "133011": {
+   "name": "Servizi per bambini",
+   "parent": "13301"
+  },
+  "13302": {
+   "name": "Case di riposo per anziani e residenze per persone disabili che non forniscono cure mediche",
+   "parent": "1330"
+  },
+  "133021": {
+   "name": "Case di cura per anziani e residenze per persone disabili",
+   "parent": "13302"
+  },
+  "13303": {
+   "name": "Servizi di assistenza a domicilio per anziani e persone disabili",
+   "parent": "1330"
+  },
+  "133031": {
+   "name": "Servizi di assistenza a domicilio",
+   "parent": "13303"
+  },
+  "139": {
+   "name": "Altri servizi",
+   "parent": "13"
+  },
+  "1390": {
+   "name": "Altri servizi",
+   "parent": "139"
+  },
+  "13909": {
+   "name": "Altri servizi n.c.a.",
+   "parent": "1390"
+  },
+  "139091": {
+   "name": "Certificati anagrafici e documenti di riconoscimento",
+   "parent": "13909"
+  },
+  "139092": {
+   "name": "Servizi legali e contabili",
+   "parent": "13909"
+  },
+  "139093": {
+   "name": "Servizi funebri",
+   "parent": "13909"
+  },
+  "139094": {
+   "name": "Altre tariffe e servizi",
+   "parent": "13909"
+  },
+  "00ST": {
+   "name": "indice generale senza tabacchi",
+   "parent": "OR0"
+  },
+  "OR1": {
+   "name": "Tipologia di prodotto"
+  },
+  "GOODS": {
+   "name": "-- beni",
+   "parent": "OR1"
+  },
+  "ENRGY": {
+   "name": "beni energetici",
+   "parent": "GOODS"
+  },
+  "APENRGY": {
+   "name": "energetici regolamentati",
+   "parent": "ENRGY"
+  },
+  "ELGAS": {
+   "name": "elettricità, gas, combustibili solidi ed energia termica",
+   "parent": "ENRGY"
+  },
+  "ENRGYXAPE": {
+   "name": "energetici non regolamentati",
+   "parent": "ENRGY"
+  },
+  "FUELS": {
+   "name": "carburanti e lubrificanti per mezzi di trasporto",
+   "parent": "ENRGY"
+  },
+  "FOOD": {
+   "name": "Prodotti alimentari, compresi alcol e tabacco"
+  },
+  "FOODPROC": {
+   "name": "alimentari lavorati inclusi tabacchi",
+   "parent": "FOOD"
+  },
+  "FOODXT": {
+   "name": "beni alimentari",
+   "parent": "GOODS"
+  },
+  "FOODPROCXT": {
+   "name": "alimentari lavorati",
+   "parent": "FOODXT"
+  },
+  "FOODUNP": {
+   "name": "alimentari non lavorati",
+   "parent": "FOODXT"
+  },
+  "IGOODSXE": {
+   "name": "altri beni",
+   "parent": "GOODS"
+  },
+  "IGOODSXEDU": {
+   "name": "beni durevoli",
+   "parent": "IGOODSXE"
+  },
+  "IGOODSXEND": {
+   "name": "beni non durevoli",
+   "parent": "IGOODSXE"
+  },
+  "IGOODSXESD": {
+   "name": "beni semidurevoli",
+   "parent": "IGOODSXE"
+  },
+  "TOBAC": {
+   "name": "tabacchi",
+   "parent": "GOODS"
+  },
+  "SERV": {
+   "name": "Servizi (indice generale, beni esclusi)"
+  },
+  "SERVCOMM": {
+   "name": "servizi relativi alle comunicazioni",
+   "parent": "SERV"
+  },
+  "SERVHOUSE": {
+   "name": "servizi relativi all'abitazione",
+   "parent": "SERV"
+  },
+  "SERVMISC": {
+   "name": "servizi vari",
+   "parent": "SERV"
+  },
+  "SERVRP": {
+   "name": "servizi ricreativi, culturali e per la cura della persona",
+   "parent": "SERV"
+  },
+  "SERVTRANS": {
+   "name": "servizi relativi ai trasporti",
+   "parent": "SERV"
+  },
+  "FOODHPC": {
+   "name": "beni alimentari, per la cura della casa e della persona",
+   "parent": "OR1"
+  },
+  "OR2": {
+   "name": "Prodotti regolamentati e non regolamentati"
+  },
+  "00XAP": {
+   "name": "-- beni e servizi non regolamentati",
+   "parent": "OR2"
+  },
+  "GOODSXAP": {
+   "name": "beni non regolamentati",
+   "parent": "00XAP"
+  },
+  "SERVXAPS": {
+   "name": "servizi non regolamentati",
+   "parent": "00XAP"
+  },
+  "AP": {
+   "name": "-- beni e servizi regolamentati",
+   "parent": "OR2"
+  },
+  "APGOODS": {
+   "name": "beni regolamentati",
+   "parent": "AP"
+  },
+  "APGOODSXAPE": {
+   "name": "altri beni regolamentati",
+   "parent": "APGOODS"
+  },
+  "APSERV": {
+   "name": "servizi regolamentati",
+   "parent": "AP"
+  },
+  "LOCAPSERV": {
+   "name": "servizi a regolamentazione locale",
+   "parent": "APSERV"
+  },
+  "NATAPSERV": {
+   "name": "servizi a regolamentazione nazionale",
+   "parent": "APSERV"
+  },
+  "OR3": {
+   "name": "Frequenza di acquisto"
+  },
+  "FROOPP": {
+   "name": "-- alta frequenza d'acquisto",
+   "parent": "OR3"
+  },
+  "LOWFRP": {
+   "name": "-- bassa frequenza d'acquisto",
+   "parent": "OR3"
+  },
+  "MEDFRP": {
+   "name": "-- media frequenza d'acquisto",
+   "parent": "OR3"
+  },
+  "OR4": {
+   "name": "Aggregati speciali"
+  },
+  "00XE": {
+   "name": "indice generale esclusi energetici",
+   "parent": "OR4"
+  },
+  "00XEFOODUNP": {
+   "name": "componente di fondo (core inflation)",
+   "parent": "OR4"
+  },
+  "00XEFOOD": {
+   "name": "indice generale al netto dell'energia, degli alimentari (incluse bevande alcoliche) e tabacchi",
+   "parent": "OR4"
+  },
+  "FOOD_5DG": {
+   "name": "beni alimentari, bevande alcoliche e tabacchi (dettaglio 5-digit)",
+   "parent": "GOODS_5DG"
+  },
+  "OR4_5DG": {
+   "name": "Aggregati speciali (dettaglio 5-digit)"
+  },
+  "GOODS_5DG": {
+   "name": "-- beni (dettaglio 5-digit)"
+  },
+  "FOODPROC_5DG": {
+   "name": "alimentari lavorati inclusi tabacchi (dettaglio 5-digit)",
+   "parent": "FOOD_5DG"
+  },
+  "FOODUNP_5DG": {
+   "name": "alimentari non lavorati (dettaglio 5-digit)",
+   "parent": "FOOD_5DG"
+  },
+  "ENRGY_5DG": {
+   "name": "beni energetici",
+   "parent": "GOODS_5DG"
+  },
+  "IGOODSXE_5DG": {
+   "name": "altri beni (dettaglio 5-digit)",
+   "parent": "GOODS_5DG"
+  },
+  "SERV_5DG": {
+   "name": "-- servizi (dettaglio 5-digit)",
+   "parent": "OR4_5DG"
+  },
+  "00XEFOODUNP_5DG": {
+   "name": "componente di fondo (core inflation) (dettaglio 5-digit)",
+   "parent": "OR4_5DG"
+  },
+  "00XEFOOD_5DG": {
+   "name": "indice generale al netto dell'energia, degli alimentari (incluse bevande alcoliche) e tabacchi (dettaglio 5-digit)",
+   "parent": "OR4_5DG"
+  },
+  "00XE_5DG": {
+   "name": "indice generale esclusi energetici (dettaglio 5-digit)",
+   "parent": "OR4_5DG"
+  },
+  "ELC_GAS": {
+   "name": "Elettricità, gas, combustibili solidi ed energia termica"
+  },
+  "NRG": {
+   "name": "Energia"
+  },
+  "FOODP": {
+   "name": "Prodotti alimentari trasformati, compresi alcol e tabacco"
+  },
+  "FUEL": {
+   "name": "Combustibili liquidi, carburanti per mezzi di trasporto personali"
+  },
+  "IGDNNRG": {
+   "name": "Beni industriali non energetici"
+  },
+  "IGDNNRGD": {
+   "name": "Beni industriali non energetici (solo  durevoli)"
+  },
+  "IGDNNRGND": {
+   "name": "Beni industriali non energetici (solo non durevoli)"
+  },
+  "IGDNNRGSD": {
+   "name": "Beni industriali non energetici (solo semidurevoli)"
+  },
+  "SERVCOM": {
+   "name": "Servizi relativi alla comunicazione"
+  },
+  "SERVHOUS": {
+   "name": "Servizi relativi all'abitazione"
+  },
+  "SERVMSC": {
+   "name": "Servizi vari"
+  },
+  "SERVREC": {
+   "name": "Servizi relativi alla ricreazione, comprese riparazioni e igiene personale"
+  },
+  "SERVTRA": {
+   "name": "Servizi relativi al trasporto"
+  },
+  "TOTXNRG_FOODNP": {
+   "name": "Indice  generale, esclusi energia e prodotti alimentari non trasformati"
+  },
+  "TOTXNRG": {
+   "name": "Indice generale, energia esclusa"
+  },
+  "GD": {
+   "name": "Beni (indice generale, servizi esclusi)"
+  },
+  "FOODNP": {
+   "name": "Prodotti alimentari non trasformati"
+  },
+  "TOTXNRG_FOOD": {
+   "name": "Indice  generale, esclusi energia e prodotti alimentari"
+  }
+ }
+}

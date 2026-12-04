@@ -1,1 +1,152 @@
-# dati-istat-live
+# Istante — l'Italia nei dati ISTAT, ogni giorno
+
+Sito statico che ogni mattina scarica dati ufficiali ISTAT dall'API SDMX, li
+rianalizza (serie storiche, territorio, persone, disuguaglianze, proporzioni,
+relazioni, proiezioni) e pubblica **3 temi × 3 prospettive = 9 card** animate,
+ognuna esportabile come **Instagram Story 1080×1920** (MP4 H.264 generato in CI).
+
+Progetto indipendente, non affiliato a ISTAT. Dati ISTAT con licenza CC BY 4.0.
+
+## Come funziona
+
+```
+pipeline/ (Python)          public/data/*.json        src/ (Astro + TS)          GitHub Actions
+ API SDMX ISTAT  ──fetch──▶  store/<tema>.json   ──▶   pagine statiche      ──▶  Vercel + MP4 story
+ throttling+cache            themes/, latest,          motore Canvas unico
+ analisi + test              archive/, sources         (card, story, OG)
+```
+
+1. **`pipeline/build.py`** legge un file TOML per tema (`pipeline/themes/*.toml`),
+   costruisce le chiavi SDMX dai filtri per dimensione verificandole sulle
+   codelist (`istat/metadata.py`, metadati in `pipeline/meta/`), scarica i dati
+   con `istat/client.py` (1 richiesta ogni 20 s, mai in parallelo, backoff
+   esponenziale su timeout/5xx/429, stop dopo un secondo 429, budget massimo di
+   richieste per run, cache su disco), salva ogni query in
+   `pipeline/store/<tema>/<query>.json` con provenienza (`istat/store.py`),
+   calcola le card (`istat/cards.py`, funzioni in `istat/analysis.py`), sceglie i
+   temi del giorno (`istat/selection.py`) e scrive i JSON in `public/data/`.
+2. **Astro** genera le pagine: home "Oggi in Italia in 3 numeri", `/stories/`,
+   `/archivio/` (una pagina per giorno), `/metodo/`, `/come-usare-le-story/`.
+3. Il **motore di visualizzazione** (`src/viz/`) è un solo renderer Canvas 2D,
+   deterministico rispetto al tempo: lo stesso codice disegna la card sul sito,
+   l'anteprima della story, ogni fotogramma del video e l'immagine Open Graph.
+4. **`scripts/render-stories.mjs`** apre la pagina tecnica `/render/` in
+   Chromium (Playwright), disegna 300 fotogrammi (10 s a 30 fps) e li passa a
+   ffmpeg → MP4 H.264 yuv420p `+faststart` (compatibile con Instagram), più
+   PNG del fotogramma finale e OG 1200×630.
+
+### Robustezza
+- Ogni file di `pipeline/store/` registra URL, dataflow e versione, DSD e
+  versione, data di acquisizione, righe, valori mancanti scartati, hash,
+  ultimo periodo, unità (`UNIT_MEASURE`, `UNIT_MULT`) e `OBS_STATUS`.
+- Una query acquisita da meno di 20 ore (`ISTAT_FRESH_HOURS`) non viene
+  riscaricata: un run interrotto riprende senza download duplicati.
+- Una risposta vuota, con meno della metà delle righe salvate o con un ultimo
+  periodo precedente **non sostituisce** il dato valido.
+- Stato di ogni fonte in `sources.json` e nelle card: `ok` (aggiornato),
+  `stale` (download fallito: ultimo dato valido), `old` (ultimo periodo
+  molto indietro rispetto alla frequenza), `missing` (mai acquisito),
+  `error` (codici non presenti nelle codelist, metadati o analisi non validi).
+  I valori con `OBS_STATUS = P` sono segnalati come provvisori.
+- Nessun numero inventato: una card che non si può calcolare viene scartata
+  (`Skip`), mai riempita con valori di esempio. Le fixture sintetiche esistono
+  solo nei test (`pipeline/tests/`) e non finiscono mai nel sito.
+- Se non ci sono almeno 3 temi validi, resta pubblicato il pacchetto precedente.
+
+## Aggiungere un dataset (un file per tema)
+
+Crea `pipeline/themes/<id>.toml`:
+
+```toml
+title = "Lavoro"                     # nome del tema
+dataflow = "151_874"                 # id del dataflow ISTAT
+name = "Tasso di disoccupazione"     # nome leggibile della fonte
+frequency = "mensile"
+dimensions = "territorio, sesso, età" # descrizione per la pagina Metodo
+soggetto = "il tasso di disoccupazione"  # usato nei titoli e nelle frasi
+fmt = { d = 1, u = "%" }             # formato: decimali, unità
+
+[queries.italia]                     # una richiesta SDMX
+filters = { FREQ = "M", REF_AREA = "IT" }   # per dimensione: chiave costruita e verificata sulle codelist
+start = "2004"                       # startPeriod (anche end = endPeriod)
+# key = "M.IT...."                   # in alternativa, chiave SDMX esplicita
+
+[[cards]]
+kind = "trend"                       # vedi elenco sotto
+perspective = "tempo"
+query = "italia"
+```
+
+Tipi di card (`kind`): `trend` (serie, record, "ultima volta che…", anche
+`mode = "yoy"` o `"index"`), `seasonal` (destagionalizzazione), `projection`
+(trend lineare con intervallo al 90%, `target` per "quanti anni mancano"),
+`map` (coropletica), `ranking` (classifica + divario Nord/Mezzogiorno), `race`
+(bar chart race), `change` (prima/dopo per regione), `split` (due categorie,
+es. uomini/donne), `waffle` ("se l'Italia fosse 100 persone"), `pyramid`,
+`gini` (Lorenz + Gini fra regioni), `per_capita` (per 1.000 abitanti),
+`scatter` (correlazione con un indicatore di un altro tema). Titolo e frase
+sono generati dai numeri; si possono sovrascrivere con `title`/`reading` e
+segnaposto `{...}`.
+
+Per scoprire codici e dimensioni di un dataflow: aggiungi l'id in
+`pipeline/explore_targets.json` (il push avvia il workflow **ISTAT · metadati**,
+oppure `cd pipeline && python explore.py <id>`): scrive in `pipeline/meta/`
+catalogo, DSD, codelist, concept scheme e disponibilità, con data e URL di
+acquisizione, e un riepilogo per dataflow in `pipeline/meta/flows/<id>.json`.
+
+## In locale
+
+```bash
+npm ci
+pip install -r pipeline/requirements.txt pytest
+cd pipeline && python -m pytest -q && python build.py && cd ..   # dati reali (lento: rate limit ISTAT)
+npm run build && npm run preview                                  # http://localhost:4321
+npm run lint && npm run check && npm test                         # qualità
+node scripts/verify.mjs --base http://localhost:4321/ --out shots # screenshot + errori console/rete
+node scripts/render-stories.mjs --base http://localhost:4321/ --out dist  # MP4 (serve ffmpeg + Playwright)
+```
+
+`ISTAT_OFFLINE=1 python build.py` ricostruisce tutto da cache/store senza rete.
+
+## Deploy (Vercel) e automazioni
+
+Il sito è pubblicato da **Vercel** (build `npm run build`, output `dist/`), che
+legge i JSON committati in `public/data/`. Nessun workflow pubblica in produzione.
+
+- **`.github/workflows/istat-dati.yml`** — ogni giorno alle 05:20 UTC (lo
+  `schedule` di GitHub parte solo dal branch di default), a mano
+  (`workflow_dispatch`, con data ed eventuali video delle story) e al push di
+  `pipeline/themes/**` sul branch di sviluppo: test → acquisizione → commit di
+  `public/data`, `pipeline/store`, `pipeline/meta` anche se parziale →
+  verifica di lint, tipi, test e build del sito. Se parte da `main` i dati vanno
+  sul branch `dati-istat-aggiornamento` (Vercel crea solo un'anteprima): la
+  produzione si aggiorna con un merge manuale.
+- **`.github/workflows/istat-metadati.yml`** — metadati SDMX, commit dopo ogni
+  dataflow.
+- I due workflow condividono il gruppo di concorrenza `istat-api`: ISTAT non
+  viene mai interrogato da due run contemporaneamente. Nessun rilancio
+  automatico.
+
+## Scelte (motivate in una riga)
+
+- **Astro + TypeScript**: HTML statico già pronto per SEO e Lighthouse, JS solo
+  dove serve (le card), build statica semplice su Vercel.
+- **Canvas 2D invece di SVG/D3 per i grafici**: un'unica funzione disegna web,
+  story, video e OG in modo identico e deterministico; accessibilità garantita
+  da `aria-label` descrittivi e tabelle dati per ogni card.
+- **Nessuna libreria di animazione (GSAP)**: le animazioni sono funzioni pure
+  del tempo `t`, necessarie per fotogrammi riproducibili nel video.
+- **Python senza pandas**: dipendenze minime (solo `requests`) e calcoli
+  trasparenti, tutti testati.
+- **Decomposizione classica invece di STL**: implementabile e verificabile in
+  poche righe; dichiarata come stima nostra, non destagionalizzazione ufficiale.
+- **Rotazione dei temi**: con N temi la garanzia "nessuna ripetizione nei 7
+  giorni precedenti" richiede N ≥ 24; con meno temi si sceglie quello a riposo
+  da più tempo (con 12 temi nessuna ripetizione per 3 giorni consecutivi).
+- **Story sempre in tema scuro**: più contrasto e resa migliore su Instagram.
+- **Dati committati nel repo** (`public/data`, `pipeline/store`): l'ultimo dato
+  valido sopravvive a qualunque guasto dell'API e l'archivio è versionato.
+- **Mappa**: confini regionali da `@svg-maps/italy` (CC BY 4.0), Trentino-Alto
+  Adige come regione unica.
+- **Palette "Bollettino"** (terracotta, petrolio, ocra, oliva, prugna su carta
+  calda / inchiostro notte), validata per daltonismo e contrasto.
