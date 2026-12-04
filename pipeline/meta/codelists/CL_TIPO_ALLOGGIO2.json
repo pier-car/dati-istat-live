@@ -1,0 +1,94 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:25:18Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_TIPO_ALLOGGIO2/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Tipologia di esercizio",
+ "codes": {
+  "ALL": {
+   "name": "totale esercizi ricettivi"
+  },
+  "HOTELLIKE": {
+   "name": "esercizi alberghieri"
+  },
+  "4_5_5P_STARSHOTELS": {
+   "name": "alberghi di 5 stelle, 5 stelle lusso e 4 stelle",
+   "parent": "HOTELLIKE"
+  },
+  "3_STARSHOTELS_RES": {
+   "name": "alberghi di 3 stelle e residenze turistico alberghiere",
+   "parent": "HOTELLIKE"
+  },
+  "1_2_STARSHOTELS": {
+   "name": "alberghi di 2 stelle e alberghi di 1 stella",
+   "parent": "HOTELLIKE"
+  },
+  "OTHER": {
+   "name": "esercizi extra-alberghieri"
+  },
+  "5_5P_STARSHOTELS": {
+   "name": "alberghi di 5 stelle e 5 stelle lusso",
+   "parent": "HOTELLIKE"
+  },
+  "4_STARSHOTELS": {
+   "name": "alberghi di 4 stelle",
+   "parent": "HOTELLIKE"
+  },
+  "3_STARSHOTELS": {
+   "name": "alberghi di 3 stelle",
+   "parent": "HOTELLIKE"
+  },
+  "2_STARSHOTELS": {
+   "name": "alberghi di 2 stelle",
+   "parent": "HOTELLIKE"
+  },
+  "1_STARSHOTELS": {
+   "name": "alberghi di 1 stella",
+   "parent": "HOTELLIKE"
+  },
+  "RES": {
+   "name": "residenze turistico alberghiere",
+   "parent": "HOTELLIKE"
+  },
+  "CAMP_VILL": {
+   "name": "campeggi e villaggi turistici",
+   "parent": "OTHER"
+  },
+  "DWELLINGS": {
+   "name": "alloggi in affitto (dal 2025 comprende gli alloggi gestiti in forma imprenditoriale e non imprenditoriale)",
+   "parent": "OTHER"
+  },
+  "FARMHOUSES": {
+   "name": "agriturismi",
+   "parent": "OTHER"
+  },
+  "HOSTELS": {
+   "name": "ostelli per la gioventù",
+   "parent": "OTHER"
+  },
+  "HOMES": {
+   "name": "case per ferie",
+   "parent": "OTHER"
+  },
+  "MNTREF": {
+   "name": "rifugi di montagna",
+   "parent": "OTHER"
+  },
+  "OTHERACCNEC": {
+   "name": "altri esercizi ricettivi n.a.c.",
+   "parent": "OTHER"
+  },
+  "BNB": {
+   "name": "bed and breakfast",
+   "parent": "OTHER"
+  },
+  "OTHERACC": {
+   "name": "altri esercizi ricettivi",
+   "parent": "OTHER"
+  }
+ }
+}

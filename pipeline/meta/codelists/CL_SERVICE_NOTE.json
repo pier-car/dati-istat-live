@@ -1,0 +1,1147 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:26:59Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_SERVICE_NOTE/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Servizi - Note",
+ "codes": {
+  "AEROPORTI__CIY_N1": {
+   "name": "L'aeroporto di Comiso ha iniziato ad operare traffico commerciale dal mese di giugno 2013.  Dati disponibili dal mese di gennaio 2014"
+  },
+  "ATECO_2007__0017_N1": {
+   "name": "L'aggregato totale servizi fino a maggio 2013 include le sezioni dell'ateco 2007 H–N escluso K e divisione 75; da giugno 2013 comprende anche la divisione 75 e le sezioni R ed S con esclusione della divisione 94."
+  },
+  "ATECO_2007__0024_N1": {
+   "name": "L'aggregato servizi alle imprese e altri servizi fino a maggio 2013 include le sezioni L–N con esclusione della divisione 75; da giugno 2013 include anche la divisione 75 e le sezioni R ed S con esclusione della divisione 94."
+  },
+  "ATECO_2007__45_47_X46_N1": {
+   "name": "L’aggregato \"commercio al dettaglio (incluso commercio e riparazioni di autoveicoli e motocicli)\" non include la divisione 46."
+  },
+  "ATECO_2007__47_N1": {
+   "name": "L’aggregato \"commercio al dettaglio escluso quello di autoveicoli e di motocicli\" non include i rami 47.8 e 47.9."
+  },
+  "ATECO_2007__69_71_73-74_702_N1": {
+   "name": "Al netto dell'attività di direzione aziendale (gruppo 70.1), ricerca scientifica e sviluppo (divisione 72) e i servizi veterinari (divisione 75)"
+  },
+  "ATECO_2007__78-80_82_812_N1": {
+   "name": "Al netto dell'attività di noleggio e leasing operativo (divisione 77), i servizi integrati di gestione degli edifici (gruppo 81.1) e cura e manutenzione del paesaggio (gruppo 81.3)"
+  },
+  "ATECO_2007_PRODCOM__11051010_N1": {
+   "name": "Nuovo codice a partire dal 2013"
+  },
+  "ATECO_2007_PRODCOM__14132110_N1": {
+   "name": "A partire dal 2013 il codice 14132110 (impermeabili, da uomo o ragazzo) e il codice 14132120 (cappotti, giacconi, mantelli, ecc., per uomo o ragazzo) sono confluiti nel nuovo codice 14132115 (impermeabili, cappotti, giacconi, mantelli, ecc., da uomo o ragazzo)"
+  },
+  "ATECO_2007_PRODCOM__14132115_N1": {
+   "name": "A partire dal 2013 il codice 14132110 (impermeabili, da uomo o ragazzo) e il codice 14132120 (cappotti, giacconi, mantelli, ecc., per uomo o ragazzo) sono confluiti nel nuovo codice 14132115 (impermeabili, cappotti, giacconi, mantelli, ecc., da uomo o ragazzo)"
+  },
+  "ATECO_2007_PRODCOM__14132120_N1": {
+   "name": "A partire dal 2013 il codice 14132110 (impermeabili, da uomo o ragazzo) e il codice 14132120 (cappotti, giacconi, mantelli, ecc., per uomo o ragazzo) sono confluiti nel nuovo codice 14132115 (impermeabili, cappotti, giacconi, mantelli, ecc., da uomo o ragazzo)"
+  },
+  "ATECO_2007_PRODCOM__14132200_N1": {
+   "name": "A partire dal 2013 il codice 14132210 (vestiti da uomo o ragazzo, non a maglia) e il codice 14132220 (completi, da uomo o ragazzo, non a maglia) sono confluiti nel nuovo codice 14132200 (vestiti e completi, da uomo o ragazzo, non a maglia)"
+  },
+  "ATECO_2007_PRODCOM__14132210_N1": {
+   "name": "A partire dal 2013 il codice 14132210 (vestiti da uomo o ragazzo, non a maglia) e il codice 14132220 (completi, da uomo o ragazzo, non a maglia) sono confluiti nel nuovo codice 14132200 (vestiti e completi, da uomo o ragazzo, non a maglia)"
+  },
+  "ATECO_2007_PRODCOM__14132220_N1": {
+   "name": "A partire dal 2013 il codice 14132210 (vestiti da uomo o ragazzo, non a maglia) e il codice 14132220 (completi, da uomo o ragazzo, non a maglia) sono confluiti nel nuovo codice 14132200 (vestiti e completi, da uomo o ragazzo, non a maglia)"
+  },
+  "ATECO_2007_PRODCOM__14133110_N1": {
+   "name": "A partire dal 2013 il codice 14133110 (impermeabili, da donna o ragazza) e il codice 14133120 (cappotti, giacconi, mantelli, capospalla, ecc., per donna o ragazza) sono confluiti nel nuovo codice 14133115 (impermeabili, cappotti, ecc., da donna o ragazza)"
+  },
+  "ATECO_2007_PRODCOM__14133115_N1": {
+   "name": "A partire dal 2013 il codice 14133110 (impermeabili, da donna o ragazza) e il codice 14133120 (cappotti, giacconi, mantelli, capospalla, ecc., per donna o ragazza) sono confluiti nel nuovo codice 14133115 (impermeabili, cappotti, ecc., da donna o ragazza)"
+  },
+  "ATECO_2007_PRODCOM__14133120_N1": {
+   "name": "A partire dal 2013 il codice 14133110 (impermeabili, da donna o ragazza) e il codice 14133120 (cappotti, giacconi, mantelli, capospalla, ecc., per donna o ragazza) sono confluiti nel nuovo codice 14133115 (impermeabili, cappotti, ecc., da donna o ragazza)"
+  },
+  "ATECO_2007_PRODCOM__14133210_N1": {
+   "name": "A partire dal 2013 il codice 14133210 (tailleur da donna, non a maglia) e il codice 14133221 (completi, da donna o ragazza, non a maglia, esclusi gli abiti da sposa) sono confluiti nel nuovo codice 14133223 (tailleur e completi da donna o ragazza, non a maglia, esclusi gli abiti da sposa)"
+  },
+  "ATECO_2007_PRODCOM__14133221_N1": {
+   "name": "A partire dal 2013 il codice 14133210 (tailleur da donna, non a maglia) e il codice 14133221 (completi, da donna o ragazza, non a maglia, esclusi gli abiti da sposa) sono confluiti nel nuovo codice 14133223 (tailleur e completi da donna o ragazza, non a maglia, esclusi gli abiti da sposa)"
+  },
+  "ATECO_2007_PRODCOM__14133223_N1": {
+   "name": "A partire dal 2013 il codice 14133210 (tailleur da donna, non a maglia) e il codice 14133221 (completi, da donna o ragazza, non a maglia, esclusi gli abiti da sposa) sono confluiti nel nuovo codice 14133223 (tailleur e completi da donna o ragazza, non a maglia, esclusi gli abiti da sposa)"
+  },
+  "ATECO_2007_PRODCOM__16291495_N1": {
+   "name": "Nuovo codice a partire dal 2014"
+  },
+  "ATECO_2007_PRODCOM__20132434_N1": {
+   "name": "A partire dal 2014 l'unità di misura del codice 20132434 (Acido solforico; oleum) passa da t SO2 a t H2SO4"
+  },
+  "ATECO_2007_PRODCOM__20135275_N1": {
+   "name": "Nuovo codice a partire dal 2013"
+  },
+  "ATECO_2007_PRODCOM__23141220_N1": {
+   "name": "Nuovo codice a partire dal 2014"
+  },
+  "ATECO_2007_PRODCOM__23141240_N1": {
+   "name": "Nuovo codice a partire dal 2014"
+  },
+  "ATECO_2007_PRODCOM__24421153_N1": {
+   "name": "A partire dal 2013 il codice 24421153 (alluminio greggio, legato, forme primarie) e il codice 24421155 (alluminio greggio, legato, forme secondarie) sono confluiti nel nuovo codice 24421154 (alluminio greggio, legato, escluse polveri e pagliette)"
+  },
+  "ATECO_2007_PRODCOM__24421154_N1": {
+   "name": "A partire dal 2013 il codice 24421153 (alluminio greggio, legato, forme primarie) e il codice 24421155 (alluminio greggio, legato, forme secondarie) sono confluiti nel nuovo codice 24421154 (alluminio greggio, legato, escluse polveri e pagliette)"
+  },
+  "ATECO_2007_PRODCOM__24421155_N1": {
+   "name": "A partire dal 2013 il codice 24421153 (alluminio greggio, legato, forme primarie) e il codice 24421155 (alluminio greggio, legato, forme secondarie) sono confluiti nel nuovo codice 24421154 (alluminio greggio, legato, escluse polveri e pagliette)"
+  },
+  "ATECO_2007_PRODCOM__26401250_N1": {
+   "name": "Nuovo codice a partire dal 2013"
+  },
+  "ATECO_2007_PRODCOM__28293150_N1": {
+   "name": "A partire dal 2013 il nuovo codice 28293960 (livelle) sostituisce il vecchio codice 28293150 (livelle)"
+  },
+  "ATECO_2007_PRODCOM__28293960_N1": {
+   "name": "A partire dal 2013 il nuovo codice 28293960 (livelle) sostituisce il vecchio codice 28293150 (livelle)"
+  },
+  "ATECO_2007_PRODCOM__28993980_N1": {
+   "name": "A partire dal 2013 il nuovo codice 32404270 (tavoli speciali per case da gioco, giochi di birilli automatici «bowling», altri giochi di società, compresi flipper – esclusi giochi a monete o a gettoni, biliardi, videogiochi collegabili a televisori, carte da gioco, complessi di vetture da corsa elettriche con i loro circuiti, che presentano le caratteristiche di giochi da competizione) sostituisce il vecchio codice 28993980 (tavoli per case da gioco, giochi di birilli automatici, per esempio, bowling, e altri oggetti per giochi di società, compresi i giochi meccanici – esclusi i giochi a monete, a banconote, a carta bancaria, a gettoni o altri mezzi di pagamento, i bigliardi, i videogiochi dei tipi utilizzabili con un ricevitore della televisione, le carte da gioco e i complessi di vetture da corsa elettriche con i loro circuiti, che presentano le caratteristiche di giochi da competizione)"
+  },
+  "ATECO_2007_PRODCOM__30111010_N1": {
+   "name": "A partire dal 2013 l'unità di misura del codice 30111010 (navi da guerra) passa da p/st a CGT"
+  },
+  "ATECO_2007_PRODCOM__32404270_N1": {
+   "name": "A partire dal 2013 il nuovo codice 32404270 (tavoli speciali per case da gioco, giochi di birilli automatici «bowling», altri giochi di società, compresi flipper – esclusi giochi a monete o a gettoni, biliardi, videogiochi collegabili a televisori, carte da gioco, complessi di vetture da corsa elettriche con i loro circuiti, che presentano le caratteristiche di giochi da competizione) sostituisce il vecchio codice 28993980 (tavoli per case da gioco, giochi di birilli automatici, per esempio, bowling, e altri oggetti per giochi di società, compresi i giochi meccanici – esclusi i giochi a monete, a banconote, a carta bancaria, a gettoni o altri mezzi di pagamento, i bigliardi, i videogiochi dei tipi utilizzabili con un ricevitore della televisione, le carte da gioco e i complessi di vetture da corsa elettriche con i loro circuiti, che presentano le caratteristiche di giochi da competizione)"
+  },
+  "ATECO_2007_PRODCOM__32994150_N1": {
+   "name": "Nuovo codice a partire dal 2014"
+  },
+  "ATECO_2007_PRODCOM__33125500_N1": {
+   "name": "Nuovo codice a partire dal 2013"
+  },
+  "CORREZ__Y_N1": {
+   "name": "Le serie correnti dei saldi relative alle seguenti variabili non sono affette da stagionalità (ultima revisione: giugno 2017):  Attese a 3 mesi sul numero degli occupati per Totale, Grande distribuzione ed Imprese operanti su piccole superfici; Giudizi sul volume delle scorte ed Attese a 3 mesi sul livello dei prezzi di vendita, per Grande distribuzione."
+  },
+  "CORREZ__Y_N2": {
+   "name": "Da gennaio 2027 le serie correnti dei saldi relative alle seguenti variabili non sono affette da stagionalità: Andamento generale azienda: Centro, macrosettori trasporto e magazzinaggio, informazione e comunicazione; Ordini e domanda in generale: Nord-ovest, Centro, macrosettori trasporto e magazzinaggio, informazione e comunicazione e servizi alle imprese; Aspettative sugli ordini: macrosettore economico trasporto e magazzinaggio; Previsione occupazione: Nord-ovest, Centro, macrosettori trasporto e magazzinaggio, informazione e comunicazione; Giudizi sull'occupazione: Nord-ovest , Centro, Totale settore, macrosettori trasporto e magazzinaggio, informazione e comunicazione e servizi alle imprese; Previsione prezzi di vendita dei prodotti: Nord-ovest, Nord-est,Centro e Sud, macrosettori trasporto e magazzinaggio, informazione e comunicazione e servizi alle imprese; Aspettative sull'economia italiana: Nord-ovest, Nord-est, Centro, Sud, Totale settore, macrosettori trasporto e magazzinaggio e informazione e comunicazione e servizi alle imprese. I saldi visibili nella sezione 'Serie precedenti - clima (base 2010=100)' e relativi alle seguenti variabili non sono affetti da stagionalità: Andamento generale azienda: Centro, macrosettori trasporto e magazzinaggio, informazione e comunicazione; Ordini e domanda in generale: Nord-ovest, Centro, macrosettori trasporto e magazzinaggio, informazione e comunicazione e servizi alle imprese; Aspettative sugli ordini: macrosettore economico trasporto e magazzinaggio; Previsione occupazione: Nord-ovest, Centro, macrosettori trasporto e magazzinaggio, informazione e comunicazione e servizi alle imprese; Giudizi sull'occupazione: Nord-ovest , Centro, Totale settore, macrosettori trasporto e magazzinaggio, informazione e comunicazione e servizi alle imprese; Previsione prezzi di vendita dei prodotti: Nord-ovest, Nord-est, Centro e Sud, macrosettori trasporto e magazzinaggio, informazione e comunicazione e servizi alle imprese; Aspettative sull'economia italiana: Nord-ovest, Nord-est, Centro, Sud, macrosettori trasporto e magazzinaggio e informazione e comunicazione."
+  },
+  "LUNGHEZZA__KM_GE_50_N1": {
+   "name": "trasporti distanze medio–lunghe"
+  },
+  "LUNGHEZZA__KM_UN_50_N1": {
+   "name": "trasporti locali"
+  },
+  "NST2007__M1_N1": {
+   "name": "Prodotti agricoli della caccia e della pesca; prodotti alimentari, bevande e tabacchi"
+  },
+  "NST2007__M2_N1": {
+   "name": "Carboni fossili, coke, petrolio greggio; prodotti petroliferi raffinati; gas naturale"
+  },
+  "NST2007__M3_N1": {
+   "name": "Minerali metalliferi, altri prodotti delle miniere, manufatti in metallo, materiali da costruzione, prodotti ceramici"
+  },
+  "NST2007__M4_N1": {
+   "name": "Prodotti chimici; articoli in gomma e materie plastiche;"
+  },
+  "NST2007__M5_N1": {
+   "name": "Prodotti dell'industria tessile e dell'abbigliamento; prodotti in cuoio; legno e prodotti in legno; carta e prodotti di carta, mobili e altri manufatti"
+  },
+  "NST2007__M6_N1": {
+   "name": "Macchine e apparecchi meccanici, macchine ed apparecchi elettrici, apparecchi televisivi, apparecchiature per comunicazioni, mezzi di trasporto"
+  },
+  "NST2007__M7_N1": {
+   "name": "Materie prime secondarie, rifiuti urbani e altri rifiuti, altre merci"
+  },
+  "NST2007__M8_N1": {
+   "name": "Posta, pacchi, container, pallet, casse mobili, pallet, merci trasportate nell'ambito di traslochi, merci raggruppate, merce contenuta in container o cassa mobile non identificabile"
+  },
+  "PORTI__IT001_N1": {
+   "name": "Tutti i porti di Ischia sono raggruppati in un'unica aggregazione –Ischia–."
+  },
+  "PORTI__IT002_N1": {
+   "name": "Tutti i porti dell'Elba sono raggruppati in un'unica aggregazione –Isola d'Elba–."
+  },
+  "PORTI__IT003_N1": {
+   "name": "Tutti i porti delle Isole Egadi sono raggruppati in un'unica aggregazione –Egadi–."
+  },
+  "PORTI__IT004_N1": {
+   "name": "Tutti i porti delle Isole Eolie sono raggruppati in un'unica aggregazione –Eolie–."
+  },
+  "TIPO_DATO20__COSTI_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__CREDITOOTTE_1_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__CREDITOOTTE_2_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__CREDITOOTTE_3_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__CREDITOOTTE_4_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__DOMINC1_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO20__DOMINC2_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO20__DOMINC3_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO20__DOMINC4_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO20__DOMINCS_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO20__GARANZIEPERSO_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GARANZIEREALI_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUDACCESSO_1_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUDACCESSO_2_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUDACCESSO_3_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUDACCESSO_4_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUDACCESSO_S_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUDSCOR_IN_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUDSCOR_NO_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUDSCOR_S_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUDSCOR_SU_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUDVEND_AU_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUDVEND_DI_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUDVEND_S_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUDVEND_ST_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUPREZF_AU_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUPREZF_DI_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUPREZF_S_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__GIUPREZF_ST_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__LIMITAZIONI_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__MOTIVIGIUD_1_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__MOTIVIGIUD_2_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__MOTIVORIFI_1_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__MOTIVORIFI_2_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TASSI_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDADD_AU_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDADD_DI_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDADD_S_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDADD_ST_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDORD_IN_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDORD_S_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDORD_SU_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDORD_UG_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDPREZ_AU_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDPREZ_DI_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDPREZ_S_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDPREZ_ST_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDVEND_AU_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDVEND_DI_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDVEND_S_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO20__TENDVEND_ST_10_N1": {
+   "name": "Fino a dic. 2009 è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D10ALTO_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D10BAS_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D10NORM_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D10S_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D11ALTO_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D11BAS_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D11NORM_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D11S_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D12ALTO_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D12BAS_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D12NORM_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D12S_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D22ALTO_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D22BAS_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D22NORM_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D22S_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D23ALTO_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D23BAS_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D23NORM_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D23S_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D24NO_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D24SI_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D251SI_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D252SI_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D253SI_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D254SI_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D255SI_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D25TSI_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D281_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D282_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D283_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D284_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D28S_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D291_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D292_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D301_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D302_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D303_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D304_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D305_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D31_1SI_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D31_2SI_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D31_3SI_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D31_4SI_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D31_5SI_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D311_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D312_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D4ALTO_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D4BAS_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D4NORM_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D4S_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D5ALTO_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D5BAS_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D5NORM_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__D5S_10_N1": {
+   "name": "Fino al dic. 2009 la serie è ponderata con pesi di valore aggiunto al costo dei fattori relativo all'anno 2005."
+  },
+  "TIPO_DATO25__DOMINC1_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO25__DOMINC2_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO25__DOMINC3_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO25__DOMINC4_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO25__DOMINCS_10_N1": {
+   "name": "La variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO37__PR_1000_KWH_N1": {
+   "name": "1000 kWh = migliaia di chilowattora"
+  },
+  "TIPO_DATO37__PR_1000_P_ST_N1": {
+   "name": "1.000 p/st = 1.000 pezzi"
+  },
+  "TIPO_DATO37__PR_C_K_N1": {
+   "name": "c/k = numero dei carati (1 carato metrico = 2E–4 Kg)"
+  },
+  "TIPO_DATO37__PR_CE_EL_N1": {
+   "name": "ce/el = numero di elementi"
+  },
+  "TIPO_DATO37__PR_CGT_N1": {
+   "name": "CGT = stazza lorda compensata"
+  },
+  "TIPO_DATO37__PR_CT_L_N1": {
+   "name": "ct/l = capacità di carico utile in tonnellate"
+  },
+  "TIPO_DATO37__PR_G_N1": {
+   "name": "G = grammo"
+  },
+  "TIPO_DATO37__PR_GJ_N1": {
+   "name": "GJ = gigajoule (potere calorifico lordo)"
+  },
+  "TIPO_DATO37__PR_GT_N1": {
+   "name": "GT = tonnellate lorde"
+  },
+  "TIPO_DATO37__PR_KG_90PER_SDT_N1": {
+   "name": "kg 90% sdt = chilogrammo di materia secca al 90%"
+  },
+  "TIPO_DATO37__PR_KG_ACT_SUBST_N1": {
+   "name": "kg act.subst. = chilogrammo di sostanza attiva"
+  },
+  "TIPO_DATO37__PR_KG_AL2O3_N1": {
+   "name": "kg AL2 O3 = chilogrammo di triossido di alluminio"
+  },
+  "TIPO_DATO37__PR_KG_B2O3_N1": {
+   "name": "kg B2O3 = chilogrammo di triossido di boro"
+  },
+  "TIPO_DATO37__PR_KG_BACO3_N1": {
+   "name": "kg BaCO3 = chilogrammo di carbonato di bario"
+  },
+  "TIPO_DATO37__PR_KG_CL_N1": {
+   "name": "kg Cl = chilogrammo di cloro"
+  },
+  "TIPO_DATO37__PR_KG_F_N1": {
+   "name": "kg F = chilogrammo di fluoro"
+  },
+  "TIPO_DATO37__PR_KG_H2O2_N1": {
+   "name": "kg H2O2 = chilogrammo di perossido di idrogeno"
+  },
+  "TIPO_DATO37__PR_KG_H2SO4_N1": {
+   "name": "kg H2SO4 = chilogrammo di acido solforico"
+  },
+  "TIPO_DATO37__PR_KG_HCI_N1": {
+   "name": "kg HCI = chilogrammo di cloruro di idrogeno"
+  },
+  "TIPO_DATO37__PR_KG_HF_N1": {
+   "name": "kg HF = chilogrammo di fluoruro di idrogeno"
+  },
+  "TIPO_DATO37__PR_KG_K2CO3_N1": {
+   "name": "kg K2CO3 = chilogrammo di carbonato di potassio"
+  },
+  "TIPO_DATO37__PR_KG_K2O_N1": {
+   "name": "kg K2O = chilogrammo di ossido di potassio"
+  },
+  "TIPO_DATO37__PR_KG_KOH_N1": {
+   "name": "kg KOH = chilogrammo di idrossido di potassio"
+  },
+  "TIPO_DATO37__PR_KG_N_N1": {
+   "name": "kg N = chilogrammo di azoto"
+  },
+  "TIPO_DATO37__PR_KG_N1": {
+   "name": "Kg = chilogrammo"
+  },
+  "TIPO_DATO37__PR_KG_NA2CO3_N1": {
+   "name": "kg Na2CO3 = chilogrammo di carbonato di sodio"
+  },
+  "TIPO_DATO37__PR_KG_NA2S2O5_N1": {
+   "name": "kg Na2S2O5 = chilogrammo di pirosolfito di sodio"
+  },
+  "TIPO_DATO37__PR_KG_NAOH_N1": {
+   "name": "kg NaOH = chilogrammo di idrossido di sodio (soda caustica)"
+  },
+  "TIPO_DATO37__PR_KG_P2O5_N1": {
+   "name": "kg P2O5 = chilogrammo di anidride fosforica (pentossido di fosforo)"
+  },
+  "TIPO_DATO37__PR_KG_PBO_N1": {
+   "name": "kg PbO = chilogrammo di ossido di piombo"
+  },
+  "TIPO_DATO37__PR_KG_S_N1": {
+   "name": "kg S = chilogrammo di zolfo"
+  },
+  "TIPO_DATO37__PR_KG_SIO2_N1": {
+   "name": "kg SiO2 = chilogrammo di diossido di silicio"
+  },
+  "TIPO_DATO37__PR_KG_SO2_N1": {
+   "name": "kg SO2 = chilogrammo di biossido di zolfo"
+  },
+  "TIPO_DATO37__PR_KG_TIO2_N1": {
+   "name": "kg TiO2 = chilogrammo di diossido di titanio"
+  },
+  "TIPO_DATO37__PR_KM_N1": {
+   "name": "Km = chilometro"
+  },
+  "TIPO_DATO37__PR_KW_N1": {
+   "name": "kW = chilowatt"
+  },
+  "TIPO_DATO37__PR_L_ALC_100PER_N1": {
+   "name": "l alc 100% = litro di alcol puro (100%)"
+  },
+  "TIPO_DATO37__PR_LITRI_N1": {
+   "name": "L = litro"
+  },
+  "TIPO_DATO37__PR_M_N1": {
+   "name": "M = metro"
+  },
+  "TIPO_DATO37__PR_M2_N1": {
+   "name": "m2 = metro quadrato"
+  },
+  "TIPO_DATO37__PR_M3_N1": {
+   "name": "m3 = metro cubo"
+  },
+  "TIPO_DATO37__PR_P_ST_N1": {
+   "name": "p/st = numero dei pezzi"
+  },
+  "TIPO_DATO37__PR_PA_N1": {
+   "name": "pa = numero delle paia"
+  },
+  "TIPO_DATO37__PR_T_90PER_SDT_N1": {
+   "name": "t 90% sdt = tonnellata di materia secca al 90%"
+  },
+  "TIPO_DATO37__PR_T_ACT_SUBST_N1": {
+   "name": "t act.subst. = tonnellata di sostanza attiva"
+  },
+  "TIPO_DATO37__PR_T_AL2O3_N1": {
+   "name": "t AL2 O3 = tonnellata di triossido di alluminio"
+  },
+  "TIPO_DATO37__PR_T_B2O3_N1": {
+   "name": "t B2O3 = tonnellata di triossido di boro"
+  },
+  "TIPO_DATO37__PR_T_BACO3_N1": {
+   "name": "t BaCO3 = tonnellata di carbonato di bario"
+  },
+  "TIPO_DATO37__PR_T_CL_N1": {
+   "name": "t Cl = tonnellata di cloro"
+  },
+  "TIPO_DATO37__PR_T_EFFECT_N1": {
+   "name": "t effect = tonnellata effettiva"
+  },
+  "TIPO_DATO37__PR_T_F_N1": {
+   "name": "t F = tonnellata di fluoro"
+  },
+  "TIPO_DATO37__PR_T_H2O2_N1": {
+   "name": "t H2O2 = tonnellata di perossido di idrogeno"
+  },
+  "TIPO_DATO37__PR_T_H2SO4_N1": {
+   "name": "t H2SO4 = tonnellata di acido solforico"
+  },
+  "TIPO_DATO37__PR_T_HCI_N1": {
+   "name": "t HCI = tonnellata di cloruro di idrogeno"
+  },
+  "TIPO_DATO37__PR_T_HF_N1": {
+   "name": "t HF = tonnellata di fluoruro di idrogeno"
+  },
+  "TIPO_DATO37__PR_T_K2CO3_N1": {
+   "name": "t K2CO3 = tonnellata di carbonato di potassio"
+  },
+  "TIPO_DATO37__PR_T_K2O_N1": {
+   "name": "t K2O = tonnellata di ossido di potassio"
+  },
+  "TIPO_DATO37__PR_T_KOH_N1": {
+   "name": "t KOH = tonnellata di idrossido di potassio"
+  },
+  "TIPO_DATO37__PR_T_N_N1": {
+   "name": "t N = tonnellata di azoto"
+  },
+  "TIPO_DATO37__PR_T_N1": {
+   "name": "T = tonnellata"
+  },
+  "TIPO_DATO37__PR_T_NA2CO3_N1": {
+   "name": "t Na2CO3 = tonnellata di carbonato di sodio"
+  },
+  "TIPO_DATO37__PR_T_NA2S2O5_N1": {
+   "name": "t Na2S2O5 = tonnellata di pirosolfito di sodio"
+  },
+  "TIPO_DATO37__PR_T_NAOH_N1": {
+   "name": "t NaOH = tonnellata di idrossido di sodio (soda caustica)"
+  },
+  "TIPO_DATO37__PR_T_P2O5_N1": {
+   "name": "t P2O5 = tonnellata di anidride fosforica (pentossido di fosforo)"
+  },
+  "TIPO_DATO37__PR_T_PBO_N1": {
+   "name": "t PbO = tonnellata di ossido di piombo"
+  },
+  "TIPO_DATO37__PR_T_S_N1": {
+   "name": "t S = tonnellata di zolfo"
+  },
+  "TIPO_DATO37__PR_T_SIO2_N1": {
+   "name": "t SiO2 = tonnellata di diossido di silicio"
+  },
+  "TIPO_DATO37__PR_T_SO2_N1": {
+   "name": "t SO2 = tonnellata di biossido di zolfo"
+  },
+  "TIPO_DATO37__PR_T_TIO2_N1": {
+   "name": "t TiO2 = tonnellata di diossido di titanio"
+  },
+  "TIPO_DATO37__PR_TJ_N1": {
+   "name": "TJ = terajoule (potere calorifico lordo)"
+  },
+  "TIPO_DATO37__PV_1000_KWH_N1": {
+   "name": "1000 kWh = migliaia di chilowattora"
+  },
+  "TIPO_DATO37__PV_1000_P_ST_N1": {
+   "name": "1.000 p/st = 1.000 pezzi"
+  },
+  "TIPO_DATO37__PV_C_K_N1": {
+   "name": "c/k = numero dei carati (1 carato metrico = 2E–4 Kg)"
+  },
+  "TIPO_DATO37__PV_CE_EL_N1": {
+   "name": "ce/el = numero di elementi"
+  },
+  "TIPO_DATO37__PV_CGT_N1": {
+   "name": "CGT = stazza lorda compensata"
+  },
+  "TIPO_DATO37__PV_CT_L_N1": {
+   "name": "ct/l = capacità di carico utile in tonnellate"
+  },
+  "TIPO_DATO37__PV_G_N1": {
+   "name": "G = grammo"
+  },
+  "TIPO_DATO37__PV_GJ_N1": {
+   "name": "GJ = gigajoule (potere calorifico lordo)"
+  },
+  "TIPO_DATO37__PV_GT_N1": {
+   "name": "GT = tonnellate lorde"
+  },
+  "TIPO_DATO37__PV_KG_90PER_SDT_N1": {
+   "name": "kg 90% sdt = chilogrammo di materia secca al 90%"
+  },
+  "TIPO_DATO37__PV_KG_ACT_SUBST_N1": {
+   "name": "kg act.subst. = chilogrammo di sostanza attiva"
+  },
+  "TIPO_DATO37__PV_KG_AL2O3_N1": {
+   "name": "kg AL2 O3 = chilogrammo di triossido di alluminio"
+  },
+  "TIPO_DATO37__PV_KG_B2O3_N1": {
+   "name": "kg B2O3 = chilogrammo di triossido di boro"
+  },
+  "TIPO_DATO37__PV_KG_BACO3_N1": {
+   "name": "kg BaCO3 = chilogrammo di carbonato di bario"
+  },
+  "TIPO_DATO37__PV_KG_CL_N1": {
+   "name": "kg Cl = chilogrammo di cloro"
+  },
+  "TIPO_DATO37__PV_KG_F_N1": {
+   "name": "kg F = chilogrammo di fluoro"
+  },
+  "TIPO_DATO37__PV_KG_H2O2_N1": {
+   "name": "kg H2O2 = chilogrammo di perossido di idrogeno"
+  },
+  "TIPO_DATO37__PV_KG_H2SO4_N1": {
+   "name": "kg H2SO4 = chilogrammo di acido solforico"
+  },
+  "TIPO_DATO37__PV_KG_HCI_N1": {
+   "name": "kg HCI = chilogrammo di cloruro di idrogeno"
+  },
+  "TIPO_DATO37__PV_KG_HF_N1": {
+   "name": "kg HF = chilogrammo di fluoruro di idrogeno"
+  },
+  "TIPO_DATO37__PV_KG_K2CO3_N1": {
+   "name": "kg K2CO3 = chilogrammo di carbonato di potassio"
+  },
+  "TIPO_DATO37__PV_KG_K2O_N1": {
+   "name": "kg K2O = chilogrammo di ossido di potassio"
+  },
+  "TIPO_DATO37__PV_KG_KOH_N1": {
+   "name": "kg KOH = chilogrammo di idrossido di potassio"
+  },
+  "TIPO_DATO37__PV_KG_N_N1": {
+   "name": "kg N = chilogrammo di azoto"
+  },
+  "TIPO_DATO37__PV_KG_N1": {
+   "name": "Kg = chilogrammo"
+  },
+  "TIPO_DATO37__PV_KG_NA2CO3_N1": {
+   "name": "kg Na2CO3 = chilogrammo di carbonato di sodio"
+  },
+  "TIPO_DATO37__PV_KG_NA2S2O5_N1": {
+   "name": "kg Na2S2O5 = chilogrammo di pirosolfito di sodio"
+  },
+  "TIPO_DATO37__PV_KG_NAOH_N1": {
+   "name": "kg NaOH = chilogrammo di idrossido di sodio (soda caustica)"
+  },
+  "TIPO_DATO37__PV_KG_P2O5_N1": {
+   "name": "kg P2O5 = chilogrammo di anidride fosforica (pentossido di fosforo)"
+  },
+  "TIPO_DATO37__PV_KG_PBO_N1": {
+   "name": "kg PbO = chilogrammo di ossido di piombo"
+  },
+  "TIPO_DATO37__PV_KG_S_N1": {
+   "name": "kg S = chilogrammo di zolfo"
+  },
+  "TIPO_DATO37__PV_KG_SIO2_N1": {
+   "name": "kg SiO2 = chilogrammo di diossido di silicio"
+  },
+  "TIPO_DATO37__PV_KG_SO2_N1": {
+   "name": "kg SO2 = chilogrammo di biossido di zolfo"
+  },
+  "TIPO_DATO37__PV_KG_TIO2_N1": {
+   "name": "kg TiO2 = chilogrammo di diossido di titanio"
+  },
+  "TIPO_DATO37__PV_KM_N1": {
+   "name": "Km = chilometro"
+  },
+  "TIPO_DATO37__PV_KW_N1": {
+   "name": "kW = chilowatt"
+  },
+  "TIPO_DATO37__PV_L_ALC_100PER_N1": {
+   "name": "l alc 100% = litro di alcol puro (100%)"
+  },
+  "TIPO_DATO37__PV_LITRI_N1": {
+   "name": "L = litro"
+  },
+  "TIPO_DATO37__PV_M_IA_DI_EURO_N1": {
+   "name": "m.ia euro = migliaia di euro"
+  },
+  "TIPO_DATO37__PV_M_N1": {
+   "name": "M = metro"
+  },
+  "TIPO_DATO37__PV_M2_N1": {
+   "name": "m2 = metro quadrato"
+  },
+  "TIPO_DATO37__PV_M3_N1": {
+   "name": "m3 = metro cubo"
+  },
+  "TIPO_DATO37__PV_P_ST_N1": {
+   "name": "p/st = numero dei pezzi"
+  },
+  "TIPO_DATO37__PV_PA_N1": {
+   "name": "pa = numero delle paia"
+  },
+  "TIPO_DATO37__PV_T_90PER_SDT_N1": {
+   "name": "t 90% sdt = tonnellata di materia secca al 90%"
+  },
+  "TIPO_DATO37__PV_T_ACT_SUBST_N1": {
+   "name": "t act.subst. = tonnellata di sostanza attiva"
+  },
+  "TIPO_DATO37__PV_T_AL2O3_N1": {
+   "name": "t AL2 O3 = tonnellata di triossido di alluminio"
+  },
+  "TIPO_DATO37__PV_T_B2O3_N1": {
+   "name": "t B2O3 = tonnellata di triossido di boro"
+  },
+  "TIPO_DATO37__PV_T_BACO3_N1": {
+   "name": "t BaCO3 = tonnellata di carbonato di bario"
+  },
+  "TIPO_DATO37__PV_T_CL_N1": {
+   "name": "t Cl = tonnellata di cloro"
+  },
+  "TIPO_DATO37__PV_T_EFFECT_N1": {
+   "name": "t effect = tonnellata effettiva"
+  },
+  "TIPO_DATO37__PV_T_F_N1": {
+   "name": "t F = tonnellata di fluoro"
+  },
+  "TIPO_DATO37__PV_T_H2O2_N1": {
+   "name": "t H2O2 = tonnellata di perossido di idrogeno"
+  },
+  "TIPO_DATO37__PV_T_H2SO4_N1": {
+   "name": "t H2SO4 = tonnellata di acido solforico"
+  },
+  "TIPO_DATO37__PV_T_HCI_N1": {
+   "name": "t HCI = tonnellata di cloruro di idrogeno"
+  },
+  "TIPO_DATO37__PV_T_HF_N1": {
+   "name": "t HF = tonnellata di fluoruro di idrogeno"
+  },
+  "TIPO_DATO37__PV_T_K2CO3_N1": {
+   "name": "t K2CO3 = tonnellata di carbonato di potassio"
+  },
+  "TIPO_DATO37__PV_T_K2O_N1": {
+   "name": "t K2O = tonnellata di ossido di potassio"
+  },
+  "TIPO_DATO37__PV_T_KOH_N1": {
+   "name": "t KOH = tonnellata di idrossido di potassio"
+  },
+  "TIPO_DATO37__PV_T_N_N1": {
+   "name": "t N = tonnellata di azoto"
+  },
+  "TIPO_DATO37__PV_T_N1": {
+   "name": "T = tonnellata"
+  },
+  "TIPO_DATO37__PV_T_NA2CO3_N1": {
+   "name": "t Na2CO3 = tonnellata di carbonato di sodio"
+  },
+  "TIPO_DATO37__PV_T_NA2S2O5_N1": {
+   "name": "t Na2S2O5 = tonnellata di pirosolfito di sodio"
+  },
+  "TIPO_DATO37__PV_T_NAOH_N1": {
+   "name": "t NaOH = tonnellata di idrossido di sodio (soda caustica)"
+  },
+  "TIPO_DATO37__PV_T_P2O5_N1": {
+   "name": "t P2O5 = tonnellata di anidride fosforica (pentossido di fosforo)"
+  },
+  "TIPO_DATO37__PV_T_PBO_N1": {
+   "name": "t PbO = tonnellata di ossido di piombo"
+  },
+  "TIPO_DATO37__PV_T_S_N1": {
+   "name": "t S = tonnellata di zolfo"
+  },
+  "TIPO_DATO37__PV_T_SIO2_N1": {
+   "name": "t SiO2 = tonnellata di diossido di silicio"
+  },
+  "TIPO_DATO37__PV_T_SO2_N1": {
+   "name": "t SO2 = tonnellata di biossido di zolfo"
+  },
+  "TIPO_DATO37__PV_T_TIO2_N1": {
+   "name": "t TiO2 = tonnellata di diossido di titanio"
+  },
+  "TIPO_DATO37__PV_TJ_N1": {
+   "name": "TJ = terajoule (potere calorifico lordo)"
+  },
+  "TIPO_DATO7__FLIGHT_N1": {
+   "name": "movimenti in arrivo e in partenza"
+  },
+  "TIPO_DATO7__PASS_N1": {
+   "name": "in arrivo e in partenza"
+  },
+  "TIPO_DATO7__PATR_N1": {
+   "name": "in arrivo e in partenza"
+  },
+  "TIPO_DATO7__RTD_TURN_N1": {
+   "name": "indice del valore delle vendite del commercio fisso al dettaglio – dati mensili – base 2005=100: numero indice che misura la variazione nel tempo del valore delle vendite al dettaglio a prezzi correnti"
+  },
+  "TIPO_DATO7__RTD_TURN2_N1": {
+   "name": "indice del volume delle vendite del commercio fisso al dettaglio – dati mensili – base 2010=100: numero indice che misura la variazione nel tempo del volume delle vendite al dettaglio."
+  },
+  "TIPO_DATO7__RTD_TURN3_N1": {
+   "name": "indice del valore delle vendite del commercio al dettaglio – dati mensili – base 2015=100: numero indice che misura la variazione nel tempo del valore delle vendite al dettaglio a prezzi correnti."
+  },
+  "TIPO_DATO7__RTD_TURN4_N1": {
+   "name": "indice del volume delle vendite del commercio al dettaglio – dati mensili – base 2015=100: numero indice che misura la variazione nel tempo del volume delle vendite al dettaglio."
+  },
+  "TIPO_DATO7__SERV_TURN_1_N1": {
+   "name": "Indici del fatturato dei servizi – base 2010=100: numeri indici che misurano la variazione nel tempo delle vendite, espresse a prezzi correnti, delle imprese dei settori dei servizi"
+  },
+  "TIPO_DATO7__SERV_TURN_2_N1": {
+   "name": "Indici del fatturato dei servizi – base 2015=100: numeri indici che misurano la variazione nel tempo delle vendite, espresse a prezzi correnti, delle imprese dei settori dei servizi"
+  },
+  "TIPO_DATO7__SERV_TURN_N1": {
+   "name": "Indici del fatturato dei servizi – base 2005=100: numeri indici che misurano la variazione nel tempo delle vendite, espresse a prezzi correnti, delle imprese dei settori dei servizi"
+  },
+  "TIPO_DATO7__T_N1": {
+   "name": "comprendono anche la posta"
+  },
+  "TIPO_DATO25__DOMINC4_21_N1": {
+   "name": "la variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO25__DOMINC3_21_N1": {
+   "name": "la variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO25__DOMINC2_21_N1": {
+   "name": "la variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO25__DOMINC1_21_N1": {
+   "name": "la variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO25__DOMINCS_21_N1": {
+   "name": "la variabile è rilevata dal mese di maggio 2021"
+  },
+  "CORREZ__Y_N3": {
+   "name": "le serie correnti dei saldi relative alle seguenti variabili non sono affette da stagionalità: Aspettative a 3 mesi sul numero degli occupati per le imprese della Distribuzione Tradizionale; Giudizi sul volume delle scorte, Giudizi sui prezzi dei fornitori e Attese a 3 mesi sul livello dei prezzi di vendita per la Grande Distribuzione. Nella sezione 'Serie precedenti - clima (base 2010=100)', i saldi relativi alle seguenti variabili non sono affetti da stagionalità: Aspettative a 3 mesi sul numero degli occupati per la Grande Distribuzione e per la Distribuzione Tradizionale, Giudizi sulle scorte e Aspettative a 3 mesi sui prezzi di vendita per la Grande Distribuzione."
+  },
+  "TIPO_DATO20__DOMINC4_21_N1": {
+   "name": "la variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO20__DOMINC3_21_N1": {
+   "name": "la variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO20__DOMINC2_21_N1": {
+   "name": "la variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO20__DOMINC1_21_N1": {
+   "name": "la variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO20__DOMINCS_21_N1": {
+   "name": "la variabile è rilevata dal mese di maggio 2021"
+  },
+  "TIPO_DATO7__RTD_TURN_VAL_21_N1": {
+   "name": "indice del valore delle vendite del commercio al dettaglio - dati mensili - base 2021=100: numero indice che misura la variazione nel tempo del valore delle vendite al dettaglio a prezzi correnti."
+  },
+  "TIPO_DATO7__RTD_TURN_VOL_21_N1": {
+   "name": "indice del volume delle vendite del commercio al dettaglio - dati mensili - base 2021=100: numero indice che misura la variazione nel tempo del volume delle vendite al dettaglio."
+  },
+  "TIPO_DATO7__SERV_TURN_VAL_21_N1": {
+   "name": "indici del valore del fatturato dei servizi - base 2021=100: misurano la variazione nel tempo delle vendite, espresse a prezzi correnti, delle imprese dei settori dei servizi"
+  },
+  "TIPO_DATO7__SERV_TURN_VOL_21_N1": {
+   "name": "indici del volume del fatturato dei servizi - base 2021=100: misurano la variazione nel tempo delle vendite, espresse in termine di volume, delle imprese dei settori dei servizi"
+  },
+  "TIPO_DATO20__COSTI_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__CREDITOOTTE_1_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__CREDITOOTTE_2_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__CREDITOOTTE_3_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__CREDITOOTTE_4_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__GARANZIEPERSO_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__GARANZIEREALI_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__LIMITAZIONI_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__MOTIVIGIUD_1_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__MOTIVIGIUD_2_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__MOTIVORIFI_1_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__MOTIVORIFI_2_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__TASSI_21_N1": {
+   "name": "La variabile non è più diffusa a partire dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__CREDITOOTTENEW_1_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__CREDITOOTTENEW_2_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__CREDITOOTTENEW_3_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO20__CREDITOOTTENEW_4_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026."
+  },
+  "TIPO_DATO25__D22S_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di gennaio 2026."
+  },
+  "TIPO_DATO25__D22ALTO_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di gennaio 2026."
+  },
+  "TIPO_DATO25__D22NORM_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di gennaio 2026."
+  },
+  "TIPO_DATO25__D22BAS_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di gennaio 2026."
+  },
+  "TIPO_DATO25__D23S_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di gennaio 2026."
+  },
+  "TIPO_DATO25__D23ALTO_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di gennaio 2026."
+  },
+  "TIPO_DATO25__D23NORM_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di gennaio 2026."
+  },
+  "TIPO_DATO25__D23BAS_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di gennaio 2026."
+  },
+  "TIPO_DATO25__D291_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di marzo 2026."
+  },
+  "TIPO_DATO25__D292_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di marzo 2026."
+  },
+  "TIPO_DATO25__D305_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di marzo 2026."
+  },
+  "TIPO_DATO25__D301_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di marzo 2026."
+  },
+  "TIPO_DATO25__D304_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di marzo 2026."
+  },
+  "TIPO_DATO25__D303_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di marzo 2026."
+  },
+  "TIPO_DATO25__D302_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di marzo 2026."
+  },
+  "TIPO_DATO25__D311_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di marzo 2026."
+  },
+  "TIPO_DATO25__D312_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di marzo 2026."
+  },
+  "TIPO_DATO25__D31_1SI_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di marzo 2026."
+  },
+  "TIPO_DATO25__D31_2SI_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di marzo 2026."
+  },
+  "TIPO_DATO25__D31_3SI_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di marzo 2026."
+  },
+  "TIPO_DATO25__D31_4SI_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di marzo 2026."
+  },
+  "TIPO_DATO25__D31_5SI_21_N1": {
+   "name": "La variabile non è più diffusa a partire dalla pubblicazione del mese di marzo 2026."
+  },
+  "TIPO_DATO25__D361_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026"
+  },
+  "TIPO_DATO25__D362_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026"
+  },
+  "TIPO_DATO25__D363_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026"
+  },
+  "TIPO_DATO25__D364_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026"
+  },
+  "TIPO_DATO25__CREDITOOTTENEW_1_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026"
+  },
+  "TIPO_DATO25__CREDITOOTTENEW_2_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026"
+  },
+  "TIPO_DATO25__CREDITOOTTENEW_3_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026"
+  },
+  "TIPO_DATO25__CREDITOOTTENEW_4_21_N1": {
+   "name": "La variabile è rilevata dal mese di marzo 2026"
+  },
+  "TIPO_DATO25__D24SI_21_N1": {
+   "name": "A partire dalla rilevazione del mese di gennaio 2027, cambia il periodo di riferimento: i dati si riferiscono al trimestre in corso e non più a quello precedente.  Per garantire la continuità del confronto, tutta la serie storica è stata spostata in avanti di un trimestre (dall'inizio della serie fino al terzo trimestre 2026 incluso)."
+  }
+ }
+}

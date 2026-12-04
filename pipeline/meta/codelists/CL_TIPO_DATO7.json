@@ -1,0 +1,1120 @@
+{
+ "_meta": {
+  "fetched_at": "2026-12-04T11:24:58Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/codelist/IT1/CL_TIPO_DATO7/1.0",
+  "version": "1.0",
+  "method": "api"
+ },
+ "agency": "IT1",
+ "version": "1.0",
+ "name": "Tipo dato",
+ "codes": {
+  "JVC": {
+   "name": "tasso di posti vacanti - dati trimestrali"
+  },
+  "HOUR_JV": {
+   "name": "indice delle ore lavorate per dipendente - base 2005=100"
+  },
+  "MHOUR_JV_1": {
+   "name": "indice del monte ore lavorate - base 2010=100"
+  },
+  "MHOUR_JV_2": {
+   "name": "indice del monte ore lavorate - base 2015=100"
+  },
+  "HOUR_JV_1": {
+   "name": "indice delle ore lavorate per dipendente - base 2010=100"
+  },
+  "EMP_LC_GI_2": {
+   "name": "indice dell'occupazione (al lordo della  Cig) - base 2015=100"
+  },
+  "HOUR_JV_2": {
+   "name": "indice delle ore lavorate per dipendente - base 2015=100"
+  },
+  "HSTR_JV": {
+   "name": "ore di straordinario per 100 ore lavorate"
+  },
+  "EMP_NC_GI_2": {
+   "name": "indice dell'occupazione (al netto della  Cig) -  base 2015=100"
+  },
+  "HCIG_JV": {
+   "name": "ore di Cig per 1000 ore lavorate"
+  },
+  "EMP_PT_GI_2": {
+   "name": "quota dipendenti in part-time - base 2015"
+  },
+  "EMP_LC_GI_1": {
+   "name": "indice dell'occupazione (al lordo della  Cig) - base 2010=100"
+  },
+  "HOUR_GI_2": {
+   "name": "indice delle ore lavorate per dipendente (al netto dei dipendenti in  Cig) - base 2015=100"
+  },
+  "EMP_LC_GI": {
+   "name": "indice dell'occupazione (al lordo della  Cig) - base 2005=100"
+  },
+  "HSTR_GI_2": {
+   "name": "ore di straordinario per 100 ore ordinarie -  base 2015"
+  },
+  "EMP_NC_GI_1": {
+   "name": "indice dell'occupazione (al netto della  Cig) - base 2010=100"
+  },
+  "HCIG_GI_2": {
+   "name": "ore di  Cig per 1000 ore lavorate - base 2015"
+  },
+  "EMP_NC_GI": {
+   "name": "indice dell'occupazione (al netto della  Cig) - base 2005=100"
+  },
+  "HSCI_GI_2": {
+   "name": "ore di sciopero per 1000 ore lavorate - base 2015"
+  },
+  "EMP_PT_GI_1": {
+   "name": "quota dipendenti in part-time - base 2010"
+  },
+  "LCH_GI_2": {
+   "name": "indice del costo del lavoro medio per ora lavorata - base 2015=100"
+  },
+  "EMP_PT_GI": {
+   "name": "quota dipendenti in part-time - base 2005"
+  },
+  "LCD_GI_2": {
+   "name": "indice del costo del lavoro per dipendente (al netto della Cig) - base 2015=100"
+  },
+  "HOUR_GI_1": {
+   "name": "indice delle ore lavorate per dipendente (al netto dei dipendenti in  Cig) - base 2010=100"
+  },
+  "WAGE_H_GI_2": {
+   "name": "indice della retribuzione lorda media per ora lavorata - base 2015=100"
+  },
+  "HOUR_GI": {
+   "name": "indice delle ore lavorate per dipendente (al netto dei dipendenti in  Cig) - base 2005=100"
+  },
+  "WAGE_E_GI_2": {
+   "name": "indice della retribuzione lorda per dipendente (al netto della Cig ) - base 2015=100"
+  },
+  "HSTR_GI_1": {
+   "name": "ore di straordinario per 100 ore ordinarie - base 2010=100"
+  },
+  "WAGE_C_GI_2": {
+   "name": "Indice della retribuzione lorda continuativa per dipendente (al netto della Cig ) - base 2015=100"
+  },
+  "HSTR_GI": {
+   "name": "ore di straordinario per 100 ore ordinarie - base 2005=100"
+  },
+  "IN_GI_2": {
+   "name": "tasso di ingresso (valori per mille) - base 2015"
+  },
+  "HCIG_GI_1": {
+   "name": "ore di  Cig per 1000 ore lavorate - base 2010"
+  },
+  "OUT_GI_2": {
+   "name": "tasso di uscita (valori per mille) - base 2015"
+  },
+  "HCIG_GI": {
+   "name": "ore di  Cig per 1000 ore lavorate - base 2005"
+  },
+  "HSCI_GI_1": {
+   "name": "ore di sciopero per 1000 ore lavorate - base 2010"
+  },
+  "HSCI_GI": {
+   "name": "ore di sciopero per 1000 ore lavorate - base 2005"
+  },
+  "LCH_GI_1": {
+   "name": "indice del costo del lavoro medio per ora lavorata - base 2010=100"
+  },
+  "LCH_GI": {
+   "name": "indice del costo del lavoro medio per ora lavorata - base 2005=100"
+  },
+  "LCD_GI_1": {
+   "name": "indice del costo del lavoro per dipendente (al netto della Cig)- base 2010=100"
+  },
+  "LCD_GI": {
+   "name": "indice del costo del lavoro per dipendente (al netto della Cig)- base 2005=100"
+  },
+  "WAGE_H_GI_1": {
+   "name": "indice della retribuzione lorda media per ora lavorata - base 2010=100"
+  },
+  "WAGE_H_GI": {
+   "name": "indice della retribuzione lorda media per ora lavorata - base 2005=100"
+  },
+  "WAGE_E_GI_1": {
+   "name": "indice della retribuzione lorda per dipendente (al netto della Cig ) - base 2010=100"
+  },
+  "WAGE_E_GI": {
+   "name": "indice della retribuzione lorda per dipendente (al netto della Cig ) - base 2005=100"
+  },
+  "WAGE_C_GI_1": {
+   "name": "Indice della retribuzione lorda continuativa per dipendente (al netto della Cig ) - base 2010=100"
+  },
+  "WAGE_C_GI": {
+   "name": "Indice della retribuzione lorda continuativa per dipendente (al netto della Cig ) - base 2005=100"
+  },
+  "IN_GI_1": {
+   "name": "tasso di ingresso (valori per mille) - base 2010"
+  },
+  "IN_GI": {
+   "name": "tasso di ingresso (valori per mille) - base 2005"
+  },
+  "OUT_GI_1": {
+   "name": "tasso di uscita (valori per mille) - base 2010"
+  },
+  "OUT_GI": {
+   "name": "tasso di uscita (valori per mille) - base 2005"
+  },
+  "TLC_FTE": {
+   "name": "indice del costo del lavoro per Ula - base 2005=100"
+  },
+  "TLC_FTE_1": {
+   "name": "indice del costo del lavoro per Ula - base 2010=100"
+  },
+  "TLC_FTE_2": {
+   "name": "indice del costo del lavoro per Ula - base 2015=100"
+  },
+  "OLC_FTE": {
+   "name": "indice degli oneri sociali per Ula - base 2005=100"
+  },
+  "OLC_FTE_1": {
+   "name": "indice degli oneri sociali per Ula - base 2010=100"
+  },
+  "OLC_FTE_2": {
+   "name": "indice degli oneri sociali per Ula - base 2015=100"
+  },
+  "WAGE_FTE": {
+   "name": "indice delle retribuzioni lorde per Ula  - dati trimestrali - base 2005=100"
+  },
+  "WAGE_FTE_1": {
+   "name": "indice delle retribuzioni lorde per Ula  - dati trimestrali - base 2010=100"
+  },
+  "WAGE_FTE_2": {
+   "name": "indice delle retribuzioni lorde per Ula  - dati trimestrali - base 2015=100"
+  },
+  "TOT_EMPL": {
+   "name": "indice delle posizioni lavorative alle dipendenze  - dati trimestrali - base 2010=100"
+  },
+  "TOT_EMPL_1": {
+   "name": "indice delle posizioni lavorative alle dipendenze  totali - dati trimestrali - base 2015=100"
+  },
+  "FT_EMPL_1": {
+   "name": "indice delle posizioni lavorative alle dipendenze  in regime di full-time - dati trimestrali - base 2015=100"
+  },
+  "PT_EMPL_1": {
+   "name": "indice delle posizioni lavorative alle dipendenze  in regime di part-time - dati trimestrali - base 2015=100"
+  },
+  "WAGE_H": {
+   "name": "indice della retribuzione contrattuale oraria - base dicembre 2005=100"
+  },
+  "WAGE_E": {
+   "name": "indice della retribuzione contrattuale per dipendente - base dicembre 2005=100"
+  },
+  "WAGE_H_1": {
+   "name": "indice della retribuzione contrattuale oraria - base dicembre 2010=100"
+  },
+  "WAGE_H_2": {
+   "name": "indice della retribuzione contrattuale oraria - base dicembre 2015=100"
+  },
+  "WAGE_E_1": {
+   "name": "indice della retribuzione contrattuale per dipendente - base dicembre 2010=100"
+  },
+  "WAGE_E_2": {
+   "name": "indice della retribuzione contrattuale per dipendente - base dicembre 2015=100"
+  },
+  "WAGE_H_CON": {
+   "name": "indice della retribuzione contrattuale oraria per contratto - base 2005=100"
+  },
+  "WAGE_E_CON": {
+   "name": "indice della retribuzione contrattuale per dipendente per contratto - base 2005=100"
+  },
+  "WAGE_H_ATE": {
+   "name": "indice della retribuzione contrattuale oraria per Ateco - base 2005=100"
+  },
+  "WAGE_E_ATE": {
+   "name": "indice della retribuzione contrattuale per dipendente per Ateco - base 2005=100"
+  },
+  "DIP_ATT": {
+   "name": "dipendenti in attesa di rinnovo sul totale dei dipendenti - quota percentuale"
+  },
+  "DIP_ATT_1": {
+   "name": "dipendenti in attesa di rinnovo sul totale dei dipendenti - quota percentuale -  base dicembre 2010"
+  },
+  "DIP_ATT_2": {
+   "name": "dipendenti in attesa di rinnovo sul totale dei dipendenti - quota percentuale -  base dicembre 2015"
+  },
+  "MES_ATT": {
+   "name": "durata media in mesi della vacanza contrattuale per i dipendenti in attesa di rinnovo"
+  },
+  "MES_ATT_1": {
+   "name": "durata media in mesi della vacanza contrattuale per i dipendenti in attesa di rinnovo -  base dicembre 2010"
+  },
+  "MES_ATT_2": {
+   "name": "durata media in mesi della vacanza contrattuale per i dipendenti in attesa di rinnovo -  base dicembre 2015"
+  },
+  "MES_TOT": {
+   "name": "durata media in mesi della vacanza contrattuale per il totale dei dipendenti"
+  },
+  "MES_TOT_1": {
+   "name": "durata media in mesi della vacanza contrattuale per il totale dei dipendenti -  base dicembre 2010"
+  },
+  "MES_TOT_2": {
+   "name": "durata media in mesi della vacanza contrattuale per il totale dei dipendenti -  base dicembre 2015"
+  },
+  "AR": {
+   "name": "arrivi"
+  },
+  "NI": {
+   "name": "presenze"
+  },
+  "PM": {
+   "name": "permanenza media (valori medi)"
+  },
+  "RTD_TURN": {
+   "name": "Indice del valore delle vendite del commercio fisso al dettaglio  - dati mensili - base 2005=100"
+  },
+  "RTD_TURN1": {
+   "name": "Indice del valore delle vendite del commercio fisso al dettaglio  - dati mensili - base 2010=100"
+  },
+  "RTD_TURN2": {
+   "name": "Indice del volume delle vendite del commercio fisso al dettaglio  - dati mensili - base 2010=100"
+  },
+  "RTD_TURN3": {
+   "name": "Indice del valore delle vendite del commercio al dettaglio  - dati mensili - base 2015=100"
+  },
+  "RTD_TURN4": {
+   "name": "Indice del volume delle vendite del commercio al dettaglio  - dati mensili - base 2015=100"
+  },
+  "SERV_TURN": {
+   "name": "indici del fatturato dei servizi - base 2005=100"
+  },
+  "SERV_TURN_1": {
+   "name": "indici del fatturato dei servizi - base 2010=100"
+  },
+  "SERV_TURN_2": {
+   "name": "indici del fatturato dei servizi - base 2015=100"
+  },
+  "SERV_PRIC": {
+   "name": "indice dei prezzi alla produzione dei servizi - dati trimestrali - base 2006=100"
+  },
+  "SERV_PRIC_ME": {
+   "name": "indice dei prezzi alla produzione dei servizi - medie annue - base 2006=100"
+  },
+  "SERV_PRIC_VA_ME": {
+   "name": "indice dei prezzi alla produzione dei servizi - variazioni percentuali medie annue - base 2006=100"
+  },
+  "SERV_PRIC_VA_C": {
+   "name": "indice dei prezzi alla produzione dei servizi - variazioni congiunturali - base 2006=100"
+  },
+  "SERV_PRIC_VA_T": {
+   "name": "indice dei prezzi alla produzione dei servizi - variazioni tendenziali - base 2006=100"
+  },
+  "SERV_PRIC1": {
+   "name": "indice dei prezzi alla produzione dei servizi - dati trimestrali - base 2010=100"
+  },
+  "SERV_PRIC2": {
+   "name": "indice dei prezzi alla produzione dei servizi - dati trimestrali - base 2015=100"
+  },
+  "SERV_PRIC1_ME": {
+   "name": "indice dei prezzi alla produzione dei servizi - medie annue - base 2010=100"
+  },
+  "SERV_PRIC2_ME": {
+   "name": "indice dei prezzi alla produzione dei servizi - medie annue - base 2015=100"
+  },
+  "SERV_PRIC1_VA_ME": {
+   "name": "indice dei prezzi alla produzione dei servizi - variazioni percentuali medie annue - base 2010=100"
+  },
+  "SERV_PRIC2_VA_ME": {
+   "name": "indice dei prezzi alla produzione dei servizi - variazioni percentuali medie annue - base 2015=100"
+  },
+  "SERV_PRIC1_VA_C": {
+   "name": "indice dei prezzi alla produzione dei servizi - variazioni congiunturali - base 2010=100"
+  },
+  "SERV_PRIC2_VA_C": {
+   "name": "indice dei prezzi alla produzione dei servizi - variazioni congiunturali - base 2015=100"
+  },
+  "SERV_PRIC1_VA_T": {
+   "name": "indice dei prezzi alla produzione dei servizi - variazioni tendenziali - base 2010=100"
+  },
+  "SERV_PRIC2_VA_T": {
+   "name": "indice dei prezzi alla produzione dei servizi - variazioni tendenziali - base 2015=100"
+  },
+  "IND_PRIC": {
+   "name": "indice dei prezzi alla produzione dei prodotti industriali - dati mensili - base 2005=100"
+  },
+  "IND_PRIC1": {
+   "name": "indice dei prezzi alla produzione dei prodotti industriali - dati mensili - base 2010=100"
+  },
+  "IND_PRIC2": {
+   "name": "indice dei prezzi alla produzione dell'industria - dati mensili - base 2015=100"
+  },
+  "CONS_CST": {
+   "name": "indice del costo di costruzione di un fabbricato residenziale - dati mensili - base 2005=100"
+  },
+  "IND_IMPPRIC": {
+   "name": "Indice dei prezzi all'importazione - dati mensili - Base 2015=100"
+  },
+  "CONS_CST1": {
+   "name": "indice del costo di costruzione di un fabbricato residenziale - dati mensili - base 2010=100"
+  },
+  "CONS_CST2": {
+   "name": "indice del costo di costruzione di un fabbricato residenziale - dati mensili - base 2015=100"
+  },
+  "CONS_CST_CAP": {
+   "name": "indice del costo di costruzione di un capannone industriale - dati mensili - base 2015=100"
+  },
+  "CONS_CSTROAD": {
+   "name": "indice del costo di costruzione di un tronco stradale con tratto in galleria  - dati mensili - Base 2010=100"
+  },
+  "CONS_CSTROAD9": {
+   "name": "Indice del costo di costruzione di un tronco stradale con tratto in galleria  - dati mensili - Base 2015=100"
+  },
+  "CONS_CSTROAD1": {
+   "name": "indice del costo di costruzione di un tronco stradale senza tratto in galleria - dati mensili - Base 2010=100"
+  },
+  "CONS_CSTROAD10": {
+   "name": "Indice del costo di costruzione di un tronco stradale senza tratto in galleria - dati mensili - Base 2015=100"
+  },
+  "CONS_CSTROAD2": {
+   "name": "indice del costo di costruzione di una strada in trincea- dati mensili - Base 2010=100"
+  },
+  "CONS_CSTROAD11": {
+   "name": "Indice del costo di costruzione di una strada in trincea- dati mensili - Base 2015=100"
+  },
+  "CONS_CSTROAD3": {
+   "name": "indice del costo di costruzione di una strada in rilevato - dati mensili - Base 2010=100"
+  },
+  "CONS_CSTROAD12": {
+   "name": "Indice del costo di costruzione di una strada in rilevato - dati mensili - Base 2015=100"
+  },
+  "CONS_CSTROAD4": {
+   "name": "indice del costo di costruzione di un viadotto - dati mensili - Base 2010=100"
+  },
+  "CONS_CSTROAD13": {
+   "name": "Indice del costo di costruzione di un viadotto - dati mensili - Base 2015=100"
+  },
+  "CONS_CSTROAD5": {
+   "name": "indice del costo di costruzione di opere di imbocco  - dati mensili - Base 2010=100"
+  },
+  "CONS_CSTROAD14": {
+   "name": "Indice del costo di costruzione di opere di imbocco - dati mensili- Base 2015=100"
+  },
+  "CONS_CSTROAD6": {
+   "name": "indice del costo di costruzione di una galleria tipo 1 (in condizioni normali) - dati mensili - Base 2010=100"
+  },
+  "CONS_CSTROAD15": {
+   "name": "Indice del costo di costruzione di una galleria tipo 1 (in condizioni normali) - dati mensili - Base 2015=100"
+  },
+  "CONS_CSTROAD7": {
+   "name": "indice del costo di costruzione di una galleria tipo 2 (in condizioni buone)  - dati mensili - Base 2010=100"
+  },
+  "CONS_CSTROAD16": {
+   "name": "Indice del costo di costruzione di una galleria tipo 2 (in condizioni buone)  - dati mensili - Base 2015=100"
+  },
+  "CONS_CSTROAD8": {
+   "name": "indice del costo di costruzione di una galleria tipo 3 (in condizioni difficili) - dati mensili - Base 2010=100"
+  },
+  "CONS_CSTROAD17": {
+   "name": "Indice del costo di costruzione di una galleria tipo 3 (in condizioni difficili) - dati mensili - Base 2015=100"
+  },
+  "CONS_PRIC": {
+   "name": "indici dei prezzi alla produzione delle costruzioni (base  2015=100) - dati mensili"
+  },
+  "IND_TURN": {
+   "name": "Indice del fatturato dei prodotti industriali - dati mensili - base 2005=100"
+  },
+  "IND_TURN1": {
+   "name": "Indice del fatturato dei prodotti industriali - dati mensili - base 2010=100"
+  },
+  "IND_TURN2": {
+   "name": "Indice del fatturato dei prodotti industriali - dati mensili - base 2015=100"
+  },
+  "IND_ORD": {
+   "name": "Indice dei nuovi ordinativi dei prodotti industriali - dati mensili - base 2005=100"
+  },
+  "IND_ORD1": {
+   "name": "Indice dei nuovi ordinativi dei prodotti industriali - dati mensili - base 2010=100"
+  },
+  "IND_ORD2": {
+   "name": "Indice dei nuovi ordinativi dei prodotti industriali - dati mensili - base 2015=100"
+  },
+  "IND_DEFLTURN1": {
+   "name": "Indice di volume del fatturato manifatturiero - dati mensili - base 2010=100"
+  },
+  "IND_DEFLTURN2": {
+   "name": "Indice di volume del fatturato manifatturiero - dati mensili - base 2015=100"
+  },
+  "IND_PROD": {
+   "name": "indice della produzione industriale - base 2005=100"
+  },
+  "WAGE_E_COMP": {
+   "name": "retribuzione contrattuale di competenza per dipendente"
+  },
+  "WAGE_E_COMP_1": {
+   "name": "retribuzione contrattuale di competenza per dipendente -  base dicembre 2010"
+  },
+  "WAGE_E_COMP_2": {
+   "name": "retribuzione contrattuale di competenza per dipendente -  base dicembre 2015"
+  },
+  "CONS_PROD": {
+   "name": "indice della produzione nelle costruzioni - base 2005=100"
+  },
+  "CONS_PROD1": {
+   "name": "indice della produzione nelle costruzioni - base 2010=100"
+  },
+  "CONS_PROD2": {
+   "name": "indice della produzione nelle costruzioni - base 2015=100"
+  },
+  "IND_PROD1": {
+   "name": "indice della produzione industriale - base 2010=100"
+  },
+  "IND_PROD2": {
+   "name": "indice della produzione industriale - base 2015=100"
+  },
+  "WAGE_E_CASH": {
+   "name": "retribuzione contrattuale di cassa per dipendente"
+  },
+  "WAGE_E_CASH_1": {
+   "name": "retribuzione contrattuale di cassa per dipendente - base dicembre 2010"
+  },
+  "WAGE_E_CASH_2": {
+   "name": "retribuzione contrattuale di cassa per dipendente - base dicembre 2015"
+  },
+  "STR_CLV_01": {
+   "name": "addetti"
+  },
+  "STR_CLV_02": {
+   "name": "dipendenti"
+  },
+  "STR_CLV_03": {
+   "name": "dipendenti full-time"
+  },
+  "STR_CLV_04": {
+   "name": "dipendenti part-time"
+  },
+  "STR_CLV_29": {
+   "name": "apprendisti"
+  },
+  "STR_CLV_30": {
+   "name": "dipendenti (esclusi apprendisti)"
+  },
+  "STR_CLV_05": {
+   "name": "numero di imprese/unità locali"
+  },
+  "STR_CLV_06": {
+   "name": "ore retribuite (dipendenti nel complesso)"
+  },
+  "STR_CLV_07": {
+   "name": "ore retribuite (dipendenti full-time)"
+  },
+  "STR_CLV_08": {
+   "name": "ore retribuite (dipendenti part-time)"
+  },
+  "STR_CLV_09": {
+   "name": "ore effettivamente lavorate (dipendenti nel complesso)"
+  },
+  "STR_CLV_10": {
+   "name": "ore effettivamente lavorate (dipendenti full-time)"
+  },
+  "STR_CLV_11": {
+   "name": "ore effettivamente lavorate (dipendenti part-time)"
+  },
+  "STR_CLV_12": {
+   "name": "ore di straordinario (dipendenti nel complesso)"
+  },
+  "STR_CLV_13": {
+   "name": "retribuzioni in denaro totali (esclusi apprendisti)"
+  },
+  "STR_CLV_14": {
+   "name": "retribuzione garantita in caso di malattia"
+  },
+  "STR_CLV_15": {
+   "name": "retribuzioni in natura (esclusi apprendisti)"
+  },
+  "STR_CLV_17": {
+   "name": "contributi obbligatori (esclusi apprendisti)"
+  },
+  "STR_CLV_18": {
+   "name": "contributi volontari (esclusi apprendisti)"
+  },
+  "STR_CLV_19": {
+   "name": "tfr (esclusi apprendisti)"
+  },
+  "STR_CLV_20": {
+   "name": "totale contributi sociali (esclusi apprendisti)"
+  },
+  "STR_CLV_21": {
+   "name": ".oneri di utilità sociale (art.. 65 tuir), sussidi occasionali e altre erogazioni in natura di carattere non retributivo (esclusi apprendisti)."
+  },
+  "STR_CLV_22": {
+   "name": "indennità di licenziamento e indennità compensative in sostituzione del preavviso di licenziamento (esclusi apprendisti)"
+  },
+  "STR_CLV_23": {
+   "name": "reddito da lavoro dipendente (esclusi apprendisti)"
+  },
+  "STR_CLV_24": {
+   "name": "spese di formazione (esclusi apprendisti)"
+  },
+  "STR_CLV_25": {
+   "name": "costo del lavoro degli apprendisti"
+  },
+  "STR_CLV_31": {
+   "name": "contributi sociali degli apprendisti"
+  },
+  "STR_CLV_16": {
+   "name": "retribuzioni totali (inclusi apprendisti)"
+  },
+  "STR_CLV_26": {
+   "name": "costo del lavoro in senso stretto"
+  },
+  "STR_CLV_27": {
+   "name": "costi intermedi connessi all'attività produttiva"
+  },
+  "STR_CLV_28": {
+   "name": "costo del lavoro in senso ampio"
+  },
+  "GR_UT_002": {
+   "name": "utilizzazione lorda dei letti (quota percentuale)"
+  },
+  "NT_UT_001": {
+   "name": "utilizzazione netta dei letti (quota percentuale)"
+  },
+  "NUM_EST": {
+   "name": "numero di esercizi"
+  },
+  "BEDS": {
+   "name": "posti letto"
+  },
+  "BED_RMS": {
+   "name": "camere"
+  },
+  "BTH_RMS": {
+   "name": "bagni"
+  },
+  "TOT_H_GR": {
+   "name": "orario contrattuale lordo annuo"
+  },
+  "TOT_H_NT": {
+   "name": "orario contrattuale netto annuo"
+  },
+  "H_AV_HLD": {
+   "name": "ore medie di ferie e altre festività"
+  },
+  "H_WKLY_GR": {
+   "name": "orario contrattuale settimanale lordo del mese di ottobre"
+  },
+  "H_RDCT": {
+   "name": "altre ore di riduzione dell'orario"
+  },
+  "FLIGHT": {
+   "name": "movimenti commerciali"
+  },
+  "FLIGHT_VTPERC": {
+   "name": "movimenti commerciali (variazioni tendenziali percentuali)"
+  },
+  "T": {
+   "name": "merce e posta trasportate - tonnellate"
+  },
+  "T_VTPERC": {
+   "name": "merce e posta trasportate (variazioni tendenziali percentuali)"
+  },
+  "GHU": {
+   "name": "merce sbarcata - tonnellate (migliaia)"
+  },
+  "GHL": {
+   "name": "merce imbarcata - tonnellate (migliaia)"
+  },
+  "GH": {
+   "name": "merce imbarcata e sbarcata - tonnellate (migliaia)"
+  },
+  "GHMORE": {
+   "name": "merce imbarcata e sbarcata - tonnellate (migliaia) (movimentazione con i Paesi specificati superiore a 1 milione di tonnellate)"
+  },
+  "VARG": {
+   "name": "merce (variazioni percentuali)"
+  },
+  "PASS": {
+   "name": "passeggeri trasportati"
+  },
+  "PASS_KM": {
+   "name": "passeggeri-Km (migliaia)"
+  },
+  "PASS_AVG_DST_KM": {
+   "name": "percorso medio di un passeggero in km"
+  },
+  "PASS_VTPERC": {
+   "name": "passeggeri trasportati (variazioni tendenziali percentuali)"
+  },
+  "PATR": {
+   "name": "passeggeri in transito diretto"
+  },
+  "PDI": {
+   "name": "passeggeri sbarcati (migliaia)"
+  },
+  "PEM": {
+   "name": "passeggeri imbarcati (migliaia)"
+  },
+  "PAX": {
+   "name": "passeggeri imbarcati e sbarcati (migliaia)"
+  },
+  "VARP": {
+   "name": "passeggeri (variazioni percentuali)"
+  },
+  "PASS_TRN_KM": {
+   "name": "movimento di treni passeggeri - treni-km (migliaia)"
+  },
+  "VN": {
+   "name": "numero navi arrivate"
+  },
+  "GT": {
+   "name": "stazza lorda navi arrivate - tonnellate (migliaia)"
+  },
+  "AD_KM": {
+   "name": "distanza media percorsa dalla merce - km"
+  },
+  "NUMDW": {
+   "name": "abitazioni in fabbricati residenziali nuovi - numero"
+  },
+  "SRF": {
+   "name": "superficie (metri quadri)"
+  },
+  "USFLAR": {
+   "name": "abitazioni in fabbricati residenziali nuovi - superficie utile abitabile (mq)"
+  },
+  "NUMDW_VC": {
+   "name": "abitazioni in fabbricati residenziali nuovi (variazioni percentuali congiunturali)"
+  },
+  "NUMDW_VT": {
+   "name": "abitazioni in fabbricati residenziali nuovi (variazioni percentuali tendenziali)"
+  },
+  "USFLAR_VC": {
+   "name": "superficie utile abitabile in fabbricati residenziali nuovi (variazioni percentuali congiunturali)"
+  },
+  "USFLAR_VT": {
+   "name": "superficie utile abitabile in fabbricati residenziali nuovi (variazioni percentuali tendenziali)"
+  },
+  "SRF_IND": {
+   "name": "superficie della nuova edilizia non residenziale (metri quadri)"
+  },
+  "SRF_IND_VC": {
+   "name": "superficie della nuova edilizia non residenziale (variazioni percentuali congiunturali)"
+  },
+  "SRF_IND_VT": {
+   "name": "superficie della nuova edilizia non residenziale (variazioni percentuali tendenziali)"
+  },
+  "HOUWAG_ENTEMP_AV_MI": {
+   "name": "Retribuzione lorda oraria per ora retribuita delle posizioni lavorative dipendenti in euro (media)"
+  },
+  "RETR_ORAR": {
+   "name": "retribuzione oraria dei dipendenti (media)"
+  },
+  "HOUWAG_ENTEMP_FIRD_MI": {
+   "name": "Retribuzione lorda  oraria per ora retribuita delle posizioni lavorative dipendenti in euro (primo decile)"
+  },
+  "RETR_ORAR_1DEC": {
+   "name": "retribuzione oraria dei dipendenti (primo decile)"
+  },
+  "HOUWAG_ENTEMP_MED_MI": {
+   "name": "Retribuzione lorda  oraria per ora retribuita delle posizioni lavorative dipendenti in euro (mediana)."
+  },
+  "RETR_ORAR_MED": {
+   "name": "retribuzione oraria dei dipendenti (mediana)"
+  },
+  "HOUWAG_ENTEMP_NIND_MI": {
+   "name": "Retribuzione lorda  oraria per ora retribuita delle posizioni lavorative dipendenti in euro (nono decile)."
+  },
+  "RETR_ORAR_9DEC": {
+   "name": "retribuzione oraria dei dipendenti (nono decile)"
+  },
+  "GDS_TRN_KM": {
+   "name": "movimento di treni merci - treni km (migliaia)"
+  },
+  "GOOD_AVG_DST_KM": {
+   "name": "percorrenza media delle merci (Km)"
+  },
+  "PASS_AVG_DST_KM_2": {
+   "name": "percorrenza media dei passeggeri (Km)"
+  },
+  "NUMBER_INC": {
+   "name": "numero di incidenti ferroviari gravi"
+  },
+  "KLD_PASS_RAIL_INC": {
+   "name": "passeggeri morti in incidenti ferroviari gravi"
+  },
+  "INJ_PASS_RAIL_INC": {
+   "name": "passeggeri feriti in incidenti ferroviari gravi"
+  },
+  "KLD_PERS_RAIL_INC": {
+   "name": "personale morto in incidenti ferroviari gravi"
+  },
+  "INJ_PERS_RAIL_INC": {
+   "name": "personale ferito in incidenti ferroviari gravi"
+  },
+  "OTH_KLD_PEOP_RAIL_INC": {
+   "name": "altre persone (diverse da personale e passeggeri) morte in incidenti ferroviari gravi"
+  },
+  "OTH_INJ_PEOP_RAIL_INC": {
+   "name": "altre persone (diverse da personale e passeggeri) ferite in incidenti ferroviari gravi"
+  },
+  "TOT_KLD_RAIL_INC": {
+   "name": "totale morti in in incidenti ferroviari gravi"
+  },
+  "TOT_INJ_RAIL_INC": {
+   "name": "totale feriti in in incidenti ferroviari gravi"
+  },
+  "GC_TON": {
+   "name": "merce trasportata - tonnellate"
+  },
+  "GC_TKM": {
+   "name": "merce trasportata - tonnellate-chilometro (migliaia)"
+  },
+  "RTD_TURN_VAL_21": {
+   "name": "Indice del valore delle vendite del commercio al dettaglio - dati mensili - base 2021=100"
+  },
+  "RTD_TURN_VOL_21": {
+   "name": "Indice del volume delle vendite del commercio al dettaglio - dati mensili - base 2021=100"
+  },
+  "IND_PROD_21": {
+   "name": "indice della produzione industriale - base 2021=100"
+  },
+  "CONS_PROD_21": {
+   "name": "indice della produzione nelle costruzioni - base 2021=100"
+  },
+  "IND_PRIC_2021": {
+   "name": "indice dei prezzi alla produzione dell'industria - dati mensili - base 2021=100"
+  },
+  "IND_IMPPRIC_2021": {
+   "name": "Indice dei prezzi all'importazione - dati mensili - Base 2021=100"
+  },
+  "CONS_PRIC_2021": {
+   "name": "indici dei prezzi alla produzione delle costruzioni (base 2021=100) - dati mensili"
+  },
+  "CONS_CST2_2021": {
+   "name": "indice del costo di costruzione di un fabbricato residenziale - dati mensili - base 2021=100"
+  },
+  "CONS_CST_CAP_2021": {
+   "name": "indice del costo di costruzione di un capannone industriale - dati mensili - base 2021=100"
+  },
+  "CONS_CSTROAD9_2021": {
+   "name": "Indice del costo di costruzione di un tronco stradale con tratto in galleria  - dati mensili - Base 2021=100"
+  },
+  "CONS_CSTROAD10_2021": {
+   "name": "Indice del costo di costruzione di un tronco stradale senza tratto in galleria - dati mensili - Base 2021=100"
+  },
+  "CONS_CSTROAD11_2021": {
+   "name": "Indice del costo di costruzione di una strada in trincea- dati mensili - Base 2021=100"
+  },
+  "CONS_CSTROAD12_2021": {
+   "name": "Indice del costo di costruzione di una strada in rilevato - dati mensili - Base 2021=100"
+  },
+  "CONS_CSTROAD13_2021": {
+   "name": "Indice del costo di costruzione di un viadotto - dati mensili - Base 2021=100"
+  },
+  "CONS_CSTROAD14_2021": {
+   "name": "Indice del costo di costruzione di opere di imbocco - dati mensili- Base 2021=100"
+  },
+  "CONS_CSTROAD15_2021": {
+   "name": "Indice del costo di costruzione di una galleria tipo 1 (in condizioni normali) - dati mensili - Base 2021=100"
+  },
+  "CONS_CSTROAD16_2021": {
+   "name": "Indice del costo di costruzione di una galleria tipo 2 (in condizioni buone)  - dati mensili - Base 2021=100"
+  },
+  "CONS_CSTROAD17_2021": {
+   "name": "Indice del costo di costruzione di una galleria tipo 3 (in condizioni difficili) - dati mensili - Base 2021=100"
+  },
+  "TLC_FTE_3": {
+   "name": "indice del costo del lavoro per Ula - base 2021=100"
+  },
+  "OLC_FTE_3": {
+   "name": "indice dei contributi sociali per Ula - base 2021=100"
+  },
+  "WAGE_FTE_3": {
+   "name": "indice delle retribuzioni lorde per Ula  - dati trimestrali - base 2021=100"
+  },
+  "TOT_EMPL_2": {
+   "name": "indice delle posizioni lavorative alle dipendenze  totali - dati trimestrali - base 2021=100"
+  },
+  "FT_EMPL_2": {
+   "name": "indice delle posizioni lavorative alle dipendenze  in regime di full-time - dati trimestrali - base 2021=100"
+  },
+  "PT_EMPL_2": {
+   "name": "indice delle posizioni lavorative alle dipendenze  in regime di part-time - dati trimestrali - base 2021=100"
+  },
+  "JC_EMPL_2": {
+   "name": "indice delle posizioni lavorative intermittenti - dati trimestrali - base 2021=100"
+  },
+  "JC_FTE_EMPL_2": {
+   "name": "intensità lavorativa delle posizioni intermittenti - dati trimestrali"
+  },
+  "IND_TURN_21": {
+   "name": "Indice del fatturato dell'industria - dati mensili - base 2021=100"
+  },
+  "IND_DEFLTURN_21": {
+   "name": "Indice di volume del fatturato dell'industria - dati mensili - base 2021=100"
+  },
+  "SERV_TURN_VAL_21": {
+   "name": "indice del valore del fatturato dei servizi - base 2021=100"
+  },
+  "SERV_TURN_VOL_21": {
+   "name": "indice del volume del fatturato dei servizi - base 2021=100"
+  },
+  "WAGE_E_CASH_2021": {
+   "name": "retribuzione contrattuale di cassa per dipendente - base dicembre 2021"
+  },
+  "WAGE_H_2021": {
+   "name": "indice della retribuzione contrattuale oraria - base dicembre 2021=100"
+  },
+  "WAGE_E_2021": {
+   "name": "indice della retribuzione contrattuale per dipendente - base dicembre 2021=100"
+  },
+  "WAGE_E_COMP_2021": {
+   "name": "retribuzione contrattuale di competenza per dipendente -  base dicembre 2021"
+  },
+  "DIP_ATT_2021": {
+   "name": "dipendenti in attesa di rinnovo sul totale dei dipendenti - quota percentuale -  base dicembre 2021"
+  },
+  "MES_ATT_2021": {
+   "name": "durata media in mesi della vacanza contrattuale per i dipendenti in attesa di rinnovo -  base dicembre 2021"
+  },
+  "MES_TOT_2021": {
+   "name": "durata media in mesi della vacanza contrattuale per il totale dei dipendenti -  base dicembre 2021"
+  },
+  "EMP_NC_GI_21": {
+   "name": "indice dell'occupazione (al netto della  Cig) -  base 2021=100"
+  },
+  "EMP_PT_GI_21": {
+   "name": "quota dipendenti in part-time - base 2021"
+  },
+  "HOUR_GI_21": {
+   "name": "indice delle ore lavorate per dipendente (al netto dei dipendenti in  Cig) - base 2021=100"
+  },
+  "HSTR_GI_21": {
+   "name": "ore di straordinario per 100 ore ordinarie -  base 2021"
+  },
+  "HCIG_GI_21": {
+   "name": "ore di  Cig per 1000 ore lavorate - base 2021"
+  },
+  "HSCI_GI_21": {
+   "name": "ore di sciopero per 1000 ore lavorate - base 2021"
+  },
+  "LCH_GI_21": {
+   "name": "indice del costo del lavoro medio per ora lavorata - base 2021=100"
+  },
+  "LCD_GI_21": {
+   "name": "indice del costo del lavoro per dipendente (al netto della Cig) - base 2021=100"
+  },
+  "WAGE_H_GI_21": {
+   "name": "indice della retribuzione lorda media per ora lavorata - base 2021=100"
+  },
+  "WAGE_E_GI_21": {
+   "name": "indice della retribuzione lorda per dipendente (al netto della Cig ) - base 2021=100"
+  },
+  "WAGE_C_GI_21": {
+   "name": "Indice della retribuzione lorda continuativa per dipendente (al netto della Cig ) - base 2021=100"
+  },
+  "IN_GI_21": {
+   "name": "tasso di ingresso (valori per mille) - base 2021"
+  },
+  "OUT_GI_21": {
+   "name": "tasso di uscita (valori per mille) - base 2021"
+  },
+  "HOUR_JV_2021": {
+   "name": "indice delle ore lavorate per dipendente - base 2021=100"
+  },
+  "MHOUR_JV_2021": {
+   "name": "indice del monte ore lavorate - base 2021=100"
+  },
+  "SERV_PRIC2_2021": {
+   "name": "Indice dei prezzi alla produzione dei servizi Business-to-Business (BtoB) - dati trimestrali - base 2021=100"
+  },
+  "SERV_PRIC2_TOALL_2021": {
+   "name": "Indice dei prezzi alla produzione dei servizi Business-to-All (BtoAll) - dati trimestrali - base 2021=100"
+  },
+  "EMP_LC_GI_21": {
+   "name": "indice dell'occupazione (al lordo della  Cig) - base 2021=100"
+  },
+  "QPT_EMP_2": {
+   "name": "quota part time delle posizioni lavorative totali - dati trimestrali"
+  },
+  "NRB_NUM": {
+   "name": "fabbricati residenziali nuovi - numero"
+  },
+  "NRB_VOL": {
+   "name": "fabbricati residenziali nuovi - volume (mc v/p)"
+  },
+  "NRB_UFA": {
+   "name": "fabbricati residenziali nuovi - superficie utile abitabile (mq)"
+  },
+  "NRB_SAED": {
+   "name": "fabbricati residenziali nuovi - superficie per servizi esterni alle abitazioni (mq)"
+  },
+  "NRB_APAS": {
+   "name": "fabbricati residenziali nuovi - superficie destinata ad attività produttive e servizi (mq)"
+  },
+  "NRB_TOT_SA": {
+   "name": "fabbricati residenziali nuovi - superficie totale (mq)"
+  },
+  "NRB_SUMSA": {
+   "name": "fabbricati residenziali nuovi - totale delle superfici (mq)"
+  },
+  "NRCOM_VOL": {
+   "name": "fabbricati nuovi destinati a collettività - volume (mc v/p)"
+  },
+  "NRCOM_TOT_SA": {
+   "name": "fabbricati nuovi destinati a collettività  - superficie totale (mq)"
+  },
+  "DW_NRB_NUMR": {
+   "name": "abitazioni in fabbricati residenziali nuovi - numero di stanze"
+  },
+  "DW_NRB_NUMIAR": {
+   "name": "abitazioni in fabbricati residenziali nuovi - numero di accessori interni"
+  },
+  "EXT_RB_VOL": {
+   "name": "ampliamenti di fabbricati residenziali - volume (mc v/p)"
+  },
+  "EXT_RB_TOT_SA": {
+   "name": "ampliamenti di fabbricati residenziali - superficie totale (mq)"
+  },
+  "EXT_DWRB_NUMD": {
+   "name": "ampliamenti con abitazioni di fabbricati residenziali - numero di abitazioni"
+  },
+  "EXT_DWRB_UFA": {
+   "name": "ampliamenti con abitazioni di fabbricati residenziali - superficie utile abitabile (mq)"
+  },
+  "EXT_DWRB_NUMR": {
+   "name": "ampliamenti con abitazioni di fabbricati residenziali - numero di stanze"
+  },
+  "EXT_DWRB_NUMIAR": {
+   "name": "ampliamenti con abitazioni di fabbricati residenziali - numero di accessori interni"
+  },
+  "EXT_RB_RO_NUMR": {
+   "name": "ampliamenti di soli vani di fabbricati residenziali - numero di stanze"
+  },
+  "EXT_RB_RO_NUMIAR": {
+   "name": "ampliamenti di soli vani di fabbricati residenziali - numero di accessori interni"
+  },
+  "EXT_RB_RO_UFA": {
+   "name": "ampliamenti di soli vani di fabbricati residenziali - superficie utile abitabile (mq)"
+  },
+  "EXT_RB_OU_SAED": {
+   "name": "ampliamenti per altri usi di fabbricati residenziali - superficie per servizi esterni alle abitazioni (mq)"
+  },
+  "EXT_RB_OU_APAS": {
+   "name": "ampliamenti per altri usi di fabbricati residenziali - superficie destinata ad attività produttive e servizi (mq)"
+  },
+  "EXT_RC_VOL": {
+   "name": "ampliamenti di fabbricati destinati a collettività - volume (mc v/p)"
+  },
+  "EXT_RC_TOT_SA": {
+   "name": "ampliamenti di fabbricati destinati a collettività - superficie totale (mq)"
+  },
+  "NNRB_NUM": {
+   "name": "fabbricati non residenziali nuovi - numero"
+  },
+  "NNRB_VOL": {
+   "name": "fabbricati non residenziali nuovi - volume (mc v/p)"
+  },
+  "NNRB_SPA": {
+   "name": "fabbricati non residenziali nuovi - superficie per l'esercizio dell'attività (mq)"
+  },
+  "NNRB_SAS": {
+   "name": "fabbricati non residenziali nuovi - superficie per servizi amministrativi (mq)"
+  },
+  "NNRB_SOU": {
+   "name": "fabbricati non residenziali nuovi - superficie per altri usi (mq)"
+  },
+  "NNRB_TOT_SA": {
+   "name": "fabbricati non residenziali nuovi - superficie totale (mq)"
+  },
+  "NNRB_SUMSA": {
+   "name": "fabbricati non residenziali nuovi - totale delle superfici (mq)"
+  },
+  "DW_NNRB_NUM": {
+   "name": "abitazioni in fabbricati non residenziali nuovi - numero"
+  },
+  "DW_NNRB_UFA": {
+   "name": "abitazioni in fabbricati non residenziali nuovi - superficie utile abitabile (mq)"
+  },
+  "DW_NNRB_NUMR": {
+   "name": "abitazioni in fabbricati non residenziali nuovi - numero di stanze"
+  },
+  "DW_NNRB_NUMIAR": {
+   "name": "abitazioni in fabbricati non residenziali nuovi - numero di accessori interni"
+  },
+  "EXT_NRB_VOL": {
+   "name": "ampliamenti di fabbricati non residenziali - volume (mc v/p)"
+  },
+  "EXT_NRB_SPA": {
+   "name": "ampliamenti di fabbricati non residenziali - superficie per l'esercizio dell'attività (mq)"
+  },
+  "EXT_NRB_SAS": {
+   "name": "ampliamenti di fabbricati non residenziali - superficie per servizi amministrativi (mq)"
+  },
+  "EXT_NRB_SOU": {
+   "name": "ampliamenti di fabbricati non residenziali - superficie per altri usi (mq)"
+  },
+  "EXT_NRB_TOT_SA": {
+   "name": "ampliamenti di fabbricati non residenziali - superficie totale (mq)"
+  },
+  "EXT_NRB_SUMSA": {
+   "name": "ampliamenti di fabbricati non residenziali - totale delle superfici (mq)"
+  },
+  "EXT_DWNRB_NUMD": {
+   "name": "ampliamenti con abitazioni di fabbricati non residenziali - numero di abitazioni"
+  },
+  "EXT_DWNRB_UFA": {
+   "name": "ampliamenti con abitazioni di fabbricati non residenziali - superficie utile abitabile (mq)"
+  },
+  "EXT_DWNRB_NUMR": {
+   "name": "ampliamenti con abitazioni di fabbricati non residenziali - numero di stanze"
+  },
+  "EXT_DWNRB_NUMIAR": {
+   "name": "ampliamenti con abitazioni di fabbricati non residenziali - numero di accessori interni"
+  },
+  "INDTOL_CST_2022": {
+   "name": "Indice di costo di lavorazione dati mensili (base 2022=100) - dati mensili"
+  },
+  "OVTIME_WFULL": {
+   "name": "ore di straordinario (dipendenti full-time)"
+  },
+  "OVTIME_WPART": {
+   "name": "ore di straordinario (dipendenti part-time)"
+  },
+  "DIRECT_REM": {
+   "name": "retribuzioni in denaro totali"
+  },
+  "WSKIND": {
+   "name": "retribuzioni in natura"
+  },
+  "WS": {
+   "name": "retribuzioni lorde"
+  },
+  "STATCONTR": {
+   "name": "contributi obbligatori"
+  },
+  "CONTRVOL": {
+   "name": "contributi volontari"
+  },
+  "SEVIND": {
+   "name": "TFR"
+  },
+  "ACT_SCONT": {
+   "name": "totale contributi sociali"
+  },
+  "IMP_SCONT": {
+   "name": "contributi sociali figurativi"
+  },
+  "COMP_EMP": {
+   "name": "costo del lavoro in senso stretto (remunerazione del lavoro dipendente)"
+  },
+  "VOC_TCOST": {
+   "name": "spese di formazione"
+  },
+  "INT_EXP": {
+   "name": "costi intermedi connessi al lavoro (incluse spese di formazione)"
+  },
+  "GROSS_EARN": {
+   "name": "retribuzioni lorde per ora effettivamente lavorata"
+  },
+  "COMP_EMP_HAW": {
+   "name": "costo del lavoro in senso stretto per ora effettivamente lavorata"
+  },
+  "LC_HAW": {
+   "name": "costo del lavoro in senso ampio per ora effettivamente lavorata"
+  }
+ }
+}
