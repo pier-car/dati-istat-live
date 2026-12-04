@@ -28,8 +28,8 @@
     "u": "%"
    },
    "valueNote": "ottobre 2026",
-   "title": "La disoccupazione giovanile (15-24 anni): 21,8% a ottobre 2026",
-   "reading": "La disoccupazione giovanile (15-24 anni) è a 21,8% (ottobre 2026). Dal gennaio 2004 il massimo è stato 43,5% (luglio 2014), il minimo 18,2% (febbraio 2026).",
+   "title": "La disoccupazione giovanile più alta di un anno fa: 21,8% a ottobre 2026",
+   "reading": "Un anno prima era 19,1% (ottobre 2025). Dal gennaio 2004 il massimo è stato 43,5% (luglio 2014), il minimo 18,2% (febbraio 2026).",
    "viz": {
     "type": "line",
     "periods": [
@@ -2713,6 +2713,37 @@
      ]
     ]
    },
+   "regional": {
+    "label": "La disoccupazione giovanile (15-24 anni)",
+    "period": "2025",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "values": {
+     "piedmont": 19.3093,
+     "aosta-valley": 11.7803,
+     "liguria": 20.5516,
+     "lombardy": 10.9123,
+     "veneto": 13.746,
+     "friuli-venezia-giulia": 12.8804,
+     "emilia-romagna": 17.3603,
+     "trentino-south-tyrol": 7.1123,
+     "tuscany": 15.1073,
+     "umbria": 18.7402,
+     "marche": 21.2333,
+     "lazio": 21.3362,
+     "abruzzo": 26.4712,
+     "molise": 15.7986,
+     "campania": 40.0964,
+     "apulia": 32.6346,
+     "basilicata": 20.331,
+     "calabria": 28.1094,
+     "sicily": 33.7732,
+     "sardinia": 24.5518
+    },
+    "italia": 20.5646
+   },
    "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
    "period": "2025"
   },
@@ -2949,6 +2980,37 @@
       "20,6%"
      ]
     ]
+   },
+   "regional": {
+    "label": "La disoccupazione giovanile (15-24 anni)",
+    "period": "2025",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "values": {
+     "piedmont": 19.3093,
+     "aosta-valley": 11.7803,
+     "liguria": 20.5516,
+     "lombardy": 10.9123,
+     "veneto": 13.746,
+     "friuli-venezia-giulia": 12.8804,
+     "emilia-romagna": 17.3603,
+     "trentino-south-tyrol": 7.1123,
+     "tuscany": 15.1073,
+     "umbria": 18.7402,
+     "marche": 21.2333,
+     "lazio": 21.3362,
+     "abruzzo": 26.4712,
+     "molise": 15.7986,
+     "campania": 40.0964,
+     "apulia": 32.6346,
+     "basilicata": 20.331,
+     "calabria": 28.1094,
+     "sicily": 33.7732,
+     "sardinia": 24.5518
+    },
+    "italia": 20.5646
    },
    "method": "Classifica delle regioni nell'ultimo periodo. Nord = 8 regioni settentrionali, Mezzogiorno = 8 regioni del Sud e Isole; medie di ripartizione ponderate per popolazione.",
    "period": "2025"

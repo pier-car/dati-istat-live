@@ -28,7 +28,7 @@
     "u": " anni"
    },
    "valueNote": "2025",
-   "title": "Mai così in alto: la speranza di vita alla nascita tocca il record",
+   "title": "La speranza di vita al massimo dal 2002: 83,7 anni nel 2025",
    "reading": "La speranza di vita alla nascita vale 83,7 anni (2025): il valore più alto dal 2002, inizio della serie.",
    "viz": {
     "type": "line",
@@ -914,6 +914,37 @@
       "83,7 anni"
      ]
     ]
+   },
+   "regional": {
+    "label": "La speranza di vita alla nascita",
+    "period": "2025",
+    "fmt": {
+     "d": 1,
+     "u": " anni"
+    },
+    "values": {
+     "piedmont": 83.6,
+     "aosta-valley": 83.7,
+     "liguria": 83.7,
+     "lombardy": 84.3,
+     "veneto": 84.4,
+     "friuli-venezia-giulia": 84.1,
+     "emilia-romagna": 84.2,
+     "trentino-south-tyrol": 84.8,
+     "tuscany": 84.3,
+     "umbria": 84.1,
+     "marche": 84.4,
+     "lazio": 83.6,
+     "abruzzo": 83.7,
+     "molise": 82.6,
+     "campania": 82.1,
+     "apulia": 83.5,
+     "basilicata": 83.1,
+     "calabria": 82.9,
+     "sicily": 82.6,
+     "sardinia": 83.1
+    },
+    "italia": 83.7
    },
    "method": "Classifica delle regioni nell'ultimo periodo. Nord = 8 regioni settentrionali, Mezzogiorno = 8 regioni del Sud e Isole; medie di ripartizione ponderate per popolazione.",
    "period": "2025"

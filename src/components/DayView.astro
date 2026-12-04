@@ -3,6 +3,7 @@ import Card from "./Card.astro";
 import type { DayPackage } from "../lib/types";
 import { fmtDate, fmtNum } from "../lib/format";
 import { u } from "../lib/url";
+import ShareBar from "./ShareBar.astro";
 
 interface Props { pkg: DayPackage; archived?: boolean }
 const { pkg, archived = false } = Astro.props;
@@ -14,7 +15,10 @@ const weekday = giorni[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
   <div class="wrap">
     <p class="mono">{weekday} {fmtDate(pkg.date)}{archived ? " · edizione d'archivio" : " · edizione di oggi"}</p>
     <h1>Oggi in Italia <em>in 3 numeri</em></h1>
-    <p class="hero-lede">Tre temi scelti dai dati ISTAT più freschi, ognuno raccontato da tre punti di vista: nel tempo, sul territorio, fra le persone. Ogni grafico diventa una story da scaricare.</p>
+    <p class="hero-lede">Tre temi scelti fra i dati ISTAT pubblicati più di recente, ognuno visto da tre lati: nel tempo, sul territorio, fra le persone. Solo numeri ufficiali, con la fonte sotto ogni grafico.</p>
+    <ShareBar title={`Oggi in Italia in 3 numeri — ${fmtDate(pkg.date)}`} label="Condividi l'edizione"
+      text={`Oggi in Italia in 3 numeri (${fmtDate(pkg.date)}, dati ISTAT):\n` + pkg.themes.map((t) => `• ${t.title}: ${fmtNum(t.cards[0].value, t.cards[0].valueFmt)} — ${t.cards[0].title}`).join("\n")}
+      url={archived ? u(`/archivio/${pkg.date}/`) : u("/")} />
     <div class="three">
       {pkg.themes.map((t) => {
         const c = t.cards[0];
@@ -47,6 +51,11 @@ const weekday = giorni[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
 ))}
 {!archived && (
   <section class="wrap more-themes">
+    <a class="promo" href={u("/regioni/")}>
+      <span class="mono">Novità</span>
+      <strong>Com'è messa la tua regione?</strong>
+      <span>Lavoro, reddito, istruzione, salute: gli indicatori ISTAT della tua regione accanto al dato nazionale.</span>
+    </a>
     <a class="btn" href={u("/temi/")}>Esplora tutti i temi per area →</a>
   </section>
 )}
@@ -57,4 +66,5 @@ const weekday = giorni[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
 )}
 <script>
   import "../scripts/cards";
+  import "../scripts/share";
 </script>

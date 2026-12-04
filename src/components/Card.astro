@@ -1,6 +1,7 @@
 ---
 import type { Card } from "../lib/types";
 import { fmtDate, fmtNum, fmtPeriod } from "../lib/format";
+import { u } from "../lib/url";
 
 interface Props { card: Card; date: string; color: number; headingLevel?: 3 | 2 }
 const { card, date, color } = Astro.props;
@@ -46,11 +47,15 @@ const accent = `var(--s${color})`;
   <div class="actions">
     <button class="btn" type="button" data-story-download aria-label={`Scarica la story: ${card.title}`}>
       <span class="thumb" aria-hidden="true"><canvas width="108" height="192" data-thumb></canvas></span>
-      <span data-label>Scarica story</span>
+      <span data-label>Scarica</span>
     </button>
     <button class="btn icon" type="button" data-story-share aria-label={`Condividi: ${card.title}`}>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" /></svg>
       Condividi
+    </button>
+    <button class="btn icon square" type="button" data-card-link title="Copia o condividi il link" data-url={u(`/temi/${card.theme}/#${card.id}`)} aria-label={`Copia o condividi il link: ${card.title}`}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" /></svg>
+      <span class="sr-only" data-label>Link</span>
     </button>
   </div>
   <script type="application/json" data-card-json set:html={json}></script>

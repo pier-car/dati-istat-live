@@ -179,6 +179,37 @@
      ]
     ]
    },
+   "regional": {
+    "label": "Il reddito medio disponibile pro capite",
+    "period": "2024",
+    "fmt": {
+     "d": 0,
+     "u": " €"
+    },
+    "values": {
+     "piedmont": 25426.1,
+     "aosta-valley": 25749.7,
+     "liguria": 25502.8,
+     "lombardy": 28154.6,
+     "veneto": 24652.0,
+     "friuli-venezia-giulia": 24781.9,
+     "emilia-romagna": 26684.1,
+     "trentino-south-tyrol": 29344.7,
+     "tuscany": 24495.6,
+     "umbria": 22524.8,
+     "marche": 22488.6,
+     "lazio": 24436.9,
+     "abruzzo": 20309.4,
+     "molise": 18660.5,
+     "campania": 17177.0,
+     "apulia": 17897.5,
+     "basilicata": 17815.6,
+     "calabria": 16795.9,
+     "sicily": 17402.2,
+     "sardinia": 19869.4
+    },
+    "italia": 23155.2
+   },
    "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
    "period": "2024"
   },

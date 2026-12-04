@@ -24,7 +24,7 @@ fs.mkdirSync(OUT, { recursive: true });
 
 const latest = JSON.parse(fs.readFileSync("dist/data/latest.json", "utf-8"));
 const archive = JSON.parse(fs.readFileSync("dist/data/archive/index.json", "utf-8"));
-const pages = ["", "stories/", "archivio/", "metodo/", "come-usare-le-story/", ...archive.slice(0, 2).map((d) => `archivio/${d.date}/`)];
+const pages = ["", "temi/", "temi/salute/", "regioni/", "regioni/campania/", "stories/", "archivio/", "metodo/", "come-usare-le-story/", ...archive.slice(0, 2).map((d) => `archivio/${d.date}/`)];
 const views = [
   { name: "desktop", viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 },
   { name: "mobile", viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true },

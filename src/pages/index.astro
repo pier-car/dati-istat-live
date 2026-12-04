@@ -9,7 +9,7 @@ const pkg = latest();
 const desc = pkg
   ? "Oggi in Italia in 3 numeri: " + pkg.themes.map((t) => `${t.title.toLowerCase()} ${fmtNum(t.cards[0].value, t.cards[0].valueFmt)}`).join(", ") + ". Dati ISTAT rielaborati ogni giorno."
   : "L'Italia nei dati ISTAT, rielaborati ogni giorno in grafici animati e story da condividere.";
-const og = pkg ? `stories/media/${pkg.date}/${pkg.themes[0].cards[0].id}-og.png` : undefined;
+const og = pkg ? "og/oggi.png" : undefined;
 ---
 <Base title="Istante" description={desc} current="oggi" ogImage={og}>
   {pkg ? <DayView pkg={pkg} /> : <NoData />}

@@ -1,10 +1,11 @@
 /** Animazione delle card: grafico su canvas, conteggio del numero chiave, tooltip, story. */
-import { fmtNum } from "../lib/format";
+import { fmtNum, fmtPeriod } from "../lib/format";
 import type { Card } from "../lib/types";
 import { drawViz, easeOut, type Tip } from "../viz/charts";
 import { drawStory, STORY } from "../viz/scene";
 import { fitCanvas, loadFonts, reducedMotion, themeFor } from "./runtime";
 import { downloadStory, shareStory, type StoryRef } from "./story";
+import { shareLink } from "./share";
 
 const DURATION = 2400;
 
@@ -85,6 +86,12 @@ function setupCard(el: HTMLElement) {
 
   el.querySelector<HTMLButtonElement>("[data-story-download]")?.addEventListener("click", (e) => downloadStory(ref, e.currentTarget as HTMLButtonElement));
   el.querySelector<HTMLButtonElement>("[data-story-share]")?.addEventListener("click", (e) => shareStory(ref, e.currentTarget as HTMLButtonElement));
+  const link = el.querySelector<HTMLButtonElement>("[data-card-link]");
+  link?.addEventListener("click", () => {
+    const url = new URL(link.dataset.url ?? "", location.origin).href;
+    const text = `${ref.card.title} — ${fmtNum(ref.card.value, ref.card.valueFmt)} (dati ISTAT, ${fmtPeriod(ref.card.period)})`;
+    shareLink(ref.card.title, text, url, link.querySelector("[data-label]"));
+  });
   render();
 }
 

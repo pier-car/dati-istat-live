@@ -178,6 +178,36 @@
      ]
     ]
    },
+   "regional": {
+    "label": "La mortalità evitabile (0-74 anni)",
+    "period": "2023",
+    "fmt": {
+     "d": 1
+    },
+    "values": {
+     "piedmont": 16.7,
+     "aosta-valley": 15.1,
+     "liguria": 15.6,
+     "lombardy": 14.6,
+     "veneto": 13.3,
+     "friuli-venezia-giulia": 15.6,
+     "emilia-romagna": 14.4,
+     "trentino-south-tyrol": 13.3,
+     "tuscany": 13.8,
+     "umbria": 14.5,
+     "marche": 13.9,
+     "lazio": 17.0,
+     "abruzzo": 16.9,
+     "molise": 18.1,
+     "campania": 20.6,
+     "apulia": 16.2,
+     "basilicata": 15.6,
+     "calabria": 18.7,
+     "sicily": 17.6,
+     "sardinia": 17.6
+    },
+    "italia": 16.0
+   },
    "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
    "period": "2023"
   },
@@ -546,7 +576,7 @@
     "d": 1
    },
    "valueNote": "2023",
-   "title": "Mai così in basso: la mortalità evitabile (0-74 anni) al minimo storico",
+   "title": "La mortalità evitabile al minimo dal 2004: 16,0 nel 2023",
    "reading": "La mortalità evitabile (0-74 anni) scende a 16,0 (2023): il valore più basso dal 2004, inizio della serie.",
    "viz": {
     "type": "line",

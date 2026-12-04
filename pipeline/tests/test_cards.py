@@ -47,6 +47,23 @@ def test_trend_record_and_last_time():
     assert "2020" in c["title"]  # ultima volta >= 8: 2020 (valore 9)
 
 
+def test_trend_level_compares_with_year_before_without_repeating_value():
+    # ultimo valore né record né "ultima volta" lontana: confronto con l'anno prima
+    s = [5, 9, 4, 6, 7, 6.5]
+    data = {"q": [{"TIME_PERIOD": str(2018 + i), "OBS_VALUE": float(v)} for i, v in enumerate(s)]}
+    c = build_cards(cfg([{"kind": "trend", "perspective": "tempo"}], breve="il valore", genere="m"), data, {}, SRC)[0]
+    assert c["title"].startswith("Il valore più basso di un anno fa")
+    assert "Un anno prima era 7,0 (2022)" in c["reading"]
+    assert "6,5" not in c["reading"]  # il valore è già nel titolo e nel numero
+
+
+def test_regional_block_matches_card_values():
+    data = {"q": rows_regional([2024], lambda i, y: i + 1)}
+    c = build_cards(cfg([{"kind": "map", "perspective": "territorio"}]), data, {}, SRC)[0]
+    r = c["regional"]
+    assert r["values"] == c["viz"]["values"] and r["italia"] == 50.0 and r["period"] == "2024"
+
+
 def test_projection_has_caution_and_band():
     data = {"q": [{"TIME_PERIOD": str(2010 + i), "OBS_VALUE": 100.0 + 2 * i + (0.5 if i % 2 else -0.5)} for i in range(12)]}
     c = build_cards(cfg([{"kind": "projection", "perspective": "proiezioni", "horizon": 3}]), data, {}, SRC)[0]

@@ -10,6 +10,6 @@ export function getStaticPaths() {
 }
 const { pkg } = Astro.props as { pkg: DayPackage };
 ---
-<Base title={`Edizione del ${fmtDate(pkg.date)}`} description={`Istante del ${fmtDate(pkg.date)}: ${pkg.themes.map((t) => t.title).join(", ")}.`} current="archivio" ogImage={`stories/media/${pkg.date}/${pkg.themes[0].cards[0].id}-og.png`}>
+<Base title={`Edizione del ${fmtDate(pkg.date)}`} description={`Istante del ${fmtDate(pkg.date)}: ${pkg.themes.map((t) => t.title).join(", ")}.`} current="archivio">
   <DayView pkg={pkg} archived />
 </Base>

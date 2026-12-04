@@ -68,6 +68,11 @@ def _in(region_id: str) -> str:
     return _IN_ART.get(region_id, f"in {NAME_BY_ID[region_id]}")
 
 
+def _prep_periodo(p: str) -> str:
+    """"a ottobre 2026" per i mesi, "nel 2025" per gli anni e i trimestri."""
+    return "a" if A.period_step(p) == 12 else "nel"
+
+
 def _breve(cfg: dict) -> str:
     """Soggetto breve per i titoli (es. 'la disoccupazione'); di default il soggetto."""
     return cfg.get("breve", cfg["soggetto"])
@@ -106,6 +111,13 @@ def _regional(rows: list[dict], cfg: dict, spec: dict, period: str | None = None
     return regs, p, italia
 
 
+def _regional_block(cfg: dict, regs: dict[str, float], p: str, italia: float | None, f: dict) -> dict:
+    """Valori regionali strutturati (per la pagina "La tua regione"): gli stessi dati della card."""
+    return {"label": _cap(cfg["soggetto"]), "period": p, "fmt": f,
+            "values": {k: round(x, 4) for k, x in regs.items()},
+            "italia": round(italia, 4) if italia is not None else None}
+
+
 # =============================================================== kinds
 def k_trend(cfg, data, spec, ctx):
     """Serie storica: livello (o variazione annua), record, 'ultima volta che'."""
@@ -135,35 +147,55 @@ def k_trend(cfg, data, spec, ctx):
         "max": _n(rec["max"][1], f), "periodo_max": fper(rec["max"][0]),
         "min": _n(rec["min"][1], f), "periodo_min": fper(rec["min"][0]),
     }
+    # stesso periodo dell'anno precedente (2026-11 -> 2025-11, 2026-Q3 -> 2025-Q3, 2025 -> 2024)
+    prev_p = f"{int(last_p[:4]) - 1}{last_p[4:]}"
+    prev_v = dict(plot).get(prev_p)
+    yoy_txt = ""
+    if prev_v is not None:
+        d = last_v - prev_v
+        df = {**_dfmt(f), "sign": True}
+        # "quasi fermo": differenza invisibile con i decimali mostrati o sotto lo 0,3% del valore
+        zero = abs(d) < 0.5 * 10 ** -df.get("d", 0) or (prev_v and abs(d / prev_v) < 0.003)
+        v["anno_prima"] = _n(prev_v, f)
+        v["periodo_anno_prima"] = fper(prev_p)
+        v["delta_anno"] = "invariato" if zero else _n(d, df)
+        yoy_txt = f"Un anno prima era {v['anno_prima']} ({v['periodo_anno_prima']})."
     if rec["last_is_max"]:
-        title = spec.get("title_max") or f"Mai così in alto: {cfg['soggetto']} tocca il record"
+        title = spec.get("title_max") or f"{_cap(_breve(cfg))} al massimo dal {first_p[:4]}: {v['ultimo']} {_prep_periodo(last_p)} {v['periodo']}"
         reading = f"{v['Soggetto']} vale {v['ultimo']} ({v['periodo']}): il valore più alto dal {v['periodo_inizio']}, inizio della serie."
         when = "record"
     elif rec["last_is_min"]:
-        title = spec.get("title_min") or f"Mai così in basso: {cfg['soggetto']} al minimo storico"
+        title = spec.get("title_min") or f"{_cap(_breve(cfg))} al minimo dal {first_p[:4]}: {v['ultimo']} {_prep_periodo(last_p)} {v['periodo']}"
         reading = f"{v['Soggetto']} scende a {v['ultimo']} ({v['periodo']}): il valore più basso dal {v['periodo_inizio']}, inizio della serie."
         when = "minimo"
     else:
         # quando è stata l'ultima volta che il valore era così alto / basso?
-        # confronto "non si vedeva dal…" solo se risale ad almeno due anni prima
-        min_gap = 2 * A.period_step(last_p)
+        # confronto "non si vedeva dal…" solo se risale ad almeno tre anni prima
+        # (altrimenti è più informativo il confronto con l'anno precedente)
+        min_gap = 3 * A.period_step(last_p)
         hi_gap = above and (A.period_index(last_p) - A.period_index(above[0]))
         lo_gap = below and (A.period_index(last_p) - A.period_index(below[0]))
         hi_gap = hi_gap if hi_gap and hi_gap >= min_gap else 0
         lo_gap = lo_gap if lo_gap and lo_gap >= min_gap else 0
         if hi_gap and (not lo_gap or hi_gap >= lo_gap):
             v["ultima_volta"] = fper(above[0])
-            title = spec.get("title_high") or f"{_cap(cfg['soggetto'])}: così alto non si vedeva dal {above[0][:4]}"
-            reading = f"{v['Soggetto']} è a {v['ultimo']} ({v['periodo']}). L'ultima volta che era a questo livello o più su: {v['ultima_volta']}."
+            title = spec.get("title_high") or f"{_cap(_breve(cfg))}: {_g(cfg, 'così alto', 'così alta')} non si vedeva dal {above[0][:4]}"
+            reading = f"{v['Soggetto']}, {v['periodo']}: {v['ultimo']}. L'ultima volta a questo livello o più su: {v['ultima_volta']}. {yoy_txt}".strip()
         elif lo_gap:
             v["ultima_volta"] = fper(below[0])
-            title = spec.get("title_low") or f"{_cap(cfg['soggetto'])}: così basso non si vedeva dal {below[0][:4]}"
-            reading = f"{v['Soggetto']} è a {v['ultimo']} ({v['periodo']}). L'ultima volta che era a questo livello o più giù: {v['ultima_volta']}."
+            title = spec.get("title_low") or f"{_cap(_breve(cfg))}: {_g(cfg, 'così basso', 'così bassa')} non si vedeva dal {below[0][:4]}"
+            reading = f"{v['Soggetto']}, {v['periodo']}: {v['ultimo']}. L'ultima volta a questo livello o più giù: {v['ultima_volta']}. {yoy_txt}".strip()
         else:
-            prep = "a" if A.period_step(last_p) == 12 else "nel"
-            title = spec.get("title_level") or f"{_cap(cfg['soggetto'])}: {v['ultimo']} {prep} {v['periodo']}"
-            reading = (f"{v['Soggetto']} è a {v['ultimo']} ({v['periodo']}). Dal {v['periodo_inizio']} il massimo è stato "
-                       f"{v['max']} ({v['periodo_max']}), il minimo {v['min']} ({v['periodo_min']}).")
+            prep = _prep_periodo(last_p)
+            if prev_v is not None and v["delta_anno"] != "invariato":
+                verso = _g(cfg, "più alto", "più alta") if last_v > prev_v else _g(cfg, "più basso", "più bassa")
+                title = spec.get("title_level") or f"{_cap(_breve(cfg))} {verso} di un anno fa: {v['ultimo']} {prep} {v['periodo']}"
+            elif prev_v is not None:
+                title = spec.get("title_level") or f"{_cap(_breve(cfg))} quasi ferm{_g(cfg, 'o', 'a')} rispetto a un anno fa: {v['ultimo']} {prep} {v['periodo']}"
+            else:
+                title = spec.get("title_level") or f"{_cap(cfg['soggetto'])}: {v['ultimo']} {prep} {v['periodo']}"
+            reading = (f"{yoy_txt} Dal {v['periodo_inizio']} il massimo è stato "
+                       f"{v['max']} ({v['periodo_max']}), il minimo {v['min']} ({v['periodo_min']}).").strip()
         when = "storico"
     marks = []
     idx = {p: i for i, p in enumerate(pts_periods)}
@@ -329,7 +361,7 @@ def k_map(cfg, data, spec, ctx):
         "value": ratio if use_ratio else gap, "valueFmt": {"d": 1, "u": " volte"} if use_ratio else _dfmt(f), "valueNote": f"{v['reg_max']} rispetto a {v['reg_min']}" if use_ratio else f"fra {v['reg_max']} e {v['reg_min']}",
         "title": title, "reading": reading, "viz": viz, "vars": v,
         "alt": f"Mappa delle regioni italiane colorata per {cfg['soggetto']} ({v['periodo']}): massimo {v['reg_max']} {v['max']}, minimo {v['reg_min']} {v['min']}.",
-        "table": _region_rows(regs, f, italia),
+        "table": _region_rows(regs, f, italia), "regional": _regional_block(cfg, regs, p, italia, f),
         "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo." + (" Trentino-Alto Adige ricavato dalle province autonome di Bolzano e Trento." if cfg.get("trentino_note") else ""),
         "period": p,
     }
@@ -374,7 +406,7 @@ def k_ranking(cfg, data, spec, ctx):
         "value": nord - sud, "valueFmt": {**_dfmt(f), "sign": True}, "valueNote": "Nord meno Mezzogiorno",
         "title": title, "reading": reading, "viz": viz, "vars": v,
         "alt": f"Barre orizzontali: {cfg['soggetto']} nelle 20 regioni ({v['periodo']}), da {v['primo']} a {v['ultimo_reg']}.",
-        "table": _region_rows(regs, f, italia),
+        "table": _region_rows(regs, f, italia), "regional": _regional_block(cfg, regs, p, italia, f),
         "method": f"Classifica delle regioni nell'ultimo periodo. Nord = 8 regioni settentrionali, Mezzogiorno = 8 regioni del Sud e Isole; {wnote}.",
         "period": p,
     }

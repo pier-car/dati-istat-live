@@ -1,0 +1,31 @@
+---
+import Base from "../../layouts/Base.astro";
+import { latest } from "../../lib/data";
+import { fmtDate } from "../../lib/format";
+import { REGION_LIST, regionalBlocks } from "../../lib/regions";
+import { u } from "../../lib/url";
+import { REGIONS, VIEWBOX } from "../../viz/italy-geo";
+
+const n = regionalBlocks().length;
+const date = latest()?.date;
+const slug = Object.fromEntries(REGION_LIST.map((r) => [r.id, r.slug]));
+---
+<Base title="La tua regione" description={`Scegli la tua regione: ${n} indicatori ISTAT confrontati con l'Italia e con le altre 19 regioni.`} current="regioni" ogImage="og/regioni.png">
+  <section class="hero hero-sm">
+    <div class="wrap">
+      <p class="mono">Regioni{date && ` · dati aggiornati al ${fmtDate(date)}`}</p>
+      <h1>Com'è messa <em>la tua regione?</em></h1>
+      <p class="hero-lede">{n} indicatori ISTAT per ognuna delle 20 regioni — lavoro, reddito, popolazione, istruzione, salute — con il confronto con l'Italia e la posizione fra le regioni. Tocca la mappa o scegli dall'elenco.</p>
+    </div>
+  </section>
+  <section class="wrap regions-pick">
+    <svg class="italy-map" viewBox={VIEWBOX.join(" ")} role="group" aria-label="Mappa delle regioni: scegli una regione">
+      {REGIONS.map((r) => (
+        <a href={u(`/regioni/${slug[r.id]}/`)} aria-label={r.name}><path d={r.d}><title>{r.name}</title></path></a>
+      ))}
+    </svg>
+    <ul class="region-grid">
+      {REGION_LIST.map((r) => <li><a href={u(`/regioni/${r.slug}/`)}>{r.name}</a></li>)}
+    </ul>
+  </section>
+</Base>
