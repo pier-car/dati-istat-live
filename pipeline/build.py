@@ -14,6 +14,8 @@ Dati normalizzati (ultimo dato valido) in store/<tema>.json, versionati nel repo
 """
 from __future__ import annotations
 
+import csv
+import io
 import json
 import os
 import sys
@@ -24,13 +26,16 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from istat.cards import build_cards
-from istat.client import IstatClient, IstatError
+from istat.client import IstatClient, IstatError, IstatUnavailable
+from istat.metadata import MetadataError, MetadataStore
 from istat.sdmx import parse_csv
 from istat.selection import pick
+from istat.store import DataStore, QueryResult, Rejected, normalize, validate
 
 ROOT = Path(__file__).parent
 OUT = ROOT.parent / "public" / "data"
 STORE = ROOT / "store"
+META = ROOT / "meta"
 ROME = ZoneInfo("Europe/Rome")
 
 
@@ -47,66 +52,148 @@ def databrowser_url(flow: str) -> str:
     return f"https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,{flow},1.0"
 
 
-def keep_columns(rows: list[dict]) -> list[dict]:
-    drop = {"DATAFLOW", "STRUCTURE", "STRUCTURE_ID", "ACTION"}
-    out = []
-    for r in rows:
-        out.append({k: v for k, v in r.items() if k not in drop and v not in (None, "") and (k.isupper())})
-    return out
+FRESH_HOURS = float(os.environ.get("ISTAT_FRESH_HOURS", "20"))
+# oltre questo ritardo (in mesi) dell'ultimo periodo rispetto all'edizione il dato è "vecchio"
+OLD_AFTER_MONTHS = {"M": 6, "Q": 9, "S": 15, "A": 30}
+PROVISIONAL = {"P"}  # OBS_STATUS SDMX: valore provvisorio
 
 
-def fetch_theme(client: IstatClient, cfg: dict, today: date) -> tuple[dict, dict]:
-    """Ritorna (dati per query, info stato). Usa lo store se il download fallisce."""
-    store_p = STORE / f"{cfg['id']}.json"
-    stored = json.loads(store_p.read_text(encoding="utf-8")) if store_p.exists() else None
+def period_month(p: str) -> tuple[int, int]:
+    """Ultimo mese coperto da un periodo SDMX (2024, 2024-03, 2024-Q2, 2024-S1, 2024-M03)."""
+    y = int(p[:4])
+    rest = p[5:].upper()
+    if not rest:
+        return y, 12
+    if rest.startswith("Q"):
+        return y, int(rest[1:]) * 3
+    if rest.startswith("S"):
+        return y, int(rest[1:]) * 6
+    if rest.startswith("M"):
+        return y, int(rest[1:])
+    return y, int(rest[:2])
+
+
+def lag_months(last_period: str, today: date) -> int:
+    y, m = period_month(last_period)
+    return (today.year - y) * 12 + today.month - m
+
+
+def resolve_query(meta: MetadataStore, cfg: dict, q: dict) -> tuple[dict, dict, list[str] | None]:
+    """(richiesta, provenienza, dimensioni DSD). La chiave è costruita dai filtri per
+    dimensione e verificata sulle codelist; `key` esplicita resta possibile."""
+    flow = q.get("dataflow", cfg["dataflow"])
+    params = {}
+    if q.get("start"):
+        params["startPeriod"] = str(q["start"])
+    if q.get("end"):
+        params["endPeriod"] = str(q["end"])
+    prov: dict = {"dataflow": flow}
+    dims = None
+    try:
+        f = meta.flow(flow)
+        st = meta.structure(f["dsd"], f.get("dsd_version"))
+        dims = [d["id"] for d in st["dimensions"]]
+        prov.update({"dataflow_version": f.get("version"), "agency": f.get("agency"), "name": f.get("name"),
+                     "dsd": f["dsd"], "dsd_version": st.get("version")})
+        key = q["key"] if "key" in q else meta.build_key(flow, q.get("filters", {}))
+    except IstatUnavailable:
+        if "key" not in q:
+            raise MetadataError(f"{flow}: metadati non disponibili, impossibile costruire la chiave dai filtri") from None
+        key = q["key"]
+    return {"dataflow": flow, "key": key, "params": params}, prov, dims
+
+
+def fetch_query(client: IstatClient, meta: MetadataStore, ds: DataStore, cfg: dict, qname: str, q: dict) -> QueryResult:
+    rec = ds.load(cfg["id"], qname)
+    try:
+        request, prov, dims = resolve_query(meta, cfg, q)
+    except MetadataError as e:
+        # chiave non costruibile: si usa la versione salvata solo se la richiesta è quella
+        if rec:
+            return QueryResult(rec["rows"], rec, "cached", f"metadati: {e}")
+        return QueryResult([], {}, "error", f"metadati: {e}")
+    if ds.is_fresh(rec, request, FRESH_HOURS):
+        return QueryResult(rec["rows"], rec, "fresh")
+    try:
+        res = client.data_csv(request["dataflow"], request["key"], request["params"] or None, ttl=FRESH_HOURS * 3600)
+        parsed = parse_csv(res.text)
+        total = sum(1 for _ in csv.DictReader(io.StringIO(res.text.lstrip("﻿"))))
+        rows = normalize(parsed, dims or sorted({k for r in parsed for k in r if k.isupper() and k not in ("TIME_PERIOD", "OBS_VALUE")}))
+        validate(rows, rec, ["TIME_PERIOD", "OBS_VALUE"])
+    except (IstatError, Rejected, ValueError, KeyError) as e:
+        status = "cached" if rec else "missing"
+        return QueryResult(rec["rows"] if rec else [], rec or {}, status, str(e)[:300])
+    prov = {**prov, "url": res.url, "observations_in_response": total, "missing_values_dropped": total - len(parsed)}
+    old_hash = (rec or {}).get("hash")
+    new = ds.save(cfg["id"], qname, rows, request, prov, res.fetched_at)
+    changed = bool(rec) and rec["summary"].get("last_period") != new["summary"]["last_period"]
+    return QueryResult(rows, new, "unchanged" if old_hash == new["hash"] else "updated", changed_period=changed)
+
+
+def fetch_theme(client: IstatClient, meta: MetadataStore, ds: DataStore, cfg: dict, today: date) -> tuple[dict, dict]:
+    """Ritorna (dati per query, stato della fonte).
+
+    Stati: ok (dati validi e recenti), stale (download fallito: ultima versione valida),
+    old (dati validi ma l'ultimo periodo è molto indietro), missing (mai acquisiti),
+    error (configurazione o metadati non validi)."""
     data: dict[str, list[dict]] = {}
-    errors = []
-    fetched_at = None
+    errors, records, statuses = [], [], []
     for qname, q in cfg["queries"].items():
-        flow = q.get("dataflow", cfg["dataflow"])
-        params = {}
-        if q.get("start"):
-            params["startPeriod"] = q["start"]
-        try:
-            res = client.data_csv(flow, q["key"], params or None)
-            rows = keep_columns(parse_csv(res.text))
-            if not rows:
-                raise IstatError("risposta senza osservazioni")
-            data[qname] = rows
-            ts = datetime.fromtimestamp(res.fetched_at, timezone.utc).astimezone(ROME).date().isoformat()
-            fetched_at = max(fetched_at or ts, ts)
-        except Exception as e:  # noqa: BLE001
-            errors.append(f"{qname}: {e}")
-            print(f"  ! {cfg['id']}/{qname}: {e}", flush=True)
-    status = "ok"
-    if errors:
-        if stored and all(q in stored["data"] for q in cfg["queries"]):
-            data = {q: (data.get(q) or stored["data"][q]) for q in cfg["queries"]}
-            fetched_at = stored["fetched"]
-            status = "stale"
+        r = fetch_query(client, meta, ds, cfg, qname, q)
+        statuses.append(r.status)
+        if r.error:
+            errors.append(f"{qname}: {r.error}")
+            print(f"  ! {cfg['id']}/{qname}: {r.error}", flush=True)
         else:
-            return {}, {"status": "missing", "error": "; ".join(errors)[:500], "fetched": stored["fetched"] if stored else None, "updated": stored.get("updated") if stored else None}
+            print(f"  {r.status} {cfg['id']}/{qname}: {len(r.rows)} osservazioni, ultimo periodo {r.record['summary']['last_period']}", flush=True)
+        if r.rows:
+            data[qname] = r.rows
+            records.append(r.record)
+    err = "; ".join(errors)[:500] or None
+    if len(data) < len(cfg["queries"]):
+        st = "error" if "error" in statuses else "missing"
+        last = max((x["fetched_at"] for x in records), default=None)
+        return {}, {"status": st, "error": err, "fetched": last[:10] if last else None, "updated": None, "last_period": None}
 
-    # data della novità: quando cambia l'ultimo periodo disponibile
-    last_period = max(r["TIME_PERIOD"] for rows in data.values() for r in rows)
-    updated = None
-    if stored:
-        updated = stored.get("updated")
-        if status == "ok" and stored.get("last_period") != last_period:
-            updated = today.isoformat()
-    if status == "ok":
-        STORE.mkdir(exist_ok=True)
-        store_p.write_text(
-            json.dumps({"fetched": fetched_at, "updated": updated, "last_period": last_period, "data": data}, ensure_ascii=False, separators=(",", ":")),
-            encoding="utf-8",
-        )
-    return data, {"status": status, "fetched": fetched_at, "updated": updated, "last_period": last_period, "error": "; ".join(errors)[:500] if errors else None}
+    last_period = max(x["summary"]["last_period"] for x in records)
+    fetched = max(x["fetched_at"] for x in records)
+    seen = [x["new_period_seen"] for x in records if x.get("new_period_seen")]
+    status = "stale" if "cached" in statuses else "ok"
+    freq = cfg.get("freq", "A")
+    if status == "ok" and lag_months(last_period, today) > OLD_AFTER_MONTHS.get(freq, 30):
+        status = "old"
+    main_rec = records[0]
+    obs_last = main_rec["summary"].get("obs_status_last_period", [])
+    return data, {
+        "status": status, "error": err,
+        "fetched": datetime.fromisoformat(fetched).astimezone(ROME).date().isoformat(),
+        "updated": max(seen) if seen else None,
+        "last_period": last_period,
+        "provisional": bool(PROVISIONAL & set(obs_last)),
+        "obs_status": obs_last,
+        "unit_measure": main_rec["summary"].get("unit_measure", []),
+        "unit_mult": main_rec["summary"].get("unit_mult", []),
+        "provenance": [dict(x["provenance"], query=q, rows=x["summary"]["rows"], hash=x["hash"], fetched_at=x["fetched_at"])
+                       for q, x in zip(cfg["queries"], records)],
+    }
+
+
+def unit_label(meta: MetadataStore, flow: str, codes: list[str]) -> str | None:
+    if not codes:
+        return None
+    try:
+        lab = meta.labels(flow, "UNIT_MEASURE")
+    except (MetadataError, IstatUnavailable):
+        lab = {}
+    return ", ".join(lab.get(c, c) for c in codes)
 
 
 def main() -> int:
     today = date.fromisoformat(os.environ["EDITION_DATE"]) if os.environ.get("EDITION_DATE") else datetime.now(ROME).date()
     themes = load_themes()
     client = IstatClient(ROOT / ".cache")
+    meta = MetadataStore(META, client)
+    ds = DataStore(STORE)
     (OUT / "themes").mkdir(parents=True, exist_ok=True)
     (OUT / "archive").mkdir(parents=True, exist_ok=True)
 
@@ -115,7 +202,7 @@ def main() -> int:
     info: dict[str, dict] = {}
     for cfg in themes:
         print(f"• {cfg['id']} ({cfg['dataflow']})", flush=True)
-        data, st = fetch_theme(client, cfg, today)
+        data, st = fetch_theme(client, meta, ds, cfg, today)
         info[cfg["id"]] = st
         if data:
             all_data[cfg["id"]] = data
@@ -132,16 +219,20 @@ def main() -> int:
             "updated": st.get("updated"),
             "fetched": st["fetched"],
             "stale": st["status"] == "stale",
+            "status": st["status"],
+            "last_period": st.get("last_period"),
+            "provisional": st.get("provisional", False),
+            "unit": unit_label(meta, cfg["dataflow"], st.get("unit_measure", [])),
         }
         try:
             cards = build_cards(cfg, all_data[cfg["id"]], all_data, source, {c["id"]: c for c in themes})
         except Exception as e:  # noqa: BLE001 – un tema rotto non deve fermare gli altri
             traceback.print_exc()
-            st["status"] = "missing"
+            st["status"] = "error"
             st["error"] = f"analisi fallita: {e}"
             continue
         if len(cards) < 3:
-            st["status"] = "missing"
+            st["status"] = "error"
             st["error"] = f"solo {len(cards)} card valide"
             continue
         block = {"id": cfg["id"], "title": cfg["title"], "cards": cards[:3]}
@@ -156,11 +247,13 @@ def main() -> int:
             "theme": cfg["id"], "title": cfg["title"], "dataflow": cfg["dataflow"], "name": cfg["name"],
             "frequency": cfg.get("frequency", ""), "dimensions": cfg.get("dimensions", ""),
             "url": databrowser_url(cfg["dataflow"]),
-            "updated": st.get("last_period"), "fetched": st.get("fetched"),
-            "status": st["status"] if cfg["id"] in built or st["status"] == "missing" else "missing",
-            "error": st.get("error"),
+            "updated": st.get("last_period"), "fetched": st.get("fetched"), "new_data_seen": st.get("updated"),
+            "status": st["status"], "error": st.get("error"), "provisional": st.get("provisional", False),
+            "obs_status": st.get("obs_status", []), "unit": unit_label(meta, cfg["dataflow"], st.get("unit_measure", [])),
+            "unit_mult": st.get("unit_mult", []), "provenance": st.get("provenance", []),
         })
-    (OUT / "sources.json").write_text(json.dumps({"generated": today.isoformat(), "sources": sources}, ensure_ascii=False, indent=1), encoding="utf-8")
+    (OUT / "sources.json").write_text(json.dumps({"generated": today.isoformat(), "requests": client.requests_made,
+                                                  "istat_unavailable": client.disabled_reason, "sources": sources}, ensure_ascii=False, indent=1), encoding="utf-8")
 
     if len(built) < 3:
         print(f"Solo {len(built)} temi disponibili: non genero il pacchetto del giorno (resta quello precedente).")
@@ -182,6 +275,12 @@ def main() -> int:
     stale = [built[t]["title"] for t in chosen if info[t]["status"] == "stale"]
     if stale:
         notes.append("Download non riuscito oggi per: " + ", ".join(stale) + ". Mostriamo l'ultimo dato valido, con la sua data di aggiornamento.")
+    old = [built[t]["title"] for t in chosen if info[t]["status"] == "old"]
+    if old:
+        notes.append("Dati non recenti per: " + ", ".join(old) + ". ISTAT non ha ancora pubblicato periodi più nuovi.")
+    prov = [built[t]["title"] for t in chosen if info[t].get("provisional")]
+    if prov:
+        notes.append("Dati provvisori (OBS_STATUS = P) nell'ultimo periodo per: " + ", ".join(prov) + ".")
     pkg = {
         "date": today.isoformat(),
         "generated": datetime.now(ROME).isoformat(timespec="seconds"),

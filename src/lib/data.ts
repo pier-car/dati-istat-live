@@ -21,8 +21,12 @@ export interface SourceInfo {
   url: string;
   updated: string | null;
   fetched: string | null;
-  status: "ok" | "stale" | "missing";
-  error?: string;
+  /** ok: aggiornato · stale: download fallito, ultimo dato valido · old: ultimo periodo datato ·
+   *  missing: mai acquisito · error: configurazione, metadati o analisi non validi */
+  status: "ok" | "stale" | "old" | "missing" | "error";
+  error?: string | null;
+  provisional?: boolean;
+  unit?: string | null;
 }
 
 export interface ArchiveEntry { date: string; themes: string[]; headline: string }
