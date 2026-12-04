@@ -1,0 +1,41 @@
+title = "Né studio né lavoro"
+dataflow = "172_931"
+name = "NEET (giovani non occupati e non in istruzione e formazione)"
+frequency = "annuale"
+dimensions = "territorio, sesso, età 15-34"
+soggetto = "la quota di giovani NEET (15-34 anni)"
+freq = "A"
+fmt = { d = 1, u = "%" }
+
+[queries.italia]
+filters = { FREQ = "A", REF_AREA = "IT", DATA_TYPE = "NEET_I", SEX = ["1", "2", "9"], AGE = "Y15-34", LABPROF_STATUS_A = "99", EURO_LABOUR_STATUS = "TOT", EDU_LEV_HIGHEST = "99", CITIZENSHIP = "TOTAL", ROLE_IN_HOUSEHOLD = "TOT" }
+
+[queries.regioni]
+filters = { FREQ = "A", REF_AREA = "@regioni", DATA_TYPE = "NEET_I", SEX = "9", AGE = "Y15-34", LABPROF_STATUS_A = "99", EURO_LABOUR_STATUS = "TOT", EDU_LEV_HIGHEST = "99", CITIZENSHIP = "TOTAL", ROLE_IN_HOUSEHOLD = "TOT" }
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+query = "regioni"
+
+[[cards]]
+kind = "split"
+perspective = "persone"
+query = "italia"
+split_dim = "SEX"
+a = "1"
+a_label = "Ragazzi"
+b = "2"
+b_label = "Ragazze"
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+query = "italia"
+filter = { SEX = "9" }
+good = "down"
+
+[[cards]]
+kind = "ranking"
+perspective = "disuguaglianza"
+query = "regioni"

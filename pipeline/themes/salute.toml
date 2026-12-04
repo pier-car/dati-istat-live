@@ -1,0 +1,33 @@
+title = "Morti evitabili"
+dataflow = "DF_BES_TERRIT_1"
+name = "BES dei territori - Salute"
+frequency = "annuale"
+dimensions = "territorio, sesso"
+soggetto = "la mortalità evitabile (0-74 anni)"
+freq = "A"
+fmt = { d = 1 }
+
+[queries.dati]
+filters = { FREQ = "A", REF_AREA = "@regioni", DOMAIN = "BES_01", DATA_TYPE = "01SAL020", SEX = ["F", "M", "T"] }
+latest = ["EDITION"]
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+filter = { SEX = "T" }
+
+[[cards]]
+kind = "split"
+perspective = "persone"
+filter = { REF_AREA = "IT" }
+split_dim = "SEX"
+a = "F"
+a_label = "Donne"
+b = "M"
+b_label = "Uomini"
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+filter = { SEX = "T", REF_AREA = "IT" }
+good = "down"

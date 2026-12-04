@@ -1,0 +1,42 @@
+title = "Laureati"
+dataflow = "DF_BES_TERRIT_2"
+name = "BES dei territori - Istruzione e formazione"
+frequency = "annuale"
+dimensions = "territorio, sesso"
+soggetto = "la quota di laureati fra i 25 e i 39 anni"
+freq = "A"
+fmt = { d = 1, u = "%" }
+
+[queries.dati]
+filters = { FREQ = "A", REF_AREA = "@regioni", DOMAIN = "BES_02", DATA_TYPE = "02IST003P-N22", SEX = ["F", "M", "T"] }
+latest = ["EDITION"]
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+filter = { SEX = "T" }
+
+[[cards]]
+kind = "split"
+perspective = "persone"
+filter = { REF_AREA = "IT" }
+split_dim = "SEX"
+a = "M"
+a_label = "Uomini"
+b = "F"
+b_label = "Donne"
+
+[[cards]]
+kind = "scatter"
+perspective = "relazioni"
+filter = { SEX = "T" }
+x_theme = "reddito"
+x_query = "regioni"
+x_label = "Reddito pro capite"
+y_label = "Laureati 25-39 anni"
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+filter = { SEX = "T", REF_AREA = "IT" }
+good = "up"

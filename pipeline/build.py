@@ -83,13 +83,15 @@ EDITION_RE = re.compile(r"(\d{4})M(\d{1,2})G(\d{1,2})")
 
 
 def latest_code(meta: MetadataStore, flow: str, st: dict, dim: str) -> str:
-    """Codice più recente di una dimensione "edizione" (formato ISTAT AAAAMmGg, es. 2026M12G2),
+    """Codice più recente di una dimensione "edizione" (formato ISTAT AAAAMmGg, es. 2026M12G2, o AAAA),
     ordinato per data e non alfabeticamente, fra i valori disponibili del dataflow."""
     av = meta.availability(flow, st) or {}
     codes = (av.get("values") or {}).get(dim) or []
     dated = [(tuple(map(int, m.groups())), c) for c in codes if (m := EDITION_RE.fullmatch(c))]
+    if not dated:  # edizioni annuali (es. BES: "2026")
+        dated = [((int(c), 0, 0), c) for c in codes if re.fullmatch(r"\d{4}", c)]
     if not dated:
-        raise MetadataError(f"{flow}: nessun codice {dim} disponibile in formato AAAAMmGg")
+        raise MetadataError(f"{flow}: nessun codice {dim} disponibile in formato AAAAMmGg o AAAA")
     return max(dated)[1]
 
 

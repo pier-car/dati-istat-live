@@ -1,0 +1,44 @@
+title = "Strade"
+dataflow = "41_287"
+name = "Indicatori di incidentalità stradale"
+frequency = "annuale"
+dimensions = "territorio, tipo di strada"
+soggetto = "l'indice di mortalità stradale (morti ogni 100 incidenti)"
+freq = "A"
+fmt = { d = 2 }
+
+[queries.italia]
+filters = { FREQ = "A", REF_AREA = "IT", DATA_TYPE = "KILLEDINDX", ACCIDENT_LOCALIZATON = ["1", "2", "3", "9"] }
+
+[queries.regioni]
+filters = { FREQ = "A", REF_AREA = "@regioni", DATA_TYPE = "KILLEDINDX", ACCIDENT_LOCALIZATON = "9" }
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+query = "italia"
+filter = { ACCIDENT_LOCALIZATON = "9" }
+good = "down"
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+query = "regioni"
+aggregate = "mean"
+
+[[cards]]
+kind = "split"
+perspective = "relazioni"
+query = "italia"
+split_dim = "ACCIDENT_LOCALIZATON"
+a = "1"
+a_label = "Strade urbane"
+b = "3"
+b_label = "Strade extraurbane"
+method_note = "Strade extraurbane = 'altra strada' nella classificazione ISTAT (escluse le autostrade)."
+
+[[cards]]
+kind = "change"
+perspective = "disuguaglianza"
+query = "regioni"
+years_back = 10
