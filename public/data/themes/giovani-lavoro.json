@@ -1,6 +1,7 @@
 {
  "id": "giovani-lavoro",
  "title": "Giovani e lavoro",
+ "category": "Lavoro",
  "cards": [
   {
    "id": "giovani-lavoro-tempo",
@@ -2560,9 +2561,9 @@
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "Campania su Trentino-Alto Adige",
-   "title": "Campania contro Trentino-Alto Adige: 5,6 volte tanto",
-   "reading": "La disoccupazione giovanile (15-24 anni) va da 7,1% in Trentino-Alto Adige a 40,1% in Campania (2025). Media italiana: 20,6%.",
+   "valueNote": "Campania rispetto a Trentino-Alto Adige",
+   "title": "In Campania la disoccupazione giovanile è 5,6 volte quella in Trentino-Alto Adige",
+   "reading": "La disoccupazione giovanile (15-24 anni), 2025: massimo in Campania (40,1%), minimo in Trentino-Alto Adige (7,1%). Il dato nazionale è 20,6%: 8 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -2741,8 +2742,8 @@
     "sign": true
    },
    "valueNote": "Nord meno Mezzogiorno",
-   "title": "Nord 14,2%, Mezzogiorno 33,0%: la classifica regione per regione",
-   "reading": "In testa Campania, in fondo Trentino-Alto Adige. Fra Nord e Mezzogiorno ci sono 18,8 punti di differenza (2025).",
+   "title": "La disoccupazione giovanile: più alta in Campania, più bassa in Trentino-Alto Adige",
+   "reading": "Nord 14,2%, Mezzogiorno 33,0% (2025): 18,8 punti di differenza, con il Mezzogiorno sopra. Italia: 20,6%.",
    "viz": {
     "type": "bars",
     "fmt": {
