@@ -1,0 +1,43 @@
+title = "Un Paese che invecchia"
+dataflow = "22_293_DF_DCIS_INDDEMOG1_1"
+name = "Indicatori demografici"
+frequency = "annuale"
+dimensions = "territorio, indicatore"
+soggetto = "l'indice di vecchiaia"
+freq = "A"
+fmt = { d = 1 }
+rate = true
+
+[queries.italia]
+filters = { FREQ = "A", REF_AREA = "IT", DATA_TYPE = ["AGEINDEX", "POP014", "POP1564", "POP65OVER", "MEANAGEP"] }
+
+[queries.regioni]
+filters = { FREQ = "A", REF_AREA = "@regioni", DATA_TYPE = ["AGEINDEX", "MEANAGEP"] }
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+query = "italia"
+filter = { DATA_TYPE = "AGEINDEX" }
+method_note = "Indice di vecchiaia: persone di 65 anni e più ogni 100 under 15."
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+query = "regioni"
+filter = { DATA_TYPE = "AGEINDEX" }
+aggregate = "mean"
+
+[[cards]]
+kind = "waffle"
+perspective = "normalizzazioni"
+query = "italia"
+split_dim = "DATA_TYPE"
+categories = [["POP014", "Under 15"], ["POP1564", "15-64 anni"], ["POP65OVER", "65 anni e più"]]
+focus = 2
+
+[[cards]]
+kind = "projection"
+perspective = "proiezioni"
+query = "italia"
+filter = { DATA_TYPE = "AGEINDEX" }

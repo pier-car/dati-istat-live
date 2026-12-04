@@ -1,0 +1,39 @@
+title = "Prezzi"
+dataflow = "167_745"
+name = "Nic - mensili dal 2026 (base 2025)"
+frequency = "mensile"
+dimensions = "territorio, tipo di misura, divisione di spesa (ECOICOP)"
+soggetto = "l'inflazione"
+freq = "M"
+fmt = { d = 1, u = "%" }
+
+# variazioni tendenziali (MEASURE 7) dell'indice generale (ECOICOP 00): tutte le basi
+[queries.italia]
+filters = { FREQ = "M", REF_AREA = "IT", MEASURE = "7", ECOICOP_2 = "00" }
+start = "2000-01"
+
+[queries.regioni]
+filters = { FREQ = "M", REF_AREA = "@regioni", MEASURE = "7", ECOICOP_2 = "00" }
+start = "2025-01"
+
+[queries.divisioni]
+filters = { FREQ = "M", REF_AREA = "IT", MEASURE = "7", ECOICOP_2 = ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12"] }
+start = "2025-01"
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+query = "italia"
+good = "down"
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+query = "regioni"
+aggregate = "mean"
+
+[[cards]]
+kind = "ranking"
+perspective = "disuguaglianza"
+query = "regioni"
+aggregate = "mean"

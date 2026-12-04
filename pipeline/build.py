@@ -18,6 +18,7 @@ import csv
 import io
 import json
 import os
+import re
 import sys
 import tomllib
 import traceback
@@ -29,6 +30,7 @@ from istat.cards import build_cards
 from istat.client import IstatClient, IstatError, IstatUnavailable
 from istat.metadata import MetadataError, MetadataStore
 from istat.sdmx import parse_csv
+from istat.regions import AUTONOMOUS, REGION_CODES
 from istat.selection import pick
 from istat.store import DataStore, QueryResult, Rejected, normalize, validate
 
@@ -55,7 +57,6 @@ def databrowser_url(flow: str) -> str:
 FRESH_HOURS = float(os.environ.get("ISTAT_FRESH_HOURS", "20"))
 # oltre questo ritardo (in mesi) dell'ultimo periodo rispetto all'edizione il dato è "vecchio"
 OLD_AFTER_MONTHS = {"M": 6, "Q": 9, "S": 15, "A": 30}
-PROVISIONAL = {"P"}  # OBS_STATUS SDMX: valore provvisorio
 
 
 def period_month(p: str) -> tuple[int, int]:
@@ -78,6 +79,31 @@ def lag_months(last_period: str, today: date) -> int:
     return (today.year - y) * 12 + today.month - m
 
 
+EDITION_RE = re.compile(r"(\d{4})M(\d{1,2})G(\d{1,2})")
+
+
+def latest_code(meta: MetadataStore, flow: str, st: dict, dim: str) -> str:
+    """Codice più recente di una dimensione "edizione" (formato ISTAT AAAAMmGg, es. 2026M12G2),
+    ordinato per data e non alfabeticamente, fra i valori disponibili del dataflow."""
+    av = meta.availability(flow, st) or {}
+    codes = (av.get("values") or {}).get(dim) or []
+    dated = [(tuple(map(int, m.groups())), c) for c in codes if (m := EDITION_RE.fullmatch(c))]
+    if not dated:
+        raise MetadataError(f"{flow}: nessun codice {dim} disponibile in formato AAAAMmGg")
+    return max(dated)[1]
+
+
+def region_codes(meta: MetadataStore, flow: str, st: dict, dim: str) -> list[str]:
+    av = meta.availability(flow, st) or {}
+    codes = set((av.get("values") or {}).get(dim) or [])
+    regs = sorted(c for c in codes if c in REGION_CODES)
+    if not any(REGION_CODES[c][0] == "trentino-south-tyrol" for c in regs):
+        regs += sorted(c for c in codes if c in AUTONOMOUS)
+    if len(regs) < 18:
+        raise MetadataError(f"{flow}: solo {len(regs)} codici regionali disponibili in {dim}")
+    return (["IT"] if "IT" in codes else []) + regs
+
+
 def resolve_query(meta: MetadataStore, cfg: dict, q: dict) -> tuple[dict, dict, list[str] | None]:
     """(richiesta, provenienza, dimensioni DSD). La chiave è costruita dai filtri per
     dimensione e verificata sulle codelist; `key` esplicita resta possibile."""
@@ -95,7 +121,13 @@ def resolve_query(meta: MetadataStore, cfg: dict, q: dict) -> tuple[dict, dict, 
         dims = [d["id"] for d in st["dimensions"]]
         prov.update({"dataflow_version": f.get("version"), "agency": f.get("agency"), "name": f.get("name"),
                      "dsd": f["dsd"], "dsd_version": st.get("version")})
-        key = q["key"] if "key" in q else meta.build_key(flow, q.get("filters", {}))
+        filters = dict(q.get("filters", {}))
+        for dim, val in list(filters.items()):
+            if val == "@regioni":  # regioni (o province autonome) disponibili nel dataflow + Italia
+                filters[dim] = region_codes(meta, flow, st, dim)
+        for dim in q.get("latest", []):  # es. EDITION: l'edizione più recente fra quelle disponibili
+            filters[dim] = latest_code(meta, flow, st, dim)
+        key = q["key"] if "key" in q else meta.build_key(flow, filters)
     except IstatUnavailable:
         if "key" not in q:
             raise MetadataError(f"{flow}: metadati non disponibili, impossibile costruire la chiave dai filtri") from None
@@ -164,13 +196,15 @@ def fetch_theme(client: IstatClient, meta: MetadataStore, ds: DataStore, cfg: di
         status = "old"
     main_rec = records[0]
     obs_last = main_rec["summary"].get("obs_status_last_period", [])
+    flags = obs_labels(meta, cfg["dataflow"])
     return data, {
         "status": status, "error": err,
         "fetched": datetime.fromisoformat(fetched).astimezone(ROME).date().isoformat(),
         "updated": max(seen) if seen else None,
         "last_period": last_period,
-        "provisional": bool(PROVISIONAL & set(obs_last)),
-        "obs_status": obs_last,
+        # provvisorio: codici OBS_STATUS la cui descrizione ISTAT (CL_FLAG) contiene "provvisorio"
+        "provisional": any("provvisori" in flags.get(c, "").lower() for c in obs_last),
+        "obs_status": [{"code": c, "label": flags.get(c)} for c in obs_last],
         "unit_measure": main_rec["summary"].get("unit_measure", []),
         "unit_mult": main_rec["summary"].get("unit_mult", []),
         "provenance": [dict(x["provenance"], query=q, rows=x["summary"]["rows"], hash=x["hash"], fetched_at=x["fetched_at"])
@@ -178,13 +212,25 @@ def fetch_theme(client: IstatClient, meta: MetadataStore, ds: DataStore, cfg: di
     }
 
 
+def _labels(meta: MetadataStore, flow: str, *dims: str) -> dict[str, str]:
+    for dim in dims:
+        try:
+            lab = meta.labels(flow, dim)
+        except (MetadataError, IstatUnavailable):
+            lab = {}
+        if lab:
+            return lab
+    return {}
+
+
+def obs_labels(meta: MetadataStore, flow: str) -> dict[str, str]:
+    return _labels(meta, flow, "OBS_STATUS")
+
+
 def unit_label(meta: MetadataStore, flow: str, codes: list[str]) -> str | None:
     if not codes:
         return None
-    try:
-        lab = meta.labels(flow, "UNIT_MEASURE")
-    except (MetadataError, IstatUnavailable):
-        lab = {}
+    lab = _labels(meta, flow, "UNIT_MEAS", "UNIT_MEASURE")
     return ", ".join(lab.get(c, c) for c in codes)
 
 
@@ -225,7 +271,13 @@ def main() -> int:
             "unit": unit_label(meta, cfg["dataflow"], st.get("unit_measure", [])),
         }
         try:
-            cards = build_cards(cfg, all_data[cfg["id"]], all_data, source, {c["id"]: c for c in themes})
+            # fonte per query: una card che usa un altro dataflow cita quello
+            qsrc = {}
+            for prov in st.get("provenance", []):
+                if prov["dataflow"] != cfg["dataflow"]:
+                    qsrc[prov["query"]] = {**source, "dataflow": prov["dataflow"], "name": prov.get("name") or prov["dataflow"],
+                                           "url": databrowser_url(prov["dataflow"])}
+            cards = build_cards(cfg, all_data[cfg["id"]], all_data, source, {c["id"]: c for c in themes}, qsrc)
         except Exception as e:  # noqa: BLE001 – un tema rotto non deve fermare gli altri
             traceback.print_exc()
             st["status"] = "error"
@@ -280,7 +332,7 @@ def main() -> int:
         notes.append("Dati non recenti per: " + ", ".join(old) + ". ISTAT non ha ancora pubblicato periodi più nuovi.")
     prov = [built[t]["title"] for t in chosen if info[t].get("provisional")]
     if prov:
-        notes.append("Dati provvisori (OBS_STATUS = P) nell'ultimo periodo per: " + ", ".join(prov) + ".")
+        notes.append("Dati provvisori nell'ultimo periodo (segnalati da ISTAT in OBS_STATUS) per: " + ", ".join(prov) + ".")
     pkg = {
         "date": today.isoformat(),
         "generated": datetime.now(ROME).isoformat(timespec="seconds"),

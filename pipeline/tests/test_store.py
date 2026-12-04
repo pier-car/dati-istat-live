@@ -12,8 +12,8 @@ from istat.client import FetchResult, IstatError, IstatUnavailable
 from istat.metadata import MetadataError
 from istat.store import DataStore, Rejected, normalize, summarize, validate
 
-CSV = "DATAFLOW,FREQ,REF_AREA,TIME_PERIOD,OBS_VALUE,OBS_STATUS,UNIT_MEASURE\n" + "\n".join(
-    f"IT1:X(1.0),A,{a},{y},{v},{'P' if y == 2024 else ''},PC" for a in ("IT", "ITC1") for y, v in ((2022, 1.5), (2023, 2.0), (2024, 2.5))
+CSV = "DATAFLOW,FREQ,REF_AREA,TIME_PERIOD,OBS_VALUE,OBS_STATUS,UNIT_MEAS\n" + "\n".join(
+    f"IT1:X(1.0),A,{a},{y},{v},{'p' if y == 2024 else ''},PC" for a in ("IT", "ITC1") for y, v in ((2022, 1.5), (2023, 2.0), (2024, 2.5))
 ) + "\nIT1:X(1.0),A,ITF3,2024,NaN,,PC\n"
 
 
@@ -51,7 +51,10 @@ class FakeMeta:
         return f"{j(filters.get('FREQ'))}.{j(filters.get('REF_AREA'))}"
 
     def labels(self, fid, dim):
-        return {"PC": "percentuale"}
+        return {"OBS_STATUS": {"p": "dato provvisorio", "e": "dato stimato"}}.get(dim, {"PC": "percentuale"})
+
+    def availability(self, fid, st):
+        return {"values": {"EDITION": ["2026M9G1", "2026M10G29", "2026M12G2", "2026M10G1"]}}
 
 
 CFG = {"id": "prova", "dataflow": "X", "freq": "A", "queries": {"main": {"filters": {"FREQ": "A", "REF_AREA": ["IT", "ITC1"]}, "start": 2022}}}
@@ -60,9 +63,9 @@ CFG = {"id": "prova", "dataflow": "X", "freq": "A", "queries": {"main": {"filter
 def test_normalize_and_summary():
     from istat.sdmx import parse_csv
     rows = normalize(parse_csv(CSV), ["FREQ", "REF_AREA"])
-    assert "DATAFLOW" not in rows[0] and rows[0]["UNIT_MEASURE"] == "PC"
+    assert "DATAFLOW" not in rows[0] and rows[0]["UNIT_MEAS"] == "PC"
     s = summarize(rows)
-    assert s["rows"] == 6 and s["last_period"] == "2024" and s["obs_status_last_period"] == ["P"]
+    assert s["rows"] == 6 and s["last_period"] == "2024" and s["obs_status_last_period"] == ["p"]
 
 
 def test_validate_rejects_empty_shrunk_and_regressing():
@@ -133,3 +136,7 @@ def test_period_lag():
     assert build.lag_months("2024-Q2", date(2024, 12, 1)) == 6
     assert build.lag_months("2024-03", date(2024, 4, 1)) == 1
     assert build.lag_months("2023", date(2024, 1, 1)) == 1
+
+
+def test_latest_edition_by_date_not_alphabet():
+    assert build.latest_code(FakeMeta(), "X", {}, "EDITION") == "2026M12G2"

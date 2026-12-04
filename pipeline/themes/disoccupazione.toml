@@ -1,0 +1,47 @@
+title = "Disoccupazione"
+dataflow = "151_874"
+name = "Tasso di disoccupazione - dati mensili"
+frequency = "mensile (Italia), annuale (regioni)"
+dimensions = "territorio, sesso, età, dati grezzi/destagionalizzati"
+soggetto = "il tasso di disoccupazione"
+freq = "M"
+fmt = { d = 1, u = "%" }
+
+# edizione più recente fra quelle disponibili (dimensione EDITION)
+[queries.italia]
+filters = { FREQ = "M", REF_AREA = "IT", DATA_TYPE = "UNEM_R", ADJUSTMENT = "Y", SEX = ["1", "2", "9"], AGE = "Y15-74" }
+latest = ["EDITION"]
+start = "2004-01"
+
+[queries.regioni]
+dataflow = "151_914"
+filters = { FREQ = "A", REF_AREA = "@regioni", DATA_TYPE = "UNEM_R", SEX = "9", AGE = "Y15-74", EDU_LEV_HIGHEST = "99", CITIZENSHIP = "TOTAL", DURATION_UNEMPLOYMENT = "TOTAL" }
+start = "2014"
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+query = "italia"
+filter = { SEX = "9" }
+good = "down"
+
+[[cards]]
+kind = "ranking"
+perspective = "territorio"
+query = "regioni"
+
+[[cards]]
+kind = "split"
+perspective = "persone"
+query = "italia"
+split_dim = "SEX"
+a = "1"
+a_label = "Uomini"
+b = "2"
+b_label = "Donne"
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+slug = "mappa"
+query = "regioni"
