@@ -1,0 +1,55 @@
+---
+import Base from "../layouts/Base.astro";
+import { sources } from "../lib/data";
+import { fmtDate } from "../lib/format";
+const src = sources();
+---
+<Base title="Metodo e fonti" description="Da dove vengono i numeri di Istante, come li calcoliamo e quando sono stati aggiornati: dataflow ISTAT, frequenze e note metodologiche." current="metodo">
+  <section class="wrap page">
+    <p class="mono">Metodo e fonti</p>
+    <h1>Da dove vengono i numeri</h1>
+    <div class="prose">
+      <p>Tutti i dati arrivano dall'API pubblica <a href="https://esploradati.istat.it/">IstatData</a> di ISTAT (standard SDMX 2.1, endpoint <code>esploradati.istat.it/SDMXWS/rest</code>). Ogni mattina una pipeline in Python scarica i dataset, li normalizza e calcola le analisi. Il sito è statico: nessun dato viene stimato o inserito a mano.</p>
+      <h2>Regole che seguiamo</h2>
+      <ul>
+        <li><strong>Mai numeri inventati.</strong> Se un dataset non risponde, usiamo l'ultimo dato valido salvato e lo segnaliamo come "dato in cache" con la data dell'ultimo download riuscito. Se non c'è nessun dato valido, il tema non viene mostrato.</li>
+        <li><strong>Poche richieste.</strong> L'API ISTAT accetta circa 5 richieste al minuto per indirizzo IP: la pipeline ne fa al massimo una ogni 13 secondi, ritenta con attesa crescente e conserva una cache su disco.</li>
+        <li><strong>Calcoli dichiarati.</strong> Ogni card riporta il codice del dataflow, la data di aggiornamento e cosa abbiamo calcolato. Ogni funzione di calcolo ha test con valori noti.</li>
+        <li><strong>Proiezioni con cautela.</strong> Le proiezioni sono semplici trend lineari con intervallo di previsione al 90%: dicono dove porterebbe la tendenza recente se continuasse, non cosa succederà.</li>
+      </ul>
+      <h2>Le analisi</h2>
+      <ul>
+        <li><strong>Variazione annua</strong>: confronto con lo stesso periodo dell'anno precedente.</li>
+        <li><strong>Destagionalizzazione</strong>: decomposizione classica additiva (media mobile centrata 2×12 per i dati mensili); la serie corretta è il dato meno la componente stagionale media. È un'approssimazione: ISTAT pubblica serie destagionalizzate ufficiali con metodi più sofisticati (TRAMO-SEATS).</li>
+        <li><strong>Record e "ultima volta che…"</strong>: massimo e minimo della serie disponibile e ultimo periodo con un valore pari o superiore (o inferiore) a quello attuale.</li>
+        <li><strong>Territorio</strong>: classifiche regionali, mappe coropletiche (Trentino-Alto Adige come somma o media delle due province autonome quando ISTAT le pubblica separate), divario fra ripartizioni.</li>
+        <li><strong>Disuguaglianza</strong>: indice di Gini fra regioni ponderato per popolazione, curva di Lorenz, rapporto fra massimo e minimo.</li>
+        <li><strong>Normalizzazioni</strong>: valori per 100 o per 1.000 abitanti, "se l'Italia fosse 100 persone" (ripartizione con il metodo dei resti maggiori), numeri indice base 100.</li>
+        <li><strong>Relazioni</strong>: correlazione di Pearson fra due indicatori regionali, con retta dei minimi quadrati. Correlazione non significa causalità.</li>
+      </ul>
+      <h2>Come scegliamo i temi del giorno</h2>
+      <p>La scelta dipende solo dalla data: ogni giorno si scelgono 3 temi, preferendo quelli non mostrati da più tempo e, a parità, quelli con dati pubblicati più di recente. Fra i temi ancora disponibili decide un sorteggio deterministico calcolato dalla data, quindi rifacendo il calcolo per lo stesso giorno si ottiene sempre la stessa scelta.</p>
+    </div>
+    <h2 style="font-size:2rem;margin:48px 0 16px">Stato delle fonti</h2>
+    {src ? (
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <caption class="sr-only">Dataset ISTAT usati, con stato dell'ultimo aggiornamento</caption>
+          <thead><tr><th scope="col">Tema</th><th scope="col">Dataflow</th><th scope="col">Dimensioni</th><th scope="col">Frequenza</th><th scope="col">Ultimo dato</th><th scope="col">Stato</th></tr></thead>
+          <tbody>
+            {src.sources.map((s) => (
+              <tr>
+                <td><strong>{s.title}</strong></td>
+                <td><code>{s.dataflow}</code><br /><a href={s.url} rel="noopener">{s.name}</a></td>
+                <td>{s.dimensions}</td>
+                <td>{s.frequency}</td>
+                <td>{s.updated ? s.updated : "—"}{s.fetched && <><br /><span class="mono" style="text-transform:none">scaricato {fmtDate(s.fetched)}</span></>}</td>
+                <td>{s.status === "ok" ? <span class="badge ok">aggiornato</span> : s.status === "stale" ? <span class="badge stale">in cache</span> : <span class="badge">non disponibile</span>}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    ) : <p>La pipeline non ha ancora prodotto l'elenco delle fonti.</p>}
+  </section>
+</Base>

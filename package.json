@@ -1,0 +1,32 @@
+{
+  "name": "dati-istat-live",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview --port 4321",
+    "check": "astro check && tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "verify": "node scripts/verify.mjs",
+    "stories": "node scripts/render-stories.mjs"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource-variable/inter-tight": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@svg-maps/italy": "^2.0.0",
+    "astro": "^7.4.14",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}

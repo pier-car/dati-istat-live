@@ -1,0 +1,74 @@
+---
+import Base from "../../layouts/Base.astro";
+import NoData from "../../components/NoData.astro";
+import { archive, latest } from "../../lib/data";
+import { fmtDate } from "../../lib/format";
+import { u } from "../../lib/url";
+
+const pkg = latest();
+const days = archive().filter((d) => !pkg || d.date !== pkg.date).slice(0, 30);
+const items = pkg ? pkg.themes.flatMap((t) => t.cards.map((c) => ({ card: c, color: t.color, date: pkg.date }))) : [];
+---
+<Base title="Story di oggi" description="Le 9 story Instagram del giorno, in formato verticale 9:16, pronte da scaricare in MP4 e condividere." current="story">
+  <section class="wrap page">
+    <p class="mono">Story di oggi{pkg && ` · ${fmtDate(pkg.date)}`}</p>
+    <h1>Nove story, pronte da pubblicare</h1>
+    <p class="prose">Formato 1080×1920, 10 secondi in loop, testo dentro l'area sicura di Instagram. Il video MP4 (H.264) viene generato ogni mattina; se non è ancora pronto, il pulsante registra la story direttamente nel browser (WebM) e salva anche l'immagine PNG. <a href={u("/come-usare-le-story/")}>Come usarle</a>.</p>
+    {pkg ? (
+      <div class="stories-grid">
+        {items.map((it) => (
+          <article class="story" data-story aria-labelledby={`s-${it.card.id}`}>
+            <div class="frame"><canvas width="540" height="960" role="img" aria-label={`Anteprima animata della story: ${it.card.title}. ${it.card.alt}`}></canvas></div>
+            <p class="mono">{it.card.themeTitle} · {it.card.perspectiveLabel}</p>
+            <h3 id={`s-${it.card.id}`}>{it.card.title}</h3>
+            <div class="actions">
+              <button class="btn icon" type="button" data-story-download>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14" /></svg> <span data-label>Scarica story</span></button>
+              <button class="btn icon" type="button" data-story-share>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" /></svg> Condividi</button>
+            </div>
+            <script type="application/json" data-card-json set:html={JSON.stringify(it).replace(/</g, "\\u003c")}></script>
+          </article>
+        ))}
+      </div>
+    ) : <NoData />}
+    <h2 style="font-size:2rem;margin:56px 0 8px">Giorni precedenti</h2>
+    {days.length === 0 ? <p>L'archivio si riempirà giorno dopo giorno.</p> : (
+      <ul class="archive-list">
+        {days.map((d) => <li><a href={u(`/archivio/${d.date}/`)}><span class="d">{fmtDate(d.date)}</span><span class="mono">{d.themes.join(" · ")}</span></a></li>)}
+      </ul>
+    )}
+  </section>
+</Base>
+<script>
+  import { STORY, drawStory } from "../../viz/scene";
+  import { loadFonts, reducedMotion, themeFor } from "../../scripts/runtime";
+  import { downloadStory, shareStory, type StoryRef } from "../../scripts/story";
+
+  loadFonts().then(() => {
+    document.querySelectorAll<HTMLElement>("[data-story]").forEach((el) => {
+      const ref = JSON.parse(el.querySelector("[data-card-json]")!.textContent!) as StoryRef;
+      const c = el.querySelector("canvas")!;
+      const ctx = c.getContext("2d")!;
+      ctx.scale(c.width / STORY.W, c.height / STORY.H);
+      const th = themeFor(ref.color, "dark");
+      let visible = false;
+      let t0 = performance.now();
+      const loop = (now: number) => {
+        if (!visible) return;
+        drawStory(ctx, ref.card, ((now - t0) / 1000) % STORY.D, th, ref.date);
+        requestAnimationFrame(loop);
+      };
+      drawStory(ctx, ref.card, STORY.FINAL, th, ref.date);
+      if (!reducedMotion()) {
+        new IntersectionObserver((en) => {
+          const v = en.some((e) => e.isIntersecting);
+          if (v && !visible) { visible = true; t0 = performance.now(); requestAnimationFrame(loop); }
+          if (!v) { visible = false; drawStory(ctx, ref.card, STORY.FINAL, th, ref.date); }
+        }, { threshold: 0.5 }).observe(c);
+      }
+      el.querySelector<HTMLButtonElement>("[data-story-download]")!.addEventListener("click", (e) => downloadStory(ref, e.currentTarget as HTMLButtonElement));
+      el.querySelector<HTMLButtonElement>("[data-story-share]")!.addEventListener("click", (e) => shareStory(ref, e.currentTarget as HTMLButtonElement));
+    });
+  });
+</script>

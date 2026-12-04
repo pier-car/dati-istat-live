@@ -1,0 +1,27 @@
+---
+import Base from "../layouts/Base.astro";
+import { u } from "../lib/url";
+---
+<Base title="Come usare le story" description="Come scaricare e pubblicare su Instagram le story di Istante: formati, area sicura, citazione della fonte." current="guida">
+  <section class="wrap page">
+    <p class="mono">Guida</p>
+    <h1>Dalla card alla tua story in 3 tocchi</h1>
+    <div class="prose">
+      <ol>
+        <li>Apri la <a href={u("/stories/")}>pagina Story</a> oppure scorri le card della home.</li>
+        <li>Tocca <strong>Condividi</strong>: sul telefono si apre il menu di sistema e puoi scegliere direttamente Instagram. Se il browser non lo permette, il file viene scaricato.</li>
+        <li>In alternativa tocca <strong>Scarica story</strong> e caricala dal rullino come una normale story.</li>
+      </ol>
+      <h2>Formati</h2>
+      <ul>
+        <li><strong>MP4</strong> 1080×1920, H.264, 30 fotogrammi al secondo, 10 secondi, senza audio: è il formato che Instagram accetta senza ricompressioni strane. Viene generato ogni mattina insieme ai dati.</li>
+        <li>Se l'MP4 non è ancora pronto (o per le edizioni d'archivio più vecchie), il browser registra la story in tempo reale: ottieni un <strong>WebM</strong> (o MP4, nei browser che lo supportano) più un'immagine <strong>PNG</strong> del fotogramma finale. Il PNG va bene anche come story statica.</li>
+        <li>L'animazione finisce dove comincia: in loop non si vedono salti.</li>
+      </ul>
+      <h2>Area sicura</h2>
+      <p>I primi 230 pixel e gli ultimi 290 restano liberi da testi importanti, perché Instagram li copre con il nome del profilo e la barra delle risposte. Puoi aggiungere sticker e menzioni lì senza coprire i numeri.</p>
+      <h2>Cita la fonte</h2>
+      <p>Ogni story riporta già "Fonte: ISTAT" con il codice del dataset e il periodo dei dati. Se ritagli o modifichi l'immagine, mantieni la fonte visibile: i dati ISTAT sono rilasciati con licenza CC BY 4.0, che richiede l'attribuzione.</p>
+    </div>
+  </section>
+</Base>

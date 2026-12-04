@@ -1,0 +1,8 @@
+---
+import { u } from "../lib/url";
+---
+<section class="wrap empty">
+  <p class="mono">Dati non ancora disponibili</p>
+  <h1 style="font-size:clamp(2rem,5vw,3.2rem);margin:12px 0">I dati di oggi non sono ancora stati scaricati.</h1>
+  <p>La pipeline scarica i dati dall'API ISTAT ogni mattina. Se un download non riesce, il sito mostra l'ultimo dato valido; se non ce n'è nessuno, mostra questa pagina invece di numeri inventati. <a href={u("/metodo/")}>Stato delle fonti</a>.</p>
+</section>
