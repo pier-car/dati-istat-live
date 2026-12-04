@@ -6,13 +6,13 @@
 import { fmtDate, fmtNum, fmtPeriod } from "../lib/format";
 import type { Card } from "../lib/types";
 import { drawViz, easeInOut, easeOut, font, seg, wrap } from "./charts";
-import { withAlpha, type Theme } from "./theme";
+import type { Theme } from "./theme";
 
 export const STORY = { W: 1080, H: 1920, D: 10, FPS: 30, FINAL: 8.2 } as const;
 export const OG = { W: 1200, H: 630 } as const;
 /** Zone riservate all'interfaccia di Instagram (profilo in alto, risposta in basso). */
-const SAFE_TOP = 230;
-const SAFE_BOTTOM = 290;
+const SAFE_TOP = 200;
+const SAFE_BOTTOM = 250;
 const M = 84;
 
 export const BRAND = "Istante";
@@ -79,11 +79,11 @@ export function drawStory(ctx: CanvasRenderingContext2D, card: Card, time: numbe
   y += 40;
 
   // titolo
-  font(ctx, "d", 84, 600);
+  let tsz = 80;
+  font(ctx, "d", tsz, 600);
   let tl = wrap(ctx, card.title, W - 2 * M);
-  let tsz = 84;
-  if (tl.length > 3) {
-    tsz = 70;
+  while (tl.length > 3 && tsz > 56) {
+    tsz -= 6;
     font(ctx, "d", tsz, 600);
     tl = wrap(ctx, card.title, W - 2 * M);
   }
@@ -98,32 +98,32 @@ export function drawStory(ctx: CanvasRenderingContext2D, card: Card, time: numbe
   // numero chiave
   const cnt = easeOut(seg(t, 0.6, 2.6));
   const full = numberText(card, 1);
-  const nsz = fitSize(ctx, full, "d", 210, W - 2 * M, 700);
+  const nsz = fitSize(ctx, full, "d", 180, W - 2 * M, 700);
   ctx.globalAlpha = appear(0.5, 1.0);
   font(ctx, "d", nsz, 700);
   ctx.fillStyle = color;
   ctx.fillText(numberText(card, cnt), M, y + nsz * 0.82);
-  y += nsz * 0.9;
+  y += nsz * 1.06;
   if (card.valueNote) {
-    font(ctx, "s", 34, 500);
+    font(ctx, "s", 32, 500);
     ctx.fillStyle = th.ink2;
-    ctx.fillText(card.valueNote, M, y + 30);
-    y += 48;
+    ctx.fillText(card.valueNote, M, y + 32);
+    y += 50;
   }
   y += 24;
 
   // lettura
-  font(ctx, "s", 40, 500);
+  font(ctx, "s", 36, 500);
   const rl = wrap(ctx, card.reading, W - 2 * M).slice(0, 4);
   ctx.globalAlpha = appear(1.3, 2.1);
   ctx.fillStyle = th.ink;
-  rl.forEach((ln, i) => ctx.fillText(ln, M, y + 40 + i * 52));
-  y += rl.length * 52 + 40;
+  rl.forEach((ln, i) => ctx.fillText(ln, M, y + 36 + i * 47));
+  y += rl.length * 47 + 30;
 
   // grafico
   const footerY = H - SAFE_BOTTOM;
-  const chartTop = y + 30;
-  const chartH = footerY - 90 - chartTop;
+  const chartTop = y + 40;
+  const chartH = footerY - 120 - chartTop;
   ctx.globalAlpha = out * easeOut(seg(t, 1.0, 1.4));
   if (chartH > 240) {
     ctx.fillStyle = th.surface;
@@ -141,11 +141,11 @@ export function drawStory(ctx: CanvasRenderingContext2D, card: Card, time: numbe
   font(ctx, "m", 24, 400);
   ctx.fillStyle = th.ink2;
   ctx.textAlign = "left";
-  ctx.fillText(`Fonte: ISTAT · dataflow ${card.source.dataflow} · dati ${fmtPeriod(card.period)}`, M, footerY - 30);
-  ctx.fillText(`Elaborazione ${BRAND} — progetto indipendente, non affiliato a ISTAT`, M, footerY + 4);
+  ctx.fillText(`Fonte: ISTAT · dataflow ${card.source.dataflow} · dati ${fmtPeriod(card.period)}`, M, footerY - 34);
+  ctx.fillText(`Elaborazione ${BRAND} — progetto indipendente, non affiliato a ISTAT`, M, footerY);
   if (card.caution) {
-    ctx.fillStyle = withAlpha(th.ink2, 1);
-    ctx.fillText("Proiezione statistica: stima con incertezza, non una previsione certa", M, footerY - 64);
+    ctx.fillStyle = th.ink;
+    ctx.fillText("Proiezione: stima con incertezza, non una previsione", M, footerY - 68);
   }
   ctx.restore();
 }

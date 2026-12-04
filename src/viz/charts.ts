@@ -324,8 +324,9 @@ function drawLine(ctx: CanvasRenderingContext2D, B: Box, v: LineViz, o: Opts): T
 
 // ------------------------------------------------------------------- barre
 function drawBars(ctx: CanvasRenderingContext2D, B: Box, v: BarsViz, o: Opts): Tip | null {
-  const { th, s } = o;
+  const { th } = o;
   const n = v.items.length;
+  const s = Math.min(o.s, ((B.h - (v.ref ? o.s * 1.8 : 0)) / n) * 0.72);
   font(ctx, "s", s * 0.9, 500);
   const labW = Math.min(B.w * 0.38, Math.max(...v.items.map((i) => ctx.measureText(i.label).width)) + s * 0.8);
   font(ctx, "s", s * 0.9, 700);
@@ -513,7 +514,8 @@ function drawMap(ctx: CanvasRenderingContext2D, B: Box, v: MapViz, o: Opts): Tip
 
 // --------------------------------------------------------------- bar race
 function drawRace(ctx: CanvasRenderingContext2D, B: Box, v: RaceViz, o: Opts): Tip | null {
-  const { th, s } = o;
+  const { th } = o;
+  const s = Math.min(o.s, ((B.h - o.s * 3) / v.top) * 0.6);
   const F = v.frames.length;
   const pos = easeInOut(seg(o.t, 0.02, 0.9)) * (F - 1);
   const f0 = Math.min(F - 1, Math.floor(pos));
@@ -693,9 +695,10 @@ function drawPyramid(ctx: CanvasRenderingContext2D, B: Box, v: PyramidViz, o: Op
 
 // ---------------------------------------------------------------- dumbbell
 function drawDumbbell(ctx: CanvasRenderingContext2D, B: Box, v: DumbbellViz, o: Opts): Tip | null {
-  const { th, s } = o;
+  const { th } = o;
+  const s = Math.min(o.s, (B.h / (v.items.length + 3)) * 0.75);
   const n = v.items.length;
-  const head = legend(ctx, o, B.x, B.y + s * 0.6, [
+  const head = legend(ctx, { ...o, s }, B.x, B.y + s * 0.6, [
     { label: v.aLabel, color: th.series[1] },
     { label: v.bLabel, color: th.series[0] },
   ]) + s * 0.4;
