@@ -519,7 +519,7 @@ def k_split(cfg, data, spec, ctx):
     rel = (abs(gap1) - abs(gap0)) / abs(gap0) if gap0 else 0.0
     crossed = gap0 != 0 and gap1 != 0 and (gap0 > 0) != (gap1 > 0)
     if crossed:
-        title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: il sorpasso rispetto al {v['inizio']}"
+        title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: ordine invertito rispetto {_art('al', v['inizio'])}"
     elif 0.45 <= -rel <= 0.55:
         title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: divario dimezzato {_art('dal', v['inizio'])}"
     elif rel < -0.08:
@@ -530,11 +530,13 @@ def k_split(cfg, data, spec, ctx):
         title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: divario quasi invariato {_art('dal', v['inizio'])}"
     title = spec.get("title") or title
     sopra = la if da[p1] > db[p1] else lb
+    sopra0 = la if da[p0] > db[p0] else lb
+    # formulazioni senza accordo di genere/numero con le etichette (Uomini, Alimentari, Casa ed energia…)
     reading = spec.get("reading") or (
         f"{_cap(cfg['soggetto'])} {_art('nel', v['periodo'])}: {la.lower()} {v['va']}, {lb.lower()} {v['vb']}. "
-        f"{sopra} restano sopra di {v['gap']}; {_art('nel', v['inizio'])} la differenza era {v['gap0']}." if not crossed else
+        f"Distanza attuale {v['gap']} ({sopra.lower()} sopra); {_art('nel', v['inizio'])} era {v['gap0']}." if not crossed else
         f"{_cap(cfg['soggetto'])} {_art('nel', v['periodo'])}: {la.lower()} {v['va']}, {lb.lower()} {v['vb']}. "
-        f"Nel {v['inizio']} l'ordine era opposto, con {v['gap0']} di differenza.")
+        f"{_cap(_art('nel', v['inizio']))} l'ordine era opposto: {sopra0.lower()} sopra di {v['gap0']}.")
     idx = {p: i for i, p in enumerate(common)}
     return {
         "value": abs(gap1), "valueFmt": _dfmt(f), "valueNote": f"di distanza fra {la.lower()} e {lb.lower()}",

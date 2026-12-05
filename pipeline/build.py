@@ -54,7 +54,8 @@ def databrowser_url(flow: str) -> str:
     return f"https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,{flow},1.0"
 
 
-FRESH_HOURS = float(os.environ.get("ISTAT_FRESH_HOURS", "20"))
+# una query scaricata oggi (ora italiana) da meno di FRESH_HOURS ore non si riscarica (ripresa dopo un'interruzione)
+FRESH_HOURS = float(os.environ.get("ISTAT_FRESH_HOURS", "4"))
 # oltre questo ritardo (in mesi) dell'ultimo periodo rispetto all'edizione il dato è "vecchio"
 OLD_AFTER_MONTHS = {"M": 6, "Q": 9, "S": 15, "A": 30}
 
@@ -85,7 +86,8 @@ EDITION_RE = re.compile(r"(\d{4})M(\d{1,2})G(\d{1,2})")
 def latest_code(meta: MetadataStore, flow: str, st: dict, dim: str) -> str:
     """Codice più recente di una dimensione "edizione" (formato ISTAT AAAAMmGg, es. 2026M12G2, o AAAA),
     ordinato per data e non alfabeticamente, fra i valori disponibili del dataflow."""
-    av = meta.availability(flow, st) or {}
+    # le edizioni cambiano a ogni comunicato ISTAT: disponibilità ricontrollata ogni giorno
+    av = meta.availability(flow, st, max_age=20 * 3600) or {}
     codes = (av.get("values") or {}).get(dim) or []
     dated = [(tuple(map(int, m.groups())), c) for c in codes if (m := EDITION_RE.fullmatch(c))]
     if not dated:  # edizioni annuali (es. BES: "2026")
@@ -343,6 +345,9 @@ def main() -> int:
     prov = [built[t]["title"] for t in chosen if info[t].get("provisional")]
     if prov:
         notes.append("Dati provvisori nell'ultimo periodo (segnalati da ISTAT in OBS_STATUS) per: " + ", ".join(prov) + ".")
+    est = [built[t]["title"] for t in chosen if info[t].get("estimated")]
+    if est:
+        notes.append("Dati stimati da ISTAT nell'ultimo periodo (OBS_STATUS) per: " + ", ".join(est) + ".")
     pkg = {
         "date": today.isoformat(),
         "generated": datetime.now(ROME).isoformat(timespec="seconds"),

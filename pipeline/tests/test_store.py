@@ -53,7 +53,7 @@ class FakeMeta:
     def labels(self, fid, dim):
         return {"OBS_STATUS": {"p": "dato provvisorio", "e": "dato stimato"}}.get(dim, {"PC": "percentuale"})
 
-    def availability(self, fid, st):
+    def availability(self, fid, st, max_age=None):
         return {"values": {"EDITION": ["2026M9G1", "2026M10G29", "2026M12G2", "2026M10G1"]}}
 
 
@@ -140,3 +140,22 @@ def test_period_lag():
 
 def test_latest_edition_by_date_not_alphabet():
     assert build.latest_code(FakeMeta(), "X", {}, "EDITION") == "2026M12G2"
+
+
+def test_fresh_only_same_day_in_rome(tmp_path):
+    """Scaricato ieri sera alle 23:00, controllato stamattina alle 6:20: va riscaricato
+    anche se sono passate poche ore (il caso del run delle 6:20 dopo un run manuale)."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    rome = ZoneInfo("Europe/Rome")
+    store = DataStore(tmp_path)
+    req = {"dataflow": "X", "key": "all", "params": {}}
+    rec = {"request": req, "fetched_at": datetime(2026, 12, 4, 23, 0, tzinfo=rome).isoformat()}
+    morning = datetime(2026, 12, 5, 6, 20, tzinfo=rome).timestamp()
+    assert not store.is_fresh(rec, req, 20, now=morning)
+    same_day = datetime(2026, 12, 4, 23, 30, tzinfo=rome).timestamp()
+    assert store.is_fresh(rec, req, 4, now=same_day)
+    later = datetime(2026, 12, 5, 4, 0, tzinfo=rome).timestamp()
+    assert not store.is_fresh(rec, req, 20, now=later)
+    other = {"dataflow": "X", "key": "other", "params": {}}
+    assert not store.is_fresh(rec, other, 4, now=same_day)
