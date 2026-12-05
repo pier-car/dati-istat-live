@@ -20,6 +20,9 @@ import time
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROME = ZoneInfo("Europe/Rome")
 
 DROP_COLS = {"DATAFLOW", "STRUCTURE", "STRUCTURE_ID", "ACTION"}
 # attributi SDMX conservati quando presenti nella risposta
@@ -95,11 +98,16 @@ class DataStore:
         except json.JSONDecodeError:
             return None
 
-    def is_fresh(self, rec: dict | None, request: dict, max_age_hours: float) -> bool:
+    def is_fresh(self, rec: dict | None, request: dict, max_age_hours: float, now: float | None = None) -> bool:
+        """Fresca = stessa richiesta, scaricata da meno di `max_age_hours` E nello stesso giorno
+        (ora italiana): un run interrotto riprende senza ripetere richieste, ma ogni nuovo
+        giorno ISTAT viene interrogato di nuovo anche se l'ultimo download è di poche ore prima."""
         if not rec or rec.get("request") != request:
             return False
-        age = time.time() - datetime.fromisoformat(rec["fetched_at"]).timestamp()
-        return age < max_age_hours * 3600
+        now = time.time() if now is None else now
+        fetched = datetime.fromisoformat(rec["fetched_at"])
+        same_day = fetched.astimezone(ROME).date() == datetime.fromtimestamp(now, ROME).date()
+        return same_day and (now - fetched.timestamp()) < max_age_hours * 3600
 
     def save(self, theme: str, query: str, rows: list[dict], request: dict, provenance: dict, fetched_at: float) -> dict:
         old = self.load(theme, query)

@@ -1,10 +1,10 @@
 ---
 import Card from "./Card.astro";
 import type { DayPackage } from "../lib/types";
-import { fmtDate, fmtNum } from "../lib/format";
+import { fmtDate, fmtNum, fmtPeriod } from "../lib/format";
 import { u } from "../lib/url";
 import ShareBar from "./ShareBar.astro";
-import { allThemes } from "../lib/data";
+import { allThemes, latest } from "../lib/data";
 import { REGION_LIST, regionalBlocks } from "../lib/regions";
 
 interface Props { pkg: DayPackage; archived?: boolean }
@@ -19,12 +19,20 @@ const others = [...rest.filter((t, i) => rest.findIndex((x) => x.category === t.
   .filter((t, i, a) => a.indexOf(t) === i).slice(0, 5);
 const nThemes = allThemes().length;
 const nInd = regionalBlocks().length;
+// edizione passata: l'edizione d'archivio del giorno corrente è uguale alla home
+const current = latest()?.date;
+const past = archived && pkg.date !== current;
+const giorno = fmtDate(pkg.date).replace(/ \d{4}$/, "");
 ---
 <section class="hero">
   <div class="wrap">
-    <p class="mono">{weekday} {fmtDate(pkg.date)}{archived ? " · edizione d'archivio" : " · edizione di oggi"}</p>
-    <h1>Oggi in Italia <em>in 3 numeri</em></h1>
-    <p class="hero-lede">Tre temi scelti fra i dati ISTAT pubblicati più di recente, ognuno visto da tre lati: nel tempo, sul territorio, fra le persone. Solo numeri ufficiali, con la fonte sotto ogni grafico.</p>
+    <p class="mono">{weekday} {fmtDate(pkg.date)}{past ? " · edizione passata" : " · edizione di oggi"}</p>
+    {past ? <h1>Il {giorno} <em>in 3 numeri</em></h1> : <h1>Oggi in Italia <em>in 3 numeri</em></h1>}
+    {past ? (
+      <p class="arch-note">Questa è l'edizione del {fmtDate(pkg.date)}: card e numeri sono rimasti com'erano quel giorno e non vengono aggiornati. Nel frattempo ISTAT può aver pubblicato dati più recenti. <a href={u("/")}>Vai all'edizione di oggi →</a></p>
+    ) : (
+      <p class="hero-lede">Tre temi scelti fra i dati ISTAT pubblicati più di recente, ognuno visto da tre lati: nel tempo, sul territorio, fra le persone. Solo numeri ufficiali, con la fonte sotto ogni grafico.</p>
+    )}
     <div class="three">
       {pkg.themes.map((t) => {
         const c = t.cards[0];
@@ -53,10 +61,10 @@ const nInd = regionalBlocks().length;
         <span class="idx">0{i + 1}</span>
         <h2 id={`${t.id}-h`}>{t.title}</h2>
         {t.category && <a class="cat mono" href={u(`/temi/?area=${t.category.toLowerCase()}`)}>{t.category}</a>}
-        <span class="upd mono">aggiornato {fmtDate(t.cards[0].source.updated || t.cards[0].source.fetched)} · <a href={u(`/temi/${t.id}/`)}>tema →</a></span>
+        <span class="upd mono">ultimo dato {fmtPeriod(t.cards[0].source.last_period ?? t.cards[0].period)} · {!past && t.cards[0].source.fetched === pkg.date ? "controllato su ISTAT oggi" : `scaricato il ${fmtDate(t.cards[0].source.fetched)}`} · <a href={u(`/temi/${t.id}/`)}>{past ? "dati di oggi →" : "tema →"}</a></span>
       </div>
       <div class="cards">
-        {t.cards.map((c) => <Card card={c} date={pkg.date} color={t.color} />)}
+        {t.cards.map((c) => <Card card={c} date={pkg.date} color={t.color} archived={past} />)}
       </div>
     </div>
   </section>

@@ -62,11 +62,11 @@ class MetadataStore:
         tmp.replace(p)
         return payload
 
-    def _fresh(self, doc: dict | None, kind: str) -> bool:
+    def _fresh(self, doc: dict | None, kind: str, max_age: float | None = None) -> bool:
         if not doc:
             return False
         ts = calendar.timegm(time.strptime(doc["_meta"]["fetched_at"], "%Y-%m-%dT%H:%M:%SZ"))
-        return time.time() - ts < TTL[kind]
+        return time.time() - ts < (TTL[kind] if max_age is None else max_age)
 
     def _need_client(self) -> IstatClient:
         if self.client is None:
@@ -146,12 +146,12 @@ class MetadataStore:
             return doc
 
     # ---------------------------------------------------------- disponibilità
-    def availability(self, flow_id: str, structure: dict) -> dict | None:
+    def availability(self, flow_id: str, structure: dict, max_age: float | None = None) -> dict | None:
         """Codici disponibili. Prima availableconstraint (limitato all'Italia se il dataset
         ha una dimensione territoriale, per evitare i timeout), poi un campione di dati
         con lastNObservations=1 limitato all'Italia e a due regioni."""
         doc = self._load("availability", flow_id)
-        if self._fresh(doc, "availability"):
+        if self._fresh(doc, "availability", max_age) or (doc and self.client is None):
             return doc
         dims = [d["id"] for d in structure["dimensions"]]
         terr = next((i for i, d in enumerate(dims) if d in TERRITORY_DIMS), None)

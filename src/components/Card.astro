@@ -2,9 +2,13 @@
 import type { Card } from "../lib/types";
 import { fmtDate, fmtNum, fmtPeriod } from "../lib/format";
 import { u } from "../lib/url";
+import { freshTags } from "../lib/freshness";
 
-interface Props { card: Card; date: string; color: number; headingLevel?: 3 | 2 }
-const { card, date, color } = Astro.props;
+/** archived: la card fa parte di un'edizione passata (date = giorno dell'edizione) */
+interface Props { card: Card; date: string; color: number; headingLevel?: 3 | 2; archived?: boolean }
+const { card, date, color, archived = false } = Astro.props;
+const tags = freshTags(card, date);
+const linkUrl = archived ? u(`/archivio/${date}/#${card.id}`) : u(`/temi/${card.theme}/#${card.id}`);
 const json = JSON.stringify({ card, date, color }).replace(/</g, "\\u003c");
 const tall = ["map", "pyramid", "race", "waffle", "lorenz"].includes(card.viz.type) || (card.viz.type === "bars" && (card.viz as { items: unknown[] }).items.length > 10);
 const accent = `var(--s${color})`;
@@ -14,7 +18,10 @@ const rows = card.table.rows.length > MAX_ROWS + 6 ? card.table.rows.slice(-MAX_
 const cut = card.table.rows.length - rows.length;
 ---
 <article class="card" id={card.id} style={`--accent:${accent}`} data-card aria-labelledby={`${card.id}-t`}>
-  <p class="kicker mono"><i aria-hidden="true"></i>{card.perspectiveLabel} · dati {fmtPeriod(card.period)}</p>
+  <p class="kicker mono"><i aria-hidden="true"></i><span>{card.perspectiveLabel} · dati {fmtPeriod(card.period)}</span>
+    {archived && <span class="tag arch" title="Card di un'edizione passata: non viene aggiornata">archivio · {fmtDate(date)}</span>}
+    {tags.map((t) => <span class={`tag ${t.cls}`} title={t.title}>{t.text}</span>)}
+  </p>
   <h3 id={`${card.id}-t`}>{card.title}</h3>
   <p class="big">
     <span class="num" data-num>{fmtNum(card.value, card.valueFmt)}</span>
@@ -61,7 +68,7 @@ const cut = card.table.rows.length - rows.length;
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" /></svg>
       Condividi
     </button>
-    <button class="btn icon square" type="button" data-card-link title="Copia o condividi il link" data-url={u(`/temi/${card.theme}/#${card.id}`)} aria-label={`Copia o condividi il link: ${card.title}`}>
+    <button class="btn icon square" type="button" data-card-link title="Copia o condividi il link" data-url={linkUrl} aria-label={`Copia o condividi il link: ${card.title}`}>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" /></svg>
       <span class="sr-only" data-label>Link</span>
     </button>
