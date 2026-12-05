@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05",
- "requests": 0,
+ "requests": 28,
  "istat_unavailable": null,
  "sources": [
   {
@@ -13,7 +13,7 @@
    "dimensions": "territorio, sesso, età, dati grezzi/destagionalizzati",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,151_874,1.0",
    "updated": "2026-10",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -36,7 +36,7 @@
      "query": "italia",
      "rows": 822,
      "hash": "0f3d03e89effb266",
-     "fetched_at": "2026-12-04T11:39:56+00:00"
+     "fetched_at": "2026-12-05T07:18:19+00:00"
     },
     {
      "dataflow": "151_914",
@@ -51,7 +51,7 @@
      "query": "regioni",
      "rows": 172,
      "hash": "1d930a94ceac00d4",
-     "fetched_at": "2026-12-04T11:40:14+00:00"
+     "fetched_at": "2026-12-05T07:18:39+00:00"
     }
    ]
   },
@@ -65,7 +65,7 @@
    "dimensions": "dati grezzi (serie destagionalizzata e per età non disponibili per la base 2021)",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,30_264,1.0",
    "updated": "2026-11",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -88,7 +88,7 @@
      "query": "italia",
      "rows": 346,
      "hash": "06cdd14301227cdc",
-     "fetched_at": "2026-12-04T11:51:58+00:00"
+     "fetched_at": "2026-12-05T07:18:58+00:00"
     }
    ]
   },
@@ -102,7 +102,7 @@
    "dimensions": "territorio, età 15-24",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,151_874,1.0",
    "updated": "2026-10",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -125,7 +125,7 @@
      "query": "italia",
      "rows": 274,
      "hash": "85ada4eeb2d300ea",
-     "fetched_at": "2026-12-04T11:52:15+00:00"
+     "fetched_at": "2026-12-05T07:19:19+00:00"
     },
     {
      "dataflow": "151_914",
@@ -140,7 +140,7 @@
      "query": "regioni",
      "rows": 168,
      "hash": "ccaf0f3d8b0ddd48",
-     "fetched_at": "2026-12-04T11:52:37+00:00"
+     "fetched_at": "2026-12-05T07:19:39+00:00"
     }
    ]
   },
@@ -154,7 +154,7 @@
    "dimensions": "territorio, tipo di strada",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,41_287,1.0",
    "updated": "2025",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -177,7 +177,7 @@
      "query": "italia",
      "rows": 100,
      "hash": "56fb690f54967eac",
-     "fetched_at": "2026-12-04T11:52:56+00:00"
+     "fetched_at": "2026-12-05T07:19:58+00:00"
     },
     {
      "dataflow": "41_287",
@@ -192,7 +192,7 @@
      "query": "regioni",
      "rows": 524,
      "hash": "8103369642adbfdf",
-     "fetched_at": "2026-12-04T11:53:16+00:00"
+     "fetched_at": "2026-12-05T07:20:18+00:00"
     }
    ]
   },
@@ -206,7 +206,7 @@
    "dimensions": "tipo di misura, divisione di spesa (ECOICOP)",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,167_745,1.0",
    "updated": "2026-11",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -234,7 +234,7 @@
      "query": "italia",
      "rows": 323,
      "hash": "bbc3acb3d8f27ed9",
-     "fetched_at": "2026-12-04T11:41:14+00:00"
+     "fetched_at": "2026-12-05T07:20:38+00:00"
     },
     {
      "dataflow": "167_745",
@@ -249,7 +249,7 @@
      "query": "divisioni",
      "rows": 524,
      "hash": "06631ba755141504",
-     "fetched_at": "2026-12-04T11:53:41+00:00"
+     "fetched_at": "2026-12-05T07:20:59+00:00"
     }
    ]
   },
@@ -263,7 +263,7 @@
    "dimensions": "territorio, sesso",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
    "updated": "2025",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -286,7 +286,7 @@
      "query": "dati",
      "rows": 168,
      "hash": "55ec392adee22fa2",
-     "fetched_at": "2026-12-04T11:54:04+00:00"
+     "fetched_at": "2026-12-05T07:21:19+00:00"
     }
    ]
   },
@@ -300,7 +300,7 @@
    "dimensions": "territorio, indicatore",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
    "updated": "2025",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -328,7 +328,7 @@
      "query": "italia",
      "rows": 24,
      "hash": "d93bc96d89f0ddaa",
-     "fetched_at": "2026-12-04T11:42:14+00:00"
+     "fetched_at": "2026-12-05T07:21:39+00:00"
     },
     {
      "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
@@ -343,7 +343,7 @@
      "query": "regioni",
      "rows": 504,
      "hash": "2c13c0ffabefa949",
-     "fetched_at": "2026-12-04T11:42:46+00:00"
+     "fetched_at": "2026-12-05T07:21:59+00:00"
     },
     {
      "dataflow": "25_326_DF_DCIS_FECONDITA1_5",
@@ -358,7 +358,7 @@
      "query": "cittadinanza",
      "rows": 48,
      "hash": "e6d9d91bdad29d87",
-     "fetched_at": "2026-12-04T11:54:19+00:00"
+     "fetched_at": "2026-12-05T07:22:19+00:00"
     }
    ]
   },
@@ -372,7 +372,7 @@
    "dimensions": "territorio, sesso, età 15-34",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,172_931,1.0",
    "updated": "2025",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -395,7 +395,7 @@
      "query": "italia",
      "rows": 24,
      "hash": "881db944acbbbd90",
-     "fetched_at": "2026-12-04T11:54:42+00:00"
+     "fetched_at": "2026-12-05T07:22:40+00:00"
     },
     {
      "dataflow": "172_931",
@@ -410,7 +410,7 @@
      "query": "regioni",
      "rows": 168,
      "hash": "177524096f2b1ee8",
-     "fetched_at": "2026-12-04T11:54:56+00:00"
+     "fetched_at": "2026-12-05T07:22:59+00:00"
     }
    ]
   },
@@ -424,7 +424,7 @@
    "dimensions": "sesso, età, dati grezzi/destagionalizzati",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,150_872,1.0",
    "updated": "2026-10",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -452,7 +452,7 @@
      "query": "italia",
      "rows": 1644,
      "hash": "fe66cf169129d4e2",
-     "fetched_at": "2026-12-04T11:43:00+00:00"
+     "fetched_at": "2026-12-05T07:23:40+00:00"
     }
    ]
   },
@@ -466,7 +466,7 @@
    "dimensions": "territorio",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_289,1.0",
    "updated": "2026",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -494,7 +494,7 @@
      "query": "regioni",
      "rows": 168,
      "hash": "53788103771ba0b6",
-     "fetched_at": "2026-12-04T11:43:16+00:00"
+     "fetched_at": "2026-12-05T07:24:01+00:00"
     },
     {
      "dataflow": "22_289",
@@ -509,7 +509,7 @@
      "query": "ripartizioni",
      "rows": 40,
      "hash": "0e209892b54a637d",
-     "fetched_at": "2026-12-04T11:43:36+00:00"
+     "fetched_at": "2026-12-05T07:24:21+00:00"
     }
    ]
   },
@@ -523,7 +523,7 @@
    "dimensions": "settore (Ateco), dati grezzi/corretti/destagionalizzati",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,115_333,1.0",
    "updated": "2026-09",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -546,7 +546,7 @@
      "query": "italia",
      "rows": 3915,
      "hash": "abbdf30038253b83",
-     "fetched_at": "2026-12-04T11:55:21+00:00"
+     "fetched_at": "2026-12-05T07:24:40+00:00"
     }
    ]
   },
@@ -560,7 +560,7 @@
    "dimensions": "territorio",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
    "updated": "2024",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -583,7 +583,7 @@
      "query": "regioni",
      "rows": 84,
      "hash": "cf501766260724f4",
-     "fetched_at": "2026-12-04T11:55:37+00:00"
+     "fetched_at": "2026-12-05T07:24:59+00:00"
     }
    ]
   },
@@ -597,7 +597,7 @@
    "dimensions": "territorio, sesso",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_1,1.0",
    "updated": "2023",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "old",
    "error": null,
@@ -620,7 +620,7 @@
      "query": "dati",
      "rows": 1260,
      "hash": "57822434a7ce44c3",
-     "fetched_at": "2026-12-04T11:55:56+00:00"
+     "fetched_at": "2026-12-05T07:25:19+00:00"
     }
    ]
   },
@@ -634,7 +634,7 @@
    "dimensions": "territorio, sesso",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
    "updated": "2025",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -662,7 +662,7 @@
      "query": "italia",
      "rows": 72,
      "hash": "b3154f7c795435ac",
-     "fetched_at": "2026-12-04T11:43:54+00:00"
+     "fetched_at": "2026-12-05T07:25:38+00:00"
     },
     {
      "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
@@ -677,7 +677,7 @@
      "query": "regioni",
      "rows": 504,
      "hash": "766ea9039467c1f9",
-     "fetched_at": "2026-12-04T11:44:14+00:00"
+     "fetched_at": "2026-12-05T07:25:58+00:00"
     }
    ]
   },
@@ -691,7 +691,7 @@
    "dimensions": "territorio, sesso",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,29_7,1.0",
    "updated": "2026",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -719,7 +719,7 @@
      "query": "regioni",
      "rows": 504,
      "hash": "1776a7e384ffb878",
-     "fetched_at": "2026-12-04T11:56:41+00:00"
+     "fetched_at": "2026-12-05T07:26:19+00:00"
     }
    ]
   },
@@ -733,7 +733,7 @@
    "dimensions": "territorio, indicatore",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
    "updated": "2026",
-   "fetched": "2026-12-04",
+   "fetched": "2026-12-05",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -761,7 +761,7 @@
      "query": "italia",
      "rows": 125,
      "hash": "1a6c13db47687ddb",
-     "fetched_at": "2026-12-04T11:44:34+00:00"
+     "fetched_at": "2026-12-05T07:26:38+00:00"
     },
     {
      "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
@@ -776,7 +776,7 @@
      "query": "regioni",
      "rows": 1050,
      "hash": "4280ff20dec8e22d",
-     "fetched_at": "2026-12-04T11:44:55+00:00"
+     "fetched_at": "2026-12-05T07:26:59+00:00"
     }
    ]
   }

@@ -14,7 +14,7 @@
     "name": "Indice della produzione industriale",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,115_333,1.0",
     "updated": null,
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-05",
     "stale": false,
     "status": "ok",
     "last_period": "2026-09",
@@ -2429,7 +2429,7 @@
     "name": "Indice della produzione industriale",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,115_333,1.0",
     "updated": null,
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-05",
     "stale": false,
     "status": "ok",
     "last_period": "2026-09",
@@ -3835,7 +3835,7 @@
     "name": "Indice della produzione industriale",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,115_333,1.0",
     "updated": null,
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-05",
     "stale": false,
     "status": "ok",
     "last_period": "2026-09",
@@ -3848,8 +3848,8 @@
     "d": 1
    },
    "valueNote": "di distanza fra beni strumentali e beni di consumo",
-   "title": "Beni strumentali 102,1, beni di consumo 91,9: il sorpasso rispetto al gennaio 2005",
-   "reading": "La produzione industriale (indice 2021=100) nel settembre 2026: beni strumentali 102,1, beni di consumo 91,9. Nel gennaio 2005 l'ordine era opposto, con 10,8 di differenza.",
+   "title": "Beni strumentali 102,1, beni di consumo 91,9: ordine invertito rispetto al gennaio 2005",
+   "reading": "La produzione industriale (indice 2021=100) nel settembre 2026: beni strumentali 102,1, beni di consumo 91,9. Nel gennaio 2005 l'ordine era opposto: beni di consumo sopra di 10,8.",
    "viz": {
     "type": "line",
     "periods": [

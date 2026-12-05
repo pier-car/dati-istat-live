@@ -14,7 +14,7 @@
     "name": "Nic - mensili dal 2026 (base 2025)",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,167_745,1.0",
     "updated": null,
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-05",
     "stale": false,
     "status": "ok",
     "last_period": "2026-11",
@@ -2989,7 +2989,7 @@
     "name": "Nic - mensili dal 2026 (base 2025)",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,167_745,1.0",
     "updated": null,
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-05",
     "stale": false,
     "status": "ok",
     "last_period": "2026-11",
@@ -3003,8 +3003,8 @@
     "u": " punti"
    },
    "valueNote": "di distanza fra alimentari e casa ed energia",
-   "title": "Alimentari 3,1%, casa ed energia 21,4%: il sorpasso rispetto al gennaio 2016",
-   "reading": "L'inflazione nel novembre 2026: alimentari 3,1%, casa ed energia 21,4%. Nel gennaio 2016 l'ordine era opposto, con 0,8 punti di differenza.",
+   "title": "Alimentari 3,1%, casa ed energia 21,4%: ordine invertito rispetto al gennaio 2016",
+   "reading": "L'inflazione nel novembre 2026: alimentari 3,1%, casa ed energia 21,4%. Nel gennaio 2016 l'ordine era opposto: alimentari sopra di 0,8 punti.",
    "viz": {
     "type": "line",
     "periods": [
@@ -4886,7 +4886,7 @@
     "name": "Nic - mensili dal 2026 (base 2025)",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,167_745,1.0",
     "updated": null,
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-05",
     "stale": false,
     "status": "ok",
     "last_period": "2026-11",
@@ -4900,8 +4900,8 @@
     "u": " punti"
    },
    "valueNote": "di distanza fra trasporti e ristoranti e alloggi",
-   "title": "Trasporti 8,2%, ristoranti e alloggi 2,2%: il sorpasso rispetto al gennaio 2016",
-   "reading": "L'inflazione nel novembre 2026: trasporti 8,2%, ristoranti e alloggi 2,2%. Nel gennaio 2016 l'ordine era opposto, con 2,1 punti di differenza.",
+   "title": "Trasporti 8,2%, ristoranti e alloggi 2,2%: ordine invertito rispetto al gennaio 2016",
+   "reading": "L'inflazione nel novembre 2026: trasporti 8,2%, ristoranti e alloggi 2,2%. Nel gennaio 2016 l'ordine era opposto: ristoranti e alloggi sopra di 2,1 punti.",
    "viz": {
     "type": "line",
     "periods": [

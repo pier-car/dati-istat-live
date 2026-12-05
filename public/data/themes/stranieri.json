@@ -14,7 +14,7 @@
     "name": "Stranieri residenti al 1° gennaio",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,29_7,1.0",
     "updated": null,
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-05",
     "stale": false,
     "status": "ok",
     "last_period": "2026",
@@ -244,7 +244,7 @@
     "name": "Stranieri residenti al 1° gennaio",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,29_7,1.0",
     "updated": null,
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-05",
     "stale": false,
     "status": "ok",
     "last_period": "2026",
@@ -454,7 +454,7 @@
     "name": "Stranieri residenti al 1° gennaio",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,29_7,1.0",
     "updated": null,
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-05",
     "stale": false,
     "status": "ok",
     "last_period": "2026",
@@ -467,8 +467,8 @@
     "d": 0
    },
    "valueNote": "di distanza fra uomini e donne",
-   "title": "Uomini 2.818.095, donne 2.741.432: il sorpasso rispetto al 2019",
-   "reading": "Il numero di stranieri residenti nel 2026: uomini 2.818.095, donne 2.741.432. Nel 2019 l'ordine era opposto, con 167.588 di differenza.",
+   "title": "Uomini 2.818.095, donne 2.741.432: ordine invertito rispetto al 2019",
+   "reading": "Il numero di stranieri residenti nel 2026: uomini 2.818.095, donne 2.741.432. Nel 2019 l'ordine era opposto: donne sopra di 167.588.",
    "viz": {
     "type": "line",
     "periods": [
