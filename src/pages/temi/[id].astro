@@ -5,6 +5,7 @@ import ShareBar from "../../components/ShareBar.astro";
 import { allThemes, categoryOf, latest } from "../../lib/data";
 import { fmtDate, fmtNum, fmtPeriod } from "../../lib/format";
 import { u } from "../../lib/url";
+import { isNew } from "../../lib/freshness";
 
 export function getStaticPaths() {
   const themes = allThemes();
@@ -13,6 +14,7 @@ export function getStaticPaths() {
 const { theme, related } = Astro.props;
 const date = latest()?.date ?? new Date().toISOString().slice(0, 10);
 const cat = categoryOf(theme.category);
+const onHome = latest()?.themes.some((t) => t.id === theme.id) ?? false;
 const c0 = theme.cards[0];
 const src = c0.source;
 const last = src.last_period ?? c0.period;
@@ -37,7 +39,14 @@ const ld = [{
     <div class="wrap">
       <p class="mono"><a href={u("/temi/")}>Temi</a> · <a href={u(`/temi/#area-${cat?.id ?? ""}`)}>{theme.category}</a></p>
       <h1>{theme.title}</h1>
-      <p class="hero-lede">{theme.cards.length} grafici: {theme.cards.map((c) => c.perspectiveLabel.toLowerCase()).join(", ")}. Fonte ISTAT, <a href={src.url} rel="noopener">{src.name}</a> (<code>{src.dataflow}</code>), ultimo periodo {src.last_period ?? c0.period}, scaricato il {fmtDate(src.fetched)}.</p>
+      {(onHome || isNew(src, date) || src.status === "old") && (
+        <p class="tags">
+          {onHome && <a class="tag today" href={u(`/#${theme.id}`)}>oggi in prima pagina</a>}
+          {isNew(src, date) && <span class="tag new">nuovo dato ISTAT</span>}
+          {src.status === "old" && <span class="tag old">dato non recente</span>}
+        </p>
+      )}
+      <p class="hero-lede">{theme.cards.length} grafici: {theme.cards.map((c) => c.perspectiveLabel.toLowerCase()).join(", ")}. Fonte ISTAT, <a href={src.url} rel="noopener">{src.name}</a> (<code>{src.dataflow}</code>), ultimo periodo {fmtPeriod(last, true)}, {src.fetched === date ? "controllato su ISTAT oggi" : `scaricato il ${fmtDate(src.fetched)}`}. I grafici si aggiornano da soli quando ISTAT pubblica un nuovo periodo.</p>
       <ShareBar title={`${theme.title} — Istante`} text={theme.cards.map((c) => `• ${c.title}`).join("\n")} />
     </div>
   </section>

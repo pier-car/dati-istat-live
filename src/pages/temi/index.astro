@@ -4,11 +4,13 @@ import NoData from "../../components/NoData.astro";
 import { CATEGORIES, allThemes, latest } from "../../lib/data";
 import { fmtDate, fmtNum, fmtPeriod } from "../../lib/format";
 import { u } from "../../lib/url";
+import { isNew } from "../../lib/freshness";
 
 const themes = allThemes();
 const pkg = latest();
 const date = pkg?.date ?? new Date().toISOString().slice(0, 10);
 const groups = CATEGORIES.map((c) => ({ ...c, themes: themes.filter((t) => t.category === c.label) })).filter((g) => g.themes.length);
+const onHome = new Set(pkg?.themes.map((t) => t.id) ?? []);
 const nCards = themes.reduce((n, t) => n + t.cards.length, 0);
 ---
 <Base title="Tutti i temi: lavoro, economia, popolazione, benessere" crumbs={[["Temi", "/temi/"]]} description={`Tutti i ${themes.length} temi di Istante divisi per area: lavoro, economia, popolazione, benessere. ${nCards} grafici sui dati ISTAT più recenti.`} current="temi">
@@ -53,6 +55,13 @@ const nCards = themes.reduce((n, t) => n + t.cards.length, 0);
                   <li id={t.id} style={`--accent:var(--s${t.color})`}>
                     <a href={u(`/temi/${t.id}/`)}>
                       <span class="mono">{t.title} · dati {fmtPeriod(c0.source.last_period ?? c0.period)}</span>
+                      {(onHome.has(t.id) || isNew(c0.source, date) || c0.source.status === "old") && (
+                        <span class="tags">
+                          {onHome.has(t.id) && <span class="tag today">oggi in prima pagina</span>}
+                          {isNew(c0.source, date) && <span class="tag new">nuovo dato</span>}
+                          {c0.source.status === "old" && <span class="tag old">dato non recente</span>}
+                        </span>
+                      )}
                       <span class="n">{fmtNum(c0.value, c0.valueFmt)}</span>
                       <span class="t">{c0.title}</span>
                       <ul class="also">{t.cards.slice(1).map((c) => <li>{c.title}</li>)}</ul>
