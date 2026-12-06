@@ -1,0 +1,662 @@
+{
+ "id": "furti-in-casa",
+ "title": "Furti in casa",
+ "category": "Società",
+ "cards": [
+  {
+   "id": "furti-in-casa-territorio",
+   "theme": "furti-in-casa",
+   "themeTitle": "Furti in casa",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_7",
+    "name": "BES dei territori - Sicurezza",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_7,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 100.000 abitanti"
+   },
+   "value": 4.98428053204353,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Umbria rispetto a Sardegna",
+   "title": "In Umbria il tasso di furti in casa denunciati è 5,0 volte quello in Sardegna",
+   "reading": "Il tasso di denunce di furto in abitazione, 2024: massimo in Umbria (412,2), minimo in Sardegna (82,7). Il dato nazionale è 263,9: 7 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 256.3,
+     "aosta-valley": 117.4,
+     "liguria": 214.4,
+     "lombardy": 342.5,
+     "veneto": 382.5,
+     "friuli-venezia-giulia": 302.0,
+     "emilia-romagna": 356.9,
+     "trentino-south-tyrol": 230.5,
+     "tuscany": 396.7,
+     "umbria": 412.2,
+     "marche": 198.9,
+     "lazio": 288.2,
+     "abruzzo": 231.1,
+     "molise": 184.7,
+     "campania": 175.6,
+     "apulia": 163.4,
+     "basilicata": 110.6,
+     "calabria": 85.9,
+     "sicily": 122.7,
+     "sardinia": 82.7
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1
+    },
+    "legend": "Il tasso di denunce di furto in abitazione",
+    "callouts": [
+     "umbria",
+     "sardinia"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per il tasso di denunce di furto in abitazione (2024): massimo Umbria 412,2, minimo Sardegna 82,7.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Umbria",
+      "412,2"
+     ],
+     [
+      "Toscana",
+      "396,7"
+     ],
+     [
+      "Veneto",
+      "382,5"
+     ],
+     [
+      "Emilia-Romagna",
+      "356,9"
+     ],
+     [
+      "Lombardia",
+      "342,5"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "302,0"
+     ],
+     [
+      "Lazio",
+      "288,2"
+     ],
+     [
+      "Piemonte",
+      "256,3"
+     ],
+     [
+      "Abruzzo",
+      "231,1"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "230,5"
+     ],
+     [
+      "Liguria",
+      "214,4"
+     ],
+     [
+      "Marche",
+      "198,9"
+     ],
+     [
+      "Molise",
+      "184,7"
+     ],
+     [
+      "Campania",
+      "175,6"
+     ],
+     [
+      "Puglia",
+      "163,4"
+     ],
+     [
+      "Sicilia",
+      "122,7"
+     ],
+     [
+      "Valle d'Aosta",
+      "117,4"
+     ],
+     [
+      "Basilicata",
+      "110,6"
+     ],
+     [
+      "Calabria",
+      "85,9"
+     ],
+     [
+      "Sardegna",
+      "82,7"
+     ],
+     [
+      "Italia",
+      "263,9"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "Il tasso di denunce di furto in abitazione",
+    "period": "2024",
+    "fmt": {
+     "d": 1
+    },
+    "values": {
+     "piedmont": 256.3,
+     "aosta-valley": 117.4,
+     "liguria": 214.4,
+     "lombardy": 342.5,
+     "veneto": 382.5,
+     "friuli-venezia-giulia": 302.0,
+     "emilia-romagna": 356.9,
+     "trentino-south-tyrol": 230.5,
+     "tuscany": 396.7,
+     "umbria": 412.2,
+     "marche": 198.9,
+     "lazio": 288.2,
+     "abruzzo": 231.1,
+     "molise": 184.7,
+     "campania": 175.6,
+     "apulia": 163.4,
+     "basilicata": 110.6,
+     "calabria": 85.9,
+     "sicily": 122.7,
+     "sardinia": 82.7
+    },
+    "italia": 263.9
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2024"
+  },
+  {
+   "id": "furti-in-casa-tempo",
+   "theme": "furti-in-casa",
+   "themeTitle": "Furti in casa",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_7",
+    "name": "BES dei territori - Sicurezza",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_7,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 100.000 abitanti"
+   },
+   "value": 263.9,
+   "valueFmt": {
+    "d": 1
+   },
+   "valueNote": "2024",
+   "title": "Il tasso di furti in casa denunciati: così alto non si vedeva dal 2019",
+   "reading": "Il tasso di denunce di furto in abitazione, 2024: 263,9. L'ultima volta a questo livello o più su: 2019. Un anno prima era 250,3 (2023).",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "fmt": {
+     "d": 1
+    },
+    "series": [
+     {
+      "name": "Il tasso di denunce di furto in abitazione",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        242.5
+       ],
+       [
+        1,
+        283.9
+       ],
+       [
+        2,
+        254.6
+       ],
+       [
+        3,
+        253.3
+       ],
+       [
+        4,
+        282.8
+       ],
+       [
+        5,
+        341.3
+       ],
+       [
+        6,
+        394.3
+       ],
+       [
+        7,
+        416.9
+       ],
+       [
+        8,
+        424.2
+       ],
+       [
+        9,
+        389.7
+       ],
+       [
+        10,
+        356.1
+       ],
+       [
+        11,
+        326.4
+       ],
+       [
+        12,
+        319.6
+       ],
+       [
+        13,
+        276.8
+       ],
+       [
+        14,
+        184.2
+       ],
+       [
+        15,
+        210.9
+       ],
+       [
+        16,
+        226.7
+       ],
+       [
+        17,
+        250.3
+       ],
+       [
+        18,
+        263.9
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 8,
+      "v": 424.2,
+      "label": "max 2014"
+     },
+     {
+      "i": 14,
+      "v": 184.2,
+      "label": "min 2020"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: il tasso di denunce di furto in abitazione dal 2006 al 2024. Ultimo valore 263,9; massimo 424,2 (2014), minimo 184,2 (2020).",
+   "table": {
+    "head": [
+     "Periodo",
+     "Il tasso di denunce di furto in abitazione"
+    ],
+    "rows": [
+     [
+      "2006",
+      "242,5"
+     ],
+     [
+      "2007",
+      "283,9"
+     ],
+     [
+      "2008",
+      "254,6"
+     ],
+     [
+      "2009",
+      "253,3"
+     ],
+     [
+      "2010",
+      "282,8"
+     ],
+     [
+      "2011",
+      "341,3"
+     ],
+     [
+      "2012",
+      "394,3"
+     ],
+     [
+      "2013",
+      "416,9"
+     ],
+     [
+      "2014",
+      "424,2"
+     ],
+     [
+      "2015",
+      "389,7"
+     ],
+     [
+      "2016",
+      "356,1"
+     ],
+     [
+      "2017",
+      "326,4"
+     ],
+     [
+      "2018",
+      "319,6"
+     ],
+     [
+      "2019",
+      "276,8"
+     ],
+     [
+      "2020",
+      "184,2"
+     ],
+     [
+      "2021",
+      "210,9"
+     ],
+     [
+      "2022",
+      "226,7"
+     ],
+     [
+      "2023",
+      "250,3"
+     ],
+     [
+      "2024",
+      "263,9"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2024"
+  },
+  {
+   "id": "furti-in-casa-disuguaglianza",
+   "theme": "furti-in-casa",
+   "themeTitle": "Furti in casa",
+   "perspective": "disuguaglianza",
+   "perspectiveLabel": "Disuguaglianze",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_7",
+    "name": "BES dei territori - Sicurezza",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_7,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 100.000 abitanti"
+   },
+   "value": 9.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 20"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "Dal 2019 il tasso di furti in casa denunciati è sceso in 11 regioni su 20",
+   "reading": "Fra 2019 e 2024 l'aumento maggiore è in Veneto (+69,2), il calo più forte in Piemonte (−93,9).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2019",
+    "bLabel": "2024",
+    "fmt": {
+     "d": 1
+    },
+    "items": [
+     {
+      "label": "Veneto",
+      "a": 313.3,
+      "b": 382.5
+     },
+     {
+      "label": "Friuli-Venezia Giulia",
+      "a": 244.0,
+      "b": 302.0
+     },
+     {
+      "label": "Lazio",
+      "a": 252.2,
+      "b": 288.2
+     },
+     {
+      "label": "Molise",
+      "a": 158.5,
+      "b": 184.7
+     },
+     {
+      "label": "Campania",
+      "a": 153.2,
+      "b": 175.6
+     },
+     {
+      "label": "Umbria",
+      "a": 395.2,
+      "b": 412.2
+     },
+     {
+      "label": "Puglia",
+      "a": 208.6,
+      "b": 163.4
+     },
+     {
+      "label": "Sardegna",
+      "a": 134.3,
+      "b": 82.7
+     },
+     {
+      "label": "Sicilia",
+      "a": 177.5,
+      "b": 122.7
+     },
+     {
+      "label": "Emilia-Romagna",
+      "a": 413.7,
+      "b": 356.9
+     },
+     {
+      "label": "Liguria",
+      "a": 302.8,
+      "b": 214.4
+     },
+     {
+      "label": "Piemonte",
+      "a": 350.2,
+      "b": 256.3
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: il tasso di denunce di furto in abitazione per regione nel 2019 e nel 2024.",
+   "table": {
+    "head": [
+     "Regione",
+     "2019",
+     "2024"
+    ],
+    "rows": [
+     [
+      "Veneto",
+      "313,3",
+      "382,5"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "244,0",
+      "302,0"
+     ],
+     [
+      "Lazio",
+      "252,2",
+      "288,2"
+     ],
+     [
+      "Molise",
+      "158,5",
+      "184,7"
+     ],
+     [
+      "Campania",
+      "153,2",
+      "175,6"
+     ],
+     [
+      "Umbria",
+      "395,2",
+      "412,2"
+     ],
+     [
+      "Basilicata",
+      "106,0",
+      "110,6"
+     ],
+     [
+      "Abruzzo",
+      "227,1",
+      "231,1"
+     ],
+     [
+      "Lombardia",
+      "338,8",
+      "342,5"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "244,9",
+      "230,5"
+     ],
+     [
+      "Valle d'Aosta",
+      "146,8",
+      "117,4"
+     ],
+     [
+      "Marche",
+      "235,7",
+      "198,9"
+     ],
+     [
+      "Toscana",
+      "435,3",
+      "396,7"
+     ],
+     [
+      "Calabria",
+      "130,6",
+      "85,9"
+     ],
+     [
+      "Puglia",
+      "208,6",
+      "163,4"
+     ],
+     [
+      "Sardegna",
+      "134,3",
+      "82,7"
+     ],
+     [
+      "Sicilia",
+      "177,5",
+      "122,7"
+     ],
+     [
+      "Emilia-Romagna",
+      "413,7",
+      "356,9"
+     ],
+     [
+      "Liguria",
+      "302,8",
+      "214,4"
+     ],
+     [
+      "Piemonte",
+      "350,2",
+      "256,3"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2019 e 2024. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2024"
+  }
+ ]
+}

@@ -1,0 +1,689 @@
+{
+ "id": "carceri",
+ "title": "Carceri",
+ "category": "Società",
+ "cards": [
+  {
+   "id": "carceri-territorio",
+   "theme": "carceri",
+   "themeTitle": "Carceri",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_6",
+    "name": "BES dei territori - Politica e istituzioni",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_6,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 1.82603550295858,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Molise rispetto a Valle d'Aosta",
+   "title": "In Molise l'affollamento delle carceri è 1,8 volte quello in Valle d'Aosta",
+   "reading": "L'affollamento degli istituti di pena, 2025: massimo in Molise (154,3), minimo in Valle d'Aosta (84,5). Il dato nazionale è 123,8: 12 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 107.0,
+     "aosta-valley": 84.5,
+     "liguria": 125.8,
+     "lombardy": 143.4,
+     "veneto": 148.7,
+     "friuli-venezia-giulia": 151.7,
+     "emilia-romagna": 134.5,
+     "trentino-south-tyrol": 95.7,
+     "tuscany": 107.0,
+     "umbria": 125.6,
+     "marche": 125.1,
+     "lazio": 125.1,
+     "abruzzo": 123.1,
+     "molise": 154.3,
+     "campania": 126.8,
+     "apulia": 153.8,
+     "basilicata": 126.6,
+     "calabria": 107.2,
+     "sicily": 110.3,
+     "sardinia": 98.2
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1
+    },
+    "legend": "L'affollamento degli istituti di pena",
+    "callouts": [
+     "molise",
+     "aosta-valley"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per l'affollamento degli istituti di pena (2025): massimo Molise 154,3, minimo Valle d'Aosta 84,5.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Molise",
+      "154,3"
+     ],
+     [
+      "Puglia",
+      "153,8"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "151,7"
+     ],
+     [
+      "Veneto",
+      "148,7"
+     ],
+     [
+      "Lombardia",
+      "143,4"
+     ],
+     [
+      "Emilia-Romagna",
+      "134,5"
+     ],
+     [
+      "Campania",
+      "126,8"
+     ],
+     [
+      "Basilicata",
+      "126,6"
+     ],
+     [
+      "Liguria",
+      "125,8"
+     ],
+     [
+      "Umbria",
+      "125,6"
+     ],
+     [
+      "Marche",
+      "125,1"
+     ],
+     [
+      "Lazio",
+      "125,1"
+     ],
+     [
+      "Abruzzo",
+      "123,1"
+     ],
+     [
+      "Sicilia",
+      "110,3"
+     ],
+     [
+      "Calabria",
+      "107,2"
+     ],
+     [
+      "Piemonte",
+      "107,0"
+     ],
+     [
+      "Toscana",
+      "107,0"
+     ],
+     [
+      "Sardegna",
+      "98,2"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "95,7"
+     ],
+     [
+      "Valle d'Aosta",
+      "84,5"
+     ],
+     [
+      "Italia",
+      "123,8"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "L'affollamento degli istituti di pena",
+    "period": "2025",
+    "fmt": {
+     "d": 1
+    },
+    "values": {
+     "piedmont": 107.0,
+     "aosta-valley": 84.5,
+     "liguria": 125.8,
+     "lombardy": 143.4,
+     "veneto": 148.7,
+     "friuli-venezia-giulia": 151.7,
+     "emilia-romagna": 134.5,
+     "trentino-south-tyrol": 95.7,
+     "tuscany": 107.0,
+     "umbria": 125.6,
+     "marche": 125.1,
+     "lazio": 125.1,
+     "abruzzo": 123.1,
+     "molise": 154.3,
+     "campania": 126.8,
+     "apulia": 153.8,
+     "basilicata": 126.6,
+     "calabria": 107.2,
+     "sicily": 110.3,
+     "sardinia": 98.2
+    },
+    "italia": 123.8
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2025"
+  },
+  {
+   "id": "carceri-tempo",
+   "theme": "carceri",
+   "themeTitle": "Carceri",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_6",
+    "name": "BES dei territori - Politica e istituzioni",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_6,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 123.8,
+   "valueFmt": {
+    "d": 1
+   },
+   "valueNote": "2025",
+   "title": "L'affollamento delle carceri: così alto non si vedeva dal 2013",
+   "reading": "L'affollamento degli istituti di pena, 2025: 123,8. L'ultima volta a questo livello o più su: 2013. Un anno prima era 120,6 (2024).",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2004",
+     "2005",
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "fmt": {
+     "d": 1
+    },
+    "series": [
+     {
+      "name": "L'affollamento degli istituti di pena",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        132.0
+       ],
+       [
+        1,
+        138.6
+       ],
+       [
+        2,
+        91.1
+       ],
+       [
+        3,
+        112.8
+       ],
+       [
+        4,
+        135.0
+       ],
+       [
+        5,
+        147.0
+       ],
+       [
+        6,
+        151.0
+       ],
+       [
+        7,
+        146.4
+       ],
+       [
+        8,
+        139.7
+       ],
+       [
+        9,
+        131.1
+       ],
+       [
+        10,
+        108.0
+       ],
+       [
+        11,
+        105.2
+       ],
+       [
+        12,
+        108.8
+       ],
+       [
+        13,
+        114.2
+       ],
+       [
+        14,
+        118.0
+       ],
+       [
+        15,
+        119.9
+       ],
+       [
+        16,
+        105.5
+       ],
+       [
+        17,
+        106.5
+       ],
+       [
+        18,
+        109.5
+       ],
+       [
+        19,
+        117.6
+       ],
+       [
+        20,
+        120.6
+       ],
+       [
+        21,
+        123.8
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 6,
+      "v": 151.0,
+      "label": "max 2010"
+     },
+     {
+      "i": 2,
+      "v": 91.1,
+      "label": "min 2006"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: l'affollamento degli istituti di pena dal 2004 al 2025. Ultimo valore 123,8; massimo 151,0 (2010), minimo 91,1 (2006).",
+   "table": {
+    "head": [
+     "Periodo",
+     "L'affollamento degli istituti di pena"
+    ],
+    "rows": [
+     [
+      "2004",
+      "132,0"
+     ],
+     [
+      "2005",
+      "138,6"
+     ],
+     [
+      "2006",
+      "91,1"
+     ],
+     [
+      "2007",
+      "112,8"
+     ],
+     [
+      "2008",
+      "135,0"
+     ],
+     [
+      "2009",
+      "147,0"
+     ],
+     [
+      "2010",
+      "151,0"
+     ],
+     [
+      "2011",
+      "146,4"
+     ],
+     [
+      "2012",
+      "139,7"
+     ],
+     [
+      "2013",
+      "131,1"
+     ],
+     [
+      "2014",
+      "108,0"
+     ],
+     [
+      "2015",
+      "105,2"
+     ],
+     [
+      "2016",
+      "108,8"
+     ],
+     [
+      "2017",
+      "114,2"
+     ],
+     [
+      "2018",
+      "118,0"
+     ],
+     [
+      "2019",
+      "119,9"
+     ],
+     [
+      "2020",
+      "105,5"
+     ],
+     [
+      "2021",
+      "106,5"
+     ],
+     [
+      "2022",
+      "109,5"
+     ],
+     [
+      "2023",
+      "117,6"
+     ],
+     [
+      "2024",
+      "120,6"
+     ],
+     [
+      "2025",
+      "123,8"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2025"
+  },
+  {
+   "id": "carceri-disuguaglianza",
+   "theme": "carceri",
+   "themeTitle": "Carceri",
+   "perspective": "disuguaglianza",
+   "perspectiveLabel": "Disuguaglianze",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_6",
+    "name": "BES dei territori - Politica e istituzioni",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_6,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 19.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 20"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "Dal 2020 l'affollamento delle carceri è salito in 19 regioni su 20",
+   "reading": "Fra 2020 e 2025 l'aumento maggiore è in Emilia-Romagna (+29,6), il calo più forte in Valle d'Aosta (−12,7).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2020",
+    "bLabel": "2025",
+    "fmt": {
+     "d": 1
+    },
+    "items": [
+     {
+      "label": "Emilia-Romagna",
+      "a": 104.9,
+      "b": 134.5
+     },
+     {
+      "label": "Veneto",
+      "a": 119.6,
+      "b": 148.7
+     },
+     {
+      "label": "Umbria",
+      "a": 97.0,
+      "b": 125.6
+     },
+     {
+      "label": "Basilicata",
+      "a": 99.5,
+      "b": 126.6
+     },
+     {
+      "label": "Marche",
+      "a": 100.1,
+      "b": 125.1
+     },
+     {
+      "label": "Molise",
+      "a": 129.5,
+      "b": 154.3
+     },
+     {
+      "label": "Calabria",
+      "a": 90.2,
+      "b": 107.2
+     },
+     {
+      "label": "Lazio",
+      "a": 111.2,
+      "b": 125.1
+     },
+     {
+      "label": "Liguria",
+      "a": 120.7,
+      "b": 125.8
+     },
+     {
+      "label": "Toscana",
+      "a": 103.4,
+      "b": 107.0
+     },
+     {
+      "label": "Piemonte",
+      "a": 106.6,
+      "b": 107.0
+     },
+     {
+      "label": "Valle d'Aosta",
+      "a": 97.2,
+      "b": 84.5
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: l'affollamento degli istituti di pena per regione nel 2020 e nel 2025.",
+   "table": {
+    "head": [
+     "Regione",
+     "2020",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Emilia-Romagna",
+      "104,9",
+      "134,5"
+     ],
+     [
+      "Veneto",
+      "119,6",
+      "148,7"
+     ],
+     [
+      "Umbria",
+      "97,0",
+      "125,6"
+     ],
+     [
+      "Basilicata",
+      "99,5",
+      "126,6"
+     ],
+     [
+      "Marche",
+      "100,1",
+      "125,1"
+     ],
+     [
+      "Molise",
+      "129,5",
+      "154,3"
+     ],
+     [
+      "Puglia",
+      "130,3",
+      "153,8"
+     ],
+     [
+      "Abruzzo",
+      "100,1",
+      "123,1"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "128,8",
+      "151,7"
+     ],
+     [
+      "Sicilia",
+      "88,9",
+      "110,3"
+     ],
+     [
+      "Sardegna",
+      "77,0",
+      "98,2"
+     ],
+     [
+      "Campania",
+      "105,8",
+      "126,8"
+     ],
+     [
+      "Lombardia",
+      "123,8",
+      "143,4"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "77,9",
+      "95,7"
+     ],
+     [
+      "Calabria",
+      "90,2",
+      "107,2"
+     ],
+     [
+      "Lazio",
+      "111,2",
+      "125,1"
+     ],
+     [
+      "Liguria",
+      "120,7",
+      "125,8"
+     ],
+     [
+      "Toscana",
+      "103,4",
+      "107,0"
+     ],
+     [
+      "Piemonte",
+      "106,6",
+      "107,0"
+     ],
+     [
+      "Valle d'Aosta",
+      "97,2",
+      "84,5"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2020 e 2025. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2025"
+  }
+ ]
+}

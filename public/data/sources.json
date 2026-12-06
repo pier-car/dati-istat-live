@@ -1,8 +1,208 @@
 {
  "generated": "2026-12-06",
- "requests": 0,
+ "requests": 16,
  "istat_unavailable": null,
  "sources": [
+  {
+   "theme": "affluenza",
+   "title": "Affluenza alle urne",
+   "category": "Società",
+   "dataflow": "DF_BES_TERRIT_6",
+   "name": "BES dei territori - Politica e istituzioni",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_6,1.0",
+   "updated": "2024",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "error",
+   "error": "solo 2 card valide",
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Valori percentuali",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_6",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Politica e istituzioni",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_6/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_06.06POL001.T.2026",
+     "observations_in_response": 105,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 105,
+     "hash": "eb4813bc15620b51",
+     "fetched_at": "2026-12-06T06:34:26+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "asili-nido",
+   "title": "Asili nido",
+   "category": "Benessere",
+   "dataflow": "DF_BES_TERRIT_2",
+   "name": "BES dei territori - Istruzione e formazione",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+   "updated": "2024",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Valori percentuali",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_2",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Istruzione e formazione",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_2/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_02.12SER002.T.2026",
+     "observations_in_response": 441,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 441,
+     "hash": "d07e84dc3d95f40e",
+     "fetched_at": "2026-12-06T06:34:45+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "carceri",
+   "title": "Carceri",
+   "category": "Società",
+   "dataflow": "DF_BES_TERRIT_6",
+   "name": "BES dei territori - Politica e istituzioni",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_6,1.0",
+   "updated": "2025",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Valori percentuali",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_6",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Politica e istituzioni",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_6/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_06.06POL012P.T.2026",
+     "observations_in_response": 462,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 462,
+     "hash": "4f6485b1c91321de",
+     "fetched_at": "2026-12-06T06:35:05+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "competenze",
+   "title": "Competenze a scuola",
+   "category": "Benessere",
+   "dataflow": "DF_BES_TERRIT_2",
+   "name": "BES dei territori - Istruzione e formazione",
+   "frequency": "annuale",
+   "dimensions": "territorio, sesso",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+   "updated": "2025",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Valori percentuali",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_2",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Istruzione e formazione",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_2/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_02.02IST010P.F+M+T.2026",
+     "observations_in_response": 441,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 441,
+     "hash": "2d6a3b49d9798bf8",
+     "fetched_at": "2026-12-06T06:35:25+00:00"
+    },
+    {
+     "dataflow": "DF_BES_TERRIT_2",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Istruzione e formazione",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_2/A.IT.BES_02.02IST010P+02IST011P.T.2026",
+     "observations_in_response": 14,
+     "missing_values_dropped": 0,
+     "query": "confronto",
+     "rows": 14,
+     "hash": "58acbe9fdd0ec23e",
+     "fetched_at": "2026-12-06T06:35:45+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "diplomati",
+   "title": "Diplomati",
+   "category": "Benessere",
+   "dataflow": "DF_BES_TERRIT_2",
+   "name": "BES dei territori - Istruzione e formazione",
+   "frequency": "annuale",
+   "dimensions": "territorio, sesso",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+   "updated": "2025",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Valori percentuali",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_2",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Istruzione e formazione",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_2/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_02.02IST002-N22.F+M+T.2026",
+     "observations_in_response": 168,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 168,
+     "hash": "143e470dd96f08da",
+     "fetched_at": "2026-12-06T06:36:05+00:00"
+    }
+   ]
+  },
   {
    "theme": "disoccupazione",
    "title": "Disoccupazione",
@@ -56,6 +256,43 @@
    ]
   },
   {
+   "theme": "donne-comuni",
+   "title": "Donne nei comuni",
+   "category": "Società",
+   "dataflow": "DF_BES_TERRIT_6",
+   "name": "BES dei territori - Politica e istituzioni",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_6,1.0",
+   "updated": "2025",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Valori percentuali",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_6",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Politica e istituzioni",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_6/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_06.06POL002P.T.2026",
+     "observations_in_response": 462,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 462,
+     "hash": "b4c4c0e5c603899a",
+     "fetched_at": "2026-12-06T06:36:26+00:00"
+    }
+   ]
+  },
+  {
    "theme": "fiducia",
    "title": "Fiducia",
    "category": "Economia",
@@ -89,6 +326,43 @@
      "rows": 346,
      "hash": "06cdd14301227cdc",
      "fetched_at": "2026-12-06T05:41:35+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "furti-in-casa",
+   "title": "Furti in casa",
+   "category": "Società",
+   "dataflow": "DF_BES_TERRIT_7",
+   "name": "BES dei territori - Sicurezza",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_7,1.0",
+   "updated": "2024",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Per 100.000 abitanti",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_7",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Sicurezza",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_7/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_07.07SIC004P.T.2026",
+     "observations_in_response": 399,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 399,
+     "hash": "e409d36668c09f4b",
+     "fetched_at": "2026-12-06T06:36:46+00:00"
     }
    ]
   },
@@ -254,6 +528,43 @@
    ]
   },
   {
+   "theme": "infortuni",
+   "title": "Infortuni sul lavoro",
+   "category": "Lavoro",
+   "dataflow": "DF_BES_TERRIT_3",
+   "name": "BES dei territori - Lavoro e conciliazione dei tempi di vita",
+   "frequency": "annuale",
+   "dimensions": "territorio, sesso",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_3,1.0",
+   "updated": "2023",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "old",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Per 10.000 occupati",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_3",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Lavoro e conciliazione dei tempi di vita",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_3/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_03.03LAV007.F+M+T.2026",
+     "observations_in_response": 378,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 378,
+     "hash": "4d5d72bf3c5b8975",
+     "fetched_at": "2026-12-06T06:37:06+00:00"
+    }
+   ]
+  },
+  {
    "theme": "istruzione",
    "title": "Laureati",
    "category": "Benessere",
@@ -287,6 +598,43 @@
      "rows": 168,
      "hash": "55ec392adee22fa2",
      "fetched_at": "2026-12-06T05:44:18+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "musei",
+   "title": "Musei",
+   "category": "Società",
+   "dataflow": "DF_BES_TERRIT_9",
+   "name": "BES dei territori - Paesaggio e patrimonio culturale",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_9,1.0",
+   "updated": "2022",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "old",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Per 100 km2",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_9",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Paesaggio e patrimonio culturale",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_9/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_09.09PAE002.T.2026",
+     "observations_in_response": 147,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 147,
+     "hash": "fa26fc42da1f8ee1",
+     "fetched_at": "2026-12-06T06:37:26+00:00"
     }
    ]
   },
@@ -415,6 +763,43 @@
    ]
   },
   {
+   "theme": "non-profit",
+   "title": "Non profit",
+   "category": "Società",
+   "dataflow": "DF_BES_TERRIT_5",
+   "name": "BES dei territori - Relazioni sociali",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_5,1.0",
+   "updated": "2024",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Per 10.000 abitanti",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_5",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Relazioni sociali",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_5/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_05.05REL008.T.2026",
+     "observations_in_response": 231,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 231,
+     "hash": "8549aa2e10fa48df",
+     "fetched_at": "2026-12-06T06:37:45+00:00"
+    }
+   ]
+  },
+  {
    "theme": "occupazione",
    "title": "Occupazione",
    "category": "Lavoro",
@@ -453,6 +838,80 @@
      "rows": 1644,
      "hash": "fe66cf169129d4e2",
      "fetched_at": "2026-12-06T05:47:17+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "omicidi",
+   "title": "Omicidi",
+   "category": "Società",
+   "dataflow": "DF_BES_TERRIT_7",
+   "name": "BES dei territori - Sicurezza",
+   "frequency": "annuale",
+   "dimensions": "territorio, sesso",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_7,1.0",
+   "updated": "2024",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Per 100.000 abitanti",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_7",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Sicurezza",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_7/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_07.07SIC001P.F+M+T.2026",
+     "observations_in_response": 399,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 399,
+     "hash": "ac13f96f7f107a8b",
+     "fetched_at": "2026-12-06T06:38:05+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "pensioni",
+   "title": "Pensioni",
+   "category": "Economia",
+   "dataflow": "DF_BES_TERRIT_4",
+   "name": "BES dei territori - Benessere economico",
+   "frequency": "annuale",
+   "dimensions": "territorio, sesso",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
+   "updated": "2024",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Euro",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_4",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Benessere economico",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_4/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_04.04BEC005P.F+M+T.2026",
+     "observations_in_response": 882,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 882,
+     "hash": "313799348a63e5a7",
+     "fetched_at": "2026-12-06T06:38:25+00:00"
     }
    ]
   },
@@ -588,6 +1047,43 @@
    ]
   },
   {
+   "theme": "retribuzioni",
+   "title": "Retribuzioni",
+   "category": "Lavoro",
+   "dataflow": "DF_BES_TERRIT_4",
+   "name": "BES dei territori - Benessere economico",
+   "frequency": "annuale",
+   "dimensions": "territorio, sesso",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
+   "updated": "2024",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Euro",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_4",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Benessere economico",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_4/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_04.04BEC002P.F+M+T.2026",
+     "observations_in_response": 1071,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 1071,
+     "hash": "12ba6f1dfe6949ef",
+     "fetched_at": "2026-12-06T06:38:45+00:00"
+    }
+   ]
+  },
+  {
    "theme": "salute",
    "title": "Morti evitabili",
    "category": "Benessere",
@@ -621,6 +1117,43 @@
      "rows": 1260,
      "hash": "57822434a7ce44c3",
      "fetched_at": "2026-12-06T05:50:11+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "sicurezza-percepita",
+   "title": "Sicurezza percepita",
+   "category": "Società",
+   "dataflow": "DF_BES_TERRIT_7",
+   "name": "BES dei territori - Sicurezza",
+   "frequency": "annuale",
+   "dimensions": "territorio, sesso",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_7,1.0",
+   "updated": "2024",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "error",
+   "error": "solo 2 card valide",
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Valori percentuali",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_7",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Sicurezza",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_7/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_07.07SIC020P.F+M+T.2026",
+     "observations_in_response": 63,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 63,
+     "hash": "f52b539d12b1efb3",
+     "fetched_at": "2026-12-06T06:39:05+00:00"
     }
    ]
   },
@@ -720,6 +1253,43 @@
      "rows": 504,
      "hash": "1776a7e384ffb878",
      "fetched_at": "2026-12-06T05:51:27+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "tumori",
+   "title": "Mortalità per tumore",
+   "category": "Benessere",
+   "dataflow": "DF_BES_TERRIT_1",
+   "name": "BES dei territori - Salute",
+   "frequency": "annuale",
+   "dimensions": "territorio, sesso",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_1,1.0",
+   "updated": "2023",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "old",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Tassi standardizzati per 10.000 residenti",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_1",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Salute",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_1/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_01.01SAL006.F+M+T.2026",
+     "observations_in_response": 1260,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 1260,
+     "hash": "8ab7c7a8c6d56040",
+     "fetched_at": "2026-12-06T06:39:25+00:00"
     }
    ]
   },

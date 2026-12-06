@@ -1,0 +1,797 @@
+{
+ "id": "tumori",
+ "title": "Mortalità per tumore",
+ "category": "Benessere",
+ "cards": [
+  {
+   "id": "tumori-territorio",
+   "theme": "tumori",
+   "themeTitle": "Mortalità per tumore",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_1",
+    "name": "BES dei territori - Salute",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "old",
+    "last_period": "2023",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Tassi standardizzati per 10.000 residenti"
+   },
+   "value": 1.7037037037037035,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Campania rispetto a Valle d'Aosta",
+   "title": "In Campania la mortalità per tumore è 1,7 volte quella in Valle d'Aosta",
+   "reading": "La mortalità per tumore (20-64 anni), 2023: massimo in Campania (9,2), minimo in Valle d'Aosta (5,4). Il dato nazionale è 7,4: 10 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 7.7,
+     "aosta-valley": 5.4,
+     "liguria": 7.4,
+     "lombardy": 7.0,
+     "veneto": 6.4,
+     "friuli-venezia-giulia": 6.8,
+     "emilia-romagna": 6.8,
+     "trentino-south-tyrol": 6.0,
+     "tuscany": 6.9,
+     "umbria": 6.5,
+     "marche": 6.8,
+     "lazio": 7.6,
+     "abruzzo": 7.5,
+     "molise": 7.8,
+     "campania": 9.2,
+     "apulia": 7.6,
+     "basilicata": 7.6,
+     "calabria": 8.0,
+     "sicily": 7.8,
+     "sardinia": 8.2
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1
+    },
+    "legend": "La mortalità per tumore (20-64 anni)",
+    "callouts": [
+     "campania",
+     "aosta-valley"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per la mortalità per tumore (20-64 anni) (2023): massimo Campania 9,2, minimo Valle d'Aosta 5,4.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Campania",
+      "9,2"
+     ],
+     [
+      "Sardegna",
+      "8,2"
+     ],
+     [
+      "Calabria",
+      "8,0"
+     ],
+     [
+      "Molise",
+      "7,8"
+     ],
+     [
+      "Sicilia",
+      "7,8"
+     ],
+     [
+      "Piemonte",
+      "7,7"
+     ],
+     [
+      "Lazio",
+      "7,6"
+     ],
+     [
+      "Puglia",
+      "7,6"
+     ],
+     [
+      "Basilicata",
+      "7,6"
+     ],
+     [
+      "Abruzzo",
+      "7,5"
+     ],
+     [
+      "Liguria",
+      "7,4"
+     ],
+     [
+      "Lombardia",
+      "7,0"
+     ],
+     [
+      "Toscana",
+      "6,9"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "6,8"
+     ],
+     [
+      "Emilia-Romagna",
+      "6,8"
+     ],
+     [
+      "Marche",
+      "6,8"
+     ],
+     [
+      "Umbria",
+      "6,5"
+     ],
+     [
+      "Veneto",
+      "6,4"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "6,0"
+     ],
+     [
+      "Valle d'Aosta",
+      "5,4"
+     ],
+     [
+      "Italia",
+      "7,4"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "La mortalità per tumore (20-64 anni)",
+    "period": "2023",
+    "fmt": {
+     "d": 1
+    },
+    "values": {
+     "piedmont": 7.7,
+     "aosta-valley": 5.4,
+     "liguria": 7.4,
+     "lombardy": 7.0,
+     "veneto": 6.4,
+     "friuli-venezia-giulia": 6.8,
+     "emilia-romagna": 6.8,
+     "trentino-south-tyrol": 6.0,
+     "tuscany": 6.9,
+     "umbria": 6.5,
+     "marche": 6.8,
+     "lazio": 7.6,
+     "abruzzo": 7.5,
+     "molise": 7.8,
+     "campania": 9.2,
+     "apulia": 7.6,
+     "basilicata": 7.6,
+     "calabria": 8.0,
+     "sicily": 7.8,
+     "sardinia": 8.2
+    },
+    "italia": 7.4
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2023"
+  },
+  {
+   "id": "tumori-tempo",
+   "theme": "tumori",
+   "themeTitle": "Mortalità per tumore",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_1",
+    "name": "BES dei territori - Salute",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "old",
+    "last_period": "2023",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Tassi standardizzati per 10.000 residenti"
+   },
+   "value": 7.4,
+   "valueFmt": {
+    "d": 1
+   },
+   "valueNote": "2023",
+   "title": "La mortalità per tumore al minimo dal 2004: 7,4 nel 2023",
+   "reading": "La mortalità per tumore (20-64 anni) scende a 7,4 (2023): il valore più basso dal 2004, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2004",
+     "2005",
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "fmt": {
+     "d": 1
+    },
+    "series": [
+     {
+      "name": "La mortalità per tumore (20-64 anni)",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        11.1
+       ],
+       [
+        1,
+        10.8
+       ],
+       [
+        2,
+        10.7
+       ],
+       [
+        3,
+        10.4
+       ],
+       [
+        4,
+        10.2
+       ],
+       [
+        5,
+        10.1
+       ],
+       [
+        6,
+        9.8
+       ],
+       [
+        7,
+        9.6
+       ],
+       [
+        8,
+        9.5
+       ],
+       [
+        9,
+        9.2
+       ],
+       [
+        10,
+        9.1
+       ],
+       [
+        11,
+        9.0
+       ],
+       [
+        12,
+        8.7
+       ],
+       [
+        13,
+        8.5
+       ],
+       [
+        14,
+        8.5
+       ],
+       [
+        15,
+        8.1
+       ],
+       [
+        16,
+        8.0
+       ],
+       [
+        17,
+        7.8
+       ],
+       [
+        18,
+        7.6
+       ],
+       [
+        19,
+        7.4
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 0,
+      "v": 11.1,
+      "label": "max 2004"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la mortalità per tumore (20-64 anni) dal 2004 al 2023. Ultimo valore 7,4; massimo 11,1 (2004), minimo 7,4 (2023).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La mortalità per tumore (20-64 anni)"
+    ],
+    "rows": [
+     [
+      "2004",
+      "11,1"
+     ],
+     [
+      "2005",
+      "10,8"
+     ],
+     [
+      "2006",
+      "10,7"
+     ],
+     [
+      "2007",
+      "10,4"
+     ],
+     [
+      "2008",
+      "10,2"
+     ],
+     [
+      "2009",
+      "10,1"
+     ],
+     [
+      "2010",
+      "9,8"
+     ],
+     [
+      "2011",
+      "9,6"
+     ],
+     [
+      "2012",
+      "9,5"
+     ],
+     [
+      "2013",
+      "9,2"
+     ],
+     [
+      "2014",
+      "9,1"
+     ],
+     [
+      "2015",
+      "9,0"
+     ],
+     [
+      "2016",
+      "8,7"
+     ],
+     [
+      "2017",
+      "8,5"
+     ],
+     [
+      "2018",
+      "8,5"
+     ],
+     [
+      "2019",
+      "8,1"
+     ],
+     [
+      "2020",
+      "8,0"
+     ],
+     [
+      "2021",
+      "7,8"
+     ],
+     [
+      "2022",
+      "7,6"
+     ],
+     [
+      "2023",
+      "7,4"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2023"
+  },
+  {
+   "id": "tumori-persone",
+   "theme": "tumori",
+   "themeTitle": "Mortalità per tumore",
+   "perspective": "persone",
+   "perspectiveLabel": "Fra le persone",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_1",
+    "name": "BES dei territori - Salute",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_1,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "old",
+    "last_period": "2023",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Tassi standardizzati per 10.000 residenti"
+   },
+   "value": 0.7999999999999998,
+   "valueFmt": {
+    "d": 1
+   },
+   "valueNote": "di distanza fra donne e uomini",
+   "title": "Donne 7,0, uomini 7,8: divario ridotto del 81% dal 2004",
+   "reading": "La mortalità per tumore (20-64 anni) nel 2023: donne 7,0, uomini 7,8. Distanza attuale 0,8 (uomini sopra); nel 2004 era 4,2.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2004",
+     "2005",
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "fmt": {
+     "d": 1
+    },
+    "series": [
+     {
+      "name": "Donne",
+      "c": 1,
+      "pts": [
+       [
+        0,
+        9.1
+       ],
+       [
+        1,
+        8.9
+       ],
+       [
+        2,
+        8.8
+       ],
+       [
+        3,
+        8.8
+       ],
+       [
+        4,
+        8.7
+       ],
+       [
+        5,
+        8.7
+       ],
+       [
+        6,
+        8.4
+       ],
+       [
+        7,
+        8.4
+       ],
+       [
+        8,
+        8.3
+       ],
+       [
+        9,
+        8.2
+       ],
+       [
+        10,
+        8.0
+       ],
+       [
+        11,
+        8.0
+       ],
+       [
+        12,
+        7.8
+       ],
+       [
+        13,
+        7.8
+       ],
+       [
+        14,
+        7.7
+       ],
+       [
+        15,
+        7.5
+       ],
+       [
+        16,
+        7.5
+       ],
+       [
+        17,
+        7.4
+       ],
+       [
+        18,
+        7.1
+       ],
+       [
+        19,
+        7.0
+       ]
+      ]
+     },
+     {
+      "name": "Uomini",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        13.3
+       ],
+       [
+        1,
+        12.8
+       ],
+       [
+        2,
+        12.6
+       ],
+       [
+        3,
+        12.2
+       ],
+       [
+        4,
+        11.8
+       ],
+       [
+        5,
+        11.6
+       ],
+       [
+        6,
+        11.2
+       ],
+       [
+        7,
+        11.0
+       ],
+       [
+        8,
+        10.7
+       ],
+       [
+        9,
+        10.4
+       ],
+       [
+        10,
+        10.3
+       ],
+       [
+        11,
+        10.0
+       ],
+       [
+        12,
+        9.7
+       ],
+       [
+        13,
+        9.3
+       ],
+       [
+        14,
+        9.3
+       ],
+       [
+        15,
+        8.8
+       ],
+       [
+        16,
+        8.6
+       ],
+       [
+        17,
+        8.3
+       ],
+       [
+        18,
+        8.0
+       ],
+       [
+        19,
+        7.8
+       ]
+      ]
+     }
+    ]
+   },
+   "alt": "Due linee: la mortalità per tumore (20-64 anni) per donne e uomini dal 2004 al 2023.",
+   "table": {
+    "head": [
+     "Periodo",
+     "Donne",
+     "Uomini"
+    ],
+    "rows": [
+     [
+      "2004",
+      "9,1",
+      "13,3"
+     ],
+     [
+      "2005",
+      "8,9",
+      "12,8"
+     ],
+     [
+      "2006",
+      "8,8",
+      "12,6"
+     ],
+     [
+      "2007",
+      "8,8",
+      "12,2"
+     ],
+     [
+      "2008",
+      "8,7",
+      "11,8"
+     ],
+     [
+      "2009",
+      "8,7",
+      "11,6"
+     ],
+     [
+      "2010",
+      "8,4",
+      "11,2"
+     ],
+     [
+      "2011",
+      "8,4",
+      "11,0"
+     ],
+     [
+      "2012",
+      "8,3",
+      "10,7"
+     ],
+     [
+      "2013",
+      "8,2",
+      "10,4"
+     ],
+     [
+      "2014",
+      "8,0",
+      "10,3"
+     ],
+     [
+      "2015",
+      "8,0",
+      "10,0"
+     ],
+     [
+      "2016",
+      "7,8",
+      "9,7"
+     ],
+     [
+      "2017",
+      "7,8",
+      "9,3"
+     ],
+     [
+      "2018",
+      "7,7",
+      "9,3"
+     ],
+     [
+      "2019",
+      "7,5",
+      "8,8"
+     ],
+     [
+      "2020",
+      "7,5",
+      "8,6"
+     ],
+     [
+      "2021",
+      "7,4",
+      "8,3"
+     ],
+     [
+      "2022",
+      "7,1",
+      "8,0"
+     ],
+     [
+      "2023",
+      "7,0",
+      "7,8"
+     ]
+    ]
+   },
+   "method": "Valori pubblicati da ISTAT per donne e uomini; distanza = differenza assoluta nello stesso periodo.",
+   "period": "2023"
+  }
+ ]
+}

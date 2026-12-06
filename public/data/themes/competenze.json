@@ -1,0 +1,509 @@
+{
+ "id": "competenze",
+ "title": "Competenze a scuola",
+ "category": "Benessere",
+ "cards": [
+  {
+   "id": "competenze-territorio",
+   "theme": "competenze",
+   "themeTitle": "Competenze a scuola",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_2",
+    "name": "BES dei territori - Istruzione e formazione",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 1.8452380952380951,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Sicilia rispetto a Umbria",
+   "title": "In Sicilia la quota di studenti con competenze numeriche non adeguate è 1,8 volte quella in Umbria",
+   "reading": "La quota di studenti di terza media con competenza numerica non adeguata, 2025: massimo in Sicilia (62,0%), minimo in Umbria (33,6%). Il dato nazionale è 44,3%: 9 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 41.4,
+     "aosta-valley": 36.4,
+     "liguria": 45.1,
+     "lombardy": 35.9,
+     "veneto": 34.5,
+     "friuli-venezia-giulia": 36.1,
+     "emilia-romagna": 39.0,
+     "trentino-south-tyrol": 40.7,
+     "tuscany": 39.0,
+     "umbria": 33.6,
+     "marche": 35.5,
+     "lazio": 44.9,
+     "abruzzo": 41.2,
+     "molise": 45.3,
+     "campania": 56.8,
+     "apulia": 47.7,
+     "basilicata": 47.8,
+     "calabria": 59.5,
+     "sicily": 62.0,
+     "sardinia": 57.9
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "legend": "La quota di studenti di terza media con competenza numerica non adeguata",
+    "callouts": [
+     "sicily",
+     "umbria"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per la quota di studenti di terza media con competenza numerica non adeguata (2025): massimo Sicilia 62,0%, minimo Umbria 33,6%.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Sicilia",
+      "62,0%"
+     ],
+     [
+      "Calabria",
+      "59,5%"
+     ],
+     [
+      "Sardegna",
+      "57,9%"
+     ],
+     [
+      "Campania",
+      "56,8%"
+     ],
+     [
+      "Basilicata",
+      "47,8%"
+     ],
+     [
+      "Puglia",
+      "47,7%"
+     ],
+     [
+      "Molise",
+      "45,3%"
+     ],
+     [
+      "Liguria",
+      "45,1%"
+     ],
+     [
+      "Lazio",
+      "44,9%"
+     ],
+     [
+      "Piemonte",
+      "41,4%"
+     ],
+     [
+      "Abruzzo",
+      "41,2%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "40,7%"
+     ],
+     [
+      "Emilia-Romagna",
+      "39,0%"
+     ],
+     [
+      "Toscana",
+      "39,0%"
+     ],
+     [
+      "Valle d'Aosta",
+      "36,4%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "36,1%"
+     ],
+     [
+      "Lombardia",
+      "35,9%"
+     ],
+     [
+      "Marche",
+      "35,5%"
+     ],
+     [
+      "Veneto",
+      "34,5%"
+     ],
+     [
+      "Umbria",
+      "33,6%"
+     ],
+     [
+      "Italia",
+      "44,3%"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "La quota di studenti di terza media con competenza numerica non adeguata",
+    "period": "2025",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "values": {
+     "piedmont": 41.4,
+     "aosta-valley": 36.4,
+     "liguria": 45.1,
+     "lombardy": 35.9,
+     "veneto": 34.5,
+     "friuli-venezia-giulia": 36.1,
+     "emilia-romagna": 39.0,
+     "trentino-south-tyrol": 40.7,
+     "tuscany": 39.0,
+     "umbria": 33.6,
+     "marche": 35.5,
+     "lazio": 44.9,
+     "abruzzo": 41.2,
+     "molise": 45.3,
+     "campania": 56.8,
+     "apulia": 47.7,
+     "basilicata": 47.8,
+     "calabria": 59.5,
+     "sicily": 62.0,
+     "sardinia": 57.9
+    },
+    "italia": 44.3
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2025"
+  },
+  {
+   "id": "competenze-tempo",
+   "theme": "competenze",
+   "themeTitle": "Competenze a scuola",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_2",
+    "name": "BES dei territori - Istruzione e formazione",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 44.3,
+   "valueFmt": {
+    "d": 1,
+    "u": "%"
+   },
+   "valueNote": "2025",
+   "title": "La quota di studenti con competenze numeriche non adeguate: così alta non si vedeva dal 2021",
+   "reading": "La quota di studenti di terza media con competenza numerica non adeguata, 2025: 44,3%. L'ultima volta a questo livello o più su: 2021. Un anno prima era 44,0% (2024).",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2018",
+     "2019",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "series": [
+     {
+      "name": "La quota di studenti di terza media con competenza numerica non adeguata",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        39.3
+       ],
+       [
+        1,
+        39.6
+       ],
+       [
+        2,
+        44.5
+       ],
+       [
+        3,
+        43.6
+       ],
+       [
+        4,
+        44.2
+       ],
+       [
+        5,
+        44.0
+       ],
+       [
+        6,
+        44.3
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 2,
+      "v": 44.5,
+      "label": "max 2021"
+     },
+     {
+      "i": 0,
+      "v": 39.3,
+      "label": "min 2018"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la quota di studenti di terza media con competenza numerica non adeguata dal 2018 al 2025. Ultimo valore 44,3%; massimo 44,5% (2021), minimo 39,3% (2018).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La quota di studenti di terza media con competenza numerica non adeguata"
+    ],
+    "rows": [
+     [
+      "2018",
+      "39,3%"
+     ],
+     [
+      "2019",
+      "39,6%"
+     ],
+     [
+      "2021",
+      "44,5%"
+     ],
+     [
+      "2022",
+      "43,6%"
+     ],
+     [
+      "2023",
+      "44,2%"
+     ],
+     [
+      "2024",
+      "44,0%"
+     ],
+     [
+      "2025",
+      "44,3%"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2025"
+  },
+  {
+   "id": "competenze-persone",
+   "theme": "competenze",
+   "themeTitle": "Competenze a scuola",
+   "perspective": "persone",
+   "perspectiveLabel": "Fra le persone",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_2",
+    "name": "BES dei territori - Istruzione e formazione",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 5.899999999999999,
+   "valueFmt": {
+    "d": 1,
+    "u": " punti"
+   },
+   "valueNote": "di distanza fra donne e uomini",
+   "title": "Donne 47,3%, uomini 41,4%: divario cresciuto del 69% dal 2018",
+   "reading": "La quota di studenti di terza media con competenza numerica non adeguata nel 2025: donne 47,3%, uomini 41,4%. Distanza attuale 5,9 punti (donne sopra); nel 2018 era 3,5 punti.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2018",
+     "2019",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "series": [
+     {
+      "name": "Donne",
+      "c": 1,
+      "pts": [
+       [
+        0,
+        41.1
+       ],
+       [
+        1,
+        40.8
+       ],
+       [
+        2,
+        46.2
+       ],
+       [
+        3,
+        45.8
+       ],
+       [
+        4,
+        46.9
+       ],
+       [
+        5,
+        47.0
+       ],
+       [
+        6,
+        47.3
+       ]
+      ]
+     },
+     {
+      "name": "Uomini",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        37.6
+       ],
+       [
+        1,
+        38.4
+       ],
+       [
+        2,
+        42.9
+       ],
+       [
+        3,
+        41.6
+       ],
+       [
+        4,
+        41.5
+       ],
+       [
+        5,
+        41.2
+       ],
+       [
+        6,
+        41.4
+       ]
+      ]
+     }
+    ]
+   },
+   "alt": "Due linee: la quota di studenti di terza media con competenza numerica non adeguata per donne e uomini dal 2018 al 2025.",
+   "table": {
+    "head": [
+     "Periodo",
+     "Donne",
+     "Uomini"
+    ],
+    "rows": [
+     [
+      "2018",
+      "41,1%",
+      "37,6%"
+     ],
+     [
+      "2019",
+      "40,8%",
+      "38,4%"
+     ],
+     [
+      "2021",
+      "46,2%",
+      "42,9%"
+     ],
+     [
+      "2022",
+      "45,8%",
+      "41,6%"
+     ],
+     [
+      "2023",
+      "46,9%",
+      "41,5%"
+     ],
+     [
+      "2024",
+      "47,0%",
+      "41,2%"
+     ],
+     [
+      "2025",
+      "47,3%",
+      "41,4%"
+     ]
+    ]
+   },
+   "method": "Valori pubblicati da ISTAT per donne e uomini; distanza = differenza assoluta nello stesso periodo.",
+   "period": "2025"
+  }
+ ]
+}

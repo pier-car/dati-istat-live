@@ -1,0 +1,563 @@
+{
+ "id": "diplomati",
+ "title": "Diplomati",
+ "category": "Benessere",
+ "cards": [
+  {
+   "id": "diplomati-territorio",
+   "theme": "diplomati",
+   "themeTitle": "Diplomati",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_2",
+    "name": "BES dei territori - Istruzione e formazione",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 19.4,
+   "valueFmt": {
+    "d": 1,
+    "u": " punti"
+   },
+   "valueNote": "fra Umbria e Sicilia",
+   "title": "76,0% in Umbria, 56,6% in Sicilia: 19,4 punti di distanza",
+   "reading": "La quota di persone con almeno il diploma (25-64 anni), 2025: massimo in Umbria (76,0%), minimo in Sicilia (56,6%). Il dato nazionale è 67,0%: 13 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 68.8,
+     "aosta-valley": 63.6,
+     "liguria": 70.1,
+     "lombardy": 69.8,
+     "veneto": 69.2,
+     "friuli-venezia-giulia": 74.7,
+     "emilia-romagna": 71.3,
+     "trentino-south-tyrol": 74.6,
+     "tuscany": 69.0,
+     "umbria": 76.0,
+     "marche": 71.3,
+     "lazio": 74.6,
+     "abruzzo": 72.0,
+     "molise": 69.4,
+     "campania": 58.8,
+     "apulia": 57.4,
+     "basilicata": 66.7,
+     "calabria": 61.0,
+     "sicily": 56.6,
+     "sardinia": 57.2
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "legend": "La quota di persone con almeno il diploma (25-64 anni)",
+    "callouts": [
+     "umbria",
+     "sicily"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per la quota di persone con almeno il diploma (25-64 anni) (2025): massimo Umbria 76,0%, minimo Sicilia 56,6%.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Umbria",
+      "76,0%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "74,7%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "74,6%"
+     ],
+     [
+      "Lazio",
+      "74,6%"
+     ],
+     [
+      "Abruzzo",
+      "72,0%"
+     ],
+     [
+      "Emilia-Romagna",
+      "71,3%"
+     ],
+     [
+      "Marche",
+      "71,3%"
+     ],
+     [
+      "Liguria",
+      "70,1%"
+     ],
+     [
+      "Lombardia",
+      "69,8%"
+     ],
+     [
+      "Molise",
+      "69,4%"
+     ],
+     [
+      "Veneto",
+      "69,2%"
+     ],
+     [
+      "Toscana",
+      "69,0%"
+     ],
+     [
+      "Piemonte",
+      "68,8%"
+     ],
+     [
+      "Basilicata",
+      "66,7%"
+     ],
+     [
+      "Valle d'Aosta",
+      "63,6%"
+     ],
+     [
+      "Calabria",
+      "61,0%"
+     ],
+     [
+      "Campania",
+      "58,8%"
+     ],
+     [
+      "Puglia",
+      "57,4%"
+     ],
+     [
+      "Sardegna",
+      "57,2%"
+     ],
+     [
+      "Sicilia",
+      "56,6%"
+     ],
+     [
+      "Italia",
+      "67,0%"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "La quota di persone con almeno il diploma (25-64 anni)",
+    "period": "2025",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "values": {
+     "piedmont": 68.8,
+     "aosta-valley": 63.6,
+     "liguria": 70.1,
+     "lombardy": 69.8,
+     "veneto": 69.2,
+     "friuli-venezia-giulia": 74.7,
+     "emilia-romagna": 71.3,
+     "trentino-south-tyrol": 74.6,
+     "tuscany": 69.0,
+     "umbria": 76.0,
+     "marche": 71.3,
+     "lazio": 74.6,
+     "abruzzo": 72.0,
+     "molise": 69.4,
+     "campania": 58.8,
+     "apulia": 57.4,
+     "basilicata": 66.7,
+     "calabria": 61.0,
+     "sicily": 56.6,
+     "sardinia": 57.2
+    },
+    "italia": 67.0
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2025"
+  },
+  {
+   "id": "diplomati-tempo",
+   "theme": "diplomati",
+   "themeTitle": "Diplomati",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_2",
+    "name": "BES dei territori - Istruzione e formazione",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 67.0,
+   "valueFmt": {
+    "d": 1,
+    "u": "%"
+   },
+   "valueNote": "2025",
+   "title": "La quota di diplomati al massimo dal 2018: 67,0% nel 2025",
+   "reading": "La quota di persone con almeno il diploma (25-64 anni) vale 67,0% (2025): il valore più alto dal 2018, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "series": [
+     {
+      "name": "La quota di persone con almeno il diploma (25-64 anni)",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        61.8
+       ],
+       [
+        1,
+        62.3
+       ],
+       [
+        2,
+        62.6
+       ],
+       [
+        3,
+        62.7
+       ],
+       [
+        4,
+        63.0
+       ],
+       [
+        5,
+        65.5
+       ],
+       [
+        6,
+        66.7
+       ],
+       [
+        7,
+        67.0
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 0,
+      "v": 61.8,
+      "label": "min 2018"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la quota di persone con almeno il diploma (25-64 anni) dal 2018 al 2025. Ultimo valore 67,0%; massimo 67,0% (2025), minimo 61,8% (2018).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La quota di persone con almeno il diploma (25-64 anni)"
+    ],
+    "rows": [
+     [
+      "2018",
+      "61,8%"
+     ],
+     [
+      "2019",
+      "62,3%"
+     ],
+     [
+      "2020",
+      "62,6%"
+     ],
+     [
+      "2021",
+      "62,7%"
+     ],
+     [
+      "2022",
+      "63,0%"
+     ],
+     [
+      "2023",
+      "65,5%"
+     ],
+     [
+      "2024",
+      "66,7%"
+     ],
+     [
+      "2025",
+      "67,0%"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2025"
+  },
+  {
+   "id": "diplomati-disuguaglianza",
+   "theme": "diplomati",
+   "themeTitle": "Diplomati",
+   "perspective": "disuguaglianza",
+   "perspectiveLabel": "Disuguaglianze",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_2",
+    "name": "BES dei territori - Istruzione e formazione",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 20.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 20"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "Dal 2020 la quota di diplomati è salita in tutte le 20 regioni",
+   "reading": "Fra 2020 e 2025 la variazione più ampia è in Molise (+6,6 punti), la più contenuta in Liguria (+0,7 punti).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2020",
+    "bLabel": "2025",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "items": [
+     {
+      "label": "Molise",
+      "a": 62.8,
+      "b": 69.4
+     },
+     {
+      "label": "Calabria",
+      "a": 54.5,
+      "b": 61.0
+     },
+     {
+      "label": "Marche",
+      "a": 65.2,
+      "b": 71.3
+     },
+     {
+      "label": "Puglia",
+      "a": 51.4,
+      "b": 57.4
+     },
+     {
+      "label": "Campania",
+      "a": 53.4,
+      "b": 58.8
+     },
+     {
+      "label": "Piemonte",
+      "a": 63.8,
+      "b": 68.8
+     },
+     {
+      "label": "Lazio",
+      "a": 71.1,
+      "b": 74.6
+     },
+     {
+      "label": "Basilicata",
+      "a": 63.3,
+      "b": 66.7
+     },
+     {
+      "label": "Sardegna",
+      "a": 54.1,
+      "b": 57.2
+     },
+     {
+      "label": "Valle d'Aosta",
+      "a": 61.2,
+      "b": 63.6
+     },
+     {
+      "label": "Emilia-Romagna",
+      "a": 68.9,
+      "b": 71.3
+     },
+     {
+      "label": "Liguria",
+      "a": 69.4,
+      "b": 70.1
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: la quota di persone con almeno il diploma (25-64 anni) per regione nel 2020 e nel 2025.",
+   "table": {
+    "head": [
+     "Regione",
+     "2020",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Molise",
+      "62,8%",
+      "69,4%"
+     ],
+     [
+      "Calabria",
+      "54,5%",
+      "61,0%"
+     ],
+     [
+      "Marche",
+      "65,2%",
+      "71,3%"
+     ],
+     [
+      "Puglia",
+      "51,4%",
+      "57,4%"
+     ],
+     [
+      "Campania",
+      "53,4%",
+      "58,8%"
+     ],
+     [
+      "Piemonte",
+      "63,8%",
+      "68,8%"
+     ],
+     [
+      "Lombardia",
+      "65,0%",
+      "69,8%"
+     ],
+     [
+      "Umbria",
+      "71,2%",
+      "76,0%"
+     ],
+     [
+      "Sicilia",
+      "52,1%",
+      "56,6%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "70,3%",
+      "74,6%"
+     ],
+     [
+      "Toscana",
+      "64,8%",
+      "69,0%"
+     ],
+     [
+      "Abruzzo",
+      "67,9%",
+      "72,0%"
+     ],
+     [
+      "Veneto",
+      "65,7%",
+      "69,2%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "71,2%",
+      "74,7%"
+     ],
+     [
+      "Lazio",
+      "71,1%",
+      "74,6%"
+     ],
+     [
+      "Basilicata",
+      "63,3%",
+      "66,7%"
+     ],
+     [
+      "Sardegna",
+      "54,1%",
+      "57,2%"
+     ],
+     [
+      "Valle d'Aosta",
+      "61,2%",
+      "63,6%"
+     ],
+     [
+      "Emilia-Romagna",
+      "68,9%",
+      "71,3%"
+     ],
+     [
+      "Liguria",
+      "69,4%",
+      "70,1%"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2020 e 2025. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2025"
+  }
+ ]
+}
