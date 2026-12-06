@@ -671,7 +671,7 @@
  "time_dimension": "TIME_PERIOD",
  "availability": {
   "_meta": {
-   "fetched_at": "2026-12-04T11:16:50Z",
+   "fetched_at": "2026-12-06T05:47:07Z",
    "url": "https://esploradati.istat.it/SDMXWS/rest/availableconstraint/150_872/.IT...../all?mode=available",
    "version": null,
    "method": "availableconstraint"
