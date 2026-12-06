@@ -1,0 +1,638 @@
+{
+ "id": "posti-letto",
+ "title": "Posti letto in ospedale",
+ "category": "Società",
+ "cards": [
+  {
+   "id": "posti-letto-territorio",
+   "theme": "posti-letto",
+   "themeTitle": "Posti letto in ospedale",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_12",
+    "name": "BES dei territori - Qualità dei servizi",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "old",
+    "last_period": "2023",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 100.000 abitanti"
+   },
+   "value": 10.100000000000001,
+   "valueFmt": {
+    "d": 1
+   },
+   "valueNote": "fra Emilia-Romagna e Campania",
+   "title": "38,1 in Emilia-Romagna, 28,0 in Campania: 10,1 di distanza",
+   "reading": "I posti letto negli ospedali, 2023: massimo in Emilia-Romagna (38,1), minimo in Campania (28,0). Il dato nazionale è 32,9: 11 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 35.8,
+     "aosta-valley": 36.2,
+     "liguria": 36.5,
+     "lombardy": 33.6,
+     "veneto": 32.5,
+     "friuli-venezia-giulia": 31.5,
+     "emilia-romagna": 38.1,
+     "trentino-south-tyrol": 36.1,
+     "tuscany": 30.9,
+     "umbria": 33.6,
+     "marche": 32.6,
+     "lazio": 34.8,
+     "abruzzo": 32.7,
+     "molise": 35.5,
+     "campania": 28.0,
+     "apulia": 29.9,
+     "basilicata": 34.8,
+     "calabria": 28.2,
+     "sicily": 31.2,
+     "sardinia": 33.2
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1
+    },
+    "legend": "I posti letto negli ospedali",
+    "callouts": [
+     "emilia-romagna",
+     "campania"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per i posti letto negli ospedali (2023): massimo Emilia-Romagna 38,1, minimo Campania 28,0.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Emilia-Romagna",
+      "38,1"
+     ],
+     [
+      "Liguria",
+      "36,5"
+     ],
+     [
+      "Valle d'Aosta",
+      "36,2"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "36,1"
+     ],
+     [
+      "Piemonte",
+      "35,8"
+     ],
+     [
+      "Molise",
+      "35,5"
+     ],
+     [
+      "Lazio",
+      "34,8"
+     ],
+     [
+      "Basilicata",
+      "34,8"
+     ],
+     [
+      "Lombardia",
+      "33,6"
+     ],
+     [
+      "Umbria",
+      "33,6"
+     ],
+     [
+      "Sardegna",
+      "33,2"
+     ],
+     [
+      "Abruzzo",
+      "32,7"
+     ],
+     [
+      "Marche",
+      "32,6"
+     ],
+     [
+      "Veneto",
+      "32,5"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "31,5"
+     ],
+     [
+      "Sicilia",
+      "31,2"
+     ],
+     [
+      "Toscana",
+      "30,9"
+     ],
+     [
+      "Puglia",
+      "29,9"
+     ],
+     [
+      "Calabria",
+      "28,2"
+     ],
+     [
+      "Campania",
+      "28,0"
+     ],
+     [
+      "Italia",
+      "32,9"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "I posti letto negli ospedali",
+    "period": "2023",
+    "fmt": {
+     "d": 1
+    },
+    "values": {
+     "piedmont": 35.8,
+     "aosta-valley": 36.2,
+     "liguria": 36.5,
+     "lombardy": 33.6,
+     "veneto": 32.5,
+     "friuli-venezia-giulia": 31.5,
+     "emilia-romagna": 38.1,
+     "trentino-south-tyrol": 36.1,
+     "tuscany": 30.9,
+     "umbria": 33.6,
+     "marche": 32.6,
+     "lazio": 34.8,
+     "abruzzo": 32.7,
+     "molise": 35.5,
+     "campania": 28.0,
+     "apulia": 29.9,
+     "basilicata": 34.8,
+     "calabria": 28.2,
+     "sicily": 31.2,
+     "sardinia": 33.2
+    },
+    "italia": 32.9
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2023"
+  },
+  {
+   "id": "posti-letto-tempo",
+   "theme": "posti-letto",
+   "themeTitle": "Posti letto in ospedale",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_12",
+    "name": "BES dei territori - Qualità dei servizi",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "old",
+    "last_period": "2023",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 100.000 abitanti"
+   },
+   "value": 32.9,
+   "valueFmt": {
+    "d": 1
+   },
+   "valueNote": "2023",
+   "title": "I posti letto negli ospedali al minimo dal 2007: 32,9 nel 2023",
+   "reading": "I posti letto negli ospedali scende a 32,9 (2023): il valore più basso dal 2007, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023"
+    ],
+    "fmt": {
+     "d": 1
+    },
+    "series": [
+     {
+      "name": "I posti letto negli ospedali",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        42.7
+       ],
+       [
+        1,
+        41.5
+       ],
+       [
+        2,
+        40.4
+       ],
+       [
+        3,
+        39.7
+       ],
+       [
+        4,
+        38.7
+       ],
+       [
+        5,
+        37.6
+       ],
+       [
+        6,
+        36.3
+       ],
+       [
+        7,
+        35.1
+       ],
+       [
+        8,
+        35.2
+       ],
+       [
+        9,
+        34.7
+       ],
+       [
+        10,
+        34.6
+       ],
+       [
+        11,
+        34.2
+       ],
+       [
+        12,
+        34.4
+       ],
+       [
+        13,
+        34.3
+       ],
+       [
+        14,
+        33.7
+       ],
+       [
+        15,
+        33.3
+       ],
+       [
+        16,
+        32.9
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 0,
+      "v": 42.7,
+      "label": "max 2007"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: i posti letto negli ospedali dal 2007 al 2023. Ultimo valore 32,9; massimo 42,7 (2007), minimo 32,9 (2023).",
+   "table": {
+    "head": [
+     "Periodo",
+     "I posti letto negli ospedali"
+    ],
+    "rows": [
+     [
+      "2007",
+      "42,7"
+     ],
+     [
+      "2008",
+      "41,5"
+     ],
+     [
+      "2009",
+      "40,4"
+     ],
+     [
+      "2010",
+      "39,7"
+     ],
+     [
+      "2011",
+      "38,7"
+     ],
+     [
+      "2012",
+      "37,6"
+     ],
+     [
+      "2013",
+      "36,3"
+     ],
+     [
+      "2014",
+      "35,1"
+     ],
+     [
+      "2015",
+      "35,2"
+     ],
+     [
+      "2016",
+      "34,7"
+     ],
+     [
+      "2017",
+      "34,6"
+     ],
+     [
+      "2018",
+      "34,2"
+     ],
+     [
+      "2019",
+      "34,4"
+     ],
+     [
+      "2020",
+      "34,3"
+     ],
+     [
+      "2021",
+      "33,7"
+     ],
+     [
+      "2022",
+      "33,3"
+     ],
+     [
+      "2023",
+      "32,9"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2023"
+  },
+  {
+   "id": "posti-letto-disuguaglianza",
+   "theme": "posti-letto",
+   "themeTitle": "Posti letto in ospedale",
+   "perspective": "disuguaglianza",
+   "perspectiveLabel": "Disuguaglianze",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_12",
+    "name": "BES dei territori - Qualità dei servizi",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "old",
+    "last_period": "2023",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 100.000 abitanti"
+   },
+   "value": 3.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 20"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "Dal 2018 i posti letto negli ospedali è sceso in 17 regioni su 20",
+   "reading": "Fra 2018 e 2023 l'aumento maggiore è in Basilicata (+1,7), il calo più forte in Sardegna (−10,1).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2018",
+    "bLabel": "2023",
+    "fmt": {
+     "d": 1
+    },
+    "items": [
+     {
+      "label": "Basilicata",
+      "a": 33.1,
+      "b": 34.8
+     },
+     {
+      "label": "Molise",
+      "a": 34.3,
+      "b": 35.5
+     },
+     {
+      "label": "Sicilia",
+      "a": 30.6,
+      "b": 31.2
+     },
+     {
+      "label": "Lazio",
+      "a": 34.9,
+      "b": 34.8
+     },
+     {
+      "label": "Abruzzo",
+      "a": 32.9,
+      "b": 32.7
+     },
+     {
+      "label": "Liguria",
+      "a": 36.9,
+      "b": 36.5
+     },
+     {
+      "label": "Calabria",
+      "a": 30.0,
+      "b": 28.2
+     },
+     {
+      "label": "Lombardia",
+      "a": 35.6,
+      "b": 33.6
+     },
+     {
+      "label": "Campania",
+      "a": 30.4,
+      "b": 28.0
+     },
+     {
+      "label": "Trentino-Alto Adige",
+      "a": 39.3,
+      "b": 36.1
+     },
+     {
+      "label": "Friuli-Venezia Giulia",
+      "a": 38.1,
+      "b": 31.5
+     },
+     {
+      "label": "Sardegna",
+      "a": 43.3,
+      "b": 33.2
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: i posti letto negli ospedali per regione nel 2018 e nel 2023.",
+   "table": {
+    "head": [
+     "Regione",
+     "2018",
+     "2023"
+    ],
+    "rows": [
+     [
+      "Basilicata",
+      "33,1",
+      "34,8"
+     ],
+     [
+      "Molise",
+      "34,3",
+      "35,5"
+     ],
+     [
+      "Sicilia",
+      "30,6",
+      "31,2"
+     ],
+     [
+      "Lazio",
+      "34,9",
+      "34,8"
+     ],
+     [
+      "Abruzzo",
+      "32,9",
+      "32,7"
+     ],
+     [
+      "Liguria",
+      "36,9",
+      "36,5"
+     ],
+     [
+      "Toscana",
+      "31,5",
+      "30,9"
+     ],
+     [
+      "Marche",
+      "33,2",
+      "32,6"
+     ],
+     [
+      "Umbria",
+      "34,3",
+      "33,6"
+     ],
+     [
+      "Puglia",
+      "30,6",
+      "29,9"
+     ],
+     [
+      "Piemonte",
+      "36,9",
+      "35,8"
+     ],
+     [
+      "Veneto",
+      "33,9",
+      "32,5"
+     ],
+     [
+      "Valle d'Aosta",
+      "37,7",
+      "36,2"
+     ],
+     [
+      "Emilia-Romagna",
+      "39,6",
+      "38,1"
+     ],
+     [
+      "Calabria",
+      "30,0",
+      "28,2"
+     ],
+     [
+      "Lombardia",
+      "35,6",
+      "33,6"
+     ],
+     [
+      "Campania",
+      "30,4",
+      "28,0"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "39,3",
+      "36,1"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "38,1",
+      "31,5"
+     ],
+     [
+      "Sardegna",
+      "43,3",
+      "33,2"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2018 e 2023. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2023"
+  }
+ ]
+}

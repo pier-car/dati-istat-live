@@ -1,0 +1,481 @@
+{
+ "id": "mobilita-laureati",
+ "title": "Mobilità dei laureati",
+ "category": "Società",
+ "cards": [
+  {
+   "id": "mobilita-laureati-territorio",
+   "theme": "mobilita-laureati",
+   "themeTitle": "Mobilità dei laureati",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_11",
+    "name": "BES dei territori - Innovazione, ricerca e creatività",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_11,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 1.000 laureati residenti"
+   },
+   "value": 54.7,
+   "valueFmt": {
+    "d": 1,
+    "sign": true
+   },
+   "valueNote": "fra Emilia-Romagna e Molise",
+   "title": "10,7 in Emilia-Romagna, −44,0 in Molise: 54,7 di distanza",
+   "reading": "La mobilità dei laureati italiani (25-39 anni), 2024: massimo in Emilia-Romagna (10,7), minimo in Molise (−44,0). Il dato nazionale è −8,4: 10 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 3.2,
+     "aosta-valley": -7.1,
+     "liguria": -3.9,
+     "lombardy": 4.9,
+     "veneto": -6.9,
+     "friuli-venezia-giulia": -6.3,
+     "emilia-romagna": 10.7,
+     "trentino-south-tyrol": -6.4,
+     "tuscany": -1.1,
+     "umbria": -12.2,
+     "marche": -15.9,
+     "lazio": 2.6,
+     "abruzzo": -18.5,
+     "molise": -44.0,
+     "campania": -26.7,
+     "apulia": -30.6,
+     "basilicata": -42.8,
+     "calabria": -38.0,
+     "sicily": -29.2,
+     "sardinia": -19.2
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1,
+     "sign": true
+    },
+    "legend": "La mobilità dei laureati italiani (25-39 anni)",
+    "callouts": [
+     "emilia-romagna",
+     "molise"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per la mobilità dei laureati italiani (25-39 anni) (2024): massimo Emilia-Romagna 10,7, minimo Molise −44,0.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Emilia-Romagna",
+      "10,7"
+     ],
+     [
+      "Lombardia",
+      "4,9"
+     ],
+     [
+      "Piemonte",
+      "3,2"
+     ],
+     [
+      "Lazio",
+      "2,6"
+     ],
+     [
+      "Toscana",
+      "−1,1"
+     ],
+     [
+      "Liguria",
+      "−3,9"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "−6,3"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "−6,4"
+     ],
+     [
+      "Veneto",
+      "−6,9"
+     ],
+     [
+      "Valle d'Aosta",
+      "−7,1"
+     ],
+     [
+      "Umbria",
+      "−12,2"
+     ],
+     [
+      "Marche",
+      "−15,9"
+     ],
+     [
+      "Abruzzo",
+      "−18,5"
+     ],
+     [
+      "Sardegna",
+      "−19,2"
+     ],
+     [
+      "Campania",
+      "−26,7"
+     ],
+     [
+      "Sicilia",
+      "−29,2"
+     ],
+     [
+      "Puglia",
+      "−30,6"
+     ],
+     [
+      "Calabria",
+      "−38,0"
+     ],
+     [
+      "Basilicata",
+      "−42,8"
+     ],
+     [
+      "Molise",
+      "−44,0"
+     ],
+     [
+      "Italia",
+      "−8,4"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "La mobilità dei laureati italiani (25-39 anni)",
+    "period": "2024",
+    "fmt": {
+     "d": 1,
+     "sign": true
+    },
+    "values": {
+     "piedmont": 3.2,
+     "aosta-valley": -7.1,
+     "liguria": -3.9,
+     "lombardy": 4.9,
+     "veneto": -6.9,
+     "friuli-venezia-giulia": -6.3,
+     "emilia-romagna": 10.7,
+     "trentino-south-tyrol": -6.4,
+     "tuscany": -1.1,
+     "umbria": -12.2,
+     "marche": -15.9,
+     "lazio": 2.6,
+     "abruzzo": -18.5,
+     "molise": -44.0,
+     "campania": -26.7,
+     "apulia": -30.6,
+     "basilicata": -42.8,
+     "calabria": -38.0,
+     "sicily": -29.2,
+     "sardinia": -19.2
+    },
+    "italia": -8.4
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2024"
+  },
+  {
+   "id": "mobilita-laureati-tempo",
+   "theme": "mobilita-laureati",
+   "themeTitle": "Mobilità dei laureati",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_11",
+    "name": "BES dei territori - Innovazione, ricerca e creatività",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_11,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 1.000 laureati residenti"
+   },
+   "value": -8.4,
+   "valueFmt": {
+    "d": 1,
+    "sign": true
+   },
+   "valueNote": "2024",
+   "title": "La mobilità dei laureati al minimo dal 2019: −8,4 nel 2024",
+   "reading": "La mobilità dei laureati italiani (25-39 anni) scende a −8,4 (2024): il valore più basso dal 2019, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "fmt": {
+     "d": 1,
+     "sign": true
+    },
+    "series": [
+     {
+      "name": "La mobilità dei laureati italiani (25-39 anni)",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        -4.9
+       ],
+       [
+        1,
+        -5.5
+       ],
+       [
+        2,
+        -2.7
+       ],
+       [
+        3,
+        -4.5
+       ],
+       [
+        4,
+        -6.2
+       ],
+       [
+        5,
+        -8.4
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 2,
+      "v": -2.7,
+      "label": "max 2021"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la mobilità dei laureati italiani (25-39 anni) dal 2019 al 2024. Ultimo valore −8,4; massimo −2,7 (2021), minimo −8,4 (2024).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La mobilità dei laureati italiani (25-39 anni)"
+    ],
+    "rows": [
+     [
+      "2019",
+      "−4,9"
+     ],
+     [
+      "2020",
+      "−5,5"
+     ],
+     [
+      "2021",
+      "−2,7"
+     ],
+     [
+      "2022",
+      "−4,5"
+     ],
+     [
+      "2023",
+      "−6,2"
+     ],
+     [
+      "2024",
+      "−8,4"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2024"
+  },
+  {
+   "id": "mobilita-laureati-persone",
+   "theme": "mobilita-laureati",
+   "themeTitle": "Mobilità dei laureati",
+   "perspective": "persone",
+   "perspectiveLabel": "Fra le persone",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_11",
+    "name": "BES dei territori - Innovazione, ricerca e creatività",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_11,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 1.000 laureati residenti"
+   },
+   "value": 2.0,
+   "valueFmt": {
+    "d": 1,
+    "sign": true
+   },
+   "valueNote": "di distanza fra donne e uomini",
+   "title": "Donne −7,6, uomini −9,6: divario quasi invariato dal 2019",
+   "reading": "La mobilità dei laureati italiani (25-39 anni) nel 2024: donne −7,6, uomini −9,6. Distanza attuale 2,0 (donne sopra); nel 2019 era 1,9.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "fmt": {
+     "d": 1,
+     "sign": true
+    },
+    "series": [
+     {
+      "name": "Donne",
+      "c": 1,
+      "pts": [
+       [
+        0,
+        -4.1
+       ],
+       [
+        1,
+        -4.9
+       ],
+       [
+        2,
+        -2.4
+       ],
+       [
+        3,
+        -3.7
+       ],
+       [
+        4,
+        -5.1
+       ],
+       [
+        5,
+        -7.6
+       ]
+      ]
+     },
+     {
+      "name": "Uomini",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        -6.0
+       ],
+       [
+        1,
+        -6.4
+       ],
+       [
+        2,
+        -3.2
+       ],
+       [
+        3,
+        -5.6
+       ],
+       [
+        4,
+        -7.8
+       ],
+       [
+        5,
+        -9.6
+       ]
+      ]
+     }
+    ]
+   },
+   "alt": "Due linee: la mobilità dei laureati italiani (25-39 anni) per donne e uomini dal 2019 al 2024.",
+   "table": {
+    "head": [
+     "Periodo",
+     "Donne",
+     "Uomini"
+    ],
+    "rows": [
+     [
+      "2019",
+      "−4,1",
+      "−6,0"
+     ],
+     [
+      "2020",
+      "−4,9",
+      "−6,4"
+     ],
+     [
+      "2021",
+      "−2,4",
+      "−3,2"
+     ],
+     [
+      "2022",
+      "−3,7",
+      "−5,6"
+     ],
+     [
+      "2023",
+      "−5,1",
+      "−7,8"
+     ],
+     [
+      "2024",
+      "−7,6",
+      "−9,6"
+     ]
+    ]
+   },
+   "method": "Valori pubblicati da ISTAT per donne e uomini; distanza = differenza assoluta nello stesso periodo.",
+   "period": "2024"
+  }
+ ]
+}

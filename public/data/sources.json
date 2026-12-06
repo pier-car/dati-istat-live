@@ -1,8 +1,45 @@
 {
  "generated": "2026-12-06",
- "requests": 16,
+ "requests": 8,
  "istat_unavailable": null,
  "sources": [
+  {
+   "theme": "acqua-dispersa",
+   "title": "Acqua dispersa",
+   "category": "Ambiente",
+   "dataflow": "DF_BES_TERRIT_10",
+   "name": "BES dei territori - Ambiente",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
+   "updated": "2022",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "old",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Valori percentuali",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_10",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Ambiente",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_10/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_10.10AMB003.T.2026",
+     "observations_in_response": 147,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 147,
+     "hash": "f637ff2f80bfe5b4",
+     "fetched_at": "2026-12-06T06:40:15+00:00"
+    }
+   ]
+  },
   {
    "theme": "affluenza",
    "title": "Affluenza alle urne",
@@ -37,6 +74,43 @@
      "rows": 105,
      "hash": "eb4813bc15620b51",
      "fetched_at": "2026-12-06T06:34:26+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "aria",
+   "title": "Polveri sottili",
+   "category": "Ambiente",
+   "dataflow": "DF_BES_TERRIT_10",
+   "name": "BES dei territori - Ambiente",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
+   "updated": "2024",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Microgrammi per m3",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_10",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Ambiente",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_10/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_10.10AMB002P.T.2026",
+     "observations_in_response": 252,
+     "missing_values_dropped": 16,
+     "query": "dati",
+     "rows": 236,
+     "hash": "d2467c48abc7d335",
+     "fetched_at": "2026-12-06T06:40:34+00:00"
     }
    ]
   },
@@ -163,6 +237,43 @@
      "rows": 14,
      "hash": "58acbe9fdd0ec23e",
      "fetched_at": "2026-12-06T06:35:45+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "cure-fuori-regione",
+   "title": "Cure fuori regione",
+   "category": "Società",
+   "dataflow": "DF_BES_TERRIT_12",
+   "name": "BES dei territori - Qualità dei servizi",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
+   "updated": "2024",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Valori percentuali",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_12",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Qualità dei servizi",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_12/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_12.12SER025.T.2026",
+     "observations_in_response": 441,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 441,
+     "hash": "71c2de71a6cb6fdc",
+     "fetched_at": "2026-12-06T06:40:54+00:00"
     }
    ]
   },
@@ -565,6 +676,43 @@
    ]
   },
   {
+   "theme": "internet-veloce",
+   "title": "Internet ultraveloce",
+   "category": "Società",
+   "dataflow": "DF_BES_TERRIT_12",
+   "name": "BES dei territori - Qualità dei servizi",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
+   "updated": "2025",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Valori percentuali",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_12",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Qualità dei servizi",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_12/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_12.12SER020.T.2026",
+     "observations_in_response": 126,
+     "missing_values_dropped": 2,
+     "query": "dati",
+     "rows": 124,
+     "hash": "1779e30179cf9f4f",
+     "fetched_at": "2026-12-06T06:41:14+00:00"
+    }
+   ]
+  },
+  {
    "theme": "istruzione",
    "title": "Laureati",
    "category": "Benessere",
@@ -598,6 +746,43 @@
      "rows": 168,
      "hash": "55ec392adee22fa2",
      "fetched_at": "2026-12-06T05:44:18+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "mobilita-laureati",
+   "title": "Mobilità dei laureati",
+   "category": "Società",
+   "dataflow": "DF_BES_TERRIT_11",
+   "name": "BES dei territori - Innovazione, ricerca e creatività",
+   "frequency": "annuale",
+   "dimensions": "territorio, sesso",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_11,1.0",
+   "updated": "2024",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Per 1.000 laureati residenti",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_11",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Innovazione, ricerca e creatività",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_11/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_11.11RIC025.F+M+T.2026",
+     "observations_in_response": 378,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 378,
+     "hash": "45bb10ad9998996b",
+     "fetched_at": "2026-12-06T06:41:34+00:00"
     }
    ]
   },
@@ -973,6 +1158,43 @@
    ]
   },
   {
+   "theme": "posti-letto",
+   "title": "Posti letto in ospedale",
+   "category": "Società",
+   "dataflow": "DF_BES_TERRIT_12",
+   "name": "BES dei territori - Qualità dei servizi",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
+   "updated": "2023",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "old",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Per 100.000 abitanti",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_12",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Qualità dei servizi",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_12/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_12.12SER003P-N25.T.2026",
+     "observations_in_response": 357,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 357,
+     "hash": "99a301b21126325d",
+     "fetched_at": "2026-12-06T06:41:54+00:00"
+    }
+   ]
+  },
+  {
    "theme": "produzione-industriale",
    "title": "Industria",
    "category": "Economia",
@@ -1006,6 +1228,43 @@
      "rows": 3915,
      "hash": "abbdf30038253b83",
      "fetched_at": "2026-12-06T05:48:57+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "raccolta-differenziata",
+   "title": "Raccolta differenziata",
+   "category": "Ambiente",
+   "dataflow": "DF_BES_TERRIT_10",
+   "name": "BES dei territori - Ambiente",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
+   "updated": "2024",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Valori percentuali",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_10",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Ambiente",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_10/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_10.10AMB017.T.2026",
+     "observations_in_response": 441,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 441,
+     "hash": "a72936323c1983e7",
+     "fetched_at": "2026-12-06T06:42:14+00:00"
     }
    ]
   },
@@ -1080,6 +1339,43 @@
      "rows": 1071,
      "hash": "12ba6f1dfe6949ef",
      "fetched_at": "2026-12-06T06:38:45+00:00"
+    }
+   ]
+  },
+  {
+   "theme": "rinnovabili",
+   "title": "Energia rinnovabile",
+   "category": "Ambiente",
+   "dataflow": "DF_BES_TERRIT_10",
+   "name": "BES dei territori - Ambiente",
+   "frequency": "annuale",
+   "dimensions": "territorio",
+   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
+   "updated": "2024",
+   "fetched": "2026-12-06",
+   "new_data_seen": null,
+   "status": "ok",
+   "error": null,
+   "provisional": false,
+   "estimated": false,
+   "obs_status": [],
+   "unit": "Valori percentuali",
+   "unit_mult": [],
+   "provenance": [
+    {
+     "dataflow": "DF_BES_TERRIT_10",
+     "dataflow_version": "1.0",
+     "agency": "IT1",
+     "name": "Ambiente",
+     "dsd": "BES_TERRIT",
+     "dsd_version": "1.1",
+     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_10/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_10.10AMB016.T.2026",
+     "observations_in_response": 252,
+     "missing_values_dropped": 0,
+     "query": "dati",
+     "rows": 252,
+     "hash": "5d89ff6155e0ab85",
+     "fetched_at": "2026-12-06T06:42:34+00:00"
     }
    ]
   },

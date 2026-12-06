@@ -1,0 +1,540 @@
+{
+ "id": "internet-veloce",
+ "title": "Internet ultraveloce",
+ "category": "Società",
+ "cards": [
+  {
+   "id": "internet-veloce-territorio",
+   "theme": "internet-veloce",
+   "themeTitle": "Internet ultraveloce",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_12",
+    "name": "BES dei territori - Qualità dei servizi",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 1.5204778156996586,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Sicilia rispetto a Valle d'Aosta",
+   "title": "In Sicilia la copertura della rete ultraveloce è 1,5 volte quella in Valle d'Aosta",
+   "reading": "La copertura della rete fissa di accesso ultra veloce a internet, 2025: massimo in Sicilia (89,1%), minimo in Valle d'Aosta (58,6%). Il dato nazionale è 77,6%: 8 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 73.2,
+     "aosta-valley": 58.6,
+     "liguria": 66.4,
+     "lombardy": 79.0,
+     "veneto": 73.2,
+     "friuli-venezia-giulia": 70.7,
+     "emilia-romagna": 77.3,
+     "trentino-south-tyrol": 87.4,
+     "tuscany": 68.3,
+     "umbria": 69.1,
+     "marche": 75.7,
+     "lazio": 83.1,
+     "abruzzo": 80.5,
+     "molise": 85.9,
+     "campania": 80.0,
+     "apulia": 83.8,
+     "basilicata": 77.0,
+     "calabria": 64.6,
+     "sicily": 89.1,
+     "sardinia": 73.9
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "legend": "La copertura della rete fissa di accesso ultra veloce a internet",
+    "callouts": [
+     "sicily",
+     "aosta-valley"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per la copertura della rete fissa di accesso ultra veloce a internet (2025): massimo Sicilia 89,1%, minimo Valle d'Aosta 58,6%.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Sicilia",
+      "89,1%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "87,4%"
+     ],
+     [
+      "Molise",
+      "85,9%"
+     ],
+     [
+      "Puglia",
+      "83,8%"
+     ],
+     [
+      "Lazio",
+      "83,1%"
+     ],
+     [
+      "Abruzzo",
+      "80,5%"
+     ],
+     [
+      "Campania",
+      "80,0%"
+     ],
+     [
+      "Lombardia",
+      "79,0%"
+     ],
+     [
+      "Emilia-Romagna",
+      "77,3%"
+     ],
+     [
+      "Basilicata",
+      "77,0%"
+     ],
+     [
+      "Marche",
+      "75,7%"
+     ],
+     [
+      "Sardegna",
+      "73,9%"
+     ],
+     [
+      "Piemonte",
+      "73,2%"
+     ],
+     [
+      "Veneto",
+      "73,2%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "70,7%"
+     ],
+     [
+      "Umbria",
+      "69,1%"
+     ],
+     [
+      "Toscana",
+      "68,3%"
+     ],
+     [
+      "Liguria",
+      "66,4%"
+     ],
+     [
+      "Calabria",
+      "64,6%"
+     ],
+     [
+      "Valle d'Aosta",
+      "58,6%"
+     ],
+     [
+      "Italia",
+      "77,6%"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "La copertura della rete fissa di accesso ultra veloce a internet",
+    "period": "2025",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "values": {
+     "piedmont": 73.2,
+     "aosta-valley": 58.6,
+     "liguria": 66.4,
+     "lombardy": 79.0,
+     "veneto": 73.2,
+     "friuli-venezia-giulia": 70.7,
+     "emilia-romagna": 77.3,
+     "trentino-south-tyrol": 87.4,
+     "tuscany": 68.3,
+     "umbria": 69.1,
+     "marche": 75.7,
+     "lazio": 83.1,
+     "abruzzo": 80.5,
+     "molise": 85.9,
+     "campania": 80.0,
+     "apulia": 83.8,
+     "basilicata": 77.0,
+     "calabria": 64.6,
+     "sicily": 89.1,
+     "sardinia": 73.9
+    },
+    "italia": 77.6
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2025"
+  },
+  {
+   "id": "internet-veloce-tempo",
+   "theme": "internet-veloce",
+   "themeTitle": "Internet ultraveloce",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_12",
+    "name": "BES dei territori - Qualità dei servizi",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 77.6,
+   "valueFmt": {
+    "d": 1,
+    "u": "%"
+   },
+   "valueNote": "2025",
+   "title": "La copertura della rete ultraveloce al massimo dal 2020: 77,6% nel 2025",
+   "reading": "La copertura della rete fissa di accesso ultra veloce a internet vale 77,6% (2025): il valore più alto dal 2020, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "series": [
+     {
+      "name": "La copertura della rete fissa di accesso ultra veloce a internet",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        33.7
+       ],
+       [
+        1,
+        44.4
+       ],
+       [
+        2,
+        53.7
+       ],
+       [
+        3,
+        59.6
+       ],
+       [
+        4,
+        70.7
+       ],
+       [
+        5,
+        77.6
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 0,
+      "v": 33.7,
+      "label": "min 2020"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la copertura della rete fissa di accesso ultra veloce a internet dal 2020 al 2025. Ultimo valore 77,6%; massimo 77,6% (2025), minimo 33,7% (2020).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La copertura della rete fissa di accesso ultra veloce a internet"
+    ],
+    "rows": [
+     [
+      "2020",
+      "33,7%"
+     ],
+     [
+      "2021",
+      "44,4%"
+     ],
+     [
+      "2022",
+      "53,7%"
+     ],
+     [
+      "2023",
+      "59,6%"
+     ],
+     [
+      "2024",
+      "70,7%"
+     ],
+     [
+      "2025",
+      "77,6%"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2025"
+  },
+  {
+   "id": "internet-veloce-disuguaglianza",
+   "theme": "internet-veloce",
+   "themeTitle": "Internet ultraveloce",
+   "perspective": "disuguaglianza",
+   "perspectiveLabel": "Disuguaglianze",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_12",
+    "name": "BES dei territori - Qualità dei servizi",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2025",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 19.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 19"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "Dal 2020 la copertura della rete ultraveloce è salita in tutte le 19 regioni",
+   "reading": "Fra 2020 e 2025 la variazione più ampia è in Molise (+69,2 punti), la più contenuta in Liguria (+24,6 punti).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2020",
+    "bLabel": "2025",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "items": [
+     {
+      "label": "Molise",
+      "a": 16.7,
+      "b": 85.9
+     },
+     {
+      "label": "Puglia",
+      "a": 21.7,
+      "b": 83.8
+     },
+     {
+      "label": "Marche",
+      "a": 14.6,
+      "b": 75.7
+     },
+     {
+      "label": "Basilicata",
+      "a": 20.8,
+      "b": 77.0
+     },
+     {
+      "label": "Abruzzo",
+      "a": 25.5,
+      "b": 80.5
+     },
+     {
+      "label": "Calabria",
+      "a": 10.5,
+      "b": 64.6
+     },
+     {
+      "label": "Friuli-Venezia Giulia",
+      "a": 33.8,
+      "b": 70.7
+     },
+     {
+      "label": "Umbria",
+      "a": 32.3,
+      "b": 69.1
+     },
+     {
+      "label": "Piemonte",
+      "a": 37.5,
+      "b": 73.2
+     },
+     {
+      "label": "Campania",
+      "a": 45.8,
+      "b": 80.0
+     },
+     {
+      "label": "Lazio",
+      "a": 49.8,
+      "b": 83.1
+     },
+     {
+      "label": "Liguria",
+      "a": 41.8,
+      "b": 66.4
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: la copertura della rete fissa di accesso ultra veloce a internet per regione nel 2020 e nel 2025.",
+   "table": {
+    "head": [
+     "Regione",
+     "2020",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Molise",
+      "16,7%",
+      "85,9%"
+     ],
+     [
+      "Puglia",
+      "21,7%",
+      "83,8%"
+     ],
+     [
+      "Marche",
+      "14,6%",
+      "75,7%"
+     ],
+     [
+      "Basilicata",
+      "20,8%",
+      "77,0%"
+     ],
+     [
+      "Abruzzo",
+      "25,5%",
+      "80,5%"
+     ],
+     [
+      "Calabria",
+      "10,5%",
+      "64,6%"
+     ],
+     [
+      "Sicilia",
+      "36,6%",
+      "89,1%"
+     ],
+     [
+      "Sardegna",
+      "22,7%",
+      "73,9%"
+     ],
+     [
+      "Emilia-Romagna",
+      "26,5%",
+      "77,3%"
+     ],
+     [
+      "Veneto",
+      "26,7%",
+      "73,2%"
+     ],
+     [
+      "Valle d'Aosta",
+      "14,8%",
+      "58,6%"
+     ],
+     [
+      "Lombardia",
+      "37,3%",
+      "79,0%"
+     ],
+     [
+      "Toscana",
+      "27,2%",
+      "68,3%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "33,8%",
+      "70,7%"
+     ],
+     [
+      "Umbria",
+      "32,3%",
+      "69,1%"
+     ],
+     [
+      "Piemonte",
+      "37,5%",
+      "73,2%"
+     ],
+     [
+      "Campania",
+      "45,8%",
+      "80,0%"
+     ],
+     [
+      "Lazio",
+      "49,8%",
+      "83,1%"
+     ],
+     [
+      "Liguria",
+      "41,8%",
+      "66,4%"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2020 e 2025. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2025"
+  }
+ ]
+}
