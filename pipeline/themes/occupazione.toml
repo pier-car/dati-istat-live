@@ -1,5 +1,7 @@
 title = "Occupazione"
 categoria = "Lavoro"
+# temi simili: mai nello stesso giorno né in due giorni di fila (vedi istat/selection.py)
+famiglia = "lavoro"
 dataflow = "150_872"
 name = "Tasso di occupazione - dati mensili"
 frequency = "mensile"

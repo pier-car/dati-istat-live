@@ -334,7 +334,13 @@ def main() -> int:
         u = info.get(t, {}).get("updated")
         return bool(u) and 0 <= (d - date.fromisoformat(u)).days <= 10
 
-    chosen = pick(today, built.keys(), history, fresh)
+    # area = categoria del tema; famiglia = chiave `famiglia` del tema o stesso dataflow principale di un altro tema
+    flows = {cfg["id"]: cfg["dataflow"] for cfg in themes}
+    shared = {f for f in flows.values() if list(flows.values()).count(f) > 1}
+    cats = {cfg["id"]: cfg.get("categoria") for cfg in themes}
+    fams = {cfg["id"]: cfg.get("famiglia") for cfg in themes}
+    chosen = pick(today, built.keys(), history, fresh,
+                  area=lambda t: cats.get(t), family=lambda t: fams.get(t) or (flows.get(t) if flows.get(t) in shared else None))
     notes = []
     stale = [built[t]["title"] for t in chosen if info[t]["status"] == "stale"]
     if stale:
@@ -348,10 +354,24 @@ def main() -> int:
     est = [built[t]["title"] for t in chosen if info[t].get("estimated")]
     if est:
         notes.append("Dati stimati da ISTAT nell'ultimo periodo (OBS_STATUS) per: " + ", ".join(est) + ".")
+    def lead_order(ids: list[str]) -> list[list[dict]]:
+        """Card in apertura (la prima di ogni tema, quella in grande in home): tipi diversi
+        fra i tre temi e, se possibile, diversi da quelli di ieri. Le card restano le stesse."""
+        y = OUT / "archive" / f"{(today - timedelta(days=1)).isoformat()}.json"
+        yday = {t["cards"][0]["perspective"] for t in json.loads(y.read_text(encoding="utf-8"))["themes"]} if y.exists() else set()
+        used: set[str] = set()
+        out = []
+        for t in ids:
+            cards = built[t]["cards"]
+            i = min(range(len(cards)), key=lambda k: (cards[k]["perspective"] in used, cards[k]["perspective"] in yday, k))
+            used.add(cards[i]["perspective"])
+            out.append([cards[i]] + cards[:i] + cards[i + 1:])
+        return out
+
     pkg = {
         "date": today.isoformat(),
         "generated": datetime.now(ROME).isoformat(timespec="seconds"),
-        "themes": [dict(built[t], color=i) for i, t in enumerate(chosen)],
+        "themes": [dict(built[t], color=i, cards=c) for i, (t, c) in enumerate(zip(chosen, lead_order(chosen)))],
         "notes": notes,
     }
     js = json.dumps(pkg, ensure_ascii=False, separators=(",", ":"))

@@ -163,9 +163,13 @@ legge i JSON committati in `public/data/` e pubblica ogni push su `main`.
   trasparenti, tutti testati.
 - **Decomposizione classica invece di STL**: implementabile e verificabile in
   poche righe; dichiarata come stima nostra, non destagionalizzazione ufficiale.
-- **Rotazione dei temi**: con N temi la garanzia "nessuna ripetizione nei 7
-  giorni precedenti" richiede N ≥ 24; con meno temi si sceglie quello a riposo
-  da più tempo (con 12 temi nessuna ripetizione per 3 giorni consecutivi).
+- **Rotazione dei temi** (`pipeline/istat/selection.py`): fra tutte le terne si
+  sceglie quella con la penalità più bassa. Con 16 temi ogni tema torna dopo 4-8
+  giorni; i temi simili (chiave `famiglia` nel tema o stesso dataflow, per esempio
+  i quattro sul lavoro) non escono mai insieme né in due giorni di fila; aree
+  diverse nello stesso giorno quando possibile; le terne non si ripetono a ciclo
+  fisso. La prima card di ogni tema in home cambia tipo (tempo, territorio,
+  persone…) fra i tre temi e rispetto al giorno prima.
 - **Story sempre in tema scuro**: più contrasto e resa migliore su Instagram.
 - **Dati committati nel repo** (`public/data`, `pipeline/store`): l'ultimo dato
   valido sopravvive a qualunque guasto dell'API e l'archivio è versionato.

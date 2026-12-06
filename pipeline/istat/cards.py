@@ -160,7 +160,15 @@ def k_trend(cfg, data, spec, ctx):
         v["periodo_anno_prima"] = fper(prev_p)
         v["delta_anno"] = "invariato" if zero else _n(d, df)
         yoy_txt = f"Un anno prima era {v['anno_prima']} ({v['periodo_anno_prima']})."
-    if rec["last_is_max"]:
+    if mode == "yoy":
+        # la serie è già una variazione: il titolo dice la variazione, i record vanno nella lettura
+        title = spec.get("title_yoy") or f"{_cap(_breve(cfg))}: {v['ultimo']} in un anno ({v['periodo']} rispetto a {fper(prev_p)})"
+        estremo = (f" È la variazione più alta dal {v['periodo_inizio']}." if rec["last_is_max"] else
+                   f" È la variazione più bassa dal {v['periodo_inizio']}." if rec["last_is_min"] else "")
+        reading = (f"Variazione rispetto allo stesso periodo dell'anno prima: {v['ultimo']}.{estremo} Dal {v['periodo_inizio']} "
+                   f"la più alta è stata {v['max']} ({v['periodo_max']}), la più bassa {v['min']} ({v['periodo_min']}).")
+        when = "record" if rec["last_is_max"] else "minimo" if rec["last_is_min"] else "storico"
+    elif rec["last_is_max"]:
         title = spec.get("title_max") or f"{_cap(_breve(cfg))} al massimo dal {first_p[:4]}: {v['ultimo']} {_prep_periodo(last_p)} {v['periodo']}"
         reading = f"{v['Soggetto']} vale {v['ultimo']} ({v['periodo']}): il valore più alto dal {v['periodo_inizio']}, inizio della serie."
         when = "record"
@@ -776,6 +784,9 @@ def build_cards(cfg: dict, data: dict, all_data: dict, source: dict, configs: di
             _check(card)
         except Skip as e:
             print(f"    – card {card['id']} scartata: {e}")
+            continue
+        if card.get("regional") and any(c.get("regional", {}).get("values") == card["regional"]["values"] for c in out):
+            print(f"    – card {card['id']} scartata: stessi dati regionali di una card precedente")
             continue
         out.append(card)
     return out

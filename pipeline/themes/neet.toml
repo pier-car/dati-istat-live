@@ -1,5 +1,7 @@
 title = "Né studio né lavoro"
 categoria = "Lavoro"
+# temi simili: mai nello stesso giorno né in due giorni di fila (vedi istat/selection.py)
+famiglia = "lavoro"
 dataflow = "172_931"
 name = "NEET (giovani non occupati e non in istruzione e formazione)"
 frequency = "annuale"
