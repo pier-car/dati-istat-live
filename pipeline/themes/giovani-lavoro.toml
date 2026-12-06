@@ -1,5 +1,7 @@
 title = "Giovani e lavoro"
 categoria = "Lavoro"
+# temi simili: mai nello stesso giorno né in due giorni di fila (vedi istat/selection.py)
+famiglia = "lavoro"
 dataflow = "151_874"
 name = "Tasso di disoccupazione - dati mensili"
 frequency = "mensile (Italia), annuale (regioni)"
