@@ -1,0 +1,32 @@
+title = "Polveri sottili"
+categoria = "Ambiente"
+dataflow = "DF_BES_TERRIT_10"
+name = "BES dei territori - Ambiente"
+frequency = "annuale"
+dimensions = "territorio"
+soggetto = "la concentrazione media annua di PM2.5"
+breve = "la concentrazione di PM2.5"
+genere = "f"
+freq = "A"
+fmt = { d = 1 }
+
+[queries.dati]
+filters = { FREQ = "A", REF_AREA = "@regioni", DOMAIN = "BES_10", DATA_TYPE = "10AMB002P", SEX = "T" }
+latest = ["EDITION"]
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+filter = { SEX = "T" }
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+filter = { SEX = "T", REF_AREA = "IT" }
+good = "down"
+
+[[cards]]
+kind = "change"
+perspective = "disuguaglianza"
+filter = { SEX = "T" }
+years_back = 5

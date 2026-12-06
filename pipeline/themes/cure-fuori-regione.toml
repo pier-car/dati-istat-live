@@ -1,0 +1,32 @@
+title = "Cure fuori regione"
+categoria = "Società"
+dataflow = "DF_BES_TERRIT_12"
+name = "BES dei territori - Qualità dei servizi"
+frequency = "annuale"
+dimensions = "territorio"
+soggetto = "l'emigrazione ospedaliera in altra regione"
+breve = "l'emigrazione ospedaliera"
+genere = "f"
+freq = "A"
+fmt = { d = 1, u = "%" }
+
+[queries.dati]
+filters = { FREQ = "A", REF_AREA = "@regioni", DOMAIN = "BES_12", DATA_TYPE = "12SER025", SEX = "T" }
+latest = ["EDITION"]
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+filter = { SEX = "T" }
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+filter = { SEX = "T", REF_AREA = "IT" }
+good = "down"
+
+[[cards]]
+kind = "change"
+perspective = "disuguaglianza"
+filter = { SEX = "T" }
+years_back = 5

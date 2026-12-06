@@ -35,7 +35,7 @@ def main() -> int:
                 errs.append(f"card {i}: prospettiva sconosciuta {c.get('perspective')}")
             if c.get("query", next(iter(cfg.get("queries", {"": 0})))) not in cfg.get("queries", {}):
                 errs.append(f"card {i}: query inesistente {c.get('query')}")
-        if cfg.get("categoria") not in ("Lavoro", "Economia", "Popolazione", "Benessere", "Società"):
+        if cfg.get("categoria") not in ("Lavoro", "Economia", "Popolazione", "Benessere", "Società", "Ambiente"):
             errs.append(f"categoria sconosciuta: {cfg.get('categoria')}")
         if cfg.get("genere", "m") not in ("m", "f"):
             errs.append("genere deve essere m o f")

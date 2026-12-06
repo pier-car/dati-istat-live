@@ -43,7 +43,7 @@ export const GET: APIRoute = ({ props }) => {
       const items = indicatorsFor(r.id);
       drawSummaryOG(ctx, th, {
         kicker: "La tua regione", title: `${theRegion(r)} in ${items.length} numeri`, foot, region: r.id,
-        // un indicatore per area (lavoro, economia, popolazione, benessere, società), poi gli altri
+        // un indicatore per area (lavoro, economia, popolazione, benessere, società, ambiente), poi gli altri
         items: [...items.filter((i, k) => items.findIndex((x) => x.category === i.category) === k), ...items].filter((i, k, a) => a.indexOf(i) === k).slice(0, 3).map((i) => ({
           kicker: i.themeTitle, value: fmtNum(i.value, i.fmt), color: col(i.color),
           label: i.comparable && i.italia !== null ? `${i.label} · Italia ${fmtNum(i.italia, i.fmt)}` : i.label,
@@ -56,7 +56,7 @@ export const GET: APIRoute = ({ props }) => {
         title: p.kind === "regioni" ? "Com'è messa la tua regione?" : "L'Italia nei dati ISTAT, ogni giorno",
         foot, map: true,
         items: [
-          { kicker: "Temi", value: String(nThemes), label: "lavoro, economia, popolazione, benessere, società", color: col(1) },
+          { kicker: "Temi", value: String(nThemes), label: "lavoro, economia, popolazione, benessere, società, ambiente", color: col(1) },
           { kicker: "Regioni", value: "20", label: `${regionalBlocks().length} indicatori confrontati con l'Italia`, color: col(2) },
           { kicker: "Ogni mattina", value: "3", label: "numeri del giorno, con grafici e story", color: col(0) },
         ],
