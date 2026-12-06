@@ -1,0 +1,42 @@
+title = "Retribuzioni"
+categoria = "Lavoro"
+dataflow = "DF_BES_TERRIT_4"
+name = "BES dei territori - Benessere economico"
+frequency = "annuale"
+dimensions = "territorio, sesso"
+soggetto = "la retribuzione media annua lorda dei dipendenti del settore privato non agricolo"
+breve = "la retribuzione media"
+genere = "f"
+freq = "A"
+fmt = { d = 0, u = " €" }
+
+[queries.dati]
+filters = { FREQ = "A", REF_AREA = "@regioni", DOMAIN = "BES_04", DATA_TYPE = "04BEC002P", SEX = ["F", "M", "T"] }
+latest = ["EDITION"]
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+filter = { SEX = "T" }
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+filter = { SEX = "T", REF_AREA = "IT" }
+good = "up"
+
+[[cards]]
+kind = "split"
+perspective = "persone"
+filter = { REF_AREA = "IT" }
+split_dim = "SEX"
+a = "F"
+a_label = "Donne"
+b = "M"
+b_label = "Uomini"
+
+[[cards]]
+kind = "change"
+perspective = "disuguaglianza"
+filter = { SEX = "T" }
+years_back = 5

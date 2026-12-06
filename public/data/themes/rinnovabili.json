@@ -1,0 +1,600 @@
+{
+ "id": "rinnovabili",
+ "title": "Energia rinnovabile",
+ "category": "Ambiente",
+ "cards": [
+  {
+   "id": "rinnovabili-territorio",
+   "theme": "rinnovabili",
+   "themeTitle": "Energia rinnovabile",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_10",
+    "name": "BES dei territori - Ambiente",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 26.435483870967744,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Valle d'Aosta rispetto a Liguria",
+   "title": "In Valle d'Aosta la quota di elettricità da rinnovabili è 26,4 volte quella in Liguria",
+   "reading": "La quota di consumi elettrici coperta da fonti rinnovabili, 2024: massimo in Valle d'Aosta (327,8%), minimo in Liguria (12,4%). Il dato nazionale è 41,7%: 10 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 50.8,
+     "aosta-valley": 327.8,
+     "liguria": 12.4,
+     "lombardy": 31.1,
+     "veneto": 31.2,
+     "friuli-venezia-giulia": 37.8,
+     "emilia-romagna": 22.6,
+     "trentino-south-tyrol": 186.3,
+     "tuscany": 42.0,
+     "umbria": 38.4,
+     "marche": 27.3,
+     "lazio": 20.3,
+     "abruzzo": 41.9,
+     "molise": 77.1,
+     "campania": 32.9,
+     "apulia": 68.1,
+     "basilicata": 124.1,
+     "calabria": 78.7,
+     "sicily": 36.4,
+     "sardinia": 45.4
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "legend": "La quota di elettricità da rinnovabili",
+    "callouts": [
+     "aosta-valley",
+     "liguria"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per la quota di consumi elettrici coperta da fonti rinnovabili (2024): massimo Valle d'Aosta 327,8%, minimo Liguria 12,4%.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Valle d'Aosta",
+      "327,8%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "186,3%"
+     ],
+     [
+      "Basilicata",
+      "124,1%"
+     ],
+     [
+      "Calabria",
+      "78,7%"
+     ],
+     [
+      "Molise",
+      "77,1%"
+     ],
+     [
+      "Puglia",
+      "68,1%"
+     ],
+     [
+      "Piemonte",
+      "50,8%"
+     ],
+     [
+      "Sardegna",
+      "45,4%"
+     ],
+     [
+      "Toscana",
+      "42,0%"
+     ],
+     [
+      "Abruzzo",
+      "41,9%"
+     ],
+     [
+      "Umbria",
+      "38,4%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "37,8%"
+     ],
+     [
+      "Sicilia",
+      "36,4%"
+     ],
+     [
+      "Campania",
+      "32,9%"
+     ],
+     [
+      "Veneto",
+      "31,2%"
+     ],
+     [
+      "Lombardia",
+      "31,1%"
+     ],
+     [
+      "Marche",
+      "27,3%"
+     ],
+     [
+      "Emilia-Romagna",
+      "22,6%"
+     ],
+     [
+      "Lazio",
+      "20,3%"
+     ],
+     [
+      "Liguria",
+      "12,4%"
+     ],
+     [
+      "Italia",
+      "41,7%"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "La quota di consumi elettrici coperta da fonti rinnovabili",
+    "period": "2024",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "values": {
+     "piedmont": 50.8,
+     "aosta-valley": 327.8,
+     "liguria": 12.4,
+     "lombardy": 31.1,
+     "veneto": 31.2,
+     "friuli-venezia-giulia": 37.8,
+     "emilia-romagna": 22.6,
+     "trentino-south-tyrol": 186.3,
+     "tuscany": 42.0,
+     "umbria": 38.4,
+     "marche": 27.3,
+     "lazio": 20.3,
+     "abruzzo": 41.9,
+     "molise": 77.1,
+     "campania": 32.9,
+     "apulia": 68.1,
+     "basilicata": 124.1,
+     "calabria": 78.7,
+     "sicily": 36.4,
+     "sardinia": 45.4
+    },
+    "italia": 41.7
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2024",
+   "caution": "Oltre il 100%: la regione produce da fonti rinnovabili più elettricità di quanta ne consuma."
+  },
+  {
+   "id": "rinnovabili-tempo",
+   "theme": "rinnovabili",
+   "themeTitle": "Energia rinnovabile",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_10",
+    "name": "BES dei territori - Ambiente",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 41.7,
+   "valueFmt": {
+    "d": 1,
+    "u": "%"
+   },
+   "valueNote": "2024",
+   "title": "La quota di elettricità da rinnovabili al massimo dal 2013: 41,7% nel 2024",
+   "reading": "La quota di consumi elettrici coperta da fonti rinnovabili vale 41,7% (2024): il valore più alto dal 2013, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "series": [
+     {
+      "name": "La quota di consumi elettrici coperta da fonti rinnovabili",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        33.7
+       ],
+       [
+        1,
+        37.3
+       ],
+       [
+        2,
+        33.1
+       ],
+       [
+        3,
+        33.1
+       ],
+       [
+        4,
+        31.1
+       ],
+       [
+        5,
+        34.3
+       ],
+       [
+        6,
+        34.9
+       ],
+       [
+        7,
+        37.4
+       ],
+       [
+        8,
+        35.1
+       ],
+       [
+        9,
+        30.7
+       ],
+       [
+        10,
+        36.9
+       ],
+       [
+        11,
+        41.7
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 9,
+      "v": 30.7,
+      "label": "min 2022"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la quota di consumi elettrici coperta da fonti rinnovabili dal 2013 al 2024. Ultimo valore 41,7%; massimo 41,7% (2024), minimo 30,7% (2022).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La quota di consumi elettrici coperta da fonti rinnovabili"
+    ],
+    "rows": [
+     [
+      "2013",
+      "33,7%"
+     ],
+     [
+      "2014",
+      "37,3%"
+     ],
+     [
+      "2015",
+      "33,1%"
+     ],
+     [
+      "2016",
+      "33,1%"
+     ],
+     [
+      "2017",
+      "31,1%"
+     ],
+     [
+      "2018",
+      "34,3%"
+     ],
+     [
+      "2019",
+      "34,9%"
+     ],
+     [
+      "2020",
+      "37,4%"
+     ],
+     [
+      "2021",
+      "35,1%"
+     ],
+     [
+      "2022",
+      "30,7%"
+     ],
+     [
+      "2023",
+      "36,9%"
+     ],
+     [
+      "2024",
+      "41,7%"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2024"
+  },
+  {
+   "id": "rinnovabili-disuguaglianza",
+   "theme": "rinnovabili",
+   "themeTitle": "Energia rinnovabile",
+   "perspective": "disuguaglianza",
+   "perspectiveLabel": "Disuguaglianze",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_10",
+    "name": "BES dei territori - Ambiente",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 17.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 20"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "Dal 2019 la quota di elettricità da rinnovabili è salita in 17 regioni su 20",
+   "reading": "Fra 2019 e 2024 l'aumento maggiore è in Valle d'Aosta (+63,9 punti), il calo più forte in Molise (−8,7 punti).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2019",
+    "bLabel": "2024",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "items": [
+     {
+      "label": "Valle d'Aosta",
+      "a": 263.9,
+      "b": 327.8
+     },
+     {
+      "label": "Trentino-Alto Adige",
+      "a": 149.0,
+      "b": 186.3
+     },
+     {
+      "label": "Puglia",
+      "a": 52.0,
+      "b": 68.1
+     },
+     {
+      "label": "Basilicata",
+      "a": 109.1,
+      "b": 124.1
+     },
+     {
+      "label": "Piemonte",
+      "a": 41.6,
+      "b": 50.8
+     },
+     {
+      "label": "Sicilia",
+      "a": 27.9,
+      "b": 36.4
+     },
+     {
+      "label": "Toscana",
+      "a": 40.0,
+      "b": 42.0
+     },
+     {
+      "label": "Marche",
+      "a": 26.0,
+      "b": 27.3
+     },
+     {
+      "label": "Umbria",
+      "a": 37.3,
+      "b": 38.4
+     },
+     {
+      "label": "Calabria",
+      "a": 80.3,
+      "b": 78.7
+     },
+     {
+      "label": "Abruzzo",
+      "a": 48.2,
+      "b": 41.9
+     },
+     {
+      "label": "Molise",
+      "a": 85.8,
+      "b": 77.1
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: la quota di consumi elettrici coperta da fonti rinnovabili per regione nel 2019 e nel 2024.",
+   "table": {
+    "head": [
+     "Regione",
+     "2019",
+     "2024"
+    ],
+    "rows": [
+     [
+      "Valle d'Aosta",
+      "263,9%",
+      "327,8%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "149,0%",
+      "186,3%"
+     ],
+     [
+      "Puglia",
+      "52,0%",
+      "68,1%"
+     ],
+     [
+      "Basilicata",
+      "109,1%",
+      "124,1%"
+     ],
+     [
+      "Piemonte",
+      "41,6%",
+      "50,8%"
+     ],
+     [
+      "Sicilia",
+      "27,9%",
+      "36,4%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "29,6%",
+      "37,8%"
+     ],
+     [
+      "Sardegna",
+      "38,2%",
+      "45,4%"
+     ],
+     [
+      "Lombardia",
+      "24,4%",
+      "31,1%"
+     ],
+     [
+      "Veneto",
+      "25,9%",
+      "31,2%"
+     ],
+     [
+      "Lazio",
+      "15,1%",
+      "20,3%"
+     ],
+     [
+      "Campania",
+      "29,0%",
+      "32,9%"
+     ],
+     [
+      "Liguria",
+      "8,6%",
+      "12,4%"
+     ],
+     [
+      "Emilia-Romagna",
+      "20,5%",
+      "22,6%"
+     ],
+     [
+      "Toscana",
+      "40,0%",
+      "42,0%"
+     ],
+     [
+      "Marche",
+      "26,0%",
+      "27,3%"
+     ],
+     [
+      "Umbria",
+      "37,3%",
+      "38,4%"
+     ],
+     [
+      "Calabria",
+      "80,3%",
+      "78,7%"
+     ],
+     [
+      "Abruzzo",
+      "48,2%",
+      "41,9%"
+     ],
+     [
+      "Molise",
+      "85,8%",
+      "77,1%"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2019 e 2024. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2024"
+  }
+ ]
+}

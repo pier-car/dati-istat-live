@@ -1,0 +1,32 @@
+title = "Nidi e servizi per l'infanzia"
+categoria = "Benessere"
+dataflow = "DF_BES_TERRIT_2"
+name = "BES dei territori - Istruzione e formazione"
+frequency = "annuale"
+dimensions = "territorio"
+soggetto = "la quota di bambini di 0-2 anni nei servizi per l'infanzia comunali o finanziati dai comuni"
+breve = "la quota di bambini nei servizi per l'infanzia"
+genere = "f"
+freq = "A"
+fmt = { d = 1, u = "%" }
+
+[queries.dati]
+filters = { FREQ = "A", REF_AREA = "@regioni", DOMAIN = "BES_02", DATA_TYPE = "12SER002", SEX = "T" }
+latest = ["EDITION"]
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+filter = { SEX = "T" }
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+filter = { SEX = "T", REF_AREA = "IT" }
+good = "up"
+
+[[cards]]
+kind = "change"
+perspective = "disuguaglianza"
+filter = { SEX = "T" }
+years_back = 5

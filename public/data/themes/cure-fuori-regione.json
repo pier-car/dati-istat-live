@@ -1,0 +1,680 @@
+{
+ "id": "cure-fuori-regione",
+ "title": "Cure fuori regione",
+ "category": "Società",
+ "cards": [
+  {
+   "id": "cure-fuori-regione-territorio",
+   "theme": "cure-fuori-regione",
+   "themeTitle": "Cure fuori regione",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_12",
+    "name": "BES dei territori - Qualità dei servizi",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 6.188679245283018,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Molise rispetto a Lombardia",
+   "title": "In Molise la quota di ricoveri fuori regione è 6,2 volte quella in Lombardia",
+   "reading": "La quota di ricoveri di residenti avvenuti in un'altra regione, 2024: massimo in Molise (32,8%), minimo in Lombardia (5,3%). Il dato nazionale è 8,6%: 11 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 6.8,
+     "aosta-valley": 19.6,
+     "liguria": 14.6,
+     "lombardy": 5.3,
+     "veneto": 6.5,
+     "friuli-venezia-giulia": 7.9,
+     "emilia-romagna": 5.7,
+     "trentino-south-tyrol": 9.7,
+     "tuscany": 7.2,
+     "umbria": 14.1,
+     "marche": 13.4,
+     "lazio": 7.4,
+     "abruzzo": 16.2,
+     "molise": 32.8,
+     "campania": 9.6,
+     "apulia": 9.3,
+     "basilicata": 28.6,
+     "calabria": 22.8,
+     "sicily": 7.0,
+     "sardinia": 7.1
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "legend": "La quota di ricoveri fuori regione",
+    "callouts": [
+     "molise",
+     "lombardy"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per la quota di ricoveri di residenti avvenuti in un'altra regione (2024): massimo Molise 32,8%, minimo Lombardia 5,3%.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Molise",
+      "32,8%"
+     ],
+     [
+      "Basilicata",
+      "28,6%"
+     ],
+     [
+      "Calabria",
+      "22,8%"
+     ],
+     [
+      "Valle d'Aosta",
+      "19,6%"
+     ],
+     [
+      "Abruzzo",
+      "16,2%"
+     ],
+     [
+      "Liguria",
+      "14,6%"
+     ],
+     [
+      "Umbria",
+      "14,1%"
+     ],
+     [
+      "Marche",
+      "13,4%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "9,7%"
+     ],
+     [
+      "Campania",
+      "9,6%"
+     ],
+     [
+      "Puglia",
+      "9,3%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "7,9%"
+     ],
+     [
+      "Lazio",
+      "7,4%"
+     ],
+     [
+      "Toscana",
+      "7,2%"
+     ],
+     [
+      "Sardegna",
+      "7,1%"
+     ],
+     [
+      "Sicilia",
+      "7,0%"
+     ],
+     [
+      "Piemonte",
+      "6,8%"
+     ],
+     [
+      "Veneto",
+      "6,5%"
+     ],
+     [
+      "Emilia-Romagna",
+      "5,7%"
+     ],
+     [
+      "Lombardia",
+      "5,3%"
+     ],
+     [
+      "Italia",
+      "8,6%"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "La quota di ricoveri di residenti avvenuti in un'altra regione",
+    "period": "2024",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "values": {
+     "piedmont": 6.8,
+     "aosta-valley": 19.6,
+     "liguria": 14.6,
+     "lombardy": 5.3,
+     "veneto": 6.5,
+     "friuli-venezia-giulia": 7.9,
+     "emilia-romagna": 5.7,
+     "trentino-south-tyrol": 9.7,
+     "tuscany": 7.2,
+     "umbria": 14.1,
+     "marche": 13.4,
+     "lazio": 7.4,
+     "abruzzo": 16.2,
+     "molise": 32.8,
+     "campania": 9.6,
+     "apulia": 9.3,
+     "basilicata": 28.6,
+     "calabria": 22.8,
+     "sicily": 7.0,
+     "sardinia": 7.1
+    },
+    "italia": 8.6
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2024"
+  },
+  {
+   "id": "cure-fuori-regione-tempo",
+   "theme": "cure-fuori-regione",
+   "themeTitle": "Cure fuori regione",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_12",
+    "name": "BES dei territori - Qualità dei servizi",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 8.6,
+   "valueFmt": {
+    "d": 1,
+    "u": "%"
+   },
+   "valueNote": "2024",
+   "title": "La quota di ricoveri fuori regione al massimo dal 2004: 8,6% nel 2024",
+   "reading": "La quota di ricoveri di residenti avvenuti in un'altra regione vale 8,6% (2024): il valore più alto dal 2004, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2004",
+     "2005",
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "series": [
+     {
+      "name": "La quota di ricoveri di residenti avvenuti in un'altra regione",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        7.2
+       ],
+       [
+        1,
+        7.3
+       ],
+       [
+        2,
+        7.3
+       ],
+       [
+        3,
+        7.4
+       ],
+       [
+        4,
+        7.4
+       ],
+       [
+        5,
+        7.3
+       ],
+       [
+        6,
+        7.4
+       ],
+       [
+        7,
+        7.6
+       ],
+       [
+        8,
+        7.5
+       ],
+       [
+        9,
+        7.6
+       ],
+       [
+        10,
+        7.8
+       ],
+       [
+        11,
+        8.0
+       ],
+       [
+        12,
+        8.3
+       ],
+       [
+        13,
+        8.2
+       ],
+       [
+        14,
+        8.3
+       ],
+       [
+        15,
+        8.3
+       ],
+       [
+        16,
+        7.3
+       ],
+       [
+        17,
+        7.8
+       ],
+       [
+        18,
+        8.3
+       ],
+       [
+        19,
+        8.6
+       ],
+       [
+        20,
+        8.6
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 0,
+      "v": 7.2,
+      "label": "min 2004"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la quota di ricoveri di residenti avvenuti in un'altra regione dal 2004 al 2024. Ultimo valore 8,6%; massimo 8,6% (2023), minimo 7,2% (2004).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La quota di ricoveri di residenti avvenuti in un'altra regione"
+    ],
+    "rows": [
+     [
+      "2004",
+      "7,2%"
+     ],
+     [
+      "2005",
+      "7,3%"
+     ],
+     [
+      "2006",
+      "7,3%"
+     ],
+     [
+      "2007",
+      "7,4%"
+     ],
+     [
+      "2008",
+      "7,4%"
+     ],
+     [
+      "2009",
+      "7,3%"
+     ],
+     [
+      "2010",
+      "7,4%"
+     ],
+     [
+      "2011",
+      "7,6%"
+     ],
+     [
+      "2012",
+      "7,5%"
+     ],
+     [
+      "2013",
+      "7,6%"
+     ],
+     [
+      "2014",
+      "7,8%"
+     ],
+     [
+      "2015",
+      "8,0%"
+     ],
+     [
+      "2016",
+      "8,3%"
+     ],
+     [
+      "2017",
+      "8,2%"
+     ],
+     [
+      "2018",
+      "8,3%"
+     ],
+     [
+      "2019",
+      "8,3%"
+     ],
+     [
+      "2020",
+      "7,3%"
+     ],
+     [
+      "2021",
+      "7,8%"
+     ],
+     [
+      "2022",
+      "8,3%"
+     ],
+     [
+      "2023",
+      "8,6%"
+     ],
+     [
+      "2024",
+      "8,6%"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2024"
+  },
+  {
+   "id": "cure-fuori-regione-disuguaglianza",
+   "theme": "cure-fuori-regione",
+   "themeTitle": "Cure fuori regione",
+   "perspective": "disuguaglianza",
+   "perspectiveLabel": "Disuguaglianze",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_12",
+    "name": "BES dei territori - Qualità dei servizi",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 15.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 20"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "Dal 2019 la quota di ricoveri fuori regione è salita in 15 regioni su 20",
+   "reading": "Fra 2019 e 2024 l'aumento maggiore è in Molise (+4,2 punti), il calo più forte nel Lazio (−1,7 punti).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2019",
+    "bLabel": "2024",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "items": [
+     {
+      "label": "Molise",
+      "a": 28.6,
+      "b": 32.8
+     },
+     {
+      "label": "Basilicata",
+      "a": 24.7,
+      "b": 28.6
+     },
+     {
+      "label": "Valle d'Aosta",
+      "a": 15.8,
+      "b": 19.6
+     },
+     {
+      "label": "Calabria",
+      "a": 19.8,
+      "b": 22.8
+     },
+     {
+      "label": "Umbria",
+      "a": 11.7,
+      "b": 14.1
+     },
+     {
+      "label": "Liguria",
+      "a": 13.5,
+      "b": 14.6
+     },
+     {
+      "label": "Piemonte",
+      "a": 6.7,
+      "b": 6.8
+     },
+     {
+      "label": "Emilia-Romagna",
+      "a": 5.7,
+      "b": 5.7
+     },
+     {
+      "label": "Campania",
+      "a": 9.7,
+      "b": 9.6
+     },
+     {
+      "label": "Abruzzo",
+      "a": 16.6,
+      "b": 16.2
+     },
+     {
+      "label": "Sicilia",
+      "a": 7.5,
+      "b": 7.0
+     },
+     {
+      "label": "Lazio",
+      "a": 9.1,
+      "b": 7.4
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: la quota di ricoveri di residenti avvenuti in un'altra regione per regione nel 2019 e nel 2024.",
+   "table": {
+    "head": [
+     "Regione",
+     "2019",
+     "2024"
+    ],
+    "rows": [
+     [
+      "Molise",
+      "28,6%",
+      "32,8%"
+     ],
+     [
+      "Basilicata",
+      "24,7%",
+      "28,6%"
+     ],
+     [
+      "Valle d'Aosta",
+      "15,8%",
+      "19,6%"
+     ],
+     [
+      "Calabria",
+      "19,8%",
+      "22,8%"
+     ],
+     [
+      "Umbria",
+      "11,7%",
+      "14,1%"
+     ],
+     [
+      "Liguria",
+      "13,5%",
+      "14,6%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "7,0%",
+      "7,9%"
+     ],
+     [
+      "Lombardia",
+      "4,5%",
+      "5,3%"
+     ],
+     [
+      "Toscana",
+      "6,4%",
+      "7,2%"
+     ],
+     [
+      "Sardegna",
+      "6,4%",
+      "7,1%"
+     ],
+     [
+      "Marche",
+      "13,1%",
+      "13,4%"
+     ],
+     [
+      "Puglia",
+      "9,0%",
+      "9,3%"
+     ],
+     [
+      "Veneto",
+      "6,2%",
+      "6,5%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "9,5%",
+      "9,7%"
+     ],
+     [
+      "Piemonte",
+      "6,7%",
+      "6,8%"
+     ],
+     [
+      "Emilia-Romagna",
+      "5,7%",
+      "5,7%"
+     ],
+     [
+      "Campania",
+      "9,7%",
+      "9,6%"
+     ],
+     [
+      "Abruzzo",
+      "16,6%",
+      "16,2%"
+     ],
+     [
+      "Sicilia",
+      "7,5%",
+      "7,0%"
+     ],
+     [
+      "Lazio",
+      "9,1%",
+      "7,4%"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2019 e 2024. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2024"
+  }
+ ]
+}

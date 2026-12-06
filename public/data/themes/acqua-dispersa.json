@@ -1,0 +1,554 @@
+{
+ "id": "acqua-dispersa",
+ "title": "Acqua dispersa",
+ "category": "Ambiente",
+ "cards": [
+  {
+   "id": "acqua-dispersa-territorio",
+   "theme": "acqua-dispersa",
+   "themeTitle": "Acqua dispersa",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_10",
+    "name": "BES dei territori - Ambiente",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "old",
+    "last_period": "2022",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 2.2053872053872055,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Basilicata rispetto a Emilia-Romagna",
+   "title": "In Basilicata la dispersione idrica è 2,2 volte quella in Emilia-Romagna",
+   "reading": "La quota di acqua persa nelle reti comunali di distribuzione, 2022: massimo in Basilicata (65,5%), minimo in Emilia-Romagna (29,7%). Il dato nazionale è 42,4%: 9 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 35.4,
+     "aosta-valley": 29.8,
+     "liguria": 40.0,
+     "lombardy": 31.8,
+     "veneto": 42.2,
+     "friuli-venezia-giulia": 42.3,
+     "emilia-romagna": 29.7,
+     "trentino-south-tyrol": 33.8,
+     "tuscany": 40.9,
+     "umbria": 49.7,
+     "marche": 34.4,
+     "lazio": 46.2,
+     "abruzzo": 62.5,
+     "molise": 53.9,
+     "campania": 49.9,
+     "apulia": 40.7,
+     "basilicata": 65.5,
+     "calabria": 48.7,
+     "sicily": 51.6,
+     "sardinia": 52.8
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "legend": "La dispersione idrica",
+    "callouts": [
+     "basilicata",
+     "emilia-romagna"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per la quota di acqua persa nelle reti comunali di distribuzione (2022): massimo Basilicata 65,5%, minimo Emilia-Romagna 29,7%.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Basilicata",
+      "65,5%"
+     ],
+     [
+      "Abruzzo",
+      "62,5%"
+     ],
+     [
+      "Molise",
+      "53,9%"
+     ],
+     [
+      "Sardegna",
+      "52,8%"
+     ],
+     [
+      "Sicilia",
+      "51,6%"
+     ],
+     [
+      "Campania",
+      "49,9%"
+     ],
+     [
+      "Umbria",
+      "49,7%"
+     ],
+     [
+      "Calabria",
+      "48,7%"
+     ],
+     [
+      "Lazio",
+      "46,2%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "42,3%"
+     ],
+     [
+      "Veneto",
+      "42,2%"
+     ],
+     [
+      "Toscana",
+      "40,9%"
+     ],
+     [
+      "Puglia",
+      "40,7%"
+     ],
+     [
+      "Liguria",
+      "40,0%"
+     ],
+     [
+      "Piemonte",
+      "35,4%"
+     ],
+     [
+      "Marche",
+      "34,4%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "33,8%"
+     ],
+     [
+      "Lombardia",
+      "31,8%"
+     ],
+     [
+      "Valle d'Aosta",
+      "29,8%"
+     ],
+     [
+      "Emilia-Romagna",
+      "29,7%"
+     ],
+     [
+      "Italia",
+      "42,4%"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "La quota di acqua persa nelle reti comunali di distribuzione",
+    "period": "2022",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "values": {
+     "piedmont": 35.4,
+     "aosta-valley": 29.8,
+     "liguria": 40.0,
+     "lombardy": 31.8,
+     "veneto": 42.2,
+     "friuli-venezia-giulia": 42.3,
+     "emilia-romagna": 29.7,
+     "trentino-south-tyrol": 33.8,
+     "tuscany": 40.9,
+     "umbria": 49.7,
+     "marche": 34.4,
+     "lazio": 46.2,
+     "abruzzo": 62.5,
+     "molise": 53.9,
+     "campania": 49.9,
+     "apulia": 40.7,
+     "basilicata": 65.5,
+     "calabria": 48.7,
+     "sicily": 51.6,
+     "sardinia": 52.8
+    },
+    "italia": 42.4
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2022"
+  },
+  {
+   "id": "acqua-dispersa-tempo",
+   "theme": "acqua-dispersa",
+   "themeTitle": "Acqua dispersa",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_10",
+    "name": "BES dei territori - Ambiente",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "old",
+    "last_period": "2022",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 42.4,
+   "valueFmt": {
+    "d": 1,
+    "u": "%"
+   },
+   "valueNote": "2022",
+   "title": "La dispersione idrica al massimo dal 2005: 42,4% nel 2022",
+   "reading": "La quota di acqua persa nelle reti comunali di distribuzione vale 42,4% (2022): il valore più alto dal 2005, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2005",
+     "2008",
+     "2012",
+     "2015",
+     "2018",
+     "2020",
+     "2022"
+    ],
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "series": [
+     {
+      "name": "La quota di acqua persa nelle reti comunali di distribuzione",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        32.6
+       ],
+       [
+        1,
+        32.1
+       ],
+       [
+        2,
+        37.4
+       ],
+       [
+        3,
+        41.4
+       ],
+       [
+        4,
+        42.0
+       ],
+       [
+        5,
+        42.2
+       ],
+       [
+        6,
+        42.4
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 1,
+      "v": 32.1,
+      "label": "min 2008"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la quota di acqua persa nelle reti comunali di distribuzione dal 2005 al 2022. Ultimo valore 42,4%; massimo 42,4% (2022), minimo 32,1% (2008).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La quota di acqua persa nelle reti comunali di distribuzione"
+    ],
+    "rows": [
+     [
+      "2005",
+      "32,6%"
+     ],
+     [
+      "2008",
+      "32,1%"
+     ],
+     [
+      "2012",
+      "37,4%"
+     ],
+     [
+      "2015",
+      "41,4%"
+     ],
+     [
+      "2018",
+      "42,0%"
+     ],
+     [
+      "2020",
+      "42,2%"
+     ],
+     [
+      "2022",
+      "42,4%"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2022"
+  },
+  {
+   "id": "acqua-dispersa-disuguaglianza",
+   "theme": "acqua-dispersa",
+   "themeTitle": "Acqua dispersa",
+   "perspective": "disuguaglianza",
+   "perspectiveLabel": "Disuguaglianze",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_10",
+    "name": "BES dei territori - Ambiente",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "old",
+    "last_period": "2022",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 18.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 20"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "Dal 2008 la dispersione idrica è salita in 18 regioni su 20",
+   "reading": "Fra 2008 e 2022 l'aumento maggiore è in Basilicata (+32,6 punti), il calo più forte in Puglia (−5,9 punti).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2008",
+    "bLabel": "2022",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "items": [
+     {
+      "label": "Basilicata",
+      "a": 32.9,
+      "b": 65.5
+     },
+     {
+      "label": "Abruzzo",
+      "a": 43.6,
+      "b": 62.5
+     },
+     {
+      "label": "Umbria",
+      "a": 32.2,
+      "b": 49.7
+     },
+     {
+      "label": "Sicilia",
+      "a": 35.1,
+      "b": 51.6
+     },
+     {
+      "label": "Calabria",
+      "a": 33.1,
+      "b": 48.7
+     },
+     {
+      "label": "Toscana",
+      "a": 27.7,
+      "b": 40.9
+     },
+     {
+      "label": "Sardegna",
+      "a": 45.9,
+      "b": 52.8
+     },
+     {
+      "label": "Emilia-Romagna",
+      "a": 23.9,
+      "b": 29.7
+     },
+     {
+      "label": "Piemonte",
+      "a": 31.7,
+      "b": 35.4
+     },
+     {
+      "label": "Friuli-Venezia Giulia",
+      "a": 40.6,
+      "b": 42.3
+     },
+     {
+      "label": "Valle d'Aosta",
+      "a": 33.0,
+      "b": 29.8
+     },
+     {
+      "label": "Puglia",
+      "a": 46.6,
+      "b": 40.7
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: la quota di acqua persa nelle reti comunali di distribuzione per regione nel 2008 e nel 2022.",
+   "table": {
+    "head": [
+     "Regione",
+     "2008",
+     "2022"
+    ],
+    "rows": [
+     [
+      "Basilicata",
+      "32,9%",
+      "65,5%"
+     ],
+     [
+      "Abruzzo",
+      "43,6%",
+      "62,5%"
+     ],
+     [
+      "Umbria",
+      "32,2%",
+      "49,7%"
+     ],
+     [
+      "Sicilia",
+      "35,1%",
+      "51,6%"
+     ],
+     [
+      "Calabria",
+      "33,1%",
+      "48,7%"
+     ],
+     [
+      "Toscana",
+      "27,7%",
+      "40,9%"
+     ],
+     [
+      "Veneto",
+      "30,0%",
+      "42,2%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "21,6%",
+      "33,8%"
+     ],
+     [
+      "Liguria",
+      "28,0%",
+      "40,0%"
+     ],
+     [
+      "Campania",
+      "38,8%",
+      "49,9%"
+     ],
+     [
+      "Lazio",
+      "35,4%",
+      "46,2%"
+     ],
+     [
+      "Lombardia",
+      "21,1%",
+      "31,8%"
+     ],
+     [
+      "Molise",
+      "43,9%",
+      "53,9%"
+     ],
+     [
+      "Marche",
+      "25,4%",
+      "34,4%"
+     ],
+     [
+      "Sardegna",
+      "45,9%",
+      "52,8%"
+     ],
+     [
+      "Emilia-Romagna",
+      "23,9%",
+      "29,7%"
+     ],
+     [
+      "Piemonte",
+      "31,7%",
+      "35,4%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "40,6%",
+      "42,3%"
+     ],
+     [
+      "Valle d'Aosta",
+      "33,0%",
+      "29,8%"
+     ],
+     [
+      "Puglia",
+      "46,6%",
+      "40,7%"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2008 e 2022. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2022"
+  }
+ ]
+}

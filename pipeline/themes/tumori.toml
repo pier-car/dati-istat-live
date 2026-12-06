@@ -1,0 +1,42 @@
+title = "Mortalità per tumore"
+categoria = "Benessere"
+dataflow = "DF_BES_TERRIT_1"
+name = "BES dei territori - Salute"
+frequency = "annuale"
+dimensions = "territorio, sesso"
+soggetto = "la mortalità per tumore (20-64 anni, tasso standardizzato per 10.000 residenti)"
+breve = "la mortalità per tumore"
+genere = "f"
+freq = "A"
+fmt = { d = 1 }
+
+[queries.dati]
+filters = { FREQ = "A", REF_AREA = "@regioni", DOMAIN = "BES_01", DATA_TYPE = "01SAL006", SEX = ["F", "M", "T"] }
+latest = ["EDITION"]
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+filter = { SEX = "T" }
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+filter = { SEX = "T", REF_AREA = "IT" }
+good = "down"
+
+[[cards]]
+kind = "split"
+perspective = "persone"
+filter = { REF_AREA = "IT" }
+split_dim = "SEX"
+a = "F"
+a_label = "Donne"
+b = "M"
+b_label = "Uomini"
+
+[[cards]]
+kind = "change"
+perspective = "disuguaglianza"
+filter = { SEX = "T" }
+years_back = 5

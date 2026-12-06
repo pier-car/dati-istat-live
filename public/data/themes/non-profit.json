@@ -1,0 +1,585 @@
+{
+ "id": "non-profit",
+ "title": "Non profit",
+ "category": "Società",
+ "cards": [
+  {
+   "id": "non-profit-territorio",
+   "theme": "non-profit",
+   "themeTitle": "Non profit",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_5",
+    "name": "BES dei territori - Relazioni sociali",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_5,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 10.000 abitanti"
+   },
+   "value": 2.5469483568075115,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Trentino-Alto Adige rispetto a Campania",
+   "title": "In Trentino-Alto Adige la diffusione del non profit è 2,5 volte quella in Campania",
+   "reading": "Il numero di organizzazioni non profit per 10.000 abitanti, 2024: massimo in Trentino-Alto Adige (108,5), minimo in Campania (42,6). Il dato nazionale è 63,2: 14 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 73.0,
+     "aosta-valley": 106.6,
+     "liguria": 75.7,
+     "lombardy": 58.6,
+     "veneto": 64.3,
+     "friuli-venezia-giulia": 89.1,
+     "emilia-romagna": 62.0,
+     "trentino-south-tyrol": 108.5,
+     "tuscany": 74.1,
+     "umbria": 86.0,
+     "marche": 76.6,
+     "lazio": 63.8,
+     "abruzzo": 71.6,
+     "molise": 70.4,
+     "campania": 42.6,
+     "apulia": 52.9,
+     "basilicata": 74.4,
+     "calabria": 61.6,
+     "sicily": 50.5,
+     "sardinia": 72.7
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1
+    },
+    "legend": "La diffusione del non profit",
+    "callouts": [
+     "trentino-south-tyrol",
+     "campania"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per il numero di organizzazioni non profit per 10.000 abitanti (2024): massimo Trentino-Alto Adige 108,5, minimo Campania 42,6.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Trentino-Alto Adige",
+      "108,5"
+     ],
+     [
+      "Valle d'Aosta",
+      "106,6"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "89,1"
+     ],
+     [
+      "Umbria",
+      "86,0"
+     ],
+     [
+      "Marche",
+      "76,6"
+     ],
+     [
+      "Liguria",
+      "75,7"
+     ],
+     [
+      "Basilicata",
+      "74,4"
+     ],
+     [
+      "Toscana",
+      "74,1"
+     ],
+     [
+      "Piemonte",
+      "73,0"
+     ],
+     [
+      "Sardegna",
+      "72,7"
+     ],
+     [
+      "Abruzzo",
+      "71,6"
+     ],
+     [
+      "Molise",
+      "70,4"
+     ],
+     [
+      "Veneto",
+      "64,3"
+     ],
+     [
+      "Lazio",
+      "63,8"
+     ],
+     [
+      "Emilia-Romagna",
+      "62,0"
+     ],
+     [
+      "Calabria",
+      "61,6"
+     ],
+     [
+      "Lombardia",
+      "58,6"
+     ],
+     [
+      "Puglia",
+      "52,9"
+     ],
+     [
+      "Sicilia",
+      "50,5"
+     ],
+     [
+      "Campania",
+      "42,6"
+     ],
+     [
+      "Italia",
+      "63,2"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "Il numero di organizzazioni non profit per 10.000 abitanti",
+    "period": "2024",
+    "fmt": {
+     "d": 1
+    },
+    "values": {
+     "piedmont": 73.0,
+     "aosta-valley": 106.6,
+     "liguria": 75.7,
+     "lombardy": 58.6,
+     "veneto": 64.3,
+     "friuli-venezia-giulia": 89.1,
+     "emilia-romagna": 62.0,
+     "trentino-south-tyrol": 108.5,
+     "tuscany": 74.1,
+     "umbria": 86.0,
+     "marche": 76.6,
+     "lazio": 63.8,
+     "abruzzo": 71.6,
+     "molise": 70.4,
+     "campania": 42.6,
+     "apulia": 52.9,
+     "basilicata": 74.4,
+     "calabria": 61.6,
+     "sicily": 50.5,
+     "sardinia": 72.7
+    },
+    "italia": 63.2
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2024"
+  },
+  {
+   "id": "non-profit-tempo",
+   "theme": "non-profit",
+   "themeTitle": "Non profit",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_5",
+    "name": "BES dei territori - Relazioni sociali",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_5,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 10.000 abitanti"
+   },
+   "value": 63.2,
+   "valueFmt": {
+    "d": 1
+   },
+   "valueNote": "2024",
+   "title": "La diffusione del non profit al massimo dal 2011: 63,2 nel 2024",
+   "reading": "Il numero di organizzazioni non profit per 10.000 abitanti vale 63,2 (2024): il valore più alto dal 2011, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2011",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "fmt": {
+     "d": 1
+    },
+    "series": [
+     {
+      "name": "Il numero di organizzazioni non profit per 10.000 abitanti",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        50.2
+       ],
+       [
+        1,
+        55.6
+       ],
+       [
+        2,
+        57.1
+       ],
+       [
+        3,
+        58.4
+       ],
+       [
+        4,
+        60.1
+       ],
+       [
+        5,
+        60.7
+       ],
+       [
+        6,
+        61.2
+       ],
+       [
+        7,
+        61.0
+       ],
+       [
+        8,
+        61.0
+       ],
+       [
+        9,
+        62.5
+       ],
+       [
+        10,
+        63.2
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 0,
+      "v": 50.2,
+      "label": "min 2011"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: il numero di organizzazioni non profit per 10.000 abitanti dal 2011 al 2024. Ultimo valore 63,2; massimo 63,2 (2024), minimo 50,2 (2011).",
+   "table": {
+    "head": [
+     "Periodo",
+     "Il numero di organizzazioni non profit per 10.000 abitanti"
+    ],
+    "rows": [
+     [
+      "2011",
+      "50,2"
+     ],
+     [
+      "2015",
+      "55,6"
+     ],
+     [
+      "2016",
+      "57,1"
+     ],
+     [
+      "2017",
+      "58,4"
+     ],
+     [
+      "2018",
+      "60,1"
+     ],
+     [
+      "2019",
+      "60,7"
+     ],
+     [
+      "2020",
+      "61,2"
+     ],
+     [
+      "2021",
+      "61,0"
+     ],
+     [
+      "2022",
+      "61,0"
+     ],
+     [
+      "2023",
+      "62,5"
+     ],
+     [
+      "2024",
+      "63,2"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2024"
+  },
+  {
+   "id": "non-profit-disuguaglianza",
+   "theme": "non-profit",
+   "themeTitle": "Non profit",
+   "perspective": "disuguaglianza",
+   "perspectiveLabel": "Disuguaglianze",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_5",
+    "name": "BES dei territori - Relazioni sociali",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_5,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 10.000 abitanti"
+   },
+   "value": 15.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 20"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "Dal 2019 la diffusione del non profit è salita in 15 regioni su 20",
+   "reading": "Fra 2019 e 2024 l'aumento maggiore è in Abruzzo (+7,5), il calo più forte in Valle d'Aosta (−5,9).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2019",
+    "bLabel": "2024",
+    "fmt": {
+     "d": 1
+    },
+    "items": [
+     {
+      "label": "Abruzzo",
+      "a": 64.1,
+      "b": 71.6
+     },
+     {
+      "label": "Calabria",
+      "a": 54.3,
+      "b": 61.6
+     },
+     {
+      "label": "Basilicata",
+      "a": 67.8,
+      "b": 74.4
+     },
+     {
+      "label": "Campania",
+      "a": 37.5,
+      "b": 42.6
+     },
+     {
+      "label": "Puglia",
+      "a": 47.8,
+      "b": 52.9
+     },
+     {
+      "label": "Lazio",
+      "a": 58.7,
+      "b": 63.8
+     },
+     {
+      "label": "Marche",
+      "a": 76.3,
+      "b": 76.6
+     },
+     {
+      "label": "Emilia-Romagna",
+      "a": 62.5,
+      "b": 62.0
+     },
+     {
+      "label": "Friuli-Venezia Giulia",
+      "a": 90.8,
+      "b": 89.1
+     },
+     {
+      "label": "Toscana",
+      "a": 76.2,
+      "b": 74.1
+     },
+     {
+      "label": "Trentino-Alto Adige",
+      "a": 113.8,
+      "b": 108.5
+     },
+     {
+      "label": "Valle d'Aosta",
+      "a": 112.5,
+      "b": 106.6
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: il numero di organizzazioni non profit per 10.000 abitanti per regione nel 2019 e nel 2024.",
+   "table": {
+    "head": [
+     "Regione",
+     "2019",
+     "2024"
+    ],
+    "rows": [
+     [
+      "Abruzzo",
+      "64,1",
+      "71,6"
+     ],
+     [
+      "Calabria",
+      "54,3",
+      "61,6"
+     ],
+     [
+      "Basilicata",
+      "67,8",
+      "74,4"
+     ],
+     [
+      "Campania",
+      "37,5",
+      "42,6"
+     ],
+     [
+      "Puglia",
+      "47,8",
+      "52,9"
+     ],
+     [
+      "Lazio",
+      "58,7",
+      "63,8"
+     ],
+     [
+      "Umbria",
+      "81,8",
+      "86,0"
+     ],
+     [
+      "Sicilia",
+      "46,3",
+      "50,5"
+     ],
+     [
+      "Piemonte",
+      "69,5",
+      "73,0"
+     ],
+     [
+      "Liguria",
+      "72,9",
+      "75,7"
+     ],
+     [
+      "Molise",
+      "68,3",
+      "70,4"
+     ],
+     [
+      "Sardegna",
+      "70,8",
+      "72,7"
+     ],
+     [
+      "Lombardia",
+      "58,0",
+      "58,6"
+     ],
+     [
+      "Veneto",
+      "63,7",
+      "64,3"
+     ],
+     [
+      "Marche",
+      "76,3",
+      "76,6"
+     ],
+     [
+      "Emilia-Romagna",
+      "62,5",
+      "62,0"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "90,8",
+      "89,1"
+     ],
+     [
+      "Toscana",
+      "76,2",
+      "74,1"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "113,8",
+      "108,5"
+     ],
+     [
+      "Valle d'Aosta",
+      "112,5",
+      "106,6"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2019 e 2024. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2024"
+  }
+ ]
+}

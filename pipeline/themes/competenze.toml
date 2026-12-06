@@ -1,0 +1,57 @@
+title = "Competenze a scuola"
+categoria = "Benessere"
+dataflow = "DF_BES_TERRIT_2"
+name = "BES dei territori - Istruzione e formazione"
+frequency = "annuale"
+dimensions = "territorio, sesso"
+soggetto = "la quota di studenti di terza media sotto la sufficienza in matematica"
+breve = "la quota di studenti sotto la sufficienza in matematica"
+genere = "f"
+freq = "A"
+fmt = { d = 1, u = "%" }
+
+[queries.dati]
+filters = { FREQ = "A", REF_AREA = "@regioni", DOMAIN = "BES_02", DATA_TYPE = "02IST010P", SEX = ["F", "M", "T"] }
+latest = ["EDITION"]
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+filter = { SEX = "T" }
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+filter = { SEX = "T", REF_AREA = "IT" }
+good = "down"
+
+[[cards]]
+kind = "split"
+perspective = "persone"
+filter = { REF_AREA = "IT" }
+split_dim = "SEX"
+a = "F"
+a_label = "Ragazze"
+b = "M"
+b_label = "Ragazzi"
+
+[[cards]]
+kind = "change"
+perspective = "disuguaglianza"
+filter = { SEX = "T" }
+years_back = 5
+
+[queries.confronto]
+filters = { FREQ = "A", REF_AREA = "IT", DOMAIN = "BES_02", DATA_TYPE = ["02IST010P", "02IST011P"], SEX = "T" }
+latest = ["EDITION"]
+
+[[cards]]
+kind = "split"
+perspective = "relazioni"
+slug = "numeri-lettura"
+query = "confronto"
+split_dim = "DATA_TYPE"
+a = "02IST010P"
+a_label = "Numeri"
+b = "02IST011P"
+b_label = "Lettura"

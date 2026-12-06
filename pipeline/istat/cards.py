@@ -364,7 +364,7 @@ def k_map(cfg, data, spec, ctx):
     reading = spec.get("reading") or (
         f"{v['Soggetto']}, {v['periodo']}: massimo {_in(hi)} ({v['max']}), minimo {_in(lo)} ({v['min']})."
         + (f" Il dato nazionale è {v['italia']}: {above} regioni su {len(regs)} stanno sopra." if italia is not None and cfg.get("rate", True) else ""))
-    viz = {"type": "map", "values": {k: round(x, 4) for k, x in regs.items()}, "names": NAME_BY_ID, "fmt": f, "legend": spec.get("legend", _cap(cfg["soggetto"])), "callouts": [hi, lo]}
+    viz = {"type": "map", "values": {k: round(x, 4) for k, x in regs.items()}, "names": NAME_BY_ID, "fmt": f, "legend": spec.get("legend", _cap(cfg["soggetto"] if len(cfg["soggetto"]) <= 45 else _breve(cfg))), "callouts": [hi, lo]}
     return {
         "value": ratio if use_ratio else gap, "valueFmt": {"d": 1, "u": " volte"} if use_ratio else _dfmt(f), "valueNote": f"{v['reg_max']} rispetto a {v['reg_min']}" if use_ratio else f"fra {v['reg_max']} e {v['reg_min']}",
         "title": title, "reading": reading, "viz": viz, "vars": v,
@@ -780,6 +780,8 @@ def build_cards(cfg: dict, data: dict, all_data: dict, source: dict, configs: di
         }
         if spec.get("method_note"):
             card["method"] += " " + spec["method_note"]
+        if spec.get("caution"):
+            card["caution"] = spec["caution"]
         try:
             _check(card)
         except Skip as e:

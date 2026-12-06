@@ -1,0 +1,662 @@
+{
+ "id": "omicidi",
+ "title": "Omicidi",
+ "category": "Società",
+ "cards": [
+  {
+   "id": "omicidi-territorio",
+   "theme": "omicidi",
+   "themeTitle": "Omicidi",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_7",
+    "name": "BES dei territori - Sicurezza",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_7,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 100.000 abitanti"
+   },
+   "value": 5.0,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Campania rispetto a Abruzzo",
+   "title": "In Campania il tasso di omicidi è 5,0 volte quello in Abruzzo",
+   "reading": "Il tasso di omicidi volontari (per 100.000 abitanti), 2024: massimo in Campania (1,0), minimo in Abruzzo (0,2). Il dato nazionale è 0,6: 6 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 0.4,
+     "aosta-valley": 0.8,
+     "liguria": 0.3,
+     "lombardy": 0.4,
+     "veneto": 0.4,
+     "friuli-venezia-giulia": 0.3,
+     "emilia-romagna": 0.6,
+     "trentino-south-tyrol": 0.4,
+     "tuscany": 0.6,
+     "umbria": 0.4,
+     "marche": 0.7,
+     "lazio": 0.5,
+     "abruzzo": 0.2,
+     "molise": 0.7,
+     "campania": 1.0,
+     "apulia": 0.6,
+     "basilicata": 0.8,
+     "calabria": 0.4,
+     "sicily": 0.6,
+     "sardinia": 1.0
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1
+    },
+    "legend": "Il tasso di omicidi",
+    "callouts": [
+     "campania",
+     "abruzzo"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per il tasso di omicidi volontari (per 100.000 abitanti) (2024): massimo Campania 1,0, minimo Abruzzo 0,2.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Campania",
+      "1,0"
+     ],
+     [
+      "Sardegna",
+      "1,0"
+     ],
+     [
+      "Valle d'Aosta",
+      "0,8"
+     ],
+     [
+      "Basilicata",
+      "0,8"
+     ],
+     [
+      "Marche",
+      "0,7"
+     ],
+     [
+      "Molise",
+      "0,7"
+     ],
+     [
+      "Emilia-Romagna",
+      "0,6"
+     ],
+     [
+      "Toscana",
+      "0,6"
+     ],
+     [
+      "Puglia",
+      "0,6"
+     ],
+     [
+      "Sicilia",
+      "0,6"
+     ],
+     [
+      "Lazio",
+      "0,5"
+     ],
+     [
+      "Piemonte",
+      "0,4"
+     ],
+     [
+      "Lombardia",
+      "0,4"
+     ],
+     [
+      "Veneto",
+      "0,4"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "0,4"
+     ],
+     [
+      "Umbria",
+      "0,4"
+     ],
+     [
+      "Calabria",
+      "0,4"
+     ],
+     [
+      "Liguria",
+      "0,3"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "0,3"
+     ],
+     [
+      "Abruzzo",
+      "0,2"
+     ],
+     [
+      "Italia",
+      "0,6"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "Il tasso di omicidi volontari (per 100.000 abitanti)",
+    "period": "2024",
+    "fmt": {
+     "d": 1
+    },
+    "values": {
+     "piedmont": 0.4,
+     "aosta-valley": 0.8,
+     "liguria": 0.3,
+     "lombardy": 0.4,
+     "veneto": 0.4,
+     "friuli-venezia-giulia": 0.3,
+     "emilia-romagna": 0.6,
+     "trentino-south-tyrol": 0.4,
+     "tuscany": 0.6,
+     "umbria": 0.4,
+     "marche": 0.7,
+     "lazio": 0.5,
+     "abruzzo": 0.2,
+     "molise": 0.7,
+     "campania": 1.0,
+     "apulia": 0.6,
+     "basilicata": 0.8,
+     "calabria": 0.4,
+     "sicily": 0.6,
+     "sardinia": 1.0
+    },
+    "italia": 0.6
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2024"
+  },
+  {
+   "id": "omicidi-tempo",
+   "theme": "omicidi",
+   "themeTitle": "Omicidi",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_7",
+    "name": "BES dei territori - Sicurezza",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_7,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 100.000 abitanti"
+   },
+   "value": 0.6,
+   "valueFmt": {
+    "d": 1
+   },
+   "valueNote": "2024",
+   "title": "Il tasso di omicidi quasi fermo rispetto a un anno fa: 0,6 nel 2024",
+   "reading": "Un anno prima era 0,6 (2023). Dal 2006 il massimo è stato 1,1 (2006), il minimo 0,5 (2019).",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "fmt": {
+     "d": 1
+    },
+    "series": [
+     {
+      "name": "Il tasso di omicidi volontari (per 100.000 abitanti)",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        1.1
+       ],
+       [
+        1,
+        1.1
+       ],
+       [
+        2,
+        1.0
+       ],
+       [
+        3,
+        1.0
+       ],
+       [
+        4,
+        0.9
+       ],
+       [
+        5,
+        0.9
+       ],
+       [
+        6,
+        0.9
+       ],
+       [
+        7,
+        0.8
+       ],
+       [
+        8,
+        0.8
+       ],
+       [
+        9,
+        0.8
+       ],
+       [
+        10,
+        0.7
+       ],
+       [
+        11,
+        0.6
+       ],
+       [
+        12,
+        0.6
+       ],
+       [
+        13,
+        0.5
+       ],
+       [
+        14,
+        0.5
+       ],
+       [
+        15,
+        0.5
+       ],
+       [
+        16,
+        0.6
+       ],
+       [
+        17,
+        0.6
+       ],
+       [
+        18,
+        0.6
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 0,
+      "v": 1.1,
+      "label": "max 2006"
+     },
+     {
+      "i": 13,
+      "v": 0.5,
+      "label": "min 2019"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: il tasso di omicidi volontari (per 100.000 abitanti) dal 2006 al 2024. Ultimo valore 0,6; massimo 1,1 (2006), minimo 0,5 (2019).",
+   "table": {
+    "head": [
+     "Periodo",
+     "Il tasso di omicidi volontari (per 100.000 abitanti)"
+    ],
+    "rows": [
+     [
+      "2006",
+      "1,1"
+     ],
+     [
+      "2007",
+      "1,1"
+     ],
+     [
+      "2008",
+      "1,0"
+     ],
+     [
+      "2009",
+      "1,0"
+     ],
+     [
+      "2010",
+      "0,9"
+     ],
+     [
+      "2011",
+      "0,9"
+     ],
+     [
+      "2012",
+      "0,9"
+     ],
+     [
+      "2013",
+      "0,8"
+     ],
+     [
+      "2014",
+      "0,8"
+     ],
+     [
+      "2015",
+      "0,8"
+     ],
+     [
+      "2016",
+      "0,7"
+     ],
+     [
+      "2017",
+      "0,6"
+     ],
+     [
+      "2018",
+      "0,6"
+     ],
+     [
+      "2019",
+      "0,5"
+     ],
+     [
+      "2020",
+      "0,5"
+     ],
+     [
+      "2021",
+      "0,5"
+     ],
+     [
+      "2022",
+      "0,6"
+     ],
+     [
+      "2023",
+      "0,6"
+     ],
+     [
+      "2024",
+      "0,6"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2024"
+  },
+  {
+   "id": "omicidi-disuguaglianza",
+   "theme": "omicidi",
+   "themeTitle": "Omicidi",
+   "perspective": "disuguaglianza",
+   "perspectiveLabel": "Disuguaglianze",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_7",
+    "name": "BES dei territori - Sicurezza",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_7,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Per 100.000 abitanti"
+   },
+   "value": 8.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 20"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "Dal 2019 il tasso di omicidi è sceso in 12 regioni su 20",
+   "reading": "Fra 2019 e 2024 l'aumento maggiore è in Valle d'Aosta (+0,8), il calo più forte in Calabria (−1,2).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2019",
+    "bLabel": "2024",
+    "fmt": {
+     "d": 1
+    },
+    "items": [
+     {
+      "label": "Valle d'Aosta",
+      "a": 0.0,
+      "b": 0.8
+     },
+     {
+      "label": "Molise",
+      "a": 0.0,
+      "b": 0.7
+     },
+     {
+      "label": "Basilicata",
+      "a": 0.2,
+      "b": 0.8
+     },
+     {
+      "label": "Campania",
+      "a": 0.6,
+      "b": 1.0
+     },
+     {
+      "label": "Marche",
+      "a": 0.3,
+      "b": 0.7
+     },
+     {
+      "label": "Sardegna",
+      "a": 0.7,
+      "b": 1.0
+     },
+     {
+      "label": "Sicilia",
+      "a": 0.7,
+      "b": 0.6
+     },
+     {
+      "label": "Piemonte",
+      "a": 0.6,
+      "b": 0.4
+     },
+     {
+      "label": "Umbria",
+      "a": 0.6,
+      "b": 0.4
+     },
+     {
+      "label": "Liguria",
+      "a": 0.5,
+      "b": 0.3
+     },
+     {
+      "label": "Abruzzo",
+      "a": 0.5,
+      "b": 0.2
+     },
+     {
+      "label": "Calabria",
+      "a": 1.6,
+      "b": 0.4
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: il tasso di omicidi volontari (per 100.000 abitanti) per regione nel 2019 e nel 2024.",
+   "table": {
+    "head": [
+     "Regione",
+     "2019",
+     "2024"
+    ],
+    "rows": [
+     [
+      "Valle d'Aosta",
+      "0,0",
+      "0,8"
+     ],
+     [
+      "Molise",
+      "0,0",
+      "0,7"
+     ],
+     [
+      "Basilicata",
+      "0,2",
+      "0,8"
+     ],
+     [
+      "Campania",
+      "0,6",
+      "1,0"
+     ],
+     [
+      "Marche",
+      "0,3",
+      "0,7"
+     ],
+     [
+      "Sardegna",
+      "0,7",
+      "1,0"
+     ],
+     [
+      "Toscana",
+      "0,4",
+      "0,6"
+     ],
+     [
+      "Emilia-Romagna",
+      "0,5",
+      "0,6"
+     ],
+     [
+      "Lombardia",
+      "0,4",
+      "0,4"
+     ],
+     [
+      "Veneto",
+      "0,4",
+      "0,4"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "0,3",
+      "0,3"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "0,4",
+      "0,4"
+     ],
+     [
+      "Lazio",
+      "0,5",
+      "0,5"
+     ],
+     [
+      "Puglia",
+      "0,7",
+      "0,6"
+     ],
+     [
+      "Sicilia",
+      "0,7",
+      "0,6"
+     ],
+     [
+      "Piemonte",
+      "0,6",
+      "0,4"
+     ],
+     [
+      "Umbria",
+      "0,6",
+      "0,4"
+     ],
+     [
+      "Liguria",
+      "0,5",
+      "0,3"
+     ],
+     [
+      "Abruzzo",
+      "0,5",
+      "0,2"
+     ],
+     [
+      "Calabria",
+      "1,6",
+      "0,4"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2019 e 2024. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2024"
+  }
+ ]
+}

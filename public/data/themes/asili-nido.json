@@ -1,0 +1,680 @@
+{
+ "id": "asili-nido",
+ "title": "Nidi e servizi per l'infanzia",
+ "category": "Benessere",
+ "cards": [
+  {
+   "id": "asili-nido-territorio",
+   "theme": "asili-nido",
+   "themeTitle": "Nidi e servizi per l'infanzia",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_2",
+    "name": "BES dei territori - Istruzione e formazione",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 7.096774193548387,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Friuli-Venezia Giulia rispetto a Calabria",
+   "title": "In Friuli-Venezia Giulia la quota di bambini nei servizi per l'infanzia è 7,1 volte quella in Calabria",
+   "reading": "La quota di bambini di 0-2 anni nei servizi per l'infanzia comunali o finanziati dai comuni, 2024: massimo in Friuli-Venezia Giulia (44,0%), minimo in Calabria (6,2%). Il dato nazionale è 20,0%: 11 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 20.6,
+     "aosta-valley": 36.0,
+     "liguria": 18.1,
+     "lombardy": 20.2,
+     "veneto": 17.4,
+     "friuli-venezia-giulia": 44.0,
+     "emilia-romagna": 36.3,
+     "trentino-south-tyrol": 31.5,
+     "tuscany": 32.0,
+     "umbria": 21.5,
+     "marche": 24.5,
+     "lazio": 24.3,
+     "abruzzo": 17.2,
+     "molise": 16.1,
+     "campania": 7.8,
+     "apulia": 16.1,
+     "basilicata": 12.6,
+     "calabria": 6.2,
+     "sicily": 9.5,
+     "sardinia": 31.6
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "legend": "La quota di bambini nei servizi per l'infanzia",
+    "callouts": [
+     "friuli-venezia-giulia",
+     "calabria"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per la quota di bambini di 0-2 anni nei servizi per l'infanzia comunali o finanziati dai comuni (2024): massimo Friuli-Venezia Giulia 44,0%, minimo Calabria 6,2%.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Friuli-Venezia Giulia",
+      "44,0%"
+     ],
+     [
+      "Emilia-Romagna",
+      "36,3%"
+     ],
+     [
+      "Valle d'Aosta",
+      "36,0%"
+     ],
+     [
+      "Toscana",
+      "32,0%"
+     ],
+     [
+      "Sardegna",
+      "31,6%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "31,5%"
+     ],
+     [
+      "Marche",
+      "24,5%"
+     ],
+     [
+      "Lazio",
+      "24,3%"
+     ],
+     [
+      "Umbria",
+      "21,5%"
+     ],
+     [
+      "Piemonte",
+      "20,6%"
+     ],
+     [
+      "Lombardia",
+      "20,2%"
+     ],
+     [
+      "Liguria",
+      "18,1%"
+     ],
+     [
+      "Veneto",
+      "17,4%"
+     ],
+     [
+      "Abruzzo",
+      "17,2%"
+     ],
+     [
+      "Molise",
+      "16,1%"
+     ],
+     [
+      "Puglia",
+      "16,1%"
+     ],
+     [
+      "Basilicata",
+      "12,6%"
+     ],
+     [
+      "Sicilia",
+      "9,5%"
+     ],
+     [
+      "Campania",
+      "7,8%"
+     ],
+     [
+      "Calabria",
+      "6,2%"
+     ],
+     [
+      "Italia",
+      "20,0%"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "La quota di bambini di 0-2 anni nei servizi per l'infanzia comunali o finanziati dai comuni",
+    "period": "2024",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "values": {
+     "piedmont": 20.6,
+     "aosta-valley": 36.0,
+     "liguria": 18.1,
+     "lombardy": 20.2,
+     "veneto": 17.4,
+     "friuli-venezia-giulia": 44.0,
+     "emilia-romagna": 36.3,
+     "trentino-south-tyrol": 31.5,
+     "tuscany": 32.0,
+     "umbria": 21.5,
+     "marche": 24.5,
+     "lazio": 24.3,
+     "abruzzo": 17.2,
+     "molise": 16.1,
+     "campania": 7.8,
+     "apulia": 16.1,
+     "basilicata": 12.6,
+     "calabria": 6.2,
+     "sicily": 9.5,
+     "sardinia": 31.6
+    },
+    "italia": 20.0
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2024"
+  },
+  {
+   "id": "asili-nido-tempo",
+   "theme": "asili-nido",
+   "themeTitle": "Nidi e servizi per l'infanzia",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_2",
+    "name": "BES dei territori - Istruzione e formazione",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 20.0,
+   "valueFmt": {
+    "d": 1,
+    "u": "%"
+   },
+   "valueNote": "2024",
+   "title": "La quota di bambini nei servizi per l'infanzia al massimo dal 2004: 20,0% nel 2024",
+   "reading": "La quota di bambini di 0-2 anni nei servizi per l'infanzia comunali o finanziati dai comuni vale 20,0% (2024): il valore più alto dal 2004, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2004",
+     "2005",
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "series": [
+     {
+      "name": "La quota di bambini di 0-2 anni nei servizi per l'infanzia comunali o finanziati dai comuni",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        11.4
+       ],
+       [
+        1,
+        11.2
+       ],
+       [
+        2,
+        11.7
+       ],
+       [
+        3,
+        12.0
+       ],
+       [
+        4,
+        12.7
+       ],
+       [
+        5,
+        13.6
+       ],
+       [
+        6,
+        14.0
+       ],
+       [
+        7,
+        13.6
+       ],
+       [
+        8,
+        13.0
+       ],
+       [
+        9,
+        12.9
+       ],
+       [
+        10,
+        12.6
+       ],
+       [
+        11,
+        12.6
+       ],
+       [
+        12,
+        13.0
+       ],
+       [
+        13,
+        13.5
+       ],
+       [
+        14,
+        14.1
+       ],
+       [
+        15,
+        14.7
+       ],
+       [
+        16,
+        13.7
+       ],
+       [
+        17,
+        15.2
+       ],
+       [
+        18,
+        16.8
+       ],
+       [
+        19,
+        18.5
+       ],
+       [
+        20,
+        20.0
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 1,
+      "v": 11.2,
+      "label": "min 2005"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la quota di bambini di 0-2 anni nei servizi per l'infanzia comunali o finanziati dai comuni dal 2004 al 2024. Ultimo valore 20,0%; massimo 20,0% (2024), minimo 11,2% (2005).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La quota di bambini di 0-2 anni nei servizi per l'infanzia comunali o finanziati dai comuni"
+    ],
+    "rows": [
+     [
+      "2004",
+      "11,4%"
+     ],
+     [
+      "2005",
+      "11,2%"
+     ],
+     [
+      "2006",
+      "11,7%"
+     ],
+     [
+      "2007",
+      "12,0%"
+     ],
+     [
+      "2008",
+      "12,7%"
+     ],
+     [
+      "2009",
+      "13,6%"
+     ],
+     [
+      "2010",
+      "14,0%"
+     ],
+     [
+      "2011",
+      "13,6%"
+     ],
+     [
+      "2012",
+      "13,0%"
+     ],
+     [
+      "2013",
+      "12,9%"
+     ],
+     [
+      "2014",
+      "12,6%"
+     ],
+     [
+      "2015",
+      "12,6%"
+     ],
+     [
+      "2016",
+      "13,0%"
+     ],
+     [
+      "2017",
+      "13,5%"
+     ],
+     [
+      "2018",
+      "14,1%"
+     ],
+     [
+      "2019",
+      "14,7%"
+     ],
+     [
+      "2020",
+      "13,7%"
+     ],
+     [
+      "2021",
+      "15,2%"
+     ],
+     [
+      "2022",
+      "16,8%"
+     ],
+     [
+      "2023",
+      "18,5%"
+     ],
+     [
+      "2024",
+      "20,0%"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2024"
+  },
+  {
+   "id": "asili-nido-disuguaglianza",
+   "theme": "asili-nido",
+   "themeTitle": "Nidi e servizi per l'infanzia",
+   "perspective": "disuguaglianza",
+   "perspectiveLabel": "Disuguaglianze",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_2",
+    "name": "BES dei territori - Istruzione e formazione",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 20.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 20"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "Dal 2019 la quota di bambini nei servizi per l'infanzia è salita in tutte le 20 regioni",
+   "reading": "Fra 2019 e 2024 la variazione più ampia è in Sardegna (+18,6 punti), la più contenuta in Liguria (+0,9 punti).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2019",
+    "bLabel": "2024",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "items": [
+     {
+      "label": "Sardegna",
+      "a": 13.0,
+      "b": 31.6
+     },
+     {
+      "label": "Friuli-Venezia Giulia",
+      "a": 28.4,
+      "b": 44.0
+     },
+     {
+      "label": "Valle d'Aosta",
+      "a": 27.7,
+      "b": 36.0
+     },
+     {
+      "label": "Trentino-Alto Adige",
+      "a": 23.2,
+      "b": 31.5
+     },
+     {
+      "label": "Abruzzo",
+      "a": 9.1,
+      "b": 17.2
+     },
+     {
+      "label": "Emilia-Romagna",
+      "a": 28.7,
+      "b": 36.3
+     },
+     {
+      "label": "Campania",
+      "a": 4.0,
+      "b": 7.8
+     },
+     {
+      "label": "Sicilia",
+      "a": 5.8,
+      "b": 9.5
+     },
+     {
+      "label": "Calabria",
+      "a": 3.1,
+      "b": 6.2
+     },
+     {
+      "label": "Lombardia",
+      "a": 17.1,
+      "b": 20.2
+     },
+     {
+      "label": "Molise",
+      "a": 13.9,
+      "b": 16.1
+     },
+     {
+      "label": "Liguria",
+      "a": 17.2,
+      "b": 18.1
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: la quota di bambini di 0-2 anni nei servizi per l'infanzia comunali o finanziati dai comuni per regione nel 2019 e nel 2024.",
+   "table": {
+    "head": [
+     "Regione",
+     "2019",
+     "2024"
+    ],
+    "rows": [
+     [
+      "Sardegna",
+      "13,0%",
+      "31,6%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "28,4%",
+      "44,0%"
+     ],
+     [
+      "Valle d'Aosta",
+      "27,7%",
+      "36,0%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "23,2%",
+      "31,5%"
+     ],
+     [
+      "Abruzzo",
+      "9,1%",
+      "17,2%"
+     ],
+     [
+      "Emilia-Romagna",
+      "28,7%",
+      "36,3%"
+     ],
+     [
+      "Puglia",
+      "9,1%",
+      "16,1%"
+     ],
+     [
+      "Marche",
+      "18,4%",
+      "24,5%"
+     ],
+     [
+      "Piemonte",
+      "14,6%",
+      "20,6%"
+     ],
+     [
+      "Lazio",
+      "18,8%",
+      "24,3%"
+     ],
+     [
+      "Toscana",
+      "26,6%",
+      "32,0%"
+     ],
+     [
+      "Veneto",
+      "12,3%",
+      "17,4%"
+     ],
+     [
+      "Basilicata",
+      "7,7%",
+      "12,6%"
+     ],
+     [
+      "Umbria",
+      "17,2%",
+      "21,5%"
+     ],
+     [
+      "Campania",
+      "4,0%",
+      "7,8%"
+     ],
+     [
+      "Sicilia",
+      "5,8%",
+      "9,5%"
+     ],
+     [
+      "Calabria",
+      "3,1%",
+      "6,2%"
+     ],
+     [
+      "Lombardia",
+      "17,1%",
+      "20,2%"
+     ],
+     [
+      "Molise",
+      "13,9%",
+      "16,1%"
+     ],
+     [
+      "Liguria",
+      "17,2%",
+      "18,1%"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2019 e 2024. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2024"
+  }
+ ]
+}

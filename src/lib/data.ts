@@ -37,10 +37,12 @@ export const archive = (): ArchiveEntry[] => readJson<ArchiveEntry[]>("archive/i
 export const day = (date: string): DayPackage | null => readJson<DayPackage>(`archive/${date}.json`);
 /** Aree tematiche nell'ordine di visualizzazione, con il colore di serie associato. */
 export const CATEGORIES: { id: string; label: string; color: number; lede: string }[] = [
-  { id: "lavoro", label: "Lavoro", color: 1, lede: "Occupazione, disoccupazione, giovani." },
-  { id: "economia", label: "Economia", color: 2, lede: "Prezzi, industria, fiducia, reddito." },
+  { id: "lavoro", label: "Lavoro", color: 1, lede: "Occupazione, disoccupazione, giovani, retribuzioni, infortuni." },
+  { id: "economia", label: "Economia", color: 2, lede: "Prezzi, industria, fiducia, reddito, pensioni." },
   { id: "popolazione", label: "Popolazione", color: 0, lede: "Residenti, nascite, età, stranieri, speranza di vita." },
-  { id: "benessere", label: "Benessere", color: 1, lede: "Istruzione, salute, sicurezza stradale." },
+  { id: "benessere", label: "Benessere", color: 1, lede: "Istruzione, scuola, salute, sicurezza stradale." },
+  { id: "societa", label: "Società", color: 2, lede: "Sicurezza, carceri, donne nei comuni, non profit, sanità, fibra, laureati." },
+  { id: "ambiente", label: "Ambiente", color: 0, lede: "Raccolta differenziata, acqua dispersa, energia rinnovabile." },
 ];
 
 export const categoryOf = (label?: string | null) => CATEGORIES.find((c) => c.label === label);

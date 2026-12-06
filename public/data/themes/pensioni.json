@@ -1,0 +1,665 @@
+{
+ "id": "pensioni",
+ "title": "Pensioni",
+ "category": "Economia",
+ "cards": [
+  {
+   "id": "pensioni-territorio",
+   "theme": "pensioni",
+   "themeTitle": "Pensioni",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_4",
+    "name": "BES dei territori - Benessere economico",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Euro"
+   },
+   "value": 6113.799999999999,
+   "valueFmt": {
+    "d": 0,
+    "u": " €"
+   },
+   "valueNote": "fra Lombardia e Calabria",
+   "title": "24.872 € in Lombardia, 18.758 € in Calabria: 6.114 € di distanza",
+   "reading": "L'importo medio annuo delle pensioni per pensionato, 2024: massimo in Lombardia (24.872 €), minimo in Calabria (18.758 €). Il dato nazionale è 22.692 €: 10 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 24130.2,
+     "aosta-valley": 24330.3,
+     "liguria": 24445.6,
+     "lombardy": 24871.7,
+     "veneto": 23154.7,
+     "friuli-venezia-giulia": 24495.2,
+     "emilia-romagna": 24447.1,
+     "trentino-south-tyrol": 24234.9,
+     "tuscany": 23638.9,
+     "umbria": 22643.0,
+     "marche": 22080.6,
+     "lazio": 24688.9,
+     "abruzzo": 20940.1,
+     "molise": 20029.6,
+     "campania": 19327.3,
+     "apulia": 19561.9,
+     "basilicata": 19473.8,
+     "calabria": 18757.9,
+     "sicily": 19459.6,
+     "sardinia": 20888.8
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 0,
+     "u": " €"
+    },
+    "legend": "L'importo medio delle pensioni",
+    "callouts": [
+     "lombardy",
+     "calabria"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per l'importo medio annuo delle pensioni per pensionato (2024): massimo Lombardia 24.872 €, minimo Calabria 18.758 €.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Lombardia",
+      "24.872 €"
+     ],
+     [
+      "Lazio",
+      "24.689 €"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "24.495 €"
+     ],
+     [
+      "Emilia-Romagna",
+      "24.447 €"
+     ],
+     [
+      "Liguria",
+      "24.446 €"
+     ],
+     [
+      "Valle d'Aosta",
+      "24.330 €"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "24.235 €"
+     ],
+     [
+      "Piemonte",
+      "24.130 €"
+     ],
+     [
+      "Toscana",
+      "23.639 €"
+     ],
+     [
+      "Veneto",
+      "23.155 €"
+     ],
+     [
+      "Umbria",
+      "22.643 €"
+     ],
+     [
+      "Marche",
+      "22.081 €"
+     ],
+     [
+      "Abruzzo",
+      "20.940 €"
+     ],
+     [
+      "Sardegna",
+      "20.889 €"
+     ],
+     [
+      "Molise",
+      "20.030 €"
+     ],
+     [
+      "Puglia",
+      "19.562 €"
+     ],
+     [
+      "Basilicata",
+      "19.474 €"
+     ],
+     [
+      "Sicilia",
+      "19.460 €"
+     ],
+     [
+      "Campania",
+      "19.327 €"
+     ],
+     [
+      "Calabria",
+      "18.758 €"
+     ],
+     [
+      "Italia",
+      "22.692 €"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "L'importo medio annuo delle pensioni per pensionato",
+    "period": "2024",
+    "fmt": {
+     "d": 0,
+     "u": " €"
+    },
+    "values": {
+     "piedmont": 24130.2,
+     "aosta-valley": 24330.3,
+     "liguria": 24445.6,
+     "lombardy": 24871.7,
+     "veneto": 23154.7,
+     "friuli-venezia-giulia": 24495.2,
+     "emilia-romagna": 24447.1,
+     "trentino-south-tyrol": 24234.9,
+     "tuscany": 23638.9,
+     "umbria": 22643.0,
+     "marche": 22080.6,
+     "lazio": 24688.9,
+     "abruzzo": 20940.1,
+     "molise": 20029.6,
+     "campania": 19327.3,
+     "apulia": 19561.9,
+     "basilicata": 19473.8,
+     "calabria": 18757.9,
+     "sicily": 19459.6,
+     "sardinia": 20888.8
+    },
+    "italia": 22692.5
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2024"
+  },
+  {
+   "id": "pensioni-tempo",
+   "theme": "pensioni",
+   "themeTitle": "Pensioni",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_4",
+    "name": "BES dei territori - Benessere economico",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Euro"
+   },
+   "value": 22692.5,
+   "valueFmt": {
+    "d": 0,
+    "u": " €"
+   },
+   "valueNote": "2024",
+   "title": "L'importo medio delle pensioni al massimo dal 2011: 22.692 € nel 2024",
+   "reading": "L'importo medio annuo delle pensioni per pensionato vale 22.692 € (2024): il valore più alto dal 2011, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "fmt": {
+     "d": 0,
+     "u": " €"
+    },
+    "series": [
+     {
+      "name": "L'importo medio annuo delle pensioni per pensionato",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        16262.6
+       ],
+       [
+        1,
+        16659.7
+       ],
+       [
+        2,
+        17007.7
+       ],
+       [
+        3,
+        17408.7
+       ],
+       [
+        4,
+        17684.5
+       ],
+       [
+        5,
+        17935.6
+       ],
+       [
+        6,
+        18236.2
+       ],
+       [
+        7,
+        18675.7
+       ],
+       [
+        8,
+        19110.7
+       ],
+       [
+        9,
+        19527.3
+       ],
+       [
+        10,
+        19782.3
+       ],
+       [
+        11,
+        20312.4
+       ],
+       [
+        12,
+        21736.8
+       ],
+       [
+        13,
+        22692.5
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 0,
+      "v": 16262.6,
+      "label": "min 2011"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: l'importo medio annuo delle pensioni per pensionato dal 2011 al 2024. Ultimo valore 22.692 €; massimo 22.692 € (2024), minimo 16.263 € (2011).",
+   "table": {
+    "head": [
+     "Periodo",
+     "L'importo medio annuo delle pensioni per pensionato"
+    ],
+    "rows": [
+     [
+      "2011",
+      "16.263 €"
+     ],
+     [
+      "2012",
+      "16.660 €"
+     ],
+     [
+      "2013",
+      "17.008 €"
+     ],
+     [
+      "2014",
+      "17.409 €"
+     ],
+     [
+      "2015",
+      "17.684 €"
+     ],
+     [
+      "2016",
+      "17.936 €"
+     ],
+     [
+      "2017",
+      "18.236 €"
+     ],
+     [
+      "2018",
+      "18.676 €"
+     ],
+     [
+      "2019",
+      "19.111 €"
+     ],
+     [
+      "2020",
+      "19.527 €"
+     ],
+     [
+      "2021",
+      "19.782 €"
+     ],
+     [
+      "2022",
+      "20.312 €"
+     ],
+     [
+      "2023",
+      "21.737 €"
+     ],
+     [
+      "2024",
+      "22.692 €"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2024"
+  },
+  {
+   "id": "pensioni-persone",
+   "theme": "pensioni",
+   "themeTitle": "Pensioni",
+   "perspective": "persone",
+   "perspectiveLabel": "Fra le persone",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_4",
+    "name": "BES dei territori - Benessere economico",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Euro"
+   },
+   "value": 6593.200000000001,
+   "valueFmt": {
+    "d": 0,
+    "u": " €"
+   },
+   "valueNote": "di distanza fra donne e uomini",
+   "title": "Donne 19.487 €, uomini 26.080 €: divario cresciuto del 11% dal 2011",
+   "reading": "L'importo medio annuo delle pensioni per pensionato nel 2024: donne 19.487 €, uomini 26.080 €. Distanza attuale 6.593 € (uomini sopra); nel 2011 era 5.963 €.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "fmt": {
+     "d": 0,
+     "u": " €"
+    },
+    "series": [
+     {
+      "name": "Donne",
+      "c": 1,
+      "pts": [
+       [
+        0,
+        13457.1
+       ],
+       [
+        1,
+        13834.5
+       ],
+       [
+        2,
+        14211.5
+       ],
+       [
+        3,
+        14574.9
+       ],
+       [
+        4,
+        14833.5
+       ],
+       [
+        5,
+        15070.3
+       ],
+       [
+        6,
+        15365.4
+       ],
+       [
+        7,
+        15768.3
+       ],
+       [
+        8,
+        16156.3
+       ],
+       [
+        9,
+        16537.8
+       ],
+       [
+        10,
+        16806.1
+       ],
+       [
+        11,
+        17299.1
+       ],
+       [
+        12,
+        18624.5
+       ],
+       [
+        13,
+        19487.3
+       ]
+      ]
+     },
+     {
+      "name": "Uomini",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        19420.5
+       ],
+       [
+        1,
+        19833.9
+       ],
+       [
+        2,
+        20149.3
+       ],
+       [
+        3,
+        20593.4
+       ],
+       [
+        4,
+        20875.5
+       ],
+       [
+        5,
+        21128.9
+       ],
+       [
+        6,
+        21410.3
+       ],
+       [
+        7,
+        21856.8
+       ],
+       [
+        8,
+        22301.5
+       ],
+       [
+        9,
+        22741.5
+       ],
+       [
+        10,
+        22973.6
+       ],
+       [
+        11,
+        23533.5
+       ],
+       [
+        12,
+        25044.1
+       ],
+       [
+        13,
+        26080.5
+       ]
+      ]
+     }
+    ]
+   },
+   "alt": "Due linee: l'importo medio annuo delle pensioni per pensionato per donne e uomini dal 2011 al 2024.",
+   "table": {
+    "head": [
+     "Periodo",
+     "Donne",
+     "Uomini"
+    ],
+    "rows": [
+     [
+      "2011",
+      "13.457 €",
+      "19.420 €"
+     ],
+     [
+      "2012",
+      "13.834 €",
+      "19.834 €"
+     ],
+     [
+      "2013",
+      "14.212 €",
+      "20.149 €"
+     ],
+     [
+      "2014",
+      "14.575 €",
+      "20.593 €"
+     ],
+     [
+      "2015",
+      "14.834 €",
+      "20.876 €"
+     ],
+     [
+      "2016",
+      "15.070 €",
+      "21.129 €"
+     ],
+     [
+      "2017",
+      "15.365 €",
+      "21.410 €"
+     ],
+     [
+      "2018",
+      "15.768 €",
+      "21.857 €"
+     ],
+     [
+      "2019",
+      "16.156 €",
+      "22.302 €"
+     ],
+     [
+      "2020",
+      "16.538 €",
+      "22.742 €"
+     ],
+     [
+      "2021",
+      "16.806 €",
+      "22.974 €"
+     ],
+     [
+      "2022",
+      "17.299 €",
+      "23.534 €"
+     ],
+     [
+      "2023",
+      "18.624 €",
+      "25.044 €"
+     ],
+     [
+      "2024",
+      "19.487 €",
+      "26.080 €"
+     ]
+    ]
+   },
+   "method": "Valori pubblicati da ISTAT per donne e uomini; distanza = differenza assoluta nello stesso periodo.",
+   "period": "2024"
+  }
+ ]
+}

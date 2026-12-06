@@ -1,0 +1,734 @@
+{
+ "id": "retribuzioni",
+ "title": "Retribuzioni",
+ "category": "Lavoro",
+ "cards": [
+  {
+   "id": "retribuzioni-territorio",
+   "theme": "retribuzioni",
+   "themeTitle": "Retribuzioni",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_4",
+    "name": "BES dei territori - Benessere economico",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Euro"
+   },
+   "value": 1.9133202773247358,
+   "valueFmt": {
+    "d": 1,
+    "u": " volte"
+   },
+   "valueNote": "Lombardia rispetto a Calabria",
+   "title": "In Lombardia la retribuzione media è 1,9 volte quella in Calabria",
+   "reading": "La retribuzione media annua lorda dei dipendenti del settore privato non agricolo, 2024: massimo in Lombardia (30.384 €), minimo in Calabria (15.880 €). Il dato nazionale è 24.455 €: 7 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 26249.3,
+     "aosta-valley": 20713.3,
+     "liguria": 24196.5,
+     "lombardy": 30384.1,
+     "veneto": 25370.1,
+     "friuli-venezia-giulia": 25113.8,
+     "emilia-romagna": 26377.0,
+     "trentino-south-tyrol": 25224.0,
+     "tuscany": 23187.9,
+     "umbria": 21914.6,
+     "marche": 21739.8,
+     "lazio": 25082.8,
+     "abruzzo": 20339.2,
+     "molise": 18804.2,
+     "campania": 18125.5,
+     "apulia": 18298.7,
+     "basilicata": 18921.7,
+     "calabria": 15880.3,
+     "sicily": 17734.7,
+     "sardinia": 18288.8
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 0,
+     "u": " €"
+    },
+    "legend": "La retribuzione media",
+    "callouts": [
+     "lombardy",
+     "calabria"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per la retribuzione media annua lorda dei dipendenti del settore privato non agricolo (2024): massimo Lombardia 30.384 €, minimo Calabria 15.880 €.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Lombardia",
+      "30.384 €"
+     ],
+     [
+      "Emilia-Romagna",
+      "26.377 €"
+     ],
+     [
+      "Piemonte",
+      "26.249 €"
+     ],
+     [
+      "Veneto",
+      "25.370 €"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "25.224 €"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "25.114 €"
+     ],
+     [
+      "Lazio",
+      "25.083 €"
+     ],
+     [
+      "Liguria",
+      "24.196 €"
+     ],
+     [
+      "Toscana",
+      "23.188 €"
+     ],
+     [
+      "Umbria",
+      "21.915 €"
+     ],
+     [
+      "Marche",
+      "21.740 €"
+     ],
+     [
+      "Valle d'Aosta",
+      "20.713 €"
+     ],
+     [
+      "Abruzzo",
+      "20.339 €"
+     ],
+     [
+      "Basilicata",
+      "18.922 €"
+     ],
+     [
+      "Molise",
+      "18.804 €"
+     ],
+     [
+      "Puglia",
+      "18.299 €"
+     ],
+     [
+      "Sardegna",
+      "18.289 €"
+     ],
+     [
+      "Campania",
+      "18.126 €"
+     ],
+     [
+      "Sicilia",
+      "17.735 €"
+     ],
+     [
+      "Calabria",
+      "15.880 €"
+     ],
+     [
+      "Italia",
+      "24.455 €"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "La retribuzione media annua lorda dei dipendenti del settore privato non agricolo",
+    "period": "2024",
+    "fmt": {
+     "d": 0,
+     "u": " €"
+    },
+    "values": {
+     "piedmont": 26249.3,
+     "aosta-valley": 20713.3,
+     "liguria": 24196.5,
+     "lombardy": 30384.1,
+     "veneto": 25370.1,
+     "friuli-venezia-giulia": 25113.8,
+     "emilia-romagna": 26377.0,
+     "trentino-south-tyrol": 25224.0,
+     "tuscany": 23187.9,
+     "umbria": 21914.6,
+     "marche": 21739.8,
+     "lazio": 25082.8,
+     "abruzzo": 20339.2,
+     "molise": 18804.2,
+     "campania": 18125.5,
+     "apulia": 18298.7,
+     "basilicata": 18921.7,
+     "calabria": 15880.3,
+     "sicily": 17734.7,
+     "sardinia": 18288.8
+    },
+    "italia": 24455.3
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2024"
+  },
+  {
+   "id": "retribuzioni-tempo",
+   "theme": "retribuzioni",
+   "themeTitle": "Retribuzioni",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_4",
+    "name": "BES dei territori - Benessere economico",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Euro"
+   },
+   "value": 24455.3,
+   "valueFmt": {
+    "d": 0,
+    "u": " €"
+   },
+   "valueNote": "2024",
+   "title": "La retribuzione media al massimo dal 2008: 24.455 € nel 2024",
+   "reading": "La retribuzione media annua lorda dei dipendenti del settore privato non agricolo vale 24.455 € (2024): il valore più alto dal 2008, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "fmt": {
+     "d": 0,
+     "u": " €"
+    },
+    "series": [
+     {
+      "name": "La retribuzione media annua lorda dei dipendenti del settore privato non agricolo",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        20006.0
+       ],
+       [
+        1,
+        19985.3
+       ],
+       [
+        2,
+        20386.7
+       ],
+       [
+        3,
+        20681.7
+       ],
+       [
+        4,
+        20755.1
+       ],
+       [
+        5,
+        21133.9
+       ],
+       [
+        6,
+        21345.4
+       ],
+       [
+        7,
+        21349.5
+       ],
+       [
+        8,
+        21799.7
+       ],
+       [
+        9,
+        21548.4
+       ],
+       [
+        10,
+        21725.2
+       ],
+       [
+        11,
+        21945.2
+       ],
+       [
+        12,
+        20579.4
+       ],
+       [
+        13,
+        21896.6
+       ],
+       [
+        14,
+        22826.7
+       ],
+       [
+        15,
+        23638.4
+       ],
+       [
+        16,
+        24455.3
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 1,
+      "v": 19985.3,
+      "label": "min 2009"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la retribuzione media annua lorda dei dipendenti del settore privato non agricolo dal 2008 al 2024. Ultimo valore 24.455 €; massimo 24.455 € (2024), minimo 19.985 € (2009).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La retribuzione media annua lorda dei dipendenti del settore privato non agricolo"
+    ],
+    "rows": [
+     [
+      "2008",
+      "20.006 €"
+     ],
+     [
+      "2009",
+      "19.985 €"
+     ],
+     [
+      "2010",
+      "20.387 €"
+     ],
+     [
+      "2011",
+      "20.682 €"
+     ],
+     [
+      "2012",
+      "20.755 €"
+     ],
+     [
+      "2013",
+      "21.134 €"
+     ],
+     [
+      "2014",
+      "21.345 €"
+     ],
+     [
+      "2015",
+      "21.350 €"
+     ],
+     [
+      "2016",
+      "21.800 €"
+     ],
+     [
+      "2017",
+      "21.548 €"
+     ],
+     [
+      "2018",
+      "21.725 €"
+     ],
+     [
+      "2019",
+      "21.945 €"
+     ],
+     [
+      "2020",
+      "20.579 €"
+     ],
+     [
+      "2021",
+      "21.897 €"
+     ],
+     [
+      "2022",
+      "22.827 €"
+     ],
+     [
+      "2023",
+      "23.638 €"
+     ],
+     [
+      "2024",
+      "24.455 €"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2024"
+  },
+  {
+   "id": "retribuzioni-persone",
+   "theme": "retribuzioni",
+   "themeTitle": "Retribuzioni",
+   "perspective": "persone",
+   "perspectiveLabel": "Fra le persone",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_4",
+    "name": "BES dei territori - Benessere economico",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Euro"
+   },
+   "value": 8096.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " €"
+   },
+   "valueNote": "di distanza fra donne e uomini",
+   "title": "Donne 19.825 €, uomini 27.921 €: divario quasi invariato dal 2008",
+   "reading": "La retribuzione media annua lorda dei dipendenti del settore privato non agricolo nel 2024: donne 19.825 €, uomini 27.921 €. Distanza attuale 8.096 € (uomini sopra); nel 2008 era 7.624 €.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "fmt": {
+     "d": 0,
+     "u": " €"
+    },
+    "series": [
+     {
+      "name": "Donne",
+      "c": 1,
+      "pts": [
+       [
+        0,
+        15513.2
+       ],
+       [
+        1,
+        15747.8
+       ],
+       [
+        2,
+        16087.8
+       ],
+       [
+        3,
+        16236.7
+       ],
+       [
+        4,
+        16335.7
+       ],
+       [
+        5,
+        16724.3
+       ],
+       [
+        6,
+        16876.5
+       ],
+       [
+        7,
+        16833.1
+       ],
+       [
+        8,
+        17247.4
+       ],
+       [
+        9,
+        17036.0
+       ],
+       [
+        10,
+        17231.5
+       ],
+       [
+        11,
+        17448.2
+       ],
+       [
+        12,
+        16231.4
+       ],
+       [
+        13,
+        17425.8
+       ],
+       [
+        14,
+        18310.2
+       ],
+       [
+        15,
+        19082.6
+       ],
+       [
+        16,
+        19825.3
+       ]
+      ]
+     },
+     {
+      "name": "Uomini",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        23137.0
+       ],
+       [
+        1,
+        22990.6
+       ],
+       [
+        2,
+        23461.6
+       ],
+       [
+        3,
+        23887.0
+       ],
+       [
+        4,
+        23978.4
+       ],
+       [
+        5,
+        24374.1
+       ],
+       [
+        6,
+        24633.1
+       ],
+       [
+        7,
+        24663.4
+       ],
+       [
+        8,
+        25139.4
+       ],
+       [
+        9,
+        24879.8
+       ],
+       [
+        10,
+        25042.9
+       ],
+       [
+        11,
+        25272.3
+       ],
+       [
+        12,
+        23795.1
+       ],
+       [
+        13,
+        25210.3
+       ],
+       [
+        14,
+        26204.0
+       ],
+       [
+        15,
+        27041.3
+       ],
+       [
+        16,
+        27921.3
+       ]
+      ]
+     }
+    ]
+   },
+   "alt": "Due linee: la retribuzione media annua lorda dei dipendenti del settore privato non agricolo per donne e uomini dal 2008 al 2024.",
+   "table": {
+    "head": [
+     "Periodo",
+     "Donne",
+     "Uomini"
+    ],
+    "rows": [
+     [
+      "2008",
+      "15.513 €",
+      "23.137 €"
+     ],
+     [
+      "2009",
+      "15.748 €",
+      "22.991 €"
+     ],
+     [
+      "2010",
+      "16.088 €",
+      "23.462 €"
+     ],
+     [
+      "2011",
+      "16.237 €",
+      "23.887 €"
+     ],
+     [
+      "2012",
+      "16.336 €",
+      "23.978 €"
+     ],
+     [
+      "2013",
+      "16.724 €",
+      "24.374 €"
+     ],
+     [
+      "2014",
+      "16.876 €",
+      "24.633 €"
+     ],
+     [
+      "2015",
+      "16.833 €",
+      "24.663 €"
+     ],
+     [
+      "2016",
+      "17.247 €",
+      "25.139 €"
+     ],
+     [
+      "2017",
+      "17.036 €",
+      "24.880 €"
+     ],
+     [
+      "2018",
+      "17.232 €",
+      "25.043 €"
+     ],
+     [
+      "2019",
+      "17.448 €",
+      "25.272 €"
+     ],
+     [
+      "2020",
+      "16.231 €",
+      "23.795 €"
+     ],
+     [
+      "2021",
+      "17.426 €",
+      "25.210 €"
+     ],
+     [
+      "2022",
+      "18.310 €",
+      "26.204 €"
+     ],
+     [
+      "2023",
+      "19.083 €",
+      "27.041 €"
+     ],
+     [
+      "2024",
+      "19.825 €",
+      "27.921 €"
+     ]
+    ]
+   },
+   "method": "Valori pubblicati da ISTAT per donne e uomini; distanza = differenza assoluta nello stesso periodo.",
+   "period": "2024"
+  }
+ ]
+}

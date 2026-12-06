@@ -1,0 +1,680 @@
+{
+ "id": "raccolta-differenziata",
+ "title": "Raccolta differenziata",
+ "category": "Ambiente",
+ "cards": [
+  {
+   "id": "raccolta-differenziata-territorio",
+   "theme": "raccolta-differenziata",
+   "themeTitle": "Raccolta differenziata",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_10",
+    "name": "BES dei territori - Ambiente",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 23.400000000000006,
+   "valueFmt": {
+    "d": 1,
+    "u": " punti"
+   },
+   "valueNote": "fra Emilia-Romagna e Sicilia",
+   "title": "78,9% in Emilia-Romagna, 55,5% in Sicilia: 23,4 punti di distanza",
+   "reading": "La quota di raccolta differenziata dei rifiuti urbani, 2024: massimo in Emilia-Romagna (78,9%), minimo in Sicilia (55,5%). Il dato nazionale è 67,7%: 11 regioni su 20 stanno sopra.",
+   "viz": {
+    "type": "map",
+    "values": {
+     "piedmont": 68.9,
+     "aosta-valley": 71.7,
+     "liguria": 59.6,
+     "lombardy": 74.3,
+     "veneto": 78.2,
+     "friuli-venezia-giulia": 72.7,
+     "emilia-romagna": 78.9,
+     "trentino-south-tyrol": 75.8,
+     "tuscany": 68.1,
+     "umbria": 69.6,
+     "marche": 71.8,
+     "lazio": 56.2,
+     "abruzzo": 65.7,
+     "molise": 61.7,
+     "campania": 58.1,
+     "apulia": 60.7,
+     "basilicata": 66.3,
+     "calabria": 57.5,
+     "sicily": 55.5,
+     "sardinia": 76.6
+    },
+    "names": {
+     "piedmont": "Piemonte",
+     "aosta-valley": "Valle d'Aosta",
+     "liguria": "Liguria",
+     "lombardy": "Lombardia",
+     "trentino-south-tyrol": "Trentino-Alto Adige",
+     "veneto": "Veneto",
+     "friuli-venezia-giulia": "Friuli-Venezia Giulia",
+     "emilia-romagna": "Emilia-Romagna",
+     "tuscany": "Toscana",
+     "umbria": "Umbria",
+     "marche": "Marche",
+     "lazio": "Lazio",
+     "abruzzo": "Abruzzo",
+     "molise": "Molise",
+     "campania": "Campania",
+     "apulia": "Puglia",
+     "basilicata": "Basilicata",
+     "calabria": "Calabria",
+     "sicily": "Sicilia",
+     "sardinia": "Sardegna"
+    },
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "legend": "La raccolta differenziata",
+    "callouts": [
+     "emilia-romagna",
+     "sicily"
+    ]
+   },
+   "alt": "Mappa delle regioni italiane colorata per la quota di raccolta differenziata dei rifiuti urbani (2024): massimo Emilia-Romagna 78,9%, minimo Sicilia 55,5%.",
+   "table": {
+    "head": [
+     "Regione",
+     "Valore"
+    ],
+    "rows": [
+     [
+      "Emilia-Romagna",
+      "78,9%"
+     ],
+     [
+      "Veneto",
+      "78,2%"
+     ],
+     [
+      "Sardegna",
+      "76,6%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "75,8%"
+     ],
+     [
+      "Lombardia",
+      "74,3%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "72,7%"
+     ],
+     [
+      "Marche",
+      "71,8%"
+     ],
+     [
+      "Valle d'Aosta",
+      "71,7%"
+     ],
+     [
+      "Umbria",
+      "69,6%"
+     ],
+     [
+      "Piemonte",
+      "68,9%"
+     ],
+     [
+      "Toscana",
+      "68,1%"
+     ],
+     [
+      "Basilicata",
+      "66,3%"
+     ],
+     [
+      "Abruzzo",
+      "65,7%"
+     ],
+     [
+      "Molise",
+      "61,7%"
+     ],
+     [
+      "Puglia",
+      "60,7%"
+     ],
+     [
+      "Liguria",
+      "59,6%"
+     ],
+     [
+      "Campania",
+      "58,1%"
+     ],
+     [
+      "Calabria",
+      "57,5%"
+     ],
+     [
+      "Lazio",
+      "56,2%"
+     ],
+     [
+      "Sicilia",
+      "55,5%"
+     ],
+     [
+      "Italia",
+      "67,7%"
+     ]
+    ]
+   },
+   "regional": {
+    "label": "La quota di raccolta differenziata dei rifiuti urbani",
+    "period": "2024",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "values": {
+     "piedmont": 68.9,
+     "aosta-valley": 71.7,
+     "liguria": 59.6,
+     "lombardy": 74.3,
+     "veneto": 78.2,
+     "friuli-venezia-giulia": 72.7,
+     "emilia-romagna": 78.9,
+     "trentino-south-tyrol": 75.8,
+     "tuscany": 68.1,
+     "umbria": 69.6,
+     "marche": 71.8,
+     "lazio": 56.2,
+     "abruzzo": 65.7,
+     "molise": 61.7,
+     "campania": 58.1,
+     "apulia": 60.7,
+     "basilicata": 66.3,
+     "calabria": 57.5,
+     "sicily": 55.5,
+     "sardinia": 76.6
+    },
+    "italia": 67.7
+   },
+   "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
+   "period": "2024"
+  },
+  {
+   "id": "raccolta-differenziata-tempo",
+   "theme": "raccolta-differenziata",
+   "themeTitle": "Raccolta differenziata",
+   "perspective": "tempo",
+   "perspectiveLabel": "Nel tempo",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_10",
+    "name": "BES dei territori - Ambiente",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 67.7,
+   "valueFmt": {
+    "d": 1,
+    "u": "%"
+   },
+   "valueNote": "2024",
+   "title": "La raccolta differenziata al massimo dal 2004: 67,7% nel 2024",
+   "reading": "La quota di raccolta differenziata dei rifiuti urbani vale 67,7% (2024): il valore più alto dal 2004, inizio della serie.",
+   "viz": {
+    "type": "line",
+    "periods": [
+     "2004",
+     "2005",
+     "2006",
+     "2007",
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "series": [
+     {
+      "name": "La quota di raccolta differenziata dei rifiuti urbani",
+      "c": 0,
+      "pts": [
+       [
+        0,
+        22.7
+       ],
+       [
+        1,
+        24.2
+       ],
+       [
+        2,
+        25.8
+       ],
+       [
+        3,
+        27.5
+       ],
+       [
+        4,
+        30.6
+       ],
+       [
+        5,
+        33.6
+       ],
+       [
+        6,
+        35.3
+       ],
+       [
+        7,
+        37.7
+       ],
+       [
+        8,
+        40.0
+       ],
+       [
+        9,
+        42.3
+       ],
+       [
+        10,
+        45.2
+       ],
+       [
+        11,
+        47.5
+       ],
+       [
+        12,
+        52.6
+       ],
+       [
+        13,
+        55.5
+       ],
+       [
+        14,
+        58.2
+       ],
+       [
+        15,
+        61.3
+       ],
+       [
+        16,
+        63.0
+       ],
+       [
+        17,
+        64.0
+       ],
+       [
+        18,
+        65.2
+       ],
+       [
+        19,
+        66.6
+       ],
+       [
+        20,
+        67.7
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "i": 0,
+      "v": 22.7,
+      "label": "min 2004"
+     }
+    ]
+   },
+   "alt": "Grafico a linea: la quota di raccolta differenziata dei rifiuti urbani dal 2004 al 2024. Ultimo valore 67,7%; massimo 67,7% (2024), minimo 22,7% (2004).",
+   "table": {
+    "head": [
+     "Periodo",
+     "La quota di raccolta differenziata dei rifiuti urbani"
+    ],
+    "rows": [
+     [
+      "2004",
+      "22,7%"
+     ],
+     [
+      "2005",
+      "24,2%"
+     ],
+     [
+      "2006",
+      "25,8%"
+     ],
+     [
+      "2007",
+      "27,5%"
+     ],
+     [
+      "2008",
+      "30,6%"
+     ],
+     [
+      "2009",
+      "33,6%"
+     ],
+     [
+      "2010",
+      "35,3%"
+     ],
+     [
+      "2011",
+      "37,7%"
+     ],
+     [
+      "2012",
+      "40,0%"
+     ],
+     [
+      "2013",
+      "42,3%"
+     ],
+     [
+      "2014",
+      "45,2%"
+     ],
+     [
+      "2015",
+      "47,5%"
+     ],
+     [
+      "2016",
+      "52,6%"
+     ],
+     [
+      "2017",
+      "55,5%"
+     ],
+     [
+      "2018",
+      "58,2%"
+     ],
+     [
+      "2019",
+      "61,3%"
+     ],
+     [
+      "2020",
+      "63,0%"
+     ],
+     [
+      "2021",
+      "64,0%"
+     ],
+     [
+      "2022",
+      "65,2%"
+     ],
+     [
+      "2023",
+      "66,6%"
+     ],
+     [
+      "2024",
+      "67,7%"
+     ]
+    ]
+   },
+   "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
+   "period": "2024"
+  },
+  {
+   "id": "raccolta-differenziata-disuguaglianza",
+   "theme": "raccolta-differenziata",
+   "themeTitle": "Raccolta differenziata",
+   "perspective": "disuguaglianza",
+   "perspectiveLabel": "Disuguaglianze",
+   "source": {
+    "dataflow": "DF_BES_TERRIT_10",
+    "name": "BES dei territori - Ambiente",
+    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
+    "updated": null,
+    "fetched": "2026-12-06",
+    "stale": false,
+    "status": "ok",
+    "last_period": "2024",
+    "provisional": false,
+    "estimated": false,
+    "unit": "Valori percentuali"
+   },
+   "value": 20.0,
+   "valueFmt": {
+    "d": 0,
+    "u": " su 20"
+   },
+   "valueNote": "regioni in aumento",
+   "title": "Dal 2019 la raccolta differenziata è salita in tutte le 20 regioni",
+   "reading": "Fra 2019 e 2024 la variazione più ampia è in Sicilia (+17,0 punti), la più contenuta nelle Marche (+1,5 punti).",
+   "viz": {
+    "type": "dumbbell",
+    "aLabel": "2019",
+    "bLabel": "2024",
+    "fmt": {
+     "d": 1,
+     "u": "%"
+    },
+    "items": [
+     {
+      "label": "Sicilia",
+      "a": 38.5,
+      "b": 55.5
+     },
+     {
+      "label": "Basilicata",
+      "a": 49.4,
+      "b": 66.3
+     },
+     {
+      "label": "Molise",
+      "a": 50.4,
+      "b": 61.7
+     },
+     {
+      "label": "Puglia",
+      "a": 50.6,
+      "b": 60.7
+     },
+     {
+      "label": "Calabria",
+      "a": 47.9,
+      "b": 57.5
+     },
+     {
+      "label": "Emilia-Romagna",
+      "a": 70.6,
+      "b": 78.9
+     },
+     {
+      "label": "Umbria",
+      "a": 66.1,
+      "b": 69.6
+     },
+     {
+      "label": "Sardegna",
+      "a": 73.3,
+      "b": 76.6
+     },
+     {
+      "label": "Abruzzo",
+      "a": 62.7,
+      "b": 65.7
+     },
+     {
+      "label": "Trentino-Alto Adige",
+      "a": 73.1,
+      "b": 75.8
+     },
+     {
+      "label": "Lombardia",
+      "a": 72.0,
+      "b": 74.3
+     },
+     {
+      "label": "Marche",
+      "a": 70.3,
+      "b": 71.8
+     }
+    ]
+   },
+   "alt": "Grafico a manubrio: la quota di raccolta differenziata dei rifiuti urbani per regione nel 2019 e nel 2024.",
+   "table": {
+    "head": [
+     "Regione",
+     "2019",
+     "2024"
+    ],
+    "rows": [
+     [
+      "Sicilia",
+      "38,5%",
+      "55,5%"
+     ],
+     [
+      "Basilicata",
+      "49,4%",
+      "66,3%"
+     ],
+     [
+      "Molise",
+      "50,4%",
+      "61,7%"
+     ],
+     [
+      "Puglia",
+      "50,6%",
+      "60,7%"
+     ],
+     [
+      "Calabria",
+      "47,9%",
+      "57,5%"
+     ],
+     [
+      "Emilia-Romagna",
+      "70,6%",
+      "78,9%"
+     ],
+     [
+      "Toscana",
+      "60,2%",
+      "68,1%"
+     ],
+     [
+      "Valle d'Aosta",
+      "64,5%",
+      "71,7%"
+     ],
+     [
+      "Liguria",
+      "53,4%",
+      "59,6%"
+     ],
+     [
+      "Piemonte",
+      "63,2%",
+      "68,9%"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "67,2%",
+      "72,7%"
+     ],
+     [
+      "Campania",
+      "52,7%",
+      "58,1%"
+     ],
+     [
+      "Lazio",
+      "51,3%",
+      "56,2%"
+     ],
+     [
+      "Veneto",
+      "74,7%",
+      "78,2%"
+     ],
+     [
+      "Umbria",
+      "66,1%",
+      "69,6%"
+     ],
+     [
+      "Sardegna",
+      "73,3%",
+      "76,6%"
+     ],
+     [
+      "Abruzzo",
+      "62,7%",
+      "65,7%"
+     ],
+     [
+      "Trentino-Alto Adige",
+      "73,1%",
+      "75,8%"
+     ],
+     [
+      "Lombardia",
+      "72,0%",
+      "74,3%"
+     ],
+     [
+      "Marche",
+      "70,3%",
+      "71,8%"
+     ]
+    ]
+   },
+   "method": "Confronto fra 2019 e 2024. Nel grafico le 6 regioni con la variazione più alta e le 6 con la più bassa; tutte in tabella.",
+   "period": "2024"
+  }
+ ]
+}
