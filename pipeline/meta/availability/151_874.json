@@ -1,9 +1,9 @@
 {
  "_meta": {
-  "fetched_at": "2026-12-05T07:18:01Z",
-  "url": "https://esploradati.istat.it/SDMXWS/rest/availableconstraint/151_874/.IT...../all?mode=available",
+  "fetched_at": "2026-12-06T05:40:54Z",
+  "url": "https://esploradati.istat.it/SDMXWS/rest/data/151_874/.IT+ITC1+ITF3.....?lastNObservations=1",
   "version": null,
-  "method": "availableconstraint"
+  "method": "campione lastNObservations=1"
  },
  "values": {
   "FREQ": [
@@ -97,9 +97,29 @@
   ]
  },
  "time_range": {
-  "start": "2004-01-01",
-  "end": "2026-10-31"
+  "last_periods": [
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-09",
+   "2026-10"
+  ]
  },
- "series_count": 289100,
- "key": ".IT....."
+ "series_count": 1180,
+ "key": ".IT+ITC1+ITF3.....",
+ "partial": true,
+ "attributes_seen": [
+  "BASE_PER",
+  "NOTE_ADJUSTMENT",
+  "NOTE_AGE",
+  "NOTE_DATA_TYPE",
+  "NOTE_DS",
+  "NOTE_EDITION",
+  "NOTE_REF_AREA",
+  "NOTE_SEX",
+  "NOTE_TIME_PERIOD",
+  "OBS_STATUS",
+  "UNIT_MEAS",
+  "UNIT_MULT"
+ ]
 }
