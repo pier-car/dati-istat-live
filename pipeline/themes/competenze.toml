@@ -4,8 +4,8 @@ dataflow = "DF_BES_TERRIT_2"
 name = "BES dei territori - Istruzione e formazione"
 frequency = "annuale"
 dimensions = "territorio, sesso"
-soggetto = "la quota di studenti di terza media con competenza numerica non adeguata"
-breve = "la quota di studenti con competenze numeriche non adeguate"
+soggetto = "la quota di studenti di terza media sotto la sufficienza in matematica"
+breve = "la quota di studenti sotto la sufficienza in matematica"
 genere = "f"
 freq = "A"
 fmt = { d = 1, u = "%" }
@@ -31,9 +31,9 @@ perspective = "persone"
 filter = { REF_AREA = "IT" }
 split_dim = "SEX"
 a = "F"
-a_label = "Donne"
+a_label = "Ragazze"
 b = "M"
-b_label = "Uomini"
+b_label = "Ragazzi"
 
 [[cards]]
 kind = "change"

@@ -4,9 +4,9 @@ dataflow = "DF_BES_TERRIT_11"
 name = "BES dei territori - Innovazione, ricerca e creatività"
 frequency = "annuale"
 dimensions = "territorio, sesso"
-soggetto = "la mobilità dei laureati italiani (25-39 anni)"
-breve = "la mobilità dei laureati"
-genere = "f"
+soggetto = "il saldo migratorio dei laureati italiani di 25-39 anni (iscritti meno cancellati, per 1.000)"
+breve = "il saldo dei laureati"
+genere = "m"
 freq = "A"
 fmt = { d = 1, sign = true }
 
@@ -18,11 +18,13 @@ latest = ["EDITION"]
 kind = "map"
 perspective = "territorio"
 filter = { SEX = "T" }
+caution = "Il dato Italia conta solo i trasferimenti da e per l'estero; quello delle regioni anche i trasferimenti fra regioni."
 
 [[cards]]
 kind = "trend"
 perspective = "tempo"
 filter = { SEX = "T", REF_AREA = "IT" }
+caution = "Per l'Italia contano solo i trasferimenti da e per l'estero."
 good = "up"
 
 [[cards]]

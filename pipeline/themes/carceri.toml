@@ -4,11 +4,11 @@ dataflow = "DF_BES_TERRIT_6"
 name = "BES dei territori - Politica e istituzioni"
 frequency = "annuale"
 dimensions = "territorio"
-soggetto = "l'affollamento degli istituti di pena"
+soggetto = "l'affollamento delle carceri (detenuti per 100 posti regolamentari)"
 breve = "l'affollamento delle carceri"
 genere = "m"
 freq = "A"
-fmt = { d = 1 }
+fmt = { d = 1, u = "%" }
 
 [queries.dati]
 filters = { FREQ = "A", REF_AREA = "@regioni", DOMAIN = "BES_06", DATA_TYPE = "06POL012P", SEX = "T" }

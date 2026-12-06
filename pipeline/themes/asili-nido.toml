@@ -1,12 +1,12 @@
-title = "Asili nido"
+title = "Nidi e servizi per l'infanzia"
 categoria = "Benessere"
 dataflow = "DF_BES_TERRIT_2"
 name = "BES dei territori - Istruzione e formazione"
 frequency = "annuale"
 dimensions = "territorio"
-soggetto = "la quota di bambini che hanno usufruito dei servizi comunali per l'infanzia"
-breve = "l'uso dei servizi comunali per l'infanzia"
-genere = "m"
+soggetto = "la quota di bambini di 0-2 anni nei servizi per l'infanzia comunali o finanziati dai comuni"
+breve = "la quota di bambini nei servizi per l'infanzia"
+genere = "f"
 freq = "A"
 fmt = { d = 1, u = "%" }
 

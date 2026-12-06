@@ -4,11 +4,11 @@ dataflow = "DF_BES_TERRIT_7"
 name = "BES dei territori - Sicurezza"
 frequency = "annuale"
 dimensions = "territorio, sesso"
-soggetto = "il tasso di omicidi volontari"
+soggetto = "il tasso di omicidi volontari (per 100.000 abitanti)"
 breve = "il tasso di omicidi"
 genere = "m"
 freq = "A"
-fmt = { d = 2 }
+fmt = { d = 1 }
 
 [queries.dati]
 filters = { FREQ = "A", REF_AREA = "@regioni", DOMAIN = "BES_07", DATA_TYPE = "07SIC001P", SEX = ["F", "M", "T"] }

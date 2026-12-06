@@ -41,8 +41,8 @@ export const CATEGORIES: { id: string; label: string; color: number; lede: strin
   { id: "economia", label: "Economia", color: 2, lede: "Prezzi, industria, fiducia, reddito, pensioni." },
   { id: "popolazione", label: "Popolazione", color: 0, lede: "Residenti, nascite, età, stranieri, speranza di vita." },
   { id: "benessere", label: "Benessere", color: 1, lede: "Istruzione, scuola, salute, sicurezza stradale." },
-  { id: "societa", label: "Società", color: 2, lede: "Sicurezza, politica, carceri, sanità, internet, laureati, cultura." },
-  { id: "ambiente", label: "Ambiente", color: 0, lede: "Rifiuti, acqua, energia rinnovabile, aria." },
+  { id: "societa", label: "Società", color: 2, lede: "Sicurezza, carceri, donne nei comuni, non profit, sanità, fibra, laureati." },
+  { id: "ambiente", label: "Ambiente", color: 0, lede: "Raccolta differenziata, acqua dispersa, energia rinnovabile." },
 ];
 
 export const categoryOf = (label?: string | null) => CATEGORIES.find((c) => c.label === label);
