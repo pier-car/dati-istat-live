@@ -29,7 +29,7 @@
    },
    "valueNote": "fra Lombardia e Calabria",
    "title": "24.872 € in Lombardia, 18.758 € in Calabria: 6.114 € di distanza",
-   "reading": "L'importo medio annuo pro capite dei redditi pensionistici, 2024: massimo in Lombardia (24.872 €), minimo in Calabria (18.758 €). Il dato nazionale è 22.692 €: 10 regioni su 20 stanno sopra.",
+   "reading": "L'importo medio annuo delle pensioni per pensionato, 2024: massimo in Lombardia (24.872 €), minimo in Calabria (18.758 €). Il dato nazionale è 22.692 €: 10 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -80,13 +80,13 @@
      "d": 0,
      "u": " €"
     },
-    "legend": "L'importo medio annuo pro capite dei redditi pensionistici",
+    "legend": "L'importo medio delle pensioni",
     "callouts": [
      "lombardy",
      "calabria"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per l'importo medio annuo pro capite dei redditi pensionistici (2024): massimo Lombardia 24.872 €, minimo Calabria 18.758 €.",
+   "alt": "Mappa delle regioni italiane colorata per l'importo medio annuo delle pensioni per pensionato (2024): massimo Lombardia 24.872 €, minimo Calabria 18.758 €.",
    "table": {
     "head": [
      "Regione",
@@ -180,7 +180,7 @@
     ]
    },
    "regional": {
-    "label": "L'importo medio annuo pro capite dei redditi pensionistici",
+    "label": "L'importo medio annuo delle pensioni per pensionato",
     "period": "2024",
     "fmt": {
      "d": 0,
@@ -239,7 +239,7 @@
    },
    "valueNote": "2024",
    "title": "L'importo medio delle pensioni al massimo dal 2011: 22.692 € nel 2024",
-   "reading": "L'importo medio annuo pro capite dei redditi pensionistici vale 22.692 € (2024): il valore più alto dal 2011, inizio della serie.",
+   "reading": "L'importo medio annuo delle pensioni per pensionato vale 22.692 € (2024): il valore più alto dal 2011, inizio della serie.",
    "viz": {
     "type": "line",
     "periods": [
@@ -264,7 +264,7 @@
     },
     "series": [
      {
-      "name": "L'importo medio annuo pro capite dei redditi pensionistici",
+      "name": "L'importo medio annuo delle pensioni per pensionato",
       "c": 0,
       "pts": [
        [
@@ -334,11 +334,11 @@
      }
     ]
    },
-   "alt": "Grafico a linea: l'importo medio annuo pro capite dei redditi pensionistici dal 2011 al 2024. Ultimo valore 22.692 €; massimo 22.692 € (2024), minimo 16.263 € (2011).",
+   "alt": "Grafico a linea: l'importo medio annuo delle pensioni per pensionato dal 2011 al 2024. Ultimo valore 22.692 €; massimo 22.692 € (2024), minimo 16.263 € (2011).",
    "table": {
     "head": [
      "Periodo",
-     "L'importo medio annuo pro capite dei redditi pensionistici"
+     "L'importo medio annuo delle pensioni per pensionato"
     ],
     "rows": [
      [
@@ -428,7 +428,7 @@
    },
    "valueNote": "di distanza fra donne e uomini",
    "title": "Donne 19.487 €, uomini 26.080 €: divario cresciuto del 11% dal 2011",
-   "reading": "L'importo medio annuo pro capite dei redditi pensionistici nel 2024: donne 19.487 €, uomini 26.080 €. Distanza attuale 6.593 € (uomini sopra); nel 2011 era 5.963 €.",
+   "reading": "L'importo medio annuo delle pensioni per pensionato nel 2024: donne 19.487 €, uomini 26.080 €. Distanza attuale 6.593 € (uomini sopra); nel 2011 era 5.963 €.",
    "viz": {
     "type": "line",
     "periods": [
@@ -578,7 +578,7 @@
      }
     ]
    },
-   "alt": "Due linee: l'importo medio annuo pro capite dei redditi pensionistici per donne e uomini dal 2011 al 2024.",
+   "alt": "Due linee: l'importo medio annuo delle pensioni per pensionato per donne e uomini dal 2011 al 2024.",
    "table": {
     "head": [
      "Periodo",

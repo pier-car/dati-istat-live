@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06",
- "requests": 8,
+ "requests": 0,
  "istat_unavailable": null,
  "sources": [
   {
@@ -41,82 +41,8 @@
    ]
   },
   {
-   "theme": "affluenza",
-   "title": "Affluenza alle urne",
-   "category": "Società",
-   "dataflow": "DF_BES_TERRIT_6",
-   "name": "BES dei territori - Politica e istituzioni",
-   "frequency": "annuale",
-   "dimensions": "territorio",
-   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_6,1.0",
-   "updated": "2024",
-   "fetched": "2026-12-06",
-   "new_data_seen": null,
-   "status": "error",
-   "error": "solo 2 card valide",
-   "provisional": false,
-   "estimated": false,
-   "obs_status": [],
-   "unit": "Valori percentuali",
-   "unit_mult": [],
-   "provenance": [
-    {
-     "dataflow": "DF_BES_TERRIT_6",
-     "dataflow_version": "1.0",
-     "agency": "IT1",
-     "name": "Politica e istituzioni",
-     "dsd": "BES_TERRIT",
-     "dsd_version": "1.1",
-     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_6/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_06.06POL001.T.2026",
-     "observations_in_response": 105,
-     "missing_values_dropped": 0,
-     "query": "dati",
-     "rows": 105,
-     "hash": "eb4813bc15620b51",
-     "fetched_at": "2026-12-06T06:34:26+00:00"
-    }
-   ]
-  },
-  {
-   "theme": "aria",
-   "title": "Polveri sottili",
-   "category": "Ambiente",
-   "dataflow": "DF_BES_TERRIT_10",
-   "name": "BES dei territori - Ambiente",
-   "frequency": "annuale",
-   "dimensions": "territorio",
-   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
-   "updated": "2024",
-   "fetched": "2026-12-06",
-   "new_data_seen": null,
-   "status": "ok",
-   "error": null,
-   "provisional": false,
-   "estimated": false,
-   "obs_status": [],
-   "unit": "Microgrammi per m3",
-   "unit_mult": [],
-   "provenance": [
-    {
-     "dataflow": "DF_BES_TERRIT_10",
-     "dataflow_version": "1.0",
-     "agency": "IT1",
-     "name": "Ambiente",
-     "dsd": "BES_TERRIT",
-     "dsd_version": "1.1",
-     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_10/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_10.10AMB002P.T.2026",
-     "observations_in_response": 252,
-     "missing_values_dropped": 16,
-     "query": "dati",
-     "rows": 236,
-     "hash": "d2467c48abc7d335",
-     "fetched_at": "2026-12-06T06:40:34+00:00"
-    }
-   ]
-  },
-  {
    "theme": "asili-nido",
-   "title": "Asili nido",
+   "title": "Nidi e servizi per l'infanzia",
    "category": "Benessere",
    "dataflow": "DF_BES_TERRIT_2",
    "name": "BES dei territori - Istruzione e formazione",
@@ -677,7 +603,7 @@
   },
   {
    "theme": "internet-veloce",
-   "title": "Internet ultraveloce",
+   "title": "Fibra ottica",
    "category": "Società",
    "dataflow": "DF_BES_TERRIT_12",
    "name": "BES dei territori - Qualità dei servizi",
@@ -783,43 +709,6 @@
      "rows": 378,
      "hash": "45bb10ad9998996b",
      "fetched_at": "2026-12-06T06:41:34+00:00"
-    }
-   ]
-  },
-  {
-   "theme": "musei",
-   "title": "Musei",
-   "category": "Società",
-   "dataflow": "DF_BES_TERRIT_9",
-   "name": "BES dei territori - Paesaggio e patrimonio culturale",
-   "frequency": "annuale",
-   "dimensions": "territorio",
-   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_9,1.0",
-   "updated": "2022",
-   "fetched": "2026-12-06",
-   "new_data_seen": null,
-   "status": "old",
-   "error": null,
-   "provisional": false,
-   "estimated": false,
-   "obs_status": [],
-   "unit": "Per 100 km2",
-   "unit_mult": [],
-   "provenance": [
-    {
-     "dataflow": "DF_BES_TERRIT_9",
-     "dataflow_version": "1.0",
-     "agency": "IT1",
-     "name": "Paesaggio e patrimonio culturale",
-     "dsd": "BES_TERRIT",
-     "dsd_version": "1.1",
-     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_9/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_09.09PAE002.T.2026",
-     "observations_in_response": 147,
-     "missing_values_dropped": 0,
-     "query": "dati",
-     "rows": 147,
-     "hash": "fa26fc42da1f8ee1",
-     "fetched_at": "2026-12-06T06:37:26+00:00"
     }
    ]
   },
@@ -1158,43 +1047,6 @@
    ]
   },
   {
-   "theme": "posti-letto",
-   "title": "Posti letto in ospedale",
-   "category": "Società",
-   "dataflow": "DF_BES_TERRIT_12",
-   "name": "BES dei territori - Qualità dei servizi",
-   "frequency": "annuale",
-   "dimensions": "territorio",
-   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
-   "updated": "2023",
-   "fetched": "2026-12-06",
-   "new_data_seen": null,
-   "status": "old",
-   "error": null,
-   "provisional": false,
-   "estimated": false,
-   "obs_status": [],
-   "unit": "Per 100.000 abitanti",
-   "unit_mult": [],
-   "provenance": [
-    {
-     "dataflow": "DF_BES_TERRIT_12",
-     "dataflow_version": "1.0",
-     "agency": "IT1",
-     "name": "Qualità dei servizi",
-     "dsd": "BES_TERRIT",
-     "dsd_version": "1.1",
-     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_12/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_12.12SER003P-N25.T.2026",
-     "observations_in_response": 357,
-     "missing_values_dropped": 0,
-     "query": "dati",
-     "rows": 357,
-     "hash": "99a301b21126325d",
-     "fetched_at": "2026-12-06T06:41:54+00:00"
-    }
-   ]
-  },
-  {
    "theme": "produzione-industriale",
    "title": "Industria",
    "category": "Economia",
@@ -1413,43 +1265,6 @@
      "rows": 1260,
      "hash": "57822434a7ce44c3",
      "fetched_at": "2026-12-06T05:50:11+00:00"
-    }
-   ]
-  },
-  {
-   "theme": "sicurezza-percepita",
-   "title": "Sicurezza percepita",
-   "category": "Società",
-   "dataflow": "DF_BES_TERRIT_7",
-   "name": "BES dei territori - Sicurezza",
-   "frequency": "annuale",
-   "dimensions": "territorio, sesso",
-   "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_7,1.0",
-   "updated": "2024",
-   "fetched": "2026-12-06",
-   "new_data_seen": null,
-   "status": "error",
-   "error": "solo 2 card valide",
-   "provisional": false,
-   "estimated": false,
-   "obs_status": [],
-   "unit": "Valori percentuali",
-   "unit_mult": [],
-   "provenance": [
-    {
-     "dataflow": "DF_BES_TERRIT_7",
-     "dataflow_version": "1.0",
-     "agency": "IT1",
-     "name": "Sicurezza",
-     "dsd": "BES_TERRIT",
-     "dsd_version": "1.1",
-     "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_BES_TERRIT_7/A.IT+ITC1+ITC2+ITC3+ITC4+ITD3+ITD4+ITD5+ITDA+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.BES_07.07SIC020P.F+M+T.2026",
-     "observations_in_response": 63,
-     "missing_values_dropped": 0,
-     "query": "dati",
-     "rows": 63,
-     "hash": "f52b539d12b1efb3",
-     "fetched_at": "2026-12-06T06:39:05+00:00"
     }
    ]
   },

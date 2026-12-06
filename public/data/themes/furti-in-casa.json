@@ -29,7 +29,7 @@
    },
    "valueNote": "Umbria rispetto a Sardegna",
    "title": "In Umbria il tasso di furti in casa denunciati è 5,0 volte quello in Sardegna",
-   "reading": "Il tasso di denunce di furto in abitazione, 2024: massimo in Umbria (412,2), minimo in Sardegna (82,7). Il dato nazionale è 263,9: 7 regioni su 20 stanno sopra.",
+   "reading": "Il tasso di denunce di furto in abitazione (per 100.000 residenti), 2024: massimo in Umbria (412,2), minimo in Sardegna (82,7). Il dato nazionale è 263,9: 7 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -79,13 +79,13 @@
     "fmt": {
      "d": 1
     },
-    "legend": "Il tasso di denunce di furto in abitazione",
+    "legend": "Il tasso di furti in casa denunciati",
     "callouts": [
      "umbria",
      "sardinia"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per il tasso di denunce di furto in abitazione (2024): massimo Umbria 412,2, minimo Sardegna 82,7.",
+   "alt": "Mappa delle regioni italiane colorata per il tasso di denunce di furto in abitazione (per 100.000 residenti) (2024): massimo Umbria 412,2, minimo Sardegna 82,7.",
    "table": {
     "head": [
      "Regione",
@@ -179,7 +179,7 @@
     ]
    },
    "regional": {
-    "label": "Il tasso di denunce di furto in abitazione",
+    "label": "Il tasso di denunce di furto in abitazione (per 100.000 residenti)",
     "period": "2024",
     "fmt": {
      "d": 1
@@ -236,7 +236,7 @@
    },
    "valueNote": "2024",
    "title": "Il tasso di furti in casa denunciati: così alto non si vedeva dal 2019",
-   "reading": "Il tasso di denunce di furto in abitazione, 2024: 263,9. L'ultima volta a questo livello o più su: 2019. Un anno prima era 250,3 (2023).",
+   "reading": "Il tasso di denunce di furto in abitazione (per 100.000 residenti), 2024: 263,9. L'ultima volta a questo livello o più su: 2019. Un anno prima era 250,3 (2023).",
    "viz": {
     "type": "line",
     "periods": [
@@ -265,7 +265,7 @@
     },
     "series": [
      {
-      "name": "Il tasso di denunce di furto in abitazione",
+      "name": "Il tasso di denunce di furto in abitazione (per 100.000 residenti)",
       "c": 0,
       "pts": [
        [
@@ -360,11 +360,11 @@
      }
     ]
    },
-   "alt": "Grafico a linea: il tasso di denunce di furto in abitazione dal 2006 al 2024. Ultimo valore 263,9; massimo 424,2 (2014), minimo 184,2 (2020).",
+   "alt": "Grafico a linea: il tasso di denunce di furto in abitazione (per 100.000 residenti) dal 2006 al 2024. Ultimo valore 263,9; massimo 424,2 (2014), minimo 184,2 (2020).",
    "table": {
     "head": [
      "Periodo",
-     "Il tasso di denunce di furto in abitazione"
+     "Il tasso di denunce di furto in abitazione (per 100.000 residenti)"
     ],
     "rows": [
      [
@@ -545,7 +545,7 @@
      }
     ]
    },
-   "alt": "Grafico a manubrio: il tasso di denunce di furto in abitazione per regione nel 2019 e nel 2024.",
+   "alt": "Grafico a manubrio: il tasso di denunce di furto in abitazione (per 100.000 residenti) per regione nel 2019 e nel 2024.",
    "table": {
     "head": [
      "Regione",

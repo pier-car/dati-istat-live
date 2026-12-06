@@ -29,7 +29,7 @@
    },
    "valueNote": "Molise rispetto a Valle d'Aosta",
    "title": "In Molise l'affollamento delle carceri è 1,8 volte quello in Valle d'Aosta",
-   "reading": "L'affollamento degli istituti di pena, 2025: massimo in Molise (154,3), minimo in Valle d'Aosta (84,5). Il dato nazionale è 123,8: 12 regioni su 20 stanno sopra.",
+   "reading": "L'affollamento delle carceri (detenuti per 100 posti regolamentari), 2025: massimo in Molise (154,3%), minimo in Valle d'Aosta (84,5%). Il dato nazionale è 123,8%: 12 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -77,15 +77,16 @@
      "sardinia": "Sardegna"
     },
     "fmt": {
-     "d": 1
+     "d": 1,
+     "u": "%"
     },
-    "legend": "L'affollamento degli istituti di pena",
+    "legend": "L'affollamento delle carceri",
     "callouts": [
      "molise",
      "aosta-valley"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per l'affollamento degli istituti di pena (2025): massimo Molise 154,3, minimo Valle d'Aosta 84,5.",
+   "alt": "Mappa delle regioni italiane colorata per l'affollamento delle carceri (detenuti per 100 posti regolamentari) (2025): massimo Molise 154,3%, minimo Valle d'Aosta 84,5%.",
    "table": {
     "head": [
      "Regione",
@@ -94,95 +95,96 @@
     "rows": [
      [
       "Molise",
-      "154,3"
+      "154,3%"
      ],
      [
       "Puglia",
-      "153,8"
+      "153,8%"
      ],
      [
       "Friuli-Venezia Giulia",
-      "151,7"
+      "151,7%"
      ],
      [
       "Veneto",
-      "148,7"
+      "148,7%"
      ],
      [
       "Lombardia",
-      "143,4"
+      "143,4%"
      ],
      [
       "Emilia-Romagna",
-      "134,5"
+      "134,5%"
      ],
      [
       "Campania",
-      "126,8"
+      "126,8%"
      ],
      [
       "Basilicata",
-      "126,6"
+      "126,6%"
      ],
      [
       "Liguria",
-      "125,8"
+      "125,8%"
      ],
      [
       "Umbria",
-      "125,6"
+      "125,6%"
      ],
      [
       "Marche",
-      "125,1"
+      "125,1%"
      ],
      [
       "Lazio",
-      "125,1"
+      "125,1%"
      ],
      [
       "Abruzzo",
-      "123,1"
+      "123,1%"
      ],
      [
       "Sicilia",
-      "110,3"
+      "110,3%"
      ],
      [
       "Calabria",
-      "107,2"
+      "107,2%"
      ],
      [
       "Piemonte",
-      "107,0"
+      "107,0%"
      ],
      [
       "Toscana",
-      "107,0"
+      "107,0%"
      ],
      [
       "Sardegna",
-      "98,2"
+      "98,2%"
      ],
      [
       "Trentino-Alto Adige",
-      "95,7"
+      "95,7%"
      ],
      [
       "Valle d'Aosta",
-      "84,5"
+      "84,5%"
      ],
      [
       "Italia",
-      "123,8"
+      "123,8%"
      ]
     ]
    },
    "regional": {
-    "label": "L'affollamento degli istituti di pena",
+    "label": "L'affollamento delle carceri (detenuti per 100 posti regolamentari)",
     "period": "2025",
     "fmt": {
-     "d": 1
+     "d": 1,
+     "u": "%"
     },
     "values": {
      "piedmont": 107.0,
@@ -232,11 +234,12 @@
    },
    "value": 123.8,
    "valueFmt": {
-    "d": 1
+    "d": 1,
+    "u": "%"
    },
    "valueNote": "2025",
    "title": "L'affollamento delle carceri: così alto non si vedeva dal 2013",
-   "reading": "L'affollamento degli istituti di pena, 2025: 123,8. L'ultima volta a questo livello o più su: 2013. Un anno prima era 120,6 (2024).",
+   "reading": "L'affollamento delle carceri (detenuti per 100 posti regolamentari), 2025: 123,8%. L'ultima volta a questo livello o più su: 2013. Un anno prima era 120,6% (2024).",
    "viz": {
     "type": "line",
     "periods": [
@@ -264,11 +267,12 @@
      "2025"
     ],
     "fmt": {
-     "d": 1
+     "d": 1,
+     "u": "%"
     },
     "series": [
      {
-      "name": "L'affollamento degli istituti di pena",
+      "name": "L'affollamento delle carceri (detenuti per 100 posti regolamentari)",
       "c": 0,
       "pts": [
        [
@@ -375,100 +379,100 @@
      }
     ]
    },
-   "alt": "Grafico a linea: l'affollamento degli istituti di pena dal 2004 al 2025. Ultimo valore 123,8; massimo 151,0 (2010), minimo 91,1 (2006).",
+   "alt": "Grafico a linea: l'affollamento delle carceri (detenuti per 100 posti regolamentari) dal 2004 al 2025. Ultimo valore 123,8%; massimo 151,0% (2010), minimo 91,1% (2006).",
    "table": {
     "head": [
      "Periodo",
-     "L'affollamento degli istituti di pena"
+     "L'affollamento delle carceri (detenuti per 100 posti regolamentari)"
     ],
     "rows": [
      [
       "2004",
-      "132,0"
+      "132,0%"
      ],
      [
       "2005",
-      "138,6"
+      "138,6%"
      ],
      [
       "2006",
-      "91,1"
+      "91,1%"
      ],
      [
       "2007",
-      "112,8"
+      "112,8%"
      ],
      [
       "2008",
-      "135,0"
+      "135,0%"
      ],
      [
       "2009",
-      "147,0"
+      "147,0%"
      ],
      [
       "2010",
-      "151,0"
+      "151,0%"
      ],
      [
       "2011",
-      "146,4"
+      "146,4%"
      ],
      [
       "2012",
-      "139,7"
+      "139,7%"
      ],
      [
       "2013",
-      "131,1"
+      "131,1%"
      ],
      [
       "2014",
-      "108,0"
+      "108,0%"
      ],
      [
       "2015",
-      "105,2"
+      "105,2%"
      ],
      [
       "2016",
-      "108,8"
+      "108,8%"
      ],
      [
       "2017",
-      "114,2"
+      "114,2%"
      ],
      [
       "2018",
-      "118,0"
+      "118,0%"
      ],
      [
       "2019",
-      "119,9"
+      "119,9%"
      ],
      [
       "2020",
-      "105,5"
+      "105,5%"
      ],
      [
       "2021",
-      "106,5"
+      "106,5%"
      ],
      [
       "2022",
-      "109,5"
+      "109,5%"
      ],
      [
       "2023",
-      "117,6"
+      "117,6%"
      ],
      [
       "2024",
-      "120,6"
+      "120,6%"
      ],
      [
       "2025",
-      "123,8"
+      "123,8%"
      ]
     ]
    },
@@ -501,13 +505,14 @@
    },
    "valueNote": "regioni in aumento",
    "title": "Dal 2020 l'affollamento delle carceri è salito in 19 regioni su 20",
-   "reading": "Fra 2020 e 2025 l'aumento maggiore è in Emilia-Romagna (+29,6), il calo più forte in Valle d'Aosta (−12,7).",
+   "reading": "Fra 2020 e 2025 l'aumento maggiore è in Emilia-Romagna (+29,6 punti), il calo più forte in Valle d'Aosta (−12,7 punti).",
    "viz": {
     "type": "dumbbell",
     "aLabel": "2020",
     "bLabel": "2025",
     "fmt": {
-     "d": 1
+     "d": 1,
+     "u": "%"
     },
     "items": [
      {
@@ -572,7 +577,7 @@
      }
     ]
    },
-   "alt": "Grafico a manubrio: l'affollamento degli istituti di pena per regione nel 2020 e nel 2025.",
+   "alt": "Grafico a manubrio: l'affollamento delle carceri (detenuti per 100 posti regolamentari) per regione nel 2020 e nel 2025.",
    "table": {
     "head": [
      "Regione",
@@ -582,103 +587,103 @@
     "rows": [
      [
       "Emilia-Romagna",
-      "104,9",
-      "134,5"
+      "104,9%",
+      "134,5%"
      ],
      [
       "Veneto",
-      "119,6",
-      "148,7"
+      "119,6%",
+      "148,7%"
      ],
      [
       "Umbria",
-      "97,0",
-      "125,6"
+      "97,0%",
+      "125,6%"
      ],
      [
       "Basilicata",
-      "99,5",
-      "126,6"
+      "99,5%",
+      "126,6%"
      ],
      [
       "Marche",
-      "100,1",
-      "125,1"
+      "100,1%",
+      "125,1%"
      ],
      [
       "Molise",
-      "129,5",
-      "154,3"
+      "129,5%",
+      "154,3%"
      ],
      [
       "Puglia",
-      "130,3",
-      "153,8"
+      "130,3%",
+      "153,8%"
      ],
      [
       "Abruzzo",
-      "100,1",
-      "123,1"
+      "100,1%",
+      "123,1%"
      ],
      [
       "Friuli-Venezia Giulia",
-      "128,8",
-      "151,7"
+      "128,8%",
+      "151,7%"
      ],
      [
       "Sicilia",
-      "88,9",
-      "110,3"
+      "88,9%",
+      "110,3%"
      ],
      [
       "Sardegna",
-      "77,0",
-      "98,2"
+      "77,0%",
+      "98,2%"
      ],
      [
       "Campania",
-      "105,8",
-      "126,8"
+      "105,8%",
+      "126,8%"
      ],
      [
       "Lombardia",
-      "123,8",
-      "143,4"
+      "123,8%",
+      "143,4%"
      ],
      [
       "Trentino-Alto Adige",
-      "77,9",
-      "95,7"
+      "77,9%",
+      "95,7%"
      ],
      [
       "Calabria",
-      "90,2",
-      "107,2"
+      "90,2%",
+      "107,2%"
      ],
      [
       "Lazio",
-      "111,2",
-      "125,1"
+      "111,2%",
+      "125,1%"
      ],
      [
       "Liguria",
-      "120,7",
-      "125,8"
+      "120,7%",
+      "125,8%"
      ],
      [
       "Toscana",
-      "103,4",
-      "107,0"
+      "103,4%",
+      "107,0%"
      ],
      [
       "Piemonte",
-      "106,6",
-      "107,0"
+      "106,6%",
+      "107,0%"
      ],
      [
       "Valle d'Aosta",
-      "97,2",
-      "84,5"
+      "97,2%",
+      "84,5%"
      ]
     ]
    },

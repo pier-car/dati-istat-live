@@ -29,7 +29,7 @@
    },
    "valueNote": "Basilicata rispetto a Valle d'Aosta",
    "title": "In Basilicata il tasso di infortuni gravi sul lavoro è 3,4 volte quello in Valle d'Aosta",
-   "reading": "Il tasso di infortuni sul lavoro mortali e con inabilità permanente, 2023: massimo in Basilicata (20,4), minimo in Valle d'Aosta (6,0). Il dato nazionale è 11,1: 12 regioni su 20 stanno sopra.",
+   "reading": "Il tasso di infortuni sul lavoro mortali e con inabilità permanente (per 10.000 occupati), 2023: massimo in Basilicata (20,4), minimo in Valle d'Aosta (6,0). Il dato nazionale è 11,1: 12 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -79,13 +79,13 @@
     "fmt": {
      "d": 1
     },
-    "legend": "Il tasso di infortuni sul lavoro mortali e con inabilità permanente",
+    "legend": "Il tasso di infortuni gravi sul lavoro",
     "callouts": [
      "basilicata",
      "aosta-valley"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per il tasso di infortuni sul lavoro mortali e con inabilità permanente (2023): massimo Basilicata 20,4, minimo Valle d'Aosta 6,0.",
+   "alt": "Mappa delle regioni italiane colorata per il tasso di infortuni sul lavoro mortali e con inabilità permanente (per 10.000 occupati) (2023): massimo Basilicata 20,4, minimo Valle d'Aosta 6,0.",
    "table": {
     "head": [
      "Regione",
@@ -179,7 +179,7 @@
     ]
    },
    "regional": {
-    "label": "Il tasso di infortuni sul lavoro mortali e con inabilità permanente",
+    "label": "Il tasso di infortuni sul lavoro mortali e con inabilità permanente (per 10.000 occupati)",
     "period": "2023",
     "fmt": {
      "d": 1
@@ -236,7 +236,7 @@
    },
    "valueNote": "2023",
    "title": "Il tasso di infortuni gravi sul lavoro: così basso non si vedeva dal 2020",
-   "reading": "Il tasso di infortuni sul lavoro mortali e con inabilità permanente, 2023: 11,1. L'ultima volta a questo livello o più giù: 2020. Un anno prima era 11,2 (2022).",
+   "reading": "Il tasso di infortuni sul lavoro mortali e con inabilità permanente (per 10.000 occupati), 2023: 11,1. L'ultima volta a questo livello o più giù: 2020. Un anno prima era 11,2 (2022).",
    "viz": {
     "type": "line",
     "periods": [
@@ -252,7 +252,7 @@
     },
     "series": [
      {
-      "name": "Il tasso di infortuni sul lavoro mortali e con inabilità permanente",
+      "name": "Il tasso di infortuni sul lavoro mortali e con inabilità permanente (per 10.000 occupati)",
       "c": 0,
       "pts": [
        [
@@ -295,11 +295,11 @@
      }
     ]
    },
-   "alt": "Grafico a linea: il tasso di infortuni sul lavoro mortali e con inabilità permanente dal 2018 al 2023. Ultimo valore 11,1; massimo 12,0 (2018), minimo 10,8 (2020).",
+   "alt": "Grafico a linea: il tasso di infortuni sul lavoro mortali e con inabilità permanente (per 10.000 occupati) dal 2018 al 2023. Ultimo valore 11,1; massimo 12,0 (2018), minimo 10,8 (2020).",
    "table": {
     "head": [
      "Periodo",
-     "Il tasso di infortuni sul lavoro mortali e con inabilità permanente"
+     "Il tasso di infortuni sul lavoro mortali e con inabilità permanente (per 10.000 occupati)"
     ],
     "rows": [
      [
@@ -356,7 +356,7 @@
    },
    "valueNote": "di distanza fra donne e uomini",
    "title": "Donne 5,9, uomini 15,0: divario quasi invariato dal 2018",
-   "reading": "Il tasso di infortuni sul lavoro mortali e con inabilità permanente nel 2023: donne 5,9, uomini 15,0. Distanza attuale 9,1 (uomini sopra); nel 2018 era 9,6.",
+   "reading": "Il tasso di infortuni sul lavoro mortali e con inabilità permanente (per 10.000 occupati) nel 2023: donne 5,9, uomini 15,0. Distanza attuale 9,1 (uomini sopra); nel 2018 era 9,6.",
    "viz": {
     "type": "line",
     "periods": [
@@ -433,7 +433,7 @@
      }
     ]
    },
-   "alt": "Due linee: il tasso di infortuni sul lavoro mortali e con inabilità permanente per donne e uomini dal 2018 al 2023.",
+   "alt": "Due linee: il tasso di infortuni sul lavoro mortali e con inabilità permanente (per 10.000 occupati) per donne e uomini dal 2018 al 2023.",
    "table": {
     "head": [
      "Periodo",

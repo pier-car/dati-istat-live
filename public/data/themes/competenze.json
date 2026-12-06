@@ -28,8 +28,8 @@
     "u": " volte"
    },
    "valueNote": "Sicilia rispetto a Umbria",
-   "title": "In Sicilia la quota di studenti con competenze numeriche non adeguate è 1,8 volte quella in Umbria",
-   "reading": "La quota di studenti di terza media con competenza numerica non adeguata, 2025: massimo in Sicilia (62,0%), minimo in Umbria (33,6%). Il dato nazionale è 44,3%: 9 regioni su 20 stanno sopra.",
+   "title": "In Sicilia la quota di studenti sotto la sufficienza in matematica è 1,8 volte quella in Umbria",
+   "reading": "La quota di studenti di terza media sotto la sufficienza in matematica, 2025: massimo in Sicilia (62,0%), minimo in Umbria (33,6%). Il dato nazionale è 44,3%: 9 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -80,13 +80,13 @@
      "d": 1,
      "u": "%"
     },
-    "legend": "La quota di studenti di terza media con competenza numerica non adeguata",
+    "legend": "La quota di studenti sotto la sufficienza in matematica",
     "callouts": [
      "sicily",
      "umbria"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per la quota di studenti di terza media con competenza numerica non adeguata (2025): massimo Sicilia 62,0%, minimo Umbria 33,6%.",
+   "alt": "Mappa delle regioni italiane colorata per la quota di studenti di terza media sotto la sufficienza in matematica (2025): massimo Sicilia 62,0%, minimo Umbria 33,6%.",
    "table": {
     "head": [
      "Regione",
@@ -180,7 +180,7 @@
     ]
    },
    "regional": {
-    "label": "La quota di studenti di terza media con competenza numerica non adeguata",
+    "label": "La quota di studenti di terza media sotto la sufficienza in matematica",
     "period": "2025",
     "fmt": {
      "d": 1,
@@ -238,8 +238,8 @@
     "u": "%"
    },
    "valueNote": "2025",
-   "title": "La quota di studenti con competenze numeriche non adeguate: così alta non si vedeva dal 2021",
-   "reading": "La quota di studenti di terza media con competenza numerica non adeguata, 2025: 44,3%. L'ultima volta a questo livello o più su: 2021. Un anno prima era 44,0% (2024).",
+   "title": "La quota di studenti sotto la sufficienza in matematica: così alta non si vedeva dal 2021",
+   "reading": "La quota di studenti di terza media sotto la sufficienza in matematica, 2025: 44,3%. L'ultima volta a questo livello o più su: 2021. Un anno prima era 44,0% (2024).",
    "viz": {
     "type": "line",
     "periods": [
@@ -257,7 +257,7 @@
     },
     "series": [
      {
-      "name": "La quota di studenti di terza media con competenza numerica non adeguata",
+      "name": "La quota di studenti di terza media sotto la sufficienza in matematica",
       "c": 0,
       "pts": [
        [
@@ -304,11 +304,11 @@
      }
     ]
    },
-   "alt": "Grafico a linea: la quota di studenti di terza media con competenza numerica non adeguata dal 2018 al 2025. Ultimo valore 44,3%; massimo 44,5% (2021), minimo 39,3% (2018).",
+   "alt": "Grafico a linea: la quota di studenti di terza media sotto la sufficienza in matematica dal 2018 al 2025. Ultimo valore 44,3%; massimo 44,5% (2021), minimo 39,3% (2018).",
    "table": {
     "head": [
      "Periodo",
-     "La quota di studenti di terza media con competenza numerica non adeguata"
+     "La quota di studenti di terza media sotto la sufficienza in matematica"
     ],
     "rows": [
      [
@@ -368,9 +368,9 @@
     "d": 1,
     "u": " punti"
    },
-   "valueNote": "di distanza fra donne e uomini",
-   "title": "Donne 47,3%, uomini 41,4%: divario cresciuto del 69% dal 2018",
-   "reading": "La quota di studenti di terza media con competenza numerica non adeguata nel 2025: donne 47,3%, uomini 41,4%. Distanza attuale 5,9 punti (donne sopra); nel 2018 era 3,5 punti.",
+   "valueNote": "di distanza fra ragazze e ragazzi",
+   "title": "Ragazze 47,3%, ragazzi 41,4%: divario cresciuto del 69% dal 2018",
+   "reading": "La quota di studenti di terza media sotto la sufficienza in matematica nel 2025: ragazze 47,3%, ragazzi 41,4%. Distanza attuale 5,9 punti (ragazze sopra); nel 2018 era 3,5 punti.",
    "viz": {
     "type": "line",
     "periods": [
@@ -388,7 +388,7 @@
     },
     "series": [
      {
-      "name": "Donne",
+      "name": "Ragazze",
       "c": 1,
       "pts": [
        [
@@ -422,7 +422,7 @@
       ]
      },
      {
-      "name": "Uomini",
+      "name": "Ragazzi",
       "c": 0,
       "pts": [
        [
@@ -457,12 +457,12 @@
      }
     ]
    },
-   "alt": "Due linee: la quota di studenti di terza media con competenza numerica non adeguata per donne e uomini dal 2018 al 2025.",
+   "alt": "Due linee: la quota di studenti di terza media sotto la sufficienza in matematica per ragazze e ragazzi dal 2018 al 2025.",
    "table": {
     "head": [
      "Periodo",
-     "Donne",
-     "Uomini"
+     "Ragazze",
+     "Ragazzi"
     ],
     "rows": [
      [
@@ -502,7 +502,7 @@
      ]
     ]
    },
-   "method": "Valori pubblicati da ISTAT per donne e uomini; distanza = differenza assoluta nello stesso periodo.",
+   "method": "Valori pubblicati da ISTAT per ragazze e ragazzi; distanza = differenza assoluta nello stesso periodo.",
    "period": "2025"
   }
  ]

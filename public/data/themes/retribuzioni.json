@@ -29,7 +29,7 @@
    },
    "valueNote": "Lombardia rispetto a Calabria",
    "title": "In Lombardia la retribuzione media è 1,9 volte quella in Calabria",
-   "reading": "La retribuzione media annua dei lavoratori dipendenti, 2024: massimo in Lombardia (30.384 €), minimo in Calabria (15.880 €). Il dato nazionale è 24.455 €: 7 regioni su 20 stanno sopra.",
+   "reading": "La retribuzione media annua lorda dei dipendenti del settore privato non agricolo, 2024: massimo in Lombardia (30.384 €), minimo in Calabria (15.880 €). Il dato nazionale è 24.455 €: 7 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -80,13 +80,13 @@
      "d": 0,
      "u": " €"
     },
-    "legend": "La retribuzione media annua dei lavoratori dipendenti",
+    "legend": "La retribuzione media",
     "callouts": [
      "lombardy",
      "calabria"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per la retribuzione media annua dei lavoratori dipendenti (2024): massimo Lombardia 30.384 €, minimo Calabria 15.880 €.",
+   "alt": "Mappa delle regioni italiane colorata per la retribuzione media annua lorda dei dipendenti del settore privato non agricolo (2024): massimo Lombardia 30.384 €, minimo Calabria 15.880 €.",
    "table": {
     "head": [
      "Regione",
@@ -180,7 +180,7 @@
     ]
    },
    "regional": {
-    "label": "La retribuzione media annua dei lavoratori dipendenti",
+    "label": "La retribuzione media annua lorda dei dipendenti del settore privato non agricolo",
     "period": "2024",
     "fmt": {
      "d": 0,
@@ -239,7 +239,7 @@
    },
    "valueNote": "2024",
    "title": "La retribuzione media al massimo dal 2008: 24.455 € nel 2024",
-   "reading": "La retribuzione media annua dei lavoratori dipendenti vale 24.455 € (2024): il valore più alto dal 2008, inizio della serie.",
+   "reading": "La retribuzione media annua lorda dei dipendenti del settore privato non agricolo vale 24.455 € (2024): il valore più alto dal 2008, inizio della serie.",
    "viz": {
     "type": "line",
     "periods": [
@@ -267,7 +267,7 @@
     },
     "series": [
      {
-      "name": "La retribuzione media annua dei lavoratori dipendenti",
+      "name": "La retribuzione media annua lorda dei dipendenti del settore privato non agricolo",
       "c": 0,
       "pts": [
        [
@@ -349,11 +349,11 @@
      }
     ]
    },
-   "alt": "Grafico a linea: la retribuzione media annua dei lavoratori dipendenti dal 2008 al 2024. Ultimo valore 24.455 €; massimo 24.455 € (2024), minimo 19.985 € (2009).",
+   "alt": "Grafico a linea: la retribuzione media annua lorda dei dipendenti del settore privato non agricolo dal 2008 al 2024. Ultimo valore 24.455 €; massimo 24.455 € (2024), minimo 19.985 € (2009).",
    "table": {
     "head": [
      "Periodo",
-     "La retribuzione media annua dei lavoratori dipendenti"
+     "La retribuzione media annua lorda dei dipendenti del settore privato non agricolo"
     ],
     "rows": [
      [
@@ -455,7 +455,7 @@
    },
    "valueNote": "di distanza fra donne e uomini",
    "title": "Donne 19.825 €, uomini 27.921 €: divario quasi invariato dal 2008",
-   "reading": "La retribuzione media annua dei lavoratori dipendenti nel 2024: donne 19.825 €, uomini 27.921 €. Distanza attuale 8.096 € (uomini sopra); nel 2008 era 7.624 €.",
+   "reading": "La retribuzione media annua lorda dei dipendenti del settore privato non agricolo nel 2024: donne 19.825 €, uomini 27.921 €. Distanza attuale 8.096 € (uomini sopra); nel 2008 era 7.624 €.",
    "viz": {
     "type": "line",
     "periods": [
@@ -632,7 +632,7 @@
      }
     ]
    },
-   "alt": "Due linee: la retribuzione media annua dei lavoratori dipendenti per donne e uomini dal 2008 al 2024.",
+   "alt": "Due linee: la retribuzione media annua lorda dei dipendenti del settore privato non agricolo per donne e uomini dal 2008 al 2024.",
    "table": {
     "head": [
      "Periodo",

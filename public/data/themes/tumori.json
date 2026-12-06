@@ -29,7 +29,7 @@
    },
    "valueNote": "Campania rispetto a Valle d'Aosta",
    "title": "In Campania la mortalità per tumore è 1,7 volte quella in Valle d'Aosta",
-   "reading": "La mortalità per tumore (20-64 anni), 2023: massimo in Campania (9,2), minimo in Valle d'Aosta (5,4). Il dato nazionale è 7,4: 10 regioni su 20 stanno sopra.",
+   "reading": "La mortalità per tumore (20-64 anni, tasso standardizzato per 10.000 residenti), 2023: massimo in Campania (9,2), minimo in Valle d'Aosta (5,4). Il dato nazionale è 7,4: 10 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -79,13 +79,13 @@
     "fmt": {
      "d": 1
     },
-    "legend": "La mortalità per tumore (20-64 anni)",
+    "legend": "La mortalità per tumore",
     "callouts": [
      "campania",
      "aosta-valley"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per la mortalità per tumore (20-64 anni) (2023): massimo Campania 9,2, minimo Valle d'Aosta 5,4.",
+   "alt": "Mappa delle regioni italiane colorata per la mortalità per tumore (20-64 anni, tasso standardizzato per 10.000 residenti) (2023): massimo Campania 9,2, minimo Valle d'Aosta 5,4.",
    "table": {
     "head": [
      "Regione",
@@ -179,7 +179,7 @@
     ]
    },
    "regional": {
-    "label": "La mortalità per tumore (20-64 anni)",
+    "label": "La mortalità per tumore (20-64 anni, tasso standardizzato per 10.000 residenti)",
     "period": "2023",
     "fmt": {
      "d": 1
@@ -236,7 +236,7 @@
    },
    "valueNote": "2023",
    "title": "La mortalità per tumore al minimo dal 2004: 7,4 nel 2023",
-   "reading": "La mortalità per tumore (20-64 anni) scende a 7,4 (2023): il valore più basso dal 2004, inizio della serie.",
+   "reading": "La mortalità per tumore (20-64 anni, tasso standardizzato per 10.000 residenti) scende a 7,4 (2023): il valore più basso dal 2004, inizio della serie.",
    "viz": {
     "type": "line",
     "periods": [
@@ -266,7 +266,7 @@
     },
     "series": [
      {
-      "name": "La mortalità per tumore (20-64 anni)",
+      "name": "La mortalità per tumore (20-64 anni, tasso standardizzato per 10.000 residenti)",
       "c": 0,
       "pts": [
        [
@@ -360,11 +360,11 @@
      }
     ]
    },
-   "alt": "Grafico a linea: la mortalità per tumore (20-64 anni) dal 2004 al 2023. Ultimo valore 7,4; massimo 11,1 (2004), minimo 7,4 (2023).",
+   "alt": "Grafico a linea: la mortalità per tumore (20-64 anni, tasso standardizzato per 10.000 residenti) dal 2004 al 2023. Ultimo valore 7,4; massimo 11,1 (2004), minimo 7,4 (2023).",
    "table": {
     "head": [
      "Periodo",
-     "La mortalità per tumore (20-64 anni)"
+     "La mortalità per tumore (20-64 anni, tasso standardizzato per 10.000 residenti)"
     ],
     "rows": [
      [
@@ -477,7 +477,7 @@
    },
    "valueNote": "di distanza fra donne e uomini",
    "title": "Donne 7,0, uomini 7,8: divario ridotto del 81% dal 2004",
-   "reading": "La mortalità per tumore (20-64 anni) nel 2023: donne 7,0, uomini 7,8. Distanza attuale 0,8 (uomini sopra); nel 2004 era 4,2.",
+   "reading": "La mortalità per tumore (20-64 anni, tasso standardizzato per 10.000 residenti) nel 2023: donne 7,0, uomini 7,8. Distanza attuale 0,8 (uomini sopra); nel 2004 era 4,2.",
    "viz": {
     "type": "line",
     "periods": [
@@ -680,7 +680,7 @@
      }
     ]
    },
-   "alt": "Due linee: la mortalità per tumore (20-64 anni) per donne e uomini dal 2004 al 2023.",
+   "alt": "Due linee: la mortalità per tumore (20-64 anni, tasso standardizzato per 10.000 residenti) per donne e uomini dal 2004 al 2023.",
    "table": {
     "head": [
      "Periodo",

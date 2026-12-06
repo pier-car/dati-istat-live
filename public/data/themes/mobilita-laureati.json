@@ -29,7 +29,7 @@
    },
    "valueNote": "fra Emilia-Romagna e Molise",
    "title": "10,7 in Emilia-Romagna, −44,0 in Molise: 54,7 di distanza",
-   "reading": "La mobilità dei laureati italiani (25-39 anni), 2024: massimo in Emilia-Romagna (10,7), minimo in Molise (−44,0). Il dato nazionale è −8,4: 10 regioni su 20 stanno sopra.",
+   "reading": "Il saldo migratorio dei laureati italiani di 25-39 anni (iscritti meno cancellati, per 1.000), 2024: massimo in Emilia-Romagna (10,7), minimo in Molise (−44,0). Il dato nazionale è −8,4: 10 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -80,13 +80,13 @@
      "d": 1,
      "sign": true
     },
-    "legend": "La mobilità dei laureati italiani (25-39 anni)",
+    "legend": "Il saldo dei laureati",
     "callouts": [
      "emilia-romagna",
      "molise"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per la mobilità dei laureati italiani (25-39 anni) (2024): massimo Emilia-Romagna 10,7, minimo Molise −44,0.",
+   "alt": "Mappa delle regioni italiane colorata per il saldo migratorio dei laureati italiani di 25-39 anni (iscritti meno cancellati, per 1.000) (2024): massimo Emilia-Romagna 10,7, minimo Molise −44,0.",
    "table": {
     "head": [
      "Regione",
@@ -180,7 +180,7 @@
     ]
    },
    "regional": {
-    "label": "La mobilità dei laureati italiani (25-39 anni)",
+    "label": "Il saldo migratorio dei laureati italiani di 25-39 anni (iscritti meno cancellati, per 1.000)",
     "period": "2024",
     "fmt": {
      "d": 1,
@@ -211,7 +211,8 @@
     "italia": -8.4
    },
    "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
-   "period": "2024"
+   "period": "2024",
+   "caution": "Il dato Italia conta solo i trasferimenti da e per l'estero; quello delle regioni anche i trasferimenti fra regioni."
   },
   {
    "id": "mobilita-laureati-tempo",
@@ -238,8 +239,8 @@
     "sign": true
    },
    "valueNote": "2024",
-   "title": "La mobilità dei laureati al minimo dal 2019: −8,4 nel 2024",
-   "reading": "La mobilità dei laureati italiani (25-39 anni) scende a −8,4 (2024): il valore più basso dal 2019, inizio della serie.",
+   "title": "Il saldo dei laureati al minimo dal 2019: −8,4 nel 2024",
+   "reading": "Il saldo migratorio dei laureati italiani di 25-39 anni (iscritti meno cancellati, per 1.000) scende a −8,4 (2024): il valore più basso dal 2019, inizio della serie.",
    "viz": {
     "type": "line",
     "periods": [
@@ -256,7 +257,7 @@
     },
     "series": [
      {
-      "name": "La mobilità dei laureati italiani (25-39 anni)",
+      "name": "Il saldo migratorio dei laureati italiani di 25-39 anni (iscritti meno cancellati, per 1.000)",
       "c": 0,
       "pts": [
        [
@@ -294,11 +295,11 @@
      }
     ]
    },
-   "alt": "Grafico a linea: la mobilità dei laureati italiani (25-39 anni) dal 2019 al 2024. Ultimo valore −8,4; massimo −2,7 (2021), minimo −8,4 (2024).",
+   "alt": "Grafico a linea: il saldo migratorio dei laureati italiani di 25-39 anni (iscritti meno cancellati, per 1.000) dal 2019 al 2024. Ultimo valore −8,4; massimo −2,7 (2021), minimo −8,4 (2024).",
    "table": {
     "head": [
      "Periodo",
-     "La mobilità dei laureati italiani (25-39 anni)"
+     "Il saldo migratorio dei laureati italiani di 25-39 anni (iscritti meno cancellati, per 1.000)"
     ],
     "rows": [
      [
@@ -328,7 +329,8 @@
     ]
    },
    "method": "Serie storica del valore pubblicato da ISTAT. Record = massimo/minimo della serie disponibile; 'ultima volta' = ultimo periodo precedente con un valore pari o più estremo di quello attuale.",
-   "period": "2024"
+   "period": "2024",
+   "caution": "Per l'Italia contano solo i trasferimenti da e per l'estero."
   },
   {
    "id": "mobilita-laureati-persone",
@@ -356,7 +358,7 @@
    },
    "valueNote": "di distanza fra donne e uomini",
    "title": "Donne −7,6, uomini −9,6: divario quasi invariato dal 2019",
-   "reading": "La mobilità dei laureati italiani (25-39 anni) nel 2024: donne −7,6, uomini −9,6. Distanza attuale 2,0 (donne sopra); nel 2019 era 1,9.",
+   "reading": "Il saldo migratorio dei laureati italiani di 25-39 anni (iscritti meno cancellati, per 1.000) nel 2024: donne −7,6, uomini −9,6. Distanza attuale 2,0 (donne sopra); nel 2019 era 1,9.",
    "viz": {
     "type": "line",
     "periods": [
@@ -434,7 +436,7 @@
      }
     ]
    },
-   "alt": "Due linee: la mobilità dei laureati italiani (25-39 anni) per donne e uomini dal 2019 al 2024.",
+   "alt": "Due linee: il saldo migratorio dei laureati italiani di 25-39 anni (iscritti meno cancellati, per 1.000) per donne e uomini dal 2019 al 2024.",
    "table": {
     "head": [
      "Periodo",

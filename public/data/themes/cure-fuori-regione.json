@@ -28,8 +28,8 @@
     "u": " volte"
    },
    "valueNote": "Molise rispetto a Lombardia",
-   "title": "In Molise l'emigrazione ospedaliera è 6,2 volte quella in Lombardia",
-   "reading": "L'emigrazione ospedaliera in altra regione, 2024: massimo in Molise (32,8%), minimo in Lombardia (5,3%). Il dato nazionale è 8,6%: 11 regioni su 20 stanno sopra.",
+   "title": "In Molise la quota di ricoveri fuori regione è 6,2 volte quella in Lombardia",
+   "reading": "La quota di ricoveri di residenti avvenuti in un'altra regione, 2024: massimo in Molise (32,8%), minimo in Lombardia (5,3%). Il dato nazionale è 8,6%: 11 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -80,13 +80,13 @@
      "d": 1,
      "u": "%"
     },
-    "legend": "L'emigrazione ospedaliera in altra regione",
+    "legend": "La quota di ricoveri fuori regione",
     "callouts": [
      "molise",
      "lombardy"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per l'emigrazione ospedaliera in altra regione (2024): massimo Molise 32,8%, minimo Lombardia 5,3%.",
+   "alt": "Mappa delle regioni italiane colorata per la quota di ricoveri di residenti avvenuti in un'altra regione (2024): massimo Molise 32,8%, minimo Lombardia 5,3%.",
    "table": {
     "head": [
      "Regione",
@@ -180,7 +180,7 @@
     ]
    },
    "regional": {
-    "label": "L'emigrazione ospedaliera in altra regione",
+    "label": "La quota di ricoveri di residenti avvenuti in un'altra regione",
     "period": "2024",
     "fmt": {
      "d": 1,
@@ -238,8 +238,8 @@
     "u": "%"
    },
    "valueNote": "2024",
-   "title": "L'emigrazione ospedaliera al massimo dal 2004: 8,6% nel 2024",
-   "reading": "L'emigrazione ospedaliera in altra regione vale 8,6% (2024): il valore più alto dal 2004, inizio della serie.",
+   "title": "La quota di ricoveri fuori regione al massimo dal 2004: 8,6% nel 2024",
+   "reading": "La quota di ricoveri di residenti avvenuti in un'altra regione vale 8,6% (2024): il valore più alto dal 2004, inizio della serie.",
    "viz": {
     "type": "line",
     "periods": [
@@ -271,7 +271,7 @@
     },
     "series": [
      {
-      "name": "L'emigrazione ospedaliera in altra regione",
+      "name": "La quota di ricoveri di residenti avvenuti in un'altra regione",
       "c": 0,
       "pts": [
        [
@@ -369,11 +369,11 @@
      }
     ]
    },
-   "alt": "Grafico a linea: l'emigrazione ospedaliera in altra regione dal 2004 al 2024. Ultimo valore 8,6%; massimo 8,6% (2023), minimo 7,2% (2004).",
+   "alt": "Grafico a linea: la quota di ricoveri di residenti avvenuti in un'altra regione dal 2004 al 2024. Ultimo valore 8,6%; massimo 8,6% (2023), minimo 7,2% (2004).",
    "table": {
     "head": [
      "Periodo",
-     "L'emigrazione ospedaliera in altra regione"
+     "La quota di ricoveri di residenti avvenuti in un'altra regione"
     ],
     "rows": [
      [
@@ -490,7 +490,7 @@
     "u": " su 20"
    },
    "valueNote": "regioni in aumento",
-   "title": "Dal 2019 l'emigrazione ospedaliera è salita in 15 regioni su 20",
+   "title": "Dal 2019 la quota di ricoveri fuori regione è salita in 15 regioni su 20",
    "reading": "Fra 2019 e 2024 l'aumento maggiore è in Molise (+4,2 punti), il calo più forte nel Lazio (−1,7 punti).",
    "viz": {
     "type": "dumbbell",
@@ -563,7 +563,7 @@
      }
     ]
    },
-   "alt": "Grafico a manubrio: l'emigrazione ospedaliera in altra regione per regione nel 2019 e nel 2024.",
+   "alt": "Grafico a manubrio: la quota di ricoveri di residenti avvenuti in un'altra regione per regione nel 2019 e nel 2024.",
    "table": {
     "head": [
      "Regione",

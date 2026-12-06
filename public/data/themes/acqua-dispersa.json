@@ -29,7 +29,7 @@
    },
    "valueNote": "Basilicata rispetto a Emilia-Romagna",
    "title": "In Basilicata la dispersione idrica è 2,2 volte quella in Emilia-Romagna",
-   "reading": "La dispersione da rete idrica comunale, 2022: massimo in Basilicata (65,5%), minimo in Emilia-Romagna (29,7%). Il dato nazionale è 42,4%: 9 regioni su 20 stanno sopra.",
+   "reading": "La quota di acqua persa nelle reti comunali di distribuzione, 2022: massimo in Basilicata (65,5%), minimo in Emilia-Romagna (29,7%). Il dato nazionale è 42,4%: 9 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -80,13 +80,13 @@
      "d": 1,
      "u": "%"
     },
-    "legend": "La dispersione da rete idrica comunale",
+    "legend": "La dispersione idrica",
     "callouts": [
      "basilicata",
      "emilia-romagna"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per la dispersione da rete idrica comunale (2022): massimo Basilicata 65,5%, minimo Emilia-Romagna 29,7%.",
+   "alt": "Mappa delle regioni italiane colorata per la quota di acqua persa nelle reti comunali di distribuzione (2022): massimo Basilicata 65,5%, minimo Emilia-Romagna 29,7%.",
    "table": {
     "head": [
      "Regione",
@@ -180,7 +180,7 @@
     ]
    },
    "regional": {
-    "label": "La dispersione da rete idrica comunale",
+    "label": "La quota di acqua persa nelle reti comunali di distribuzione",
     "period": "2022",
     "fmt": {
      "d": 1,
@@ -239,7 +239,7 @@
    },
    "valueNote": "2022",
    "title": "La dispersione idrica al massimo dal 2005: 42,4% nel 2022",
-   "reading": "La dispersione da rete idrica comunale vale 42,4% (2022): il valore più alto dal 2005, inizio della serie.",
+   "reading": "La quota di acqua persa nelle reti comunali di distribuzione vale 42,4% (2022): il valore più alto dal 2005, inizio della serie.",
    "viz": {
     "type": "line",
     "periods": [
@@ -257,7 +257,7 @@
     },
     "series": [
      {
-      "name": "La dispersione da rete idrica comunale",
+      "name": "La quota di acqua persa nelle reti comunali di distribuzione",
       "c": 0,
       "pts": [
        [
@@ -299,11 +299,11 @@
      }
     ]
    },
-   "alt": "Grafico a linea: la dispersione da rete idrica comunale dal 2005 al 2022. Ultimo valore 42,4%; massimo 42,4% (2022), minimo 32,1% (2008).",
+   "alt": "Grafico a linea: la quota di acqua persa nelle reti comunali di distribuzione dal 2005 al 2022. Ultimo valore 42,4%; massimo 42,4% (2022), minimo 32,1% (2008).",
    "table": {
     "head": [
      "Periodo",
-     "La dispersione da rete idrica comunale"
+     "La quota di acqua persa nelle reti comunali di distribuzione"
     ],
     "rows": [
      [
@@ -437,7 +437,7 @@
      }
     ]
    },
-   "alt": "Grafico a manubrio: la dispersione da rete idrica comunale per regione nel 2008 e nel 2022.",
+   "alt": "Grafico a manubrio: la quota di acqua persa nelle reti comunali di distribuzione per regione nel 2008 e nel 2022.",
    "table": {
     "head": [
      "Regione",

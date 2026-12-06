@@ -28,8 +28,8 @@
     "u": " volte"
    },
    "valueNote": "Valle d'Aosta rispetto a Liguria",
-   "title": "In Valle d'Aosta l'energia da fonti rinnovabili è 26,4 volte quella in Liguria",
-   "reading": "L'energia elettrica da fonti rinnovabili, 2024: massimo in Valle d'Aosta (327,8%), minimo in Liguria (12,4%). Il dato nazionale è 41,7%: 10 regioni su 20 stanno sopra.",
+   "title": "In Valle d'Aosta la quota di elettricità da rinnovabili è 26,4 volte quella in Liguria",
+   "reading": "La quota di consumi elettrici coperta da fonti rinnovabili, 2024: massimo in Valle d'Aosta (327,8%), minimo in Liguria (12,4%). Il dato nazionale è 41,7%: 10 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -80,13 +80,13 @@
      "d": 1,
      "u": "%"
     },
-    "legend": "L'energia elettrica da fonti rinnovabili",
+    "legend": "La quota di elettricità da rinnovabili",
     "callouts": [
      "aosta-valley",
      "liguria"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per l'energia elettrica da fonti rinnovabili (2024): massimo Valle d'Aosta 327,8%, minimo Liguria 12,4%.",
+   "alt": "Mappa delle regioni italiane colorata per la quota di consumi elettrici coperta da fonti rinnovabili (2024): massimo Valle d'Aosta 327,8%, minimo Liguria 12,4%.",
    "table": {
     "head": [
      "Regione",
@@ -180,7 +180,7 @@
     ]
    },
    "regional": {
-    "label": "L'energia elettrica da fonti rinnovabili",
+    "label": "La quota di consumi elettrici coperta da fonti rinnovabili",
     "period": "2024",
     "fmt": {
      "d": 1,
@@ -211,7 +211,8 @@
     "italia": 41.7
    },
    "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
-   "period": "2024"
+   "period": "2024",
+   "caution": "Oltre il 100%: la regione produce da fonti rinnovabili più elettricità di quanta ne consuma."
   },
   {
    "id": "rinnovabili-tempo",
@@ -238,8 +239,8 @@
     "u": "%"
    },
    "valueNote": "2024",
-   "title": "L'energia da fonti rinnovabili al massimo dal 2013: 41,7% nel 2024",
-   "reading": "L'energia elettrica da fonti rinnovabili vale 41,7% (2024): il valore più alto dal 2013, inizio della serie.",
+   "title": "La quota di elettricità da rinnovabili al massimo dal 2013: 41,7% nel 2024",
+   "reading": "La quota di consumi elettrici coperta da fonti rinnovabili vale 41,7% (2024): il valore più alto dal 2013, inizio della serie.",
    "viz": {
     "type": "line",
     "periods": [
@@ -262,7 +263,7 @@
     },
     "series": [
      {
-      "name": "L'energia elettrica da fonti rinnovabili",
+      "name": "La quota di consumi elettrici coperta da fonti rinnovabili",
       "c": 0,
       "pts": [
        [
@@ -324,11 +325,11 @@
      }
     ]
    },
-   "alt": "Grafico a linea: l'energia elettrica da fonti rinnovabili dal 2013 al 2024. Ultimo valore 41,7%; massimo 41,7% (2024), minimo 30,7% (2022).",
+   "alt": "Grafico a linea: la quota di consumi elettrici coperta da fonti rinnovabili dal 2013 al 2024. Ultimo valore 41,7%; massimo 41,7% (2024), minimo 30,7% (2022).",
    "table": {
     "head": [
      "Periodo",
-     "L'energia elettrica da fonti rinnovabili"
+     "La quota di consumi elettrici coperta da fonti rinnovabili"
     ],
     "rows": [
      [
@@ -409,7 +410,7 @@
     "u": " su 20"
    },
    "valueNote": "regioni in aumento",
-   "title": "Dal 2019 l'energia da fonti rinnovabili è salita in 17 regioni su 20",
+   "title": "Dal 2019 la quota di elettricità da rinnovabili è salita in 17 regioni su 20",
    "reading": "Fra 2019 e 2024 l'aumento maggiore è in Valle d'Aosta (+63,9 punti), il calo più forte in Molise (−8,7 punti).",
    "viz": {
     "type": "dumbbell",
@@ -482,7 +483,7 @@
      }
     ]
    },
-   "alt": "Grafico a manubrio: l'energia elettrica da fonti rinnovabili per regione nel 2019 e nel 2024.",
+   "alt": "Grafico a manubrio: la quota di consumi elettrici coperta da fonti rinnovabili per regione nel 2019 e nel 2024.",
    "table": {
     "head": [
      "Regione",

@@ -29,7 +29,7 @@
    },
    "valueNote": "Trentino-Alto Adige rispetto a Campania",
    "title": "In Trentino-Alto Adige la diffusione del non profit è 2,5 volte quella in Campania",
-   "reading": "La diffusione delle organizzazioni non profit, 2024: massimo in Trentino-Alto Adige (108,5), minimo in Campania (42,6). Il dato nazionale è 63,2: 14 regioni su 20 stanno sopra.",
+   "reading": "Il numero di organizzazioni non profit per 10.000 abitanti, 2024: massimo in Trentino-Alto Adige (108,5), minimo in Campania (42,6). Il dato nazionale è 63,2: 14 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -79,13 +79,13 @@
     "fmt": {
      "d": 1
     },
-    "legend": "La diffusione delle organizzazioni non profit",
+    "legend": "La diffusione del non profit",
     "callouts": [
      "trentino-south-tyrol",
      "campania"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per la diffusione delle organizzazioni non profit (2024): massimo Trentino-Alto Adige 108,5, minimo Campania 42,6.",
+   "alt": "Mappa delle regioni italiane colorata per il numero di organizzazioni non profit per 10.000 abitanti (2024): massimo Trentino-Alto Adige 108,5, minimo Campania 42,6.",
    "table": {
     "head": [
      "Regione",
@@ -179,7 +179,7 @@
     ]
    },
    "regional": {
-    "label": "La diffusione delle organizzazioni non profit",
+    "label": "Il numero di organizzazioni non profit per 10.000 abitanti",
     "period": "2024",
     "fmt": {
      "d": 1
@@ -236,7 +236,7 @@
    },
    "valueNote": "2024",
    "title": "La diffusione del non profit al massimo dal 2011: 63,2 nel 2024",
-   "reading": "La diffusione delle organizzazioni non profit vale 63,2 (2024): il valore più alto dal 2011, inizio della serie.",
+   "reading": "Il numero di organizzazioni non profit per 10.000 abitanti vale 63,2 (2024): il valore più alto dal 2011, inizio della serie.",
    "viz": {
     "type": "line",
     "periods": [
@@ -257,7 +257,7 @@
     },
     "series": [
      {
-      "name": "La diffusione delle organizzazioni non profit",
+      "name": "Il numero di organizzazioni non profit per 10.000 abitanti",
       "c": 0,
       "pts": [
        [
@@ -315,11 +315,11 @@
      }
     ]
    },
-   "alt": "Grafico a linea: la diffusione delle organizzazioni non profit dal 2011 al 2024. Ultimo valore 63,2; massimo 63,2 (2024), minimo 50,2 (2011).",
+   "alt": "Grafico a linea: il numero di organizzazioni non profit per 10.000 abitanti dal 2011 al 2024. Ultimo valore 63,2; massimo 63,2 (2024), minimo 50,2 (2011).",
    "table": {
     "head": [
      "Periodo",
-     "La diffusione delle organizzazioni non profit"
+     "Il numero di organizzazioni non profit per 10.000 abitanti"
     ],
     "rows": [
      [
@@ -468,7 +468,7 @@
      }
     ]
    },
-   "alt": "Grafico a manubrio: la diffusione delle organizzazioni non profit per regione nel 2019 e nel 2024.",
+   "alt": "Grafico a manubrio: il numero di organizzazioni non profit per 10.000 abitanti per regione nel 2019 e nel 2024.",
    "table": {
     "head": [
      "Regione",

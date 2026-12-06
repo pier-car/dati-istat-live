@@ -1,12 +1,12 @@
 {
  "id": "internet-veloce",
- "title": "Internet ultraveloce",
+ "title": "Fibra ottica",
  "category": "Società",
  "cards": [
   {
    "id": "internet-veloce-territorio",
    "theme": "internet-veloce",
-   "themeTitle": "Internet ultraveloce",
+   "themeTitle": "Fibra ottica",
    "perspective": "territorio",
    "perspectiveLabel": "Sul territorio",
    "source": {
@@ -28,8 +28,8 @@
     "u": " volte"
    },
    "valueNote": "Sicilia rispetto a Valle d'Aosta",
-   "title": "In Sicilia la copertura della rete ultraveloce è 1,5 volte quella in Valle d'Aosta",
-   "reading": "La copertura della rete fissa di accesso ultra veloce a internet, 2025: massimo in Sicilia (89,1%), minimo in Valle d'Aosta (58,6%). Il dato nazionale è 77,6%: 8 regioni su 20 stanno sopra.",
+   "title": "In Sicilia la copertura in fibra è 1,5 volte quella in Valle d'Aosta",
+   "reading": "La quota di famiglie raggiunte dalla fibra fino a casa (FTTH), 2025: massimo in Sicilia (89,1%), minimo in Valle d'Aosta (58,6%). Il dato nazionale è 77,6%: 8 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
@@ -80,13 +80,13 @@
      "d": 1,
      "u": "%"
     },
-    "legend": "La copertura della rete fissa di accesso ultra veloce a internet",
+    "legend": "La copertura in fibra",
     "callouts": [
      "sicily",
      "aosta-valley"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per la copertura della rete fissa di accesso ultra veloce a internet (2025): massimo Sicilia 89,1%, minimo Valle d'Aosta 58,6%.",
+   "alt": "Mappa delle regioni italiane colorata per la quota di famiglie raggiunte dalla fibra fino a casa (FTTH) (2025): massimo Sicilia 89,1%, minimo Valle d'Aosta 58,6%.",
    "table": {
     "head": [
      "Regione",
@@ -180,7 +180,7 @@
     ]
    },
    "regional": {
-    "label": "La copertura della rete fissa di accesso ultra veloce a internet",
+    "label": "La quota di famiglie raggiunte dalla fibra fino a casa (FTTH)",
     "period": "2025",
     "fmt": {
      "d": 1,
@@ -216,7 +216,7 @@
   {
    "id": "internet-veloce-tempo",
    "theme": "internet-veloce",
-   "themeTitle": "Internet ultraveloce",
+   "themeTitle": "Fibra ottica",
    "perspective": "tempo",
    "perspectiveLabel": "Nel tempo",
    "source": {
@@ -238,8 +238,8 @@
     "u": "%"
    },
    "valueNote": "2025",
-   "title": "La copertura della rete ultraveloce al massimo dal 2020: 77,6% nel 2025",
-   "reading": "La copertura della rete fissa di accesso ultra veloce a internet vale 77,6% (2025): il valore più alto dal 2020, inizio della serie.",
+   "title": "La copertura in fibra al massimo dal 2020: 77,6% nel 2025",
+   "reading": "La quota di famiglie raggiunte dalla fibra fino a casa (FTTH) vale 77,6% (2025): il valore più alto dal 2020, inizio della serie.",
    "viz": {
     "type": "line",
     "periods": [
@@ -256,7 +256,7 @@
     },
     "series": [
      {
-      "name": "La copertura della rete fissa di accesso ultra veloce a internet",
+      "name": "La quota di famiglie raggiunte dalla fibra fino a casa (FTTH)",
       "c": 0,
       "pts": [
        [
@@ -294,11 +294,11 @@
      }
     ]
    },
-   "alt": "Grafico a linea: la copertura della rete fissa di accesso ultra veloce a internet dal 2020 al 2025. Ultimo valore 77,6%; massimo 77,6% (2025), minimo 33,7% (2020).",
+   "alt": "Grafico a linea: la quota di famiglie raggiunte dalla fibra fino a casa (FTTH) dal 2020 al 2025. Ultimo valore 77,6%; massimo 77,6% (2025), minimo 33,7% (2020).",
    "table": {
     "head": [
      "Periodo",
-     "La copertura della rete fissa di accesso ultra veloce a internet"
+     "La quota di famiglie raggiunte dalla fibra fino a casa (FTTH)"
     ],
     "rows": [
      [
@@ -333,7 +333,7 @@
   {
    "id": "internet-veloce-disuguaglianza",
    "theme": "internet-veloce",
-   "themeTitle": "Internet ultraveloce",
+   "themeTitle": "Fibra ottica",
    "perspective": "disuguaglianza",
    "perspectiveLabel": "Disuguaglianze",
    "source": {
@@ -355,7 +355,7 @@
     "u": " su 19"
    },
    "valueNote": "regioni in aumento",
-   "title": "Dal 2020 la copertura della rete ultraveloce è salita in tutte le 19 regioni",
+   "title": "Dal 2020 la copertura in fibra è salita in tutte le 19 regioni",
    "reading": "Fra 2020 e 2025 la variazione più ampia è in Molise (+69,2 punti), la più contenuta in Liguria (+24,6 punti).",
    "viz": {
     "type": "dumbbell",
@@ -428,7 +428,7 @@
      }
     ]
    },
-   "alt": "Grafico a manubrio: la copertura della rete fissa di accesso ultra veloce a internet per regione nel 2020 e nel 2025.",
+   "alt": "Grafico a manubrio: la quota di famiglie raggiunte dalla fibra fino a casa (FTTH) per regione nel 2020 e nel 2025.",
    "table": {
     "head": [
      "Regione",
