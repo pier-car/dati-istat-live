@@ -1,0 +1,42 @@
+title = "Omicidi"
+categoria = "Società"
+dataflow = "DF_BES_TERRIT_7"
+name = "BES dei territori - Sicurezza"
+frequency = "annuale"
+dimensions = "territorio, sesso"
+soggetto = "il tasso di omicidi volontari"
+breve = "il tasso di omicidi"
+genere = "m"
+freq = "A"
+fmt = { d = 2 }
+
+[queries.dati]
+filters = { FREQ = "A", REF_AREA = "@regioni", DOMAIN = "BES_07", DATA_TYPE = "07SIC001P", SEX = ["F", "M", "T"] }
+latest = ["EDITION"]
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+filter = { SEX = "T" }
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+filter = { SEX = "T", REF_AREA = "IT" }
+good = "down"
+
+[[cards]]
+kind = "split"
+perspective = "persone"
+filter = { REF_AREA = "IT" }
+split_dim = "SEX"
+a = "F"
+a_label = "Donne"
+b = "M"
+b_label = "Uomini"
+
+[[cards]]
+kind = "change"
+perspective = "disuguaglianza"
+filter = { SEX = "T" }
+years_back = 5

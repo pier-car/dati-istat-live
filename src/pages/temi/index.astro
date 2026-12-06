@@ -13,7 +13,7 @@ const groups = CATEGORIES.map((c) => ({ ...c, themes: themes.filter((t) => t.cat
 const onHome = new Set(pkg?.themes.map((t) => t.id) ?? []);
 const nCards = themes.reduce((n, t) => n + t.cards.length, 0);
 ---
-<Base title="Tutti i temi: lavoro, economia, popolazione, benessere" crumbs={[["Temi", "/temi/"]]} description={`Tutti i ${themes.length} temi di Istante divisi per area: lavoro, economia, popolazione, benessere. ${nCards} grafici sui dati ISTAT più recenti.`} current="temi">
+<Base title="Tutti i temi: lavoro, economia, popolazione, benessere, società" crumbs={[["Temi", "/temi/"]]} description={`Tutti i ${themes.length} temi di Istante divisi per area: lavoro, economia, popolazione, benessere, società. ${nCards} grafici sui dati ISTAT più recenti.`} current="temi">
   {themes.length === 0 ? <NoData /> : (
     <>
       <section class="hero hero-sm">

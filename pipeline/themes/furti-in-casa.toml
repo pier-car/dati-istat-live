@@ -1,0 +1,32 @@
+title = "Furti in casa"
+categoria = "Società"
+dataflow = "DF_BES_TERRIT_7"
+name = "BES dei territori - Sicurezza"
+frequency = "annuale"
+dimensions = "territorio"
+soggetto = "il tasso di denunce di furto in abitazione"
+breve = "il tasso di furti in casa denunciati"
+genere = "m"
+freq = "A"
+fmt = { d = 1 }
+
+[queries.dati]
+filters = { FREQ = "A", REF_AREA = "@regioni", DOMAIN = "BES_07", DATA_TYPE = "07SIC004P", SEX = "T" }
+latest = ["EDITION"]
+
+[[cards]]
+kind = "map"
+perspective = "territorio"
+filter = { SEX = "T" }
+
+[[cards]]
+kind = "trend"
+perspective = "tempo"
+filter = { SEX = "T", REF_AREA = "IT" }
+good = "down"
+
+[[cards]]
+kind = "change"
+perspective = "disuguaglianza"
+filter = { SEX = "T" }
+years_back = 5
