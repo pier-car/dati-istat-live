@@ -27,7 +27,7 @@
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "Campania rispetto a Abruzzo",
+   "valueNote": "rapporto fra Campania e Abruzzo",
    "title": "In Campania il tasso di omicidi è 5,0 volte quello in Abruzzo",
    "reading": "Il tasso di omicidi volontari (per 100.000 abitanti), 2024: massimo in Campania (1,0), minimo in Abruzzo (0,2). Il dato nazionale è 0,6: 6 regioni su 20 stanno sopra.",
    "viz": {
@@ -467,12 +467,12 @@
     "estimated": false,
     "unit": "Per 100.000 abitanti"
    },
-   "value": 8.0,
+   "value": 12.0,
    "valueFmt": {
     "d": 0,
     "u": " su 20"
    },
-   "valueNote": "regioni in aumento",
+   "valueNote": "regioni in calo",
    "title": "Dal 2019 il tasso di omicidi è sceso in 12 regioni su 20",
    "reading": "Fra 2019 e 2024 l'aumento maggiore è in Valle d'Aosta (+0,8), il calo più forte in Calabria (−1,2).",
    "viz": {

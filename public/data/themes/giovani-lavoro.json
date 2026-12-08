@@ -1429,7 +1429,7 @@
      }
     ]
    },
-   "alt": "Grafico a linea: la disoccupazione giovanile (15-24 anni) dal gennaio 2004 al ottobre 2026. Ultimo valore 21,8%; massimo 43,5% (luglio 2014), minimo 18,2% (febbraio 2026).",
+   "alt": "Grafico a linea: la disoccupazione giovanile (15-24 anni) dal gennaio 2004 all'ottobre 2026. Ultimo valore 21,8%; massimo 43,5% (luglio 2014), minimo 18,2% (febbraio 2026).",
    "table": {
     "head": [
      "Periodo",
@@ -2561,7 +2561,7 @@
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "Campania rispetto a Trentino-Alto Adige",
+   "valueNote": "rapporto fra Campania e Trentino-Alto Adige",
    "title": "In Campania la disoccupazione giovanile è 5,6 volte quella in Trentino-Alto Adige",
    "reading": "La disoccupazione giovanile (15-24 anni), 2025: massimo in Campania (40,1%), minimo in Trentino-Alto Adige (7,1%). Il dato nazionale è 20,6%: 8 regioni su 20 stanno sopra.",
    "viz": {
@@ -2748,11 +2748,11 @@
    "period": "2025"
   },
   {
-   "id": "giovani-lavoro-persone",
+   "id": "giovani-lavoro-territorio",
    "theme": "giovani-lavoro",
    "themeTitle": "Giovani e lavoro",
-   "perspective": "persone",
-   "perspectiveLabel": "Fra le persone",
+   "perspective": "territorio",
+   "perspectiveLabel": "Sul territorio",
    "source": {
     "dataflow": "151_914",
     "name": "Tasso di  disoccupazione",
@@ -2766,12 +2766,12 @@
     "estimated": false,
     "unit": null
    },
-   "value": 0.0,
+   "value": 20.0,
    "valueFmt": {
     "d": 0,
     "u": " su 20"
    },
-   "valueNote": "regioni in aumento",
+   "valueNote": "regioni in calo",
    "title": "Dal 2018 la disoccupazione giovanile è scesa in tutte le 20 regioni",
    "reading": "Fra 2018 e 2025 la variazione più ampia è in Calabria (−25,0 punti), la più contenuta in Emilia-Romagna (−0,3 punti).",
    "viz": {
