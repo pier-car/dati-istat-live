@@ -135,6 +135,38 @@ legge i JSON committati in `public/data/` e pubblica ogni push su `main`.
   viene mai interrogato da due run contemporaneamente. Nessun rilancio
   automatico.
 
+### Instagram (post automatico del giorno)
+
+Ogni build genera un carosello del giorno, 1080×1350 JPEG: copertina, una slide
+per ognuno dei 3 temi, chiusura. I file sono in `/social/<data>/*.jpg`, e
+`/social/latest.json` riporta data, immagini e didascalia (fonte ISTAT, CC BY 4.0).
+
+- **`.github/workflows/instagram.yml`** parte quando il run *giornaliero* di
+  `istat-dati.yml` su `main` finisce con successo (per `workflow_run` il file
+  deve essere su `main`), oppure a mano: in quel caso è una prova a secco
+  (`dry_run`), salvo indicazione contraria.
+- `scripts/instagram_publish.py` attende con tentativi limitati che il deploy
+  Vercel pubblichi `latest.json` con la data di oggi e controlla che le immagini
+  rispondano. Se nelle ultime pubblicazioni c'è già il post di quella data non
+  ripubblica. Altrimenti crea i contenitori del carosello e lo pubblica. Nessun
+  rilancio automatico: se qualcosa fallisce il run si chiude con errore.
+- Senza segreti il workflow fa solo la prova a secco.
+
+Configurazione (una volta):
+
+1. Account Instagram **professionale** (Business o Creator).
+2. Su developers.facebook.com creare un'app con il prodotto **Instagram API
+   with Instagram Login**, con permessi `instagram_business_basic` e
+   `instagram_business_content_publish`, e generare un **token di lunga
+   durata**: scade dopo 60 giorni, va rinnovato (refresh) prima della scadenza.
+3. In GitHub → Settings → Secrets and variables → Actions:
+   - segreti `IG_USER_ID` (ID dell'account Instagram) e `IG_ACCESS_TOKEN`;
+   - variabili facoltative `SITE_URL` (dominio del sito),
+     `IG_GRAPH_HOST` (`graph.facebook.com` se si usa il login Facebook,
+     altrimenti `graph.instagram.com`) e `IG_API_VERSION`.
+4. Prova: Actions → *Instagram · post del giorno* → Run workflow con `dry_run`
+   attivo. Poi un run con `dry_run` disattivato pubblica davvero.
+
 ### Motori di ricerca
 
 - Ogni pagina ha titolo e descrizione propri, URL canonico, anteprima social e

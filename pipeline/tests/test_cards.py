@@ -104,3 +104,16 @@ def test_gini_equal_regions_is_zero():
     c = build_cards(cfg([{"kind": "gini", "perspective": "disuguaglianza"}]), data,
                     {"popolazione": {"q": pop_rows}}, SRC, {"popolazione": popcfg})[0]
     assert c["value"] == pytest.approx(0, abs=1e-9)
+
+
+def test_change_value_follows_title_direction():
+    """'Scesa in tutte le 20 regioni' non deve mostrare '0 su 20 regioni in aumento'."""
+    from istat.cards import k_change
+    from istat.regions import REGION_CODES
+    ids = [k for k in REGION_CODES if k != "IT"]
+    rows = [{"REF_AREA": k, "TIME_PERIOD": str(y), "OBS_VALUE": 10.0 - (y - 2018) - i * 0.1} for i, k in enumerate(ids) for y in (2018, 2025)]
+    cfg = {"id": "x", "soggetto": "la prova", "breve": "la prova", "genere": "f", "fmt": {"d": 1}, "queries": {"dati": {}}}
+    res = k_change(cfg, {"dati": rows}, {"years_back": 7}, {})
+    assert "scesa in tutte" in res["title"]
+    n = int(res["valueFmt"]["u"].split()[-1])
+    assert res["value"] == n and res["valueNote"] == "regioni in calo"

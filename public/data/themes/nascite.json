@@ -304,7 +304,7 @@
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "Trentino-Alto Adige rispetto a Sardegna",
+   "valueNote": "rapporto fra Trentino-Alto Adige e Sardegna",
    "title": "In Trentino-Alto Adige la fecondità è 1,6 volte quella in Sardegna",
    "reading": "Il numero medio di figli per donna, 2025: massimo in Trentino-Alto Adige (1,40), minimo in Sardegna (0,85). Il dato nazionale è 1,14: 7 regioni su 20 stanno sopra.",
    "viz": {
@@ -507,12 +507,12 @@
     "estimated": true,
     "unit": null
    },
-   "value": 0.0,
+   "value": 20.0,
    "valueFmt": {
     "d": 0,
     "u": " su 20"
    },
-   "valueNote": "regioni in aumento",
+   "valueNote": "regioni in calo",
    "title": "Dal 2015 la fecondità è scesa in tutte le 20 regioni",
    "reading": "Fra 2015 e 2025 la variazione più ampia è nel Lazio (−0,31), la più contenuta in Basilicata (−0,10).",
    "viz": {

@@ -748,7 +748,7 @@ function drawDumbbell(ctx: CanvasRenderingContext2D, B: Box, v: DumbbellViz, o: 
       ctx.fillStyle = th.ink;
       ctx.textAlign = "left";
       const right = Math.max(X(it.a), X(it.b));
-      ctx.fillText(fmtNum(it.b - it.a, { ...v.fmt, sign: true }), right + r + s * 0.5, cy);
+      ctx.fillText(fmtNum(it.b - it.a, { ...v.fmt, sign: true, u: v.fmt.u?.trim() === "%" ? " p." : v.fmt.u }), right + r + s * 0.5, cy);
     }
     if (o.hover && o.hover.y >= cy - rowH / 2 && o.hover.y < cy + rowH / 2 && o.hover.x >= B.x && o.hover.x <= B.x + B.w) {
       tip = { x: X(it.b), y: cy - r, title: it.label, lines: [`${v.aLabel}: ${fmtNum(it.a, v.fmt)}`, `${v.bLabel}: ${fmtNum(it.b, v.fmt)}`] };

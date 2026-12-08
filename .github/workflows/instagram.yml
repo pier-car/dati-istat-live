@@ -1,0 +1,45 @@
+name: Instagram · post del giorno
+
+# Dopo l'aggiornamento mattutino dei dati su main (e il deploy di Vercel), pubblica su
+# Instagram il carosello dell'edizione: copertina, i 3 temi, chiusura.
+# Senza i segreti IG_USER_ID e IG_ACCESS_TOKEN fa solo una prova a vuoto (nessun post).
+# Un solo post al giorno; nessun nuovo tentativo automatico se qualcosa va storto.
+on:
+  workflow_run:
+    workflows: ["ISTAT · dati e pacchetto del giorno"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Prova a vuoto: mostra didascalia e immagini senza pubblicare"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  post:
+    # solo dopo l'aggiornamento programmato riuscito (non dopo i run manuali o sul branch di sviluppo)
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'schedule')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Carosello del giorno
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_GRAPH_HOST: ${{ vars.IG_GRAPH_HOST }}
+          IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '' }}
+        run: python scripts/instagram_publish.py

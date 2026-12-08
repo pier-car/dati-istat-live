@@ -22,12 +22,12 @@
     "estimated": true,
     "unit": null
    },
-   "value": 3.0,
+   "value": 17.0,
    "valueFmt": {
     "d": 0,
     "u": " su 20"
    },
-   "valueNote": "regioni in aumento",
+   "valueNote": "regioni in calo",
    "title": "Dal 2019 la popolazione è scesa in 17 regioni su 20",
    "reading": "Fra 2019 e 2026 l'aumento maggiore è in Lombardia (+54.861), il calo più forte in Campania (−171.588).",
    "viz": {
@@ -237,7 +237,7 @@
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "Lombardia rispetto a Valle d'Aosta",
+   "valueNote": "rapporto fra Lombardia e Valle d'Aosta",
    "title": "Dove vive l'Italia: Lombardia la regione più popolosa, Valle d'Aosta la meno",
    "reading": "La popolazione residente, 2026: massimo in Lombardia (10.065.694), minimo in Valle d'Aosta (122.554).",
    "viz": {

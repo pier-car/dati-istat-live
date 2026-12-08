@@ -27,7 +27,7 @@
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "Campania rispetto a Valle d'Aosta",
+   "valueNote": "rapporto fra Campania e Valle d'Aosta",
    "title": "In Campania la mortalità per tumore è 1,7 volte quella in Valle d'Aosta",
    "reading": "La mortalità per tumore (20-64 anni, tasso standardizzato per 10.000 residenti), 2023: massimo in Campania (9,2), minimo in Valle d'Aosta (5,4). Il dato nazionale è 7,4: 10 regioni su 20 stanno sopra.",
    "viz": {
@@ -476,7 +476,7 @@
     "d": 1
    },
    "valueNote": "di distanza fra donne e uomini",
-   "title": "Donne 7,0, uomini 7,8: divario ridotto del 81% dal 2004",
+   "title": "Donne 7,0, uomini 7,8: divario ridotto dell'81% dal 2004",
    "reading": "La mortalità per tumore (20-64 anni, tasso standardizzato per 10.000 residenti) nel 2023: donne 7,0, uomini 7,8. Distanza attuale 0,8 (uomini sopra); nel 2004 era 4,2.",
    "viz": {
     "type": "line",

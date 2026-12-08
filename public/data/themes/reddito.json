@@ -27,7 +27,7 @@
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "Trentino-Alto Adige rispetto a Calabria",
+   "valueNote": "rapporto fra Trentino-Alto Adige e Calabria",
    "title": "In Trentino-Alto Adige il reddito pro capite è 1,7 volte quello in Calabria",
    "reading": "Il reddito medio disponibile pro capite, 2024: massimo in Trentino-Alto Adige (29.345 €), minimo in Calabria (16.796 €). Il dato nazionale è 23.155 €: 10 regioni su 20 stanno sopra.",
    "viz": {
@@ -331,7 +331,7 @@
     "xLabel": "quota di popolazione",
     "yLabel": "quota del totale"
    },
-   "alt": "Curva di Lorenz di il reddito medio disponibile pro capite fra le regioni, indice di Gini 0,098.",
+   "alt": "Curva di Lorenz del reddito medio disponibile pro capite fra le regioni, indice di Gini 0,098.",
    "table": {
     "head": [
      "Quota popolazione",
