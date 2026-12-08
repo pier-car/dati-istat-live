@@ -8,6 +8,7 @@ seconda del segno) e possono essere sovrascritti nel TOML con segnaposto
 from __future__ import annotations
 
 import math
+import re
 from typing import Any, Callable
 
 from . import analysis as A
@@ -86,6 +87,25 @@ def _g(cfg: dict, m: str, f: str) -> str:
 def _art(prep: str, when: str) -> str:
     """'nel'/'dal' + periodo con elisione: nel 2023, nell'ottobre 2026, dall'aprile 2020."""
     return f"{prep}l'{when}" if when[:1].lower() in "aeiou" else f"{prep} {when}"
+
+
+def _del(n: str) -> str:
+    """'del 69%', ma 'dell'11%', 'dell'8%', 'dell'81%' (numeri che si leggono con vocale)."""
+    m = re.match(r"[\d.,]+", n.lstrip("+−-"))
+    d = m.group() if m else ""
+    vowel = d.startswith("8") or d.split(",")[0] in ("1", "11")
+    return f"dell'{n}" if vowel else f"del {n}"
+
+
+_DI = (("il ", "del "), ("lo ", "dello "), ("la ", "della "), ("l'", "dell'"), ("i ", "dei "), ("gli ", "degli "), ("le ", "delle "))
+
+
+def _di(s: str) -> str:
+    """'di' + soggetto con preposizione articolata: 'del tasso…', 'della quota…', 'dell'inflazione'."""
+    for a, b in _DI:
+        if s.startswith(a):
+            return b + s[len(a):]
+    return "di " + s
 
 
 def _pct(x: float) -> str:
@@ -228,7 +248,7 @@ def k_trend(cfg, data, spec, ctx):
     return {
         "value": last_v, "valueFmt": f, "valueNote": spec.get("note", fper(last_p)),
         "title": title, "reading": reading, "viz": viz, "vars": v,
-        "alt": f"Grafico a linea: {cfg['soggetto']} dal {v['periodo_inizio']} al {v['periodo']}. Ultimo valore {v['ultimo']}; massimo {v['max']} ({v['periodo_max']}), minimo {v['min']} ({v['periodo_min']}).",
+        "alt": f"Grafico a linea: {cfg['soggetto']} {_art('dal', v['periodo_inizio'])} {_art('al', v['periodo'])}. Ultimo valore {v['ultimo']}; massimo {v['max']} ({v['periodo_max']}), minimo {v['min']} ({v['periodo_min']}).",
         "table": _table_series(_cap(cfg["soggetto"]), plot, f), "method": method, "period": last_p,
     }
 
@@ -327,7 +347,7 @@ def k_projection(cfg, data, spec, ctx):
     }
     return {
         "value": value, "valueFmt": vf, "valueNote": note, "title": title, "reading": reading, "viz": viz, "vars": v,
-        "alt": f"Linea storica di {cfg['soggetto']} con proiezione tratteggiata fino al {v['anno']} e fascia di incertezza.",
+        "alt": f"Linea storica {_di(cfg['soggetto'])} con proiezione tratteggiata fino al {v['anno']} e fascia di incertezza.",
         "table": {"head": ["Anno", "Valore", "Proiezione", "Intervallo 90%"], "rows": [[p, _n(x, f), "", ""] for p, x in full] + [[str(int(q["x"])), "", _n(q["y"], f), f"{_n(q['lo'], f)} – {_n(q['hi'], f)}"] for q in fut]},
         "method": f"Retta dei minimi quadrati sugli ultimi {len(hist)} anni{' (medie annue)' if k != 1 else ''}, R² = {num(fit['r2'], 2)}. Intervallo di previsione al 90% (t di Student). È un'estrapolazione meccanica del trend, non una previsione ISTAT.",
         "caution": "Proiezione: mostra dove porterebbe la tendenza recente se continuasse identica. Shock, politiche e cambiamenti demografici possono cambiarla del tutto.",
@@ -366,7 +386,7 @@ def k_map(cfg, data, spec, ctx):
         + (f" Il dato nazionale è {v['italia']}: {above} regioni su {len(regs)} stanno sopra." if italia is not None and cfg.get("rate", True) else ""))
     viz = {"type": "map", "values": {k: round(x, 4) for k, x in regs.items()}, "names": NAME_BY_ID, "fmt": f, "legend": spec.get("legend", _cap(cfg["soggetto"] if len(cfg["soggetto"]) <= 45 else _breve(cfg))), "callouts": [hi, lo]}
     return {
-        "value": ratio if use_ratio else gap, "valueFmt": {"d": 1, "u": " volte"} if use_ratio else _dfmt(f), "valueNote": f"{v['reg_max']} rispetto a {v['reg_min']}" if use_ratio else f"fra {v['reg_max']} e {v['reg_min']}",
+        "value": ratio if use_ratio else gap, "valueFmt": {"d": 1, "u": " volte"} if use_ratio else _dfmt(f), "valueNote": f"rapporto fra {v['reg_max']} e {v['reg_min']}" if use_ratio else f"fra {v['reg_max']} e {v['reg_min']}",
         "title": title, "reading": reading, "viz": viz, "vars": v,
         "alt": f"Mappa delle regioni italiane colorata per {cfg['soggetto']} ({v['periodo']}): massimo {v['reg_max']} {v['max']}, minimo {v['reg_min']} {v['min']}.",
         "table": _region_rows(regs, f, italia), "regional": _regional_block(cfg, regs, p, italia, f),
@@ -446,12 +466,12 @@ def k_race(cfg, data, spec, ctx):
     lead1 = max(last, key=last.get)
     v = {"soggetto": cfg["soggetto"], "da": fper(frames[0]["period"]), "a": fper(frames[-1]["period"]), "sale": up, "posti": str(ch[up]), "leader": lead1}
     title = spec.get("title") or (f"{lead1} sorpassa {lead0}: la corsa delle regioni" if lead0 != lead1 else f"{up} rimonta {ch[up]} posizioni: la corsa delle regioni")
-    reading = spec.get("reading") or f"{_cap(_art('dal', v['da']))} al {v['a']} {lead1} {'resta' if lead0 == lead1 else 'diventa'} prima per {cfg['soggetto']}; chi sale di più è {up} (+{ch[up]} posizioni)."
+    reading = spec.get("reading") or f"{_cap(_art('dal', v['da']))} {_art('al', v['a'])} {lead1} {'resta' if lead0 == lead1 else 'diventa'} prima per {cfg['soggetto']}; chi sale di più è {up} (+{ch[up]} posizioni)."
     top = spec.get("top", 10)
     return {
         "value": float(ch[up]), "valueFmt": {"d": 0, "sign": True, "u": " posizioni"}, "valueNote": f"{up}, {v['da']}–{v['a']}",
         "title": title, "reading": reading, "viz": {"type": "race", "frames": frames, "fmt": f, "top": top}, "vars": v,
-        "alt": f"Classifica animata delle prime {top} regioni per {cfg['soggetto']} {_art('dal', v['da'])} al {v['a']}.",
+        "alt": f"Classifica animata delle prime {top} regioni per {cfg['soggetto']} {_art('dal', v['da'])} {_art('al', v['a'])}.",
         "table": {"head": ["Regione", fper(frames[0]["period"]), fper(frames[-1]["period"])], "rows": [[k, _n(first.get(k, float('nan')), f), _n(last[k], f)] for k in sorted(last, key=lambda k: -last[k])]},
         "method": "Valori regionali per periodo; posizioni in classifica dal più alto al più basso. 'Posizioni guadagnate' = differenza di rango fra primo e ultimo fotogramma.",
         "period": frames[-1]["period"],
@@ -496,7 +516,9 @@ def k_change(cfg, data, spec, ctx):
     reading = spec.get("reading") or reading
     show = keys if len(keys) <= 12 else keys[:6] + keys[-6:]
     return {
-        "value": float(n_up), "valueFmt": {"d": 0, "u": f" su {len(keys)}"}, "valueNote": "regioni in aumento",
+        # il numero segue il titolo: regioni in aumento se sono la maggioranza, altrimenti regioni in calo
+        "value": float(n_up if n_up >= N / 2 else N - n_up), "valueFmt": {"d": 0, "u": f" su {N}"},
+        "valueNote": "regioni in aumento" if n_up >= N / 2 else "regioni in calo",
         "title": title, "reading": reading, "vars": v,
         "viz": {"type": "dumbbell", "aLabel": fper(p0), "bLabel": fper(p1), "fmt": f, "items": [{"label": NAME_BY_ID[k], "a": round(a[k], 4), "b": round(b[k], 4)} for k in show]},
         "alt": f"Grafico a manubrio: {cfg['soggetto']} per regione nel {v['da']} e nel {v['a']}.",
@@ -531,9 +553,9 @@ def k_split(cfg, data, spec, ctx):
     elif 0.45 <= -rel <= 0.55:
         title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: divario dimezzato {_art('dal', v['inizio'])}"
     elif rel < -0.08:
-        title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: divario ridotto del {_pct(rel)} {_art('dal', v['inizio'])}"
+        title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: divario ridotto {_del(_pct(rel))} {_art('dal', v['inizio'])}"
     elif rel > 0.08:
-        title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: divario cresciuto del {_pct(rel)} {_art('dal', v['inizio'])}"
+        title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: divario cresciuto {_del(_pct(rel))} {_art('dal', v['inizio'])}"
     else:
         title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: divario quasi invariato {_art('dal', v['inizio'])}"
     title = spec.get("title") or title
@@ -553,7 +575,7 @@ def k_split(cfg, data, spec, ctx):
             {"name": la, "c": 1, "pts": [[idx[p], round(da[p], 4)] for p in common]},
             {"name": lb, "c": 0, "pts": [[idx[p], round(db[p], 4)] for p in common]},
         ]},
-        "alt": f"Due linee: {cfg['soggetto']} per {la.lower()} e {lb.lower()} {_art('dal', v['inizio'])} al {v['periodo']}.",
+        "alt": f"Due linee: {cfg['soggetto']} per {la.lower()} e {lb.lower()} {_art('dal', v['inizio'])} {_art('al', v['periodo'])}.",
         "table": {"head": ["Periodo", la, lb], "rows": [[fper(p), _n(da[p], f), _n(db[p], f)] for p in common]},
         "method": f"Valori pubblicati da ISTAT per {la.lower()} e {lb.lower()}; distanza = differenza assoluta nello stesso periodo.",
         "period": p1,
@@ -650,7 +672,7 @@ def k_gini(cfg, data, spec, ctx):
         "value": g, "valueFmt": {"d": 3}, "valueNote": "indice di Gini fra regioni",
         "title": title, "reading": reading, "vars": v,
         "viz": {"type": "lorenz", "pts": [[round(x, 4), round(y, 4)] for x, y in pts], "gini": round(g, 4), "xLabel": "quota di popolazione", "yLabel": f"quota del totale"},
-        "alt": f"Curva di Lorenz di {cfg['soggetto']} fra le regioni, indice di Gini {v['gini']}.",
+        "alt": f"Curva di Lorenz {_di(cfg['soggetto'])} fra le regioni, indice di Gini {v['gini']}.",
         "table": {"head": ["Quota popolazione", "Quota cumulata"], "rows": [[num(x * 100, 1) + "%", num(y * 100, 1) + "%"] for x, y in pts]},
         "method": "Indice di Gini fra regioni ponderato per popolazione residente (curva di Lorenz a trapezi). Misura le differenze fra medie regionali, non fra individui: la disuguaglianza fra persone è più alta.",
         "period": p,

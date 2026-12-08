@@ -33,6 +33,15 @@ export function renderPng(w: number, h: number, draw: (ctx: Ctx) => void): Uint8
   return new Uint8Array(canvas.toBuffer("image/png"));
 }
 
+/** Come renderPng ma in JPEG: Instagram accetta solo JPEG. */
+export function renderJpeg(w: number, h: number, draw: (ctx: Ctx) => void, quality = 92): Uint8Array {
+  setup();
+  const { createCanvas } = require("@napi-rs/canvas");
+  const canvas = createCanvas(w, h);
+  draw(canvas.getContext("2d") as unknown as Ctx);
+  return new Uint8Array(canvas.encodeSync("jpeg", quality));
+}
+
 export function pngResponse(buf: Uint8Array): Response {
   return new Response(buf as BodyInit, { headers: { "Content-Type": "image/png" } });
 }

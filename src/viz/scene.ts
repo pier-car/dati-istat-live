@@ -53,6 +53,15 @@ export const SITE_HOST: string | null = (() => {
   }
 })();
 
+/** Avvertenza della card in al massimo 2 righe (font già impostato dal chiamante per la misura). */
+function cautionText(ctx: CanvasRenderingContext2D, card: Card, w: number): string[] {
+  if (!card.caution) return [];
+  font(ctx, "m", 25, 500);
+  const txt = card.perspective === "proiezioni" ? "Proiezione: stima con incertezza, non una previsione" : `Attenzione: ${card.caution}`;
+  const l = wrap(ctx, txt, w);
+  return l.length > 2 ? [l[0], l[1].replace(/\s*\S*$/, "") + "…"] : l;
+}
+
 export function drawStory(ctx: CanvasRenderingContext2D, card: Card, time: number, th: Theme, date: string) {
   const { W, H, D } = STORY;
   const t = Math.max(0, Math.min(D, time));
@@ -138,7 +147,8 @@ export function drawStory(ctx: CanvasRenderingContext2D, card: Card, time: numbe
   font(ctx, "m", 25, 400);
   const src = wrap(ctx, `Fonte: ISTAT · dataflow ${card.source.dataflow} · dati ${fmtPeriod(card.period)}`, TW);
   const lines = [...src, `Elaborazione ${BRAND} · non affiliato a ISTAT`];
-  const footTop = footerY - (lines.length - 1) * 34 - (SITE_HOST ? 52 : 0) - (card.caution ? 40 : 0);
+  const cautionLines = cautionText(ctx, card, TW);
+  const footTop = footerY - (lines.length - 1) * 34 - (SITE_HOST ? 52 : 0) - cautionLines.length * 34 - (cautionLines.length ? 6 : 0);
 
   // grafico: tutto lo spazio rimasto
   const chartTop = y + 40;
@@ -158,11 +168,11 @@ export function drawStory(ctx: CanvasRenderingContext2D, card: Card, time: numbe
   ctx.globalAlpha = appear(1.5, 2.2);
   ctx.textAlign = "left";
   let fy = footTop;
-  if (card.caution) {
+  if (cautionLines.length) {
     font(ctx, "m", 25, 500);
     ctx.fillStyle = th.ink;
-    ctx.fillText("Proiezione: stima con incertezza, non una previsione", M, fy);
-    fy += 40;
+    cautionLines.forEach((ln) => { ctx.fillText(ln, M, fy); fy += 34; });
+    fy += 6;
   }
   font(ctx, "m", 25, 400);
   ctx.fillStyle = th.ink2;
@@ -320,4 +330,163 @@ export function drawIcon(ctx: CanvasRenderingContext2D, th: Theme, size: number)
 
 function brandMarkWidth(h: number) {
   return 3 * h * 0.26 + 2 * h * 0.1;
+}
+
+/* ---------- post Instagram 4:5 (1080×1350): copertina, una card per tema, chiusura ---------- */
+export const POST = { W: 1080, H: 1350 } as const;
+const PM = 76;
+
+function postHeader(ctx: CanvasRenderingContext2D, th: Theme, date: string, right?: string) {
+  const { W } = POST;
+  ctx.fillStyle = th.bg;
+  ctx.fillRect(0, 0, W, POST.H);
+  ctx.textBaseline = "alphabetic";
+  ctx.textAlign = "left";
+  const bw = brandMark(ctx, th, PM, 64, 36);
+  font(ctx, "d", 38, 650);
+  ctx.fillStyle = th.ink;
+  ctx.fillText(BRAND, PM + bw + 14, 98);
+  font(ctx, "m", 26, 400);
+  ctx.fillStyle = th.ink2;
+  ctx.textAlign = "right";
+  ctx.fillText(right ?? fmtDate(date), W - PM, 96);
+  ctx.textAlign = "left";
+}
+
+function postFooter(ctx: CanvasRenderingContext2D, th: Theme, text: string) {
+  font(ctx, "m", 24, 400);
+  ctx.fillStyle = th.ink2;
+  const l = wrap(ctx, text, POST.W - 2 * PM).slice(0, 2);
+  l.forEach((ln, i) => ctx.fillText(ln, PM, POST.H - 64 - (l.length - 1 - i) * 32));
+}
+
+/** Copertina: i tre numeri del giorno. */
+export function drawPostCover(ctx: CanvasRenderingContext2D, th: Theme, date: string, weekday: string, items: SummaryItem[]) {
+  const { W } = POST;
+  ctx.save();
+  postHeader(ctx, th, date, `${weekday} ${fmtDate(date)}`.toUpperCase());
+  font(ctx, "d", 92, 600);
+  ctx.fillStyle = th.ink;
+  ctx.fillText("Oggi in Italia", PM, 250);
+  ctx.fillStyle = th.series[0];
+  font(ctx, "d", 92, 600);
+  ctx.fillText("in 3 numeri", PM, 350);
+  const top = 430, rowH = 250, TW = W - 2 * PM;
+  items.slice(0, 3).forEach((it, i) => {
+    const y = top + i * rowH;
+    ctx.fillStyle = th.grid;
+    ctx.fillRect(PM, y, TW, 2);
+    ctx.fillStyle = it.color;
+    ctx.fillRect(PM, y + 30, 16, 16);
+    font(ctx, "m", 26, 500);
+    ctx.fillStyle = th.ink2;
+    ctx.fillText(it.kicker.toUpperCase(), PM + 30, y + 46);
+    const ns = fitSize(ctx, it.value, "d", 96, 400, 700);
+    font(ctx, "d", ns, 700);
+    ctx.fillStyle = it.color;
+    ctx.fillText(it.value, PM, y + 70 + ns * 0.85);
+    font(ctx, "s", 32, 500);
+    ctx.fillStyle = th.ink;
+    wrap(ctx, it.label, TW - 440).slice(0, 4).forEach((ln, k) => ctx.fillText(ln, PM + 440, y + 100 + k * 40));
+  });
+  postFooter(ctx, th, "Scorri per i grafici · Fonte: ISTAT · elaborazione indipendente, non affiliata a ISTAT");
+  ctx.restore();
+}
+
+/** Una card: titolo, numero, grafico, lettura breve e fonte. */
+export function drawPost(ctx: CanvasRenderingContext2D, card: Card, th: Theme, date: string, index?: string) {
+  const { W, H } = POST;
+  const TW = W - 2 * PM;
+  ctx.save();
+  postHeader(ctx, th, date, index);
+  const color = th.series[0];
+  let y = 180;
+  ctx.fillStyle = color;
+  ctx.fillRect(PM, y - 22, 16, 16);
+  font(ctx, "m", 26, 500);
+  ctx.fillStyle = th.ink2;
+  ctx.fillText(`${card.themeTitle} · ${card.perspectiveLabel} · dati ${fmtPeriod(card.period)}`.toUpperCase(), PM + 30, y - 6);
+  y += 22;
+  let tsz = 60;
+  font(ctx, "d", tsz, 600);
+  let tl = wrap(ctx, card.title, TW);
+  while (tl.length > 3 && tsz > 44) {
+    tsz -= 4;
+    font(ctx, "d", tsz, 600);
+    tl = wrap(ctx, card.title, TW);
+  }
+  tl = tl.slice(0, 3);
+  ctx.fillStyle = th.ink;
+  tl.forEach((ln, i) => ctx.fillText(ln, PM, y + tsz + i * tsz * 1.1));
+  y += tsz * 1.1 * tl.length + 26;
+  const full = numberText(card, 1);
+  const nsz = fitSize(ctx, full, "d", 112, TW * 0.62, 700);
+  font(ctx, "d", nsz, 700);
+  ctx.fillStyle = color;
+  ctx.fillText(full, PM, y + nsz * 0.8);
+  const nw = ctx.measureText(full).width;
+  if (card.valueNote) {
+    font(ctx, "s", 28, 500);
+    ctx.fillStyle = th.ink2;
+    wrap(ctx, card.valueNote, TW - nw - 24).slice(0, 2).forEach((ln, i) => ctx.fillText(ln, PM + nw + 24, y + nsz * 0.8 - (i === 0 ? 30 : -4)));
+  }
+  y += nsz * 0.95 + 24;
+
+  const cl = cautionText(ctx, card, TW);
+  font(ctx, "s", 30, 450);
+  const rl = wrap(ctx, card.reading, TW).slice(0, 3);
+  const footTop = H - 64 - 32;
+  const readTop = footTop - 34 - rl.length * 40 - cl.length * 34 - (cl.length ? 10 : 0);
+  const chartTop = y + 30, chartH = readTop - 40 - chartTop;
+  if (chartH > 200) {
+    ctx.fillStyle = th.surface;
+    roundRect(ctx, PM - 24, chartTop - 24, TW + 48, chartH + 48, 24);
+    ctx.fill();
+    drawViz(ctx, { x: PM, y: chartTop, w: TW, h: chartH }, card.viz, { th: { ...th, bg: th.surface }, t: 1, s: 26 });
+  }
+  let ry = readTop;
+  font(ctx, "s", 30, 450);
+  ctx.fillStyle = th.ink;
+  rl.forEach((ln, i) => ctx.fillText(ln, PM, ry + 30 + i * 40));
+  ry += rl.length * 40 + 10;
+  if (cl.length) {
+    font(ctx, "m", 25, 500);
+    ctx.fillStyle = th.ink;
+    cl.forEach((ln, i) => ctx.fillText(ln, PM, ry + 26 + i * 34));
+  }
+  postFooter(ctx, th, `Fonte: ISTAT · dataflow ${card.source.dataflow} · elaborazione ${BRAND}, non affiliato a ISTAT`);
+  ctx.restore();
+}
+
+/** Chiusura: dove trovare il resto. */
+export function drawPostEnd(ctx: CanvasRenderingContext2D, th: Theme, date: string, nThemes: number) {
+  const { W } = POST;
+  ctx.save();
+  postHeader(ctx, th, date);
+  const TW = W - 2 * PM;
+  font(ctx, "d", 84, 600);
+  ctx.fillStyle = th.ink;
+  const tl = wrap(ctx, "Ogni mattina i numeri dell'Italia", TW);
+  tl.forEach((ln, i) => ctx.fillText(ln, PM, 300 + i * 92));
+  let y = 300 + tl.length * 92 + 40;
+  font(ctx, "s", 38, 500);
+  ctx.fillStyle = th.ink2;
+  const rows = [`${nThemes} temi: lavoro, prezzi, salute, scuola, sicurezza, ambiente`, "La tua regione a confronto con le altre", "Fonte e tabella dei dati sotto ogni grafico"];
+  rows.forEach((r) => {
+    ctx.fillStyle = th.series[0];
+    ctx.fillRect(PM, y + 4, 12, 12);
+    ctx.fillStyle = th.ink;
+    const l = wrap(ctx, r, TW - 36);
+    l.forEach((ln, k) => ctx.fillText(ln, PM + 36, y + 18 + k * 48));
+    y += l.length * 48 + 30;
+  });
+  y += 30;
+  font(ctx, "m", 40, 500);
+  ctx.fillStyle = th.ink;
+  ctx.fillText(SITE_HOST ?? BRAND, PM, y + 40);
+  font(ctx, "s", 30, 450);
+  ctx.fillStyle = th.ink2;
+  ctx.fillText("Link in bio · segui per l'edizione di domani", PM, y + 96);
+  postFooter(ctx, th, "Dati ISTAT (licenza CC BY 4.0) · elaborazione indipendente, non affiliata a ISTAT");
+  ctx.restore();
 }

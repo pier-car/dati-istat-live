@@ -41,6 +41,6 @@ query = "regioni"
 
 [[cards]]
 kind = "change"
-perspective = "persone"
+perspective = "territorio"
 query = "regioni"
 years_back = 7
