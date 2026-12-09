@@ -1,0 +1,124 @@
+---
+/**
+ * Pagina di lavoro per pubblicare a mano il post Instagram del giorno: immagini del
+ * carosello e didascalia, con "Scarica", "Condividi" e "Copia". Non è per il pubblico:
+ * noindex, fuori dalla sitemap e da ogni menu, e protetta da password da middleware.ts
+ * (Vercel). Le immagini e /social/latest.json restano pubbliche: servono a Instagram.
+ */
+import Base from "../../layouts/Base.astro";
+import { latest } from "../../lib/data";
+import { fmtDate } from "../../lib/format";
+import { caption, slides, weekday } from "../../lib/social";
+import { u } from "../../lib/url";
+import { SITE_HOST } from "../../viz/scene";
+
+const pkg = latest();
+const imgs = pkg ? slides(pkg).map((s) => ({ s, src: u(`/social/${pkg.date}/${s}.jpg`), file: `istante-${pkg.date}-${s}.jpg` })) : [];
+const text = pkg ? caption(pkg, SITE_HOST) : "";
+---
+<Base title="Post del giorno" description="Strumento interno per il post Instagram del giorno." noindex>
+  <section class="wrap page social-tool" data-date={pkg?.date ?? ""}>
+    <p class="mono">Strumento interno · non pubblico</p>
+    {pkg ? (
+      <>
+        <h1>Post del giorno</h1>
+        <p class="prose">Edizione di <strong>{weekday(pkg.date)} {fmtDate(pkg.date)}</strong>: {imgs.length} immagini 1080×1350, in quest'ordine.</p>
+        <p class="st-warn" hidden>Attenzione: questa non è l'edizione di oggi. Aspetta l'aggiornamento del mattino (dopo le 07:30) e ricarica la pagina.</p>
+
+        <h2>1 · Immagini</h2>
+        <p class="st-actions">
+          <button type="button" class="btn icon" data-share>Condividi tutte</button>
+          <button type="button" class="btn icon" data-download-all>Scarica tutte</button>
+          <span class="st-status mono" aria-live="polite"></span>
+        </p>
+        <ol class="st-grid">
+          {imgs.map((im, i) => (
+            <li>
+              <img src={im.src} alt={`Slide ${i + 1}`} width="1080" height="1350" loading={i < 3 ? "eager" : "lazy"} />
+              <a class="btn icon" href={im.src} download={im.file} data-file={im.file}>Scarica {i + 1}</a>
+            </li>
+          ))}
+        </ol>
+
+        <h2>2 · Didascalia</h2>
+        <p class="st-actions">
+          <button type="button" class="btn icon" data-copy>Copia didascalia</button>
+          <span class="st-copied mono" aria-live="polite"></span>
+        </p>
+        <textarea class="st-caption" readonly rows="16">{text}</textarea>
+
+        <h2>3 · Su Instagram</h2>
+        <ol class="prose">
+          <li><strong>+</strong> → Post → seleziona più foto, nell'ordine 1→{imgs.length}. Il formato 4:5 è già giusto: non ritagliare.</li>
+          <li>Incolla la didascalia e pubblica.</li>
+        </ol>
+      </>
+    ) : (
+      <p class="prose">Nessuna edizione disponibile.</p>
+    )}
+  </section>
+</Base>
+
+<style>
+  .social-tool h2 { margin-top: 32px; }
+  .st-grid { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; }
+  .st-grid li { display: grid; gap: 8px; }
+  .st-grid img { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line, #ccc); }
+  .st-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; }
+  .st-caption { width: 100%; margin-top: 12px; font: inherit; font-size: 15px; line-height: 1.45; padding: 12px; border-radius: 8px; border: 1px solid var(--line, #ccc); background: var(--surface, transparent); color: inherit; }
+  .st-warn { margin-top: 12px; padding: 10px 14px; border-radius: 8px; border: 1px solid currentColor; font-weight: 600; }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>(".social-tool");
+  if (root?.dataset.date) {
+    // l'edizione è "di oggi" secondo il calendario italiano
+    const today = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Rome" }).format(new Date());
+    if (today !== root.dataset.date) root.querySelector<HTMLElement>(".st-warn")?.removeAttribute("hidden");
+
+    const links = [...root.querySelectorAll<HTMLAnchorElement>("a[data-file]")];
+    const status = root.querySelector<HTMLElement>(".st-status")!;
+    const say = (t: string) => (status.textContent = t);
+
+    const files = async () =>
+      Promise.all(links.map(async (a) => new File([await (await fetch(a.href)).blob()], a.dataset.file!, { type: "image/jpeg" })));
+
+    const shareBtn = root.querySelector<HTMLButtonElement>("[data-share]")!;
+    shareBtn.addEventListener("click", async () => {
+      try {
+        say("Preparo le immagini…");
+        const fs = await files();
+        if (navigator.canShare?.({ files: fs })) {
+          await navigator.share({ files: fs });
+          say("");
+        } else {
+          say("Condivisione non disponibile in questo browser: usa \"Scarica tutte\".");
+        }
+      } catch (e) {
+        say((e as Error).name === "AbortError" ? "" : "Condivisione non riuscita: usa \"Scarica tutte\".");
+      }
+    });
+
+    root.querySelector<HTMLButtonElement>("[data-download-all]")!.addEventListener("click", async () => {
+      for (const a of links) {
+        a.click();
+        await new Promise((r) => setTimeout(r, 400)); // alcuni browser bloccano download troppo ravvicinati
+      }
+      say(`${links.length} download avviati.`);
+    });
+
+    const ta = root.querySelector<HTMLTextAreaElement>(".st-caption")!;
+    const copied = root.querySelector<HTMLElement>(".st-copied")!;
+    root.querySelector<HTMLButtonElement>("[data-copy]")!.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(ta.value);
+        copied.textContent = "Copiata ✓";
+      } catch {
+        ta.focus();
+        ta.select();
+        copied.textContent = "Testo selezionato: copialo dal menu del telefono.";
+      }
+      setTimeout(() => (copied.textContent = ""), 4000);
+    });
+  }
+</script>
