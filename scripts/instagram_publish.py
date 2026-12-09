@@ -82,10 +82,19 @@ def wait_manifest(day: str, fetch=http_json, sleep=time.sleep, tries: int = TRIE
     raise PublishError(f"l'edizione online non è quella di oggi ({day}); trovato: {last}. Nessun post.")
 
 
+SIGNATURE = "Oggi in Italia in 3 numeri ·"
+
+
+def _day_line(caption: str) -> str:
+    """La riga con la data: la firma della serie se c'è (oggi è la 2ª riga, prima era la 1ª), altrimenti la prima."""
+    lines = [ln.strip() for ln in caption.splitlines()[:3]]
+    return next((ln for ln in lines if ln.startswith(SIGNATURE)), lines[0] if lines else "")
+
+
 def already_posted(caption: str, recent: list[dict]) -> bool:
-    """Stesso giorno = stessa prima riga della didascalia (contiene la data)."""
-    first = caption.splitlines()[0].strip()
-    return any((m.get("caption") or "").splitlines()[:1] == [first] for m in recent)
+    """Stesso giorno = stessa riga con la data fra le prime righe della didascalia (anche se pubblicata a mano)."""
+    day = _day_line(caption)
+    return bool(day) and any(day in [ln.strip() for ln in (m.get("caption") or "").splitlines()[:3]] for m in recent)
 
 
 def wait_ready(container: str, sleep=time.sleep, tries: int = 12) -> None:

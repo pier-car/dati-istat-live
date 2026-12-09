@@ -556,8 +556,11 @@ def k_split(cfg, data, spec, ctx):
         title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: divario ridotto {_del(_pct(rel))} {_art('dal', v['inizio'])}"
     elif rel > 0.08:
         title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: divario cresciuto {_del(_pct(rel))} {_art('dal', v['inizio'])}"
+    elif v["gap"] == v["gap0"]:
+        title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: divario invariato {_art('dal', v['inizio'])}"
     else:
-        title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: divario quasi invariato {_art('dal', v['inizio'])}"
+        # variazione entro l'8%: i due valori, non un giudizio ("quasi invariato" nascondeva la direzione)
+        title = f"{la} {v['va']}, {lb.lower()} {v['vb']}: divario da {v['gap0']} {_art('nel', v['inizio'])} a {v['gap']} {_art('nel', v['periodo'])}"
     title = spec.get("title") or title
     sopra = la if da[p1] > db[p1] else lb
     sopra0 = la if da[p0] > db[p0] else lb

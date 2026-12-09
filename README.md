@@ -3,7 +3,7 @@
 Sito statico che ogni mattina scarica dati ufficiali ISTAT dall'API SDMX, li
 rianalizza (serie storiche, territorio, persone, disuguaglianze, proporzioni,
 relazioni, proiezioni) e pubblica **3 temi × 3 prospettive = 9 card** animate,
-ognuna esportabile come **Instagram Story 1080×1920** (MP4 H.264 generato in CI).
+ognuna esportabile come **Instagram Story 1080×1920** (registrata nel browser; MP4 H.264 anche in CI, su richiesta).
 
 Progetto indipendente, non affiliato a ISTAT. Dati ISTAT con licenza CC BY 4.0.
 
@@ -137,9 +137,19 @@ legge i JSON committati in `public/data/` e pubblica ogni push su `main`.
 
 ### Instagram (post automatico del giorno)
 
-Ogni build genera un carosello del giorno, 1080×1350 JPEG: copertina, una slide
-per ognuno dei 3 temi, chiusura. I file sono in `/social/<data>/*.jpg`, e
-`/social/latest.json` riporta data, immagini e didascalia (fonte ISTAT, CC BY 4.0).
+Ogni build genera un carosello del giorno, 1080×1350 JPEG:
+- copertina con **un** numero e la sua spiegazione (prima card del primo tema), più gli
+  altri temi come anticipazioni senza numero, ciascuna con la slide in cui si trova;
+- una slide per ognuno dei 3 temi;
+- "La tua regione": valore più alto e più basso fra le regioni per ogni tema con una
+  card territoriale;
+- chiusura ("Domani altri 3 dei 34 temi").
+
+I file sono in `/social/<data>/*.jpg`. `/social/latest.json` riporta data, immagini e
+didascalia: la prima riga è il numero di copertina, la seconda la firma con la data
+("Oggi in Italia in 3 numeri · …"), che lo script usa per non pubblicare due volte lo
+stesso giorno, anche se il post è stato fatto a mano. Seguono fonte ISTAT e licenza
+CC BY 4.0.
 
 - **`.github/workflows/instagram.yml`** parte quando il run *giornaliero* di
   `istat-dati.yml` su `main` finisce con successo (per `workflow_run` il file

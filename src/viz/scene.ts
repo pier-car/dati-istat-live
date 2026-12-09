@@ -54,10 +54,18 @@ export const SITE_HOST: string | null = (() => {
 })();
 
 /** Avvertenza della card in al massimo 2 righe (font già impostato dal chiamante per la misura). */
+/** Grafico parziale (es. 12 regioni su 20 nel dumbbell): da dire, perché il titolo parla di tutte. */
+export function partialNote(card: Card): string | null {
+  if (card.viz.type !== "dumbbell") return null;
+  const k = card.viz.items.length, n = card.table.rows.length;
+  return n > k ? `Nel grafico ${k} regioni su ${n}: tutte nella tabella sul sito` : null;
+}
+
 function cautionText(ctx: CanvasRenderingContext2D, card: Card, w: number): string[] {
-  if (!card.caution) return [];
+  const part = partialNote(card);
+  if (!card.caution && !part) return [];
   font(ctx, "m", 25, 500);
-  const txt = card.perspective === "proiezioni" ? "Proiezione: stima con incertezza, non una previsione" : `Attenzione: ${card.caution}`;
+  const txt = !card.caution ? part! : card.perspective === "proiezioni" ? "Proiezione: stima con incertezza, non una previsione" : `Attenzione: ${card.caution}`;
   const l = wrap(ctx, txt, w);
   return l.length > 2 ? [l[0], l[1].replace(/\s*\S*$/, "") + "…"] : l;
 }
@@ -360,36 +368,127 @@ function postFooter(ctx: CanvasRenderingContext2D, th: Theme, text: string) {
   l.forEach((ln, i) => ctx.fillText(ln, PM, POST.H - 64 - (l.length - 1 - i) * 32));
 }
 
-/** Copertina: i tre numeri del giorno. */
-export function drawPostCover(ctx: CanvasRenderingContext2D, th: Theme, date: string, weekday: string, items: SummaryItem[]) {
-  const { W } = POST;
+export interface PostLead { kicker: string; value: string; note: string | null; title: string; color: string }
+export interface PostTeaser { label: string; slide: number; color: string | null }
+
+/**
+ * Copertina: UN numero con la sua spiegazione (il payoff, che da solo vale il salvataggio)
+ * e gli altri temi come promesse senza numero, con la slide dove si chiudono.
+ */
+export function drawPostCover(
+  ctx: CanvasRenderingContext2D, th: Theme, date: string, weekday: string, lead: PostLead, teasers: PostTeaser[],
+) {
+  const { W, H } = POST;
+  const TW = W - 2 * PM;
   ctx.save();
   postHeader(ctx, th, date, `${weekday} ${fmtDate(date)}`.toUpperCase());
-  font(ctx, "d", 92, 600);
+  font(ctx, "m", 26, 500);
+  ctx.fillStyle = th.ink2;
+  ctx.fillText("OGGI IN ITALIA IN 3 NUMERI", PM, 196);
+  ctx.fillStyle = lead.color;
+  ctx.fillRect(PM, 236, 16, 16);
+  ctx.fillStyle = th.ink2;
+  wrap(ctx, lead.kicker.toUpperCase(), TW - 30).slice(0, 1).forEach((ln) => ctx.fillText(ln, PM + 30, 252));
+  // il numero
+  const ns = fitSize(ctx, lead.value, "d", 230, TW, 700);
+  font(ctx, "d", ns, 700);
+  ctx.fillStyle = lead.color;
+  let y = 290 + ns * 0.8;
+  ctx.fillText(lead.value, PM, y);
+  y += ns * 0.24;
+  if (lead.note) {
+    font(ctx, "s", 34, 500);
+    ctx.fillStyle = th.ink2;
+    wrap(ctx, lead.note, TW).slice(0, 1).forEach((ln) => ctx.fillText(ln, PM, y + 34));
+    y += 54;
+  }
+  // la frase che lo spiega
+  let ts = 58;
+  font(ctx, "d", ts, 600);
+  let tl = wrap(ctx, lead.title, TW);
+  while (tl.length > 3 && ts > 42) {
+    ts -= 4;
+    font(ctx, "d", ts, 600);
+    tl = wrap(ctx, lead.title, TW);
+  }
   ctx.fillStyle = th.ink;
-  ctx.fillText("Oggi in Italia", PM, 250);
-  ctx.fillStyle = th.series[0];
-  font(ctx, "d", 92, 600);
-  ctx.fillText("in 3 numeri", PM, 350);
-  const top = 430, rowH = 250, TW = W - 2 * PM;
-  items.slice(0, 3).forEach((it, i) => {
+  tl.slice(0, 4).forEach((ln, i) => ctx.fillText(ln, PM, y + 30 + ts + i * ts * 1.1));
+  // le promesse: dove si chiudono
+  const rowH = 78;
+  let ty = H - 150 - teasers.length * rowH - 50;
+  ctx.fillStyle = th.grid;
+  ctx.fillRect(PM, ty, TW, 2);
+  font(ctx, "m", 24, 500);
+  ctx.fillStyle = th.ink2;
+  ctx.fillText("DENTRO", PM, ty + 44);
+  ty += 60;
+  teasers.forEach((t) => {
+    if (t.color) {
+      ctx.fillStyle = t.color;
+      ctx.fillRect(PM, ty + 22, 16, 16);
+    } else {
+      ctx.strokeStyle = th.ink2;
+      ctx.lineWidth = 2;
+      ctx.strokeRect(PM + 1, ty + 23, 14, 14);
+    }
+    font(ctx, "s", 38, 500);
+    ctx.fillStyle = th.ink;
+    ctx.fillText(wrap(ctx, t.label, TW - 160)[0], PM + 34, ty + 40);
+    font(ctx, "m", 30, 500);
+    ctx.fillStyle = th.ink2;
+    ctx.textAlign = "right";
+    ctx.fillText(`→ ${t.slide}`, W - PM, ty + 40);
+    ctx.textAlign = "left";
+    ty += rowH;
+  });
+  postFooter(ctx, th, "Scorri → · Fonte: ISTAT · elaborazione indipendente, non affiliata a ISTAT");
+  ctx.restore();
+}
+
+export interface PostRegionRow { kicker: string; color: string; hi: string; lo: string; italia: string | null }
+
+/** "La tua regione": per ogni tema il valore più alto e il più basso fra le regioni (dalle card territoriali). */
+export function drawPostRegions(ctx: CanvasRenderingContext2D, th: Theme, date: string, rows: PostRegionRow[], index?: string) {
+  const { W, H } = POST;
+  const TW = W - 2 * PM;
+  ctx.save();
+  postHeader(ctx, th, date, index);
+  font(ctx, "d", 84, 600);
+  ctx.fillStyle = th.ink;
+  ctx.fillText("La tua regione", PM, 250);
+  font(ctx, "s", 34, 500);
+  ctx.fillStyle = th.ink2;
+  const sub = wrap(ctx, "Il valore più alto e il più basso fra le 20 regioni, per i temi di oggi. Dove si colloca la tua?", TW);
+  sub.slice(0, 2).forEach((ln, i) => ctx.fillText(ln, PM, 314 + i * 44));
+  const top = 314 + Math.min(2, sub.length) * 44 + 40;
+  const rowH = Math.min(270, (H - 150 - top) / Math.max(1, rows.length));
+  rows.forEach((r, i) => {
     const y = top + i * rowH;
     ctx.fillStyle = th.grid;
     ctx.fillRect(PM, y, TW, 2);
-    ctx.fillStyle = it.color;
+    ctx.fillStyle = r.color;
     ctx.fillRect(PM, y + 30, 16, 16);
     font(ctx, "m", 26, 500);
     ctx.fillStyle = th.ink2;
-    ctx.fillText(it.kicker.toUpperCase(), PM + 30, y + 46);
-    const ns = fitSize(ctx, it.value, "d", 96, 400, 700);
-    font(ctx, "d", ns, 700);
-    ctx.fillStyle = it.color;
-    ctx.fillText(it.value, PM, y + 70 + ns * 0.85);
-    font(ctx, "s", 32, 500);
-    ctx.fillStyle = th.ink;
-    wrap(ctx, it.label, TW - 440).slice(0, 4).forEach((ln, k) => ctx.fillText(ln, PM + 440, y + 100 + k * 40));
+    ctx.fillText(wrap(ctx, r.kicker.toUpperCase(), TW - 30)[0], PM + 30, y + 46);
+    const lines: [string, string][] = [["più alto", r.hi], ["più basso", r.lo]];
+    lines.forEach(([k, v], j) => {
+      const ly = y + 100 + j * 56;
+      font(ctx, "m", 26, 500);
+      ctx.fillStyle = th.ink2;
+      ctx.fillText(k.toUpperCase(), PM, ly);
+      const fs = fitSize(ctx, v, "s", 42, TW - 220, 600);
+      font(ctx, "s", fs, 600);
+      ctx.fillStyle = th.ink;
+      ctx.fillText(v, PM + 220, ly);
+    });
+    if (r.italia) {
+      font(ctx, "s", 30, 450);
+      ctx.fillStyle = th.ink2;
+      ctx.fillText(r.italia, PM + 220, y + 100 + 2 * 56 - 6);
+    }
   });
-  postFooter(ctx, th, "Scorri per i grafici · Fonte: ISTAT · elaborazione indipendente, non affiliata a ISTAT");
+  postFooter(ctx, th, "Tutte le 20 regioni, tema per tema: link in bio · Fonte: ISTAT · elaborazione indipendente, non affiliata a ISTAT");
   ctx.restore();
 }
 
@@ -466,12 +565,12 @@ export function drawPostEnd(ctx: CanvasRenderingContext2D, th: Theme, date: stri
   const TW = W - 2 * PM;
   font(ctx, "d", 84, 600);
   ctx.fillStyle = th.ink;
-  const tl = wrap(ctx, "Ogni mattina i numeri dell'Italia", TW);
+  const tl = wrap(ctx, `Domani altri 3 dei ${nThemes} temi`, TW);
   tl.forEach((ln, i) => ctx.fillText(ln, PM, 300 + i * 92));
   let y = 300 + tl.length * 92 + 40;
   font(ctx, "s", 38, 500);
   ctx.fillStyle = th.ink2;
-  const rows = [`${nThemes} temi: lavoro, prezzi, salute, scuola, sicurezza, ambiente`, "La tua regione a confronto con le altre", "Fonte e tabella dei dati sotto ogni grafico"];
+  const rows = ["Li sceglie l'algoritmo ogni mattina: nemmeno noi sappiamo quali", "Lavoro, prezzi, salute, scuola, sicurezza, ambiente", "La tua regione a confronto con le altre, con fonte e tabella dei dati"];
   rows.forEach((r) => {
     ctx.fillStyle = th.series[0];
     ctx.fillRect(PM, y + 4, 12, 12);
@@ -486,7 +585,7 @@ export function drawPostEnd(ctx: CanvasRenderingContext2D, th: Theme, date: stri
   ctx.fillText(SITE_HOST ?? BRAND, PM, y + 40);
   font(ctx, "s", 30, 450);
   ctx.fillStyle = th.ink2;
-  ctx.fillText("Link in bio · segui per l'edizione di domani", PM, y + 96);
+  ctx.fillText("Link in bio · salva e segui per l'edizione di domani", PM, y + 96);
   postFooter(ctx, th, "Dati ISTAT (licenza CC BY 4.0) · elaborazione indipendente, non affiliata a ISTAT");
   ctx.restore();
 }
