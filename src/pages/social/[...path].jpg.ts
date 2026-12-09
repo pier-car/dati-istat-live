@@ -4,11 +4,11 @@
  */
 import type { APIRoute, GetStaticPaths } from "astro";
 import { allThemes, latest } from "../../lib/data";
-import { fmtNum } from "../../lib/format";
+import { fmtNum, fmtPeriod } from "../../lib/format";
 import { renderJpeg } from "../../lib/og";
-import { slides, weekday } from "../../lib/social";
+import { leadCard, regionRows, slides, weekday } from "../../lib/social";
 import { themeFor } from "../../scripts/runtime";
-import { drawPost, drawPostCover, drawPostEnd, POST } from "../../viz/scene";
+import { drawPost, drawPostCover, drawPostEnd, drawPostRegions, POST, type PostTeaser } from "../../viz/scene";
 
 export const getStaticPaths = (() => {
   const pkg = latest();
@@ -22,12 +22,21 @@ export const GET: APIRoute = ({ props }) => {
   const th = themeFor(0, "dark");
   const col = (c: number) => themeFor(c, "dark").series[0];
   const n = pkg.themes.length;
+  const all = slides(pkg);
   const jpg = renderJpeg(POST.W, POST.H, (ctx) => {
     if (s === "1-copertina") {
-      drawPostCover(ctx, th, pkg.date, weekday(pkg.date), pkg.themes.map((t) => ({
-        kicker: t.title, value: fmtNum(t.cards[0].value, t.cards[0].valueFmt), label: t.cards[0].title, color: col(t.color),
-      })));
-    } else if (s === `${n + 2}-fine`) {
+      const c = leadCard(pkg), t0 = pkg.themes[0];
+      const teasers: PostTeaser[] = pkg.themes.slice(1).map((t, i) => ({ label: t.title, slide: i + 3, color: col(t.color) }));
+      const ri = all.findIndex((x) => x.endsWith("-regioni"));
+      if (ri >= 0) teasers.push({ label: "La tua regione", slide: ri + 1, color: null });
+      drawPostCover(ctx, th, pkg.date, weekday(pkg.date), {
+        kicker: `${t0.title} · ${c.perspectiveLabel} · dati ${fmtPeriod(c.period)}`,
+        value: fmtNum(c.value, c.valueFmt), note: c.valueNote ?? null, title: c.title, color: col(t0.color),
+      }, teasers);
+    } else if (s.endsWith("-regioni")) {
+      const rows = regionRows(pkg).map((r) => ({ ...r, color: col(r.color) }));
+      drawPostRegions(ctx, th, pkg.date, rows);
+    } else if (s.endsWith("-fine")) {
       drawPostEnd(ctx, th, pkg.date, allThemes().length);
     } else {
       const i = Number(s.split("-")[0]) - 2;

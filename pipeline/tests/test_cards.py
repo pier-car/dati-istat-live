@@ -117,3 +117,16 @@ def test_change_value_follows_title_direction():
     assert "scesa in tutte" in res["title"]
     n = int(res["valueFmt"]["u"].split()[-1])
     assert res["value"] == n and res["valueNote"] == "regioni in calo"
+
+
+def test_split_small_gap_change_shows_both_values():
+    """Variazione del divario entro l'8%: titolo con i due valori, non "quasi invariato"."""
+    years = range(2008, 2025)
+    data = {"q": [r for y in years for r in (
+        {"TIME_PERIOD": str(y), "SEX": "F", "OBS_VALUE": 100.0},
+        {"TIME_PERIOD": str(y), "SEX": "M", "OBS_VALUE": 100.0 + (76.24 if y == 2008 else 80.96)},
+    )]}
+    spec = {"kind": "split", "perspective": "persone", "split_dim": "SEX", "a": "F", "b": "M", "a_label": "Donne", "b_label": "Uomini"}
+    c = build_cards(cfg([spec], fmt={"d": 2}), data, {}, SRC)[0]
+    assert "quasi invariato" not in c["title"]
+    assert "divario da 76,24 nel 2008 a 80,96 nel 2024" in c["title"]
