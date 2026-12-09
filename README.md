@@ -162,6 +162,15 @@ CC BY 4.0.
   rilancio automatico: se qualcosa fallisce il run si chiude con errore.
 - Senza segreti il workflow fa solo la prova a secco.
 
+**Pubblicazione a mano** (finché manca il token, o in alternativa): la pagina
+**`/social/`** mostra le immagini del giorno, con "Condividi tutte", "Scarica" e
+"Copia didascalia". Non è pubblica: è `noindex`, fuori da sitemap e menu, e
+`middleware.ts` (Vercel Routing Middleware) chiede una password. La password si
+imposta su Vercel → Settings → Environment Variables → `SOCIAL_PASSWORD`
+(Production), poi si rifà il deploy; il nome utente può essere qualsiasi. Senza la
+variabile la pagina resta chiusa. Immagini e `latest.json` restano pubblici,
+perché servono a Instagram.
+
 Configurazione (una volta):
 
 1. Account Instagram **professionale** (Business o Creator).
