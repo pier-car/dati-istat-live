@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "fetched_at": "2026-12-04T11:15:03Z",
+  "fetched_at": "2026-12-12T05:34:36Z",
   "url": "https://esploradati.istat.it/SDMXWS/rest/availableconstraint/151_914/.IT....../all?mode=available",
   "version": null,
   "method": "availableconstraint"
@@ -186,8 +186,8 @@
  },
  "time_range": {
   "start": "2004-01-01",
-  "end": "2026-06-30"
+  "end": "2026-09-30"
  },
- "series_count": 11382,
+ "series_count": 11613,
  "key": ".IT......"
 }

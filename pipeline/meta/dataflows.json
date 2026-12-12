@@ -1,11 +1,11 @@
 {
  "_meta": {
-  "fetched_at": "2026-12-04T11:00:39Z",
+  "fetched_at": "2026-12-12T05:31:45Z",
   "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/all/latest",
   "version": null,
   "method": "api"
  },
- "count": 5052,
+ "count": 5081,
  "dataflows": [
   {
    "id": "101_1015",
@@ -26971,8 +26971,8 @@
    "id": "609_1_DF_DCCV_URBANENV_1",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Acqua - consumo",
-   "name_en": "Water - consumption",
+   "name": "Acqua - consumo (comuni capoluogo)",
+   "name_en": "Water - consumption (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -26981,8 +26981,8 @@
    "id": "609_1_DF_DCCV_URBANENV_10",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Energia - teleriscaldamento",
-   "name_en": "Energy - district heating",
+   "name": "Energia - teleriscaldamento (comuni capoluogo)",
+   "name_en": "Energy - district heating (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -26991,8 +26991,8 @@
    "id": "609_1_DF_DCCV_URBANENV_11",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Mobilità urbana - mobilità sostenibile",
-   "name_en": "Urban mobility - sustainable mobility",
+   "name": "Mobilità urbana - mobilità sostenibile (comuni capoluogo)",
+   "name_en": "Urban mobility - sustainable mobility (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27001,8 +27001,8 @@
    "id": "609_1_DF_DCCV_URBANENV_12",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Mobilità urbana - parco veicolare",
-   "name_en": "Urban mobility - road vehicles registered",
+   "name": "Mobilità urbana - parco veicolare (comuni capoluogo)",
+   "name_en": "Urban mobility - road vehicles registered (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27011,8 +27011,8 @@
    "id": "609_1_DF_DCCV_URBANENV_13",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Mobilità urbana - trasporto pubblico locale",
-   "name_en": "Urban mobility - local public transport",
+   "name": "Mobilità urbana - trasporto pubblico locale (comuni capoluogo)",
+   "name_en": "Urban mobility - local public transport (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27021,8 +27021,8 @@
    "id": "609_1_DF_DCCV_URBANENV_14",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Rifiuti urbani - produzione",
-   "name_en": "Municipal waste - production",
+   "name": "Rifiuti urbani - produzione (comuni capoluogo)",
+   "name_en": "Municipal waste - production (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27031,8 +27031,8 @@
    "id": "609_1_DF_DCCV_URBANENV_15",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Raccolta differenziata - frazioni merceologiche",
-   "name_en": "Separate waste collection - product fractions",
+   "name": "Raccolta differenziata - frazioni merceologiche (comuni capoluogo)",
+   "name_en": "Separate waste collection - product fractions (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27041,8 +27041,8 @@
    "id": "609_1_DF_DCCV_URBANENV_16",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Rumore - attività di misura",
-   "name_en": "Noise - measurement activity",
+   "name": "Rumore - attività di misura (comuni capoluogo)",
+   "name_en": "Noise - measurement activity (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27051,8 +27051,8 @@
    "id": "609_1_DF_DCCV_URBANENV_17",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Rumore - attività temporanee",
-   "name_en": "Noise - temporary activities",
+   "name": "Rumore - attività temporanee (comuni capoluogo)",
+   "name_en": "Noise - temporary activities (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27061,8 +27061,8 @@
    "id": "609_1_DF_DCCV_URBANENV_18",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Verde urbano - densità",
-   "name_en": "Urban greenery - density",
+   "name": "Verde urbano - densità (comuni capoluogo)",
+   "name_en": "Urban greenery - density (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27071,8 +27071,8 @@
    "id": "609_1_DF_DCCV_URBANENV_19",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Verde urbano - disponibilità",
-   "name_en": "Urban greenery - availability",
+   "name": "Verde urbano - disponibilità (comuni capoluogo)",
+   "name_en": "Urban greenery - availability (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27081,8 +27081,8 @@
    "id": "609_1_DF_DCCV_URBANENV_2",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Acqua - razionamento",
-   "name_en": "Water - rationing",
+   "name": "Acqua - razionamento (comuni capoluogo)",
+   "name_en": "Water - rationing (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27091,8 +27091,8 @@
    "id": "609_1_DF_DCCV_URBANENV_20",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Verde urbano - tipologia di verde",
-   "name_en": "Urban greenery - type of greenery",
+   "name": "Verde urbano - tipologia di verde (comuni capoluogo)",
+   "name_en": "Urban greenery - type of greenery (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27101,8 +27101,8 @@
    "id": "609_1_DF_DCCV_URBANENV_21",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Verde urbano - forestazione",
-   "name_en": "Urban greenery - forestation",
+   "name": "Verde urbano - forestazione (comuni capoluogo)",
+   "name_en": "Urban greenery - forestation (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27111,8 +27111,8 @@
    "id": "609_1_DF_DCCV_URBANENV_22",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Rifiuti urbani - servizio di raccolta",
-   "name_en": "Municipal waste - collection service",
+   "name": "Rifiuti urbani - servizio di raccolta (comuni capoluogo)",
+   "name_en": "Municipal waste - collection service (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27121,8 +27121,8 @@
    "id": "609_1_DF_DCCV_URBANENV_3",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Qualità dell'aria - monitoraggio inquinanti",
-   "name_en": "Air quality - pollutant monitoring",
+   "name": "Qualità dell'aria - monitoraggio inquinanti (comuni capoluogo)",
+   "name_en": "Air quality - pollutant monitoring (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27131,8 +27131,8 @@
    "id": "609_1_DF_DCCV_URBANENV_4",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Qualità dell'aria - valori di concentrazione e numero di superamenti",
-   "name_en": "Air quality - concentration values ​​and number of exceedances",
+   "name": "Qualità dell'aria - valori di concentrazione e numero di superamenti (comuni capoluogo)",
+   "name_en": "Air quality - concentration values ​​and number of exceedances (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27141,8 +27141,8 @@
    "id": "609_1_DF_DCCV_URBANENV_5",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Eco management - illuminazione pubblica stradale",
-   "name_en": "Eco management - public street lighting",
+   "name": "Eco management - illuminazione pubblica stradale (comuni capoluogo)",
+   "name_en": "Eco management - public street lighting (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27151,8 +27151,8 @@
    "id": "609_1_DF_DCCV_URBANENV_6",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Eco management - livello di digitalizzazione",
-   "name_en": "Eco management - level of digitalisation",
+   "name": "Eco management - livello di digitalizzazione (comuni capoluogo)",
+   "name_en": "Eco management - level of digitalisation (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27161,8 +27161,8 @@
    "id": "609_1_DF_DCCV_URBANENV_7",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Energia - consumi energetici domestici e non domestici",
-   "name_en": "Energy - domestic and non-domestic energy consumption",
+   "name": "Energia - consumi energetici domestici e non domestici (comuni capoluogo)",
+   "name_en": "Energy - domestic and non-domestic energy consumption (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27171,8 +27171,8 @@
    "id": "609_1_DF_DCCV_URBANENV_8",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Energia - fonti rinnovabili",
-   "name_en": "Energy - renewable sources",
+   "name": "Energia - fonti rinnovabili (comuni capoluogo)",
+   "name_en": "Energy - renewable sources (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27181,8 +27181,8 @@
    "id": "609_1_DF_DCCV_URBANENV_9",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Energia - rete di ricarica per auto elettriche",
-   "name_en": "Energy - charging network for electric cars",
+   "name": "Energia - rete di ricarica per auto elettriche (comuni capoluogo)",
+   "name_en": "Energy - charging network for electric cars (provincial capital municipalities)",
    "dsd": "DCCV_URBANENV",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27513,6 +27513,106 @@
    "agency": "IT1",
    "name": "Persone di 3 anni e più che hanno guardato programmi televisivi per dispositivo utilizzato per guardare programmi televisivi - ripartizione geografica, regione e tipo di comune",
    "name_en": "People aged 3 and over who watched TV programmes by device used to watch TV programmes – geographical division, region and type of municipality",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_100",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 3 anni e più che praticano sport per frequenza, periodo dell’anno, utilizzo di internet e ausilio di un trainer - ripartizione geografica, regione e tipo di comune",
+   "name_en": "People aged 3 and over who engage in sports, by frequency, time of year, internet use, and use of a trainer – geographical division, region and type of municipality",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_101",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 3 anni e più che praticano sport per luogo della pratica sportiva - sesso e classe di età",
+   "name_en": "People aged 3 and over who participate in sports by location of sports activity – sex and age group",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_102",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 15 anni e più che praticano sport per luogo della pratica sportiva - sesso e condizione occupazionale",
+   "name_en": "People aged 15 and over who participate in sports by location of sports activity – sex and professional status",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_103",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 25 anni e più che praticano sport per per luogo della pratica sportiva- sesso, classe di età e titolo di studio",
+   "name_en": "People aged 25 and over who participate in sports by location of sports activity – sex, age and educational attainment",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_104",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 3 anni e più che praticano sport per luogo della pratica sportiva - ripartizione geografica, regione e tipo di comune",
+   "name_en": "People aged 3 and over who participate in sports by location of sports activity – geographical division, region and type of municipality",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_105",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 3 anni e più per motivi della pratica e della non pratica sportiva  - sesso e classe di età",
+   "name_en": "People aged 3 and over by reasons for participating or not participating in sports – sex and age group",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_106",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 15 anni e più per motivi della pratica e della non pratica sportiva - sesso e condizione occupazionale",
+   "name_en": "People aged 15 and over by reasons for participating or not participating in sports– sex and professional status",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_107",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 25 anni e più per motivi della pratica e della non pratica sportiva - sesso, classe di età e titolo di studio",
+   "name_en": "People aged 25 and over, by reasons for participating or not participating in sports – sex, age and educational attainment",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_108",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 3 anni e più per motivi della pratica e della non pratica sportiva - ripartizione geografica, regione e tipo di comune",
+   "name_en": "People aged 3 and over by reasons for participating or not participating in sports – ripartizione geografica, regione e tipo di comune",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_109",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 3 anni e più per tipo di sport praticato - sesso e classe di età",
+   "name_en": "People aged 3 and over by type of sport practiced – sex and age group",
    "dsd": "DCCV_CTL_PERSONE",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -28078,11 +28178,161 @@
    "dsd_version": "1.0"
   },
   {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_84",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 6 anni e più per la lingua e dialetto abitualmente usata in diversi contesti relazionali - sesso e classe di età",
+   "name_en": "People aged 6 and over by language habitually used in various social contexts – sex and age group",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_85",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 6 anni e più per la lingua e dialetto abitualmente usata in diversi contesti relazionali - ripartizione geografica e tipo di comune",
+   "name_en": "People aged 6 and over by language habitually used in various social contexts – geographical division and type of municipality",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_86",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 25 anni e più per la lingua e dialetto abitualmente usata in diversi contesti relazionali - sesso e titolo di studio",
+   "name_en": "People aged 25 and over by language habitually used in various social contexts – sex and educational attainment",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_87",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 15 anni e più per la lingua e dialetto abitualmente usata in diversi contesti relazionali - condizione professionale",
+   "name_en": "People aged 15 and over by language habitually used in various social contexts – professional status",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_88",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 6 anni e più per lingua imparata e parlata per prima - sesso e classe di età",
+   "name_en": "People aged 6 and over by the language they first learned and spoke – sex and age group",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_89",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 6 anni e più per lingua imparata e parlata per prima - ripartizione geografica e tipo di comune",
+   "name_en": "People aged 6 and over by the language they first learned and spoke – geographical division and type of municipality",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
    "id": "60_50_DF_DCCV_CTL_PERSONE_9",
    "version": "1.0",
    "agency": "IT1",
    "name": "Persone di 3 anni e più che hanno guardato programmi televisivi per dispositivo utilizzato per guardare programmi televisivi - sesso e classe di età",
    "name_en": "People aged 3 and over who watched TV programmes by device used to watch TV programmes – sex and age group",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_90",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 25 anni e più per lingua imparata e parlata per prima - sesso e titolo di studio",
+   "name_en": "People aged 25 and over by the language they first learned and spoke – sex and educational attainment",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_91",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 15 anni e più per lingua imparata e parlata per prima - condizione professionale",
+   "name_en": "People aged 15 and over by the language they first learned and spoke – professional status",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_93",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 6 anni e più che conoscono almeno una lingua straniera per livello di conoscenza - sesso e classe di età",
+   "name_en": "People aged 6 and over who know at least one foreign language, by level of proficiency – sex and age group",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_94",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 6 anni e più che conoscono almeno una lingua straniera per livello di conoscenza - ripartizione geografica e tipo di comune",
+   "name_en": "People aged 6 and over who know at least one foreign language, by level of proficiency – geographical division and type of municipality",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_95",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 25 anni e più che conoscono almeno una lingua straniera per livello di conoscenza - sesso e titolo di studio",
+   "name_en": "People aged 25 and over who know at least one foreign language, by level of proficiency – sex and educational attainment",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_96",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 15 anni e più che conoscono almeno una lingua straniera per livello di conoscenza - condizione professionale",
+   "name_en": "People aged 15 and over who know at least one foreign language, by level of proficiency – professional status",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_97",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 3 anni e più che praticano sport per frequenza, periodo dell’anno, utilizzo di internet e ausilio di un trainer - sesso e classe di età",
+   "name_en": "People aged 3 and over who engage in sports, by frequency, time of year, internet use, and use of a trainer – sex and age group",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_98",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 15 anni e più che praticano sport per frequenza, periodo dell’anno, utilizzo di internet e ausilio di un trainer - sesso e condizione professionale",
+   "name_en": "People aged 15 and over who engage in sports, by frequency, time of year, internet use, and use of a trainer – sex and professional status",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_99",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 25 anni e più che praticano sport per frequenza, periodo dell’anno, utilizzo di internet e ausilio di un trainer - sesso, età e titolo di studio",
+   "name_en": "People aged 25 and over who engage in sports, by frequency, time of year, internet use and use of a trainer – sex, age, and educational attainment",
    "dsd": "DCCV_CTL_PERSONE",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -47201,7 +47451,17 @@
    "id": "DF_BULK_COMP_FRA_IND_MUN",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Nota metodologica - Indice composito di fragilità comunale",
+   "name": "Nota metodologica - Indice composito di fragilità comunale (Italia 2021=100)",
+   "name_en": "",
+   "dsd": "VIRTUALDSD",
+   "dsd_agency": "MDM",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "DF_BULK_COMP_FRA_IND_MUN_B2018",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Nota metodologica - Indice composito di fragilità comunale (Italia 2018 = 100)",
    "name_en": "",
    "dsd": "VIRTUALDSD",
    "dsd_agency": "MDM",
@@ -48661,8 +48921,8 @@
    "id": "DF_COMP_FRA_IND_MUNICIPAL_01",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Indice composito di fragilità e sue componenti - livello comunale",
-   "name_en": "Composite fragility index - all municipalities",
+   "name": "Indice composito di fragilità e sue componenti (Italia 2021=100) - livello comunale (Anni 2021 - 2023)",
+   "name_en": "Composite fragility index (Italy 2021=100) - all municipalities (Years 2021 - 2023)",
    "dsd": "COMP_FRA_IND_MUNICIPAL",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -48671,8 +48931,28 @@
    "id": "DF_COMP_FRA_IND_MUNICIPAL_02",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Indice composito di fragilità e sue componenti - per singolo comune",
-   "name_en": "Composite fragility index - by single municipality",
+   "name": "Indice composito di fragilità e sue componenti (Italia 2021=100) - per singolo comune (Anni 2021 - 2023)",
+   "name_en": "Composite fragility index (Italy 2021=100) - by single municipality (Years 2021 - 2023)",
+   "dsd": "COMP_FRA_IND_MUNICIPAL",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "DF_COMP_FRA_IND_MUNICIPAL_B2018_01",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Indice composito di fragilità e sue componenti (Italia 2018=100) - livello comunale (Anni 2018 - 2022)",
+   "name_en": "Composite fragility index (Italy 2018=100) - all municipalities (Years 2018 - 2022)",
+   "dsd": "COMP_FRA_IND_MUNICIPAL",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "DF_COMP_FRA_IND_MUNICIPAL_B2018_02",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Indice composito di fragilità e sue componenti (Italia 2018=100) - per singolo comune (Anni 2018 - 2022)",
+   "name_en": "Composite fragility index (Italy 2018=100) - by single municipality (Years 2018 - 2022)",
    "dsd": "COMP_FRA_IND_MUNICIPAL",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -50493,6 +50773,16 @@
    "agency": "IT1",
    "name": "DB - Table CATDATAFLOW",
    "name_en": "DB - Table CATDATAFLOW",
+   "dsd": "SEP_DSD_CATDATAFLOW",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "SEP_DF_VER_REF_AREA",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Verifica REF_AREA (dopo modifica query in DATASET SEP_DS_VER_REF_AREA)",
+   "name_en": "Verifica REF_AREA (dopo modifica query in DATASET SEP_DS_VER_REF_AREA)",
    "dsd": "SEP_DSD_CATDATAFLOW",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
