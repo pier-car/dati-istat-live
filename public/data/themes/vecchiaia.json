@@ -14,7 +14,7 @@
     "name": "Indicatori demografici",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
     "updated": null,
-    "fetched": "2026-12-15",
+    "fetched": "2026-12-16",
     "stale": false,
     "status": "ok",
     "last_period": "2026",
@@ -55,7 +55,6 @@
      "2022",
      "2023",
      "2024",
-     "2025",
      "2026"
     ],
     "fmt": {
@@ -160,10 +159,6 @@
        ],
        [
         23,
-        207.7
-       ],
-       [
-        24,
         216.3
        ]
       ]
@@ -277,10 +272,6 @@
       "199,8"
      ],
      [
-      "2025",
-      "207,7"
-     ],
-     [
       "2026",
       "216,3"
      ]
@@ -300,7 +291,7 @@
     "name": "Indicatori demografici",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
     "updated": null,
-    "fetched": "2026-12-15",
+    "fetched": "2026-12-16",
     "stale": false,
     "status": "ok",
     "last_period": "2026",
@@ -508,7 +499,7 @@
     "name": "Indicatori demografici",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
     "updated": null,
-    "fetched": "2026-12-15",
+    "fetched": "2026-12-16",
     "stale": false,
     "status": "ok",
     "last_period": "2026",
