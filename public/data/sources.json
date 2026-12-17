@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "requests": 43,
  "istat_unavailable": null,
  "sources": [
@@ -13,7 +13,7 @@
    "dimensions": "territorio",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
    "updated": "2022",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "old",
    "error": null,
@@ -36,7 +36,7 @@
      "query": "dati",
      "rows": 147,
      "hash": "f637ff2f80bfe5b4",
-     "fetched_at": "2026-12-16T05:25:36+00:00"
+     "fetched_at": "2026-12-17T05:26:14+00:00"
     }
    ]
   },
@@ -50,7 +50,7 @@
    "dimensions": "territorio",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
    "updated": "2024",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -73,7 +73,7 @@
      "query": "dati",
      "rows": 441,
      "hash": "d07e84dc3d95f40e",
-     "fetched_at": "2026-12-16T05:25:55+00:00"
+     "fetched_at": "2026-12-17T05:26:31+00:00"
     }
    ]
   },
@@ -87,7 +87,7 @@
    "dimensions": "territorio",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_6,1.0",
    "updated": "2025",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -110,7 +110,7 @@
      "query": "dati",
      "rows": 462,
      "hash": "4f6485b1c91321de",
-     "fetched_at": "2026-12-16T05:26:15+00:00"
+     "fetched_at": "2026-12-17T05:26:51+00:00"
     }
    ]
   },
@@ -124,7 +124,7 @@
    "dimensions": "territorio, sesso",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
    "updated": "2025",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -147,7 +147,7 @@
      "query": "dati",
      "rows": 441,
      "hash": "2d6a3b49d9798bf8",
-     "fetched_at": "2026-12-16T05:26:35+00:00"
+     "fetched_at": "2026-12-17T05:27:11+00:00"
     },
     {
      "dataflow": "DF_BES_TERRIT_2",
@@ -162,7 +162,7 @@
      "query": "confronto",
      "rows": 14,
      "hash": "58acbe9fdd0ec23e",
-     "fetched_at": "2026-12-16T05:26:55+00:00"
+     "fetched_at": "2026-12-17T05:27:33+00:00"
     }
    ]
   },
@@ -176,7 +176,7 @@
    "dimensions": "territorio",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
    "updated": "2024",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -199,7 +199,7 @@
      "query": "dati",
      "rows": 441,
      "hash": "71c2de71a6cb6fdc",
-     "fetched_at": "2026-12-16T05:27:15+00:00"
+     "fetched_at": "2026-12-17T05:27:53+00:00"
     }
    ]
   },
@@ -213,7 +213,7 @@
    "dimensions": "territorio, sesso",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
    "updated": "2025",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -236,7 +236,7 @@
      "query": "dati",
      "rows": 168,
      "hash": "143e470dd96f08da",
-     "fetched_at": "2026-12-16T05:27:34+00:00"
+     "fetched_at": "2026-12-17T05:28:13+00:00"
     }
    ]
   },
@@ -250,7 +250,7 @@
    "dimensions": "territorio, sesso, età, dati grezzi/destagionalizzati",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,151_874,1.0",
    "updated": "2026-10",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -273,7 +273,7 @@
      "query": "italia",
      "rows": 822,
      "hash": "0f3d03e89effb266",
-     "fetched_at": "2026-12-16T05:27:55+00:00"
+     "fetched_at": "2026-12-17T05:28:33+00:00"
     },
     {
      "dataflow": "151_914",
@@ -288,7 +288,7 @@
      "query": "regioni",
      "rows": 172,
      "hash": "1d930a94ceac00d4",
-     "fetched_at": "2026-12-16T05:28:14+00:00"
+     "fetched_at": "2026-12-17T05:28:50+00:00"
     }
    ]
   },
@@ -302,7 +302,7 @@
    "dimensions": "territorio",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_6,1.0",
    "updated": "2025",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -325,7 +325,7 @@
      "query": "dati",
      "rows": 462,
      "hash": "b4c4c0e5c603899a",
-     "fetched_at": "2026-12-16T05:28:35+00:00"
+     "fetched_at": "2026-12-17T05:29:11+00:00"
     }
    ]
   },
@@ -339,7 +339,7 @@
    "dimensions": "dati grezzi (serie destagionalizzata e per età non disponibili per la base 2021)",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,30_264,1.0",
    "updated": "2026-11",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -362,7 +362,7 @@
      "query": "italia",
      "rows": 346,
      "hash": "06cdd14301227cdc",
-     "fetched_at": "2026-12-16T05:28:55+00:00"
+     "fetched_at": "2026-12-17T05:29:31+00:00"
     }
    ]
   },
@@ -376,7 +376,7 @@
    "dimensions": "territorio",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_7,1.0",
    "updated": "2024",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -399,7 +399,7 @@
      "query": "dati",
      "rows": 399,
      "hash": "e409d36668c09f4b",
-     "fetched_at": "2026-12-16T05:29:16+00:00"
+     "fetched_at": "2026-12-17T05:29:51+00:00"
     }
    ]
   },
@@ -413,7 +413,7 @@
    "dimensions": "territorio, età 15-24",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,151_874,1.0",
    "updated": "2026-10",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -436,7 +436,7 @@
      "query": "italia",
      "rows": 274,
      "hash": "85ada4eeb2d300ea",
-     "fetched_at": "2026-12-16T05:29:36+00:00"
+     "fetched_at": "2026-12-17T05:30:12+00:00"
     },
     {
      "dataflow": "151_914",
@@ -451,7 +451,7 @@
      "query": "regioni",
      "rows": 168,
      "hash": "ccaf0f3d8b0ddd48",
-     "fetched_at": "2026-12-16T05:29:56+00:00"
+     "fetched_at": "2026-12-17T05:30:34+00:00"
     }
    ]
   },
@@ -465,7 +465,7 @@
    "dimensions": "territorio, tipo di strada",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,41_287,1.0",
    "updated": "2025",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -488,7 +488,7 @@
      "query": "italia",
      "rows": 100,
      "hash": "56fb690f54967eac",
-     "fetched_at": "2026-12-16T05:30:16+00:00"
+     "fetched_at": "2026-12-17T05:30:53+00:00"
     },
     {
      "dataflow": "41_287",
@@ -503,7 +503,7 @@
      "query": "regioni",
      "rows": 524,
      "hash": "8103369642adbfdf",
-     "fetched_at": "2026-12-16T05:30:38+00:00"
+     "fetched_at": "2026-12-17T05:31:43+00:00"
     }
    ]
   },
@@ -517,18 +517,13 @@
    "dimensions": "tipo di misura, divisione di spesa (ECOICOP)",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,167_745,1.0",
    "updated": "2026-11",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
-   "provisional": true,
+   "provisional": false,
    "estimated": false,
-   "obs_status": [
-    {
-     "code": "p",
-     "label": "dato provvisorio"
-    }
-   ],
+   "obs_status": [],
    "unit": null,
    "unit_mult": [],
    "provenance": [
@@ -544,8 +539,8 @@
      "missing_values_dropped": 0,
      "query": "italia",
      "rows": 323,
-     "hash": "bbc3acb3d8f27ed9",
-     "fetched_at": "2026-12-16T05:30:54+00:00"
+     "hash": "28cac7ea844bb402",
+     "fetched_at": "2026-12-17T05:31:47+00:00"
     },
     {
      "dataflow": "167_745",
@@ -559,8 +554,8 @@
      "missing_values_dropped": 0,
      "query": "divisioni",
      "rows": 524,
-     "hash": "06631ba755141504",
-     "fetched_at": "2026-12-16T05:31:14+00:00"
+     "hash": "ebaf33d3af454c2c",
+     "fetched_at": "2026-12-17T05:32:07+00:00"
     }
    ]
   },
@@ -574,7 +569,7 @@
    "dimensions": "territorio, sesso",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_3,1.0",
    "updated": "2023",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "old",
    "error": null,
@@ -597,7 +592,7 @@
      "query": "dati",
      "rows": 378,
      "hash": "4d5d72bf3c5b8975",
-     "fetched_at": "2026-12-16T05:31:35+00:00"
+     "fetched_at": "2026-12-17T05:32:30+00:00"
     }
    ]
   },
@@ -611,7 +606,7 @@
    "dimensions": "territorio",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_12,1.0",
    "updated": "2025",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -634,7 +629,7 @@
      "query": "dati",
      "rows": 124,
      "hash": "1779e30179cf9f4f",
-     "fetched_at": "2026-12-16T05:31:55+00:00"
+     "fetched_at": "2026-12-17T05:32:47+00:00"
     }
    ]
   },
@@ -648,7 +643,7 @@
    "dimensions": "territorio, sesso",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_2,1.0",
    "updated": "2025",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -671,7 +666,7 @@
      "query": "dati",
      "rows": 168,
      "hash": "55ec392adee22fa2",
-     "fetched_at": "2026-12-16T05:32:15+00:00"
+     "fetched_at": "2026-12-17T05:33:08+00:00"
     }
    ]
   },
@@ -685,7 +680,7 @@
    "dimensions": "territorio, sesso",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_11,1.0",
    "updated": "2024",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -708,7 +703,7 @@
      "query": "dati",
      "rows": 378,
      "hash": "45bb10ad9998996b",
-     "fetched_at": "2026-12-16T05:32:35+00:00"
+     "fetched_at": "2026-12-17T05:33:34+00:00"
     }
    ]
   },
@@ -722,7 +717,7 @@
    "dimensions": "territorio, indicatore",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
    "updated": "2025",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "stale",
    "error": "italia: ultimo periodo 2024 precedente a quello salvato (2025); regioni: ultimo periodo 2024 precedente a quello salvato (2025)",
@@ -780,7 +775,7 @@
      "query": "cittadinanza",
      "rows": 48,
      "hash": "e6d9d91bdad29d87",
-     "fetched_at": "2026-12-16T05:33:35+00:00"
+     "fetched_at": "2026-12-17T05:34:25+00:00"
     }
    ]
   },
@@ -794,7 +789,7 @@
    "dimensions": "territorio, sesso, età 15-34",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,172_931,1.0",
    "updated": "2025",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -817,7 +812,7 @@
      "query": "italia",
      "rows": 24,
      "hash": "881db944acbbbd90",
-     "fetched_at": "2026-12-16T05:33:55+00:00"
+     "fetched_at": "2026-12-17T05:34:45+00:00"
     },
     {
      "dataflow": "172_931",
@@ -832,7 +827,7 @@
      "query": "regioni",
      "rows": 168,
      "hash": "177524096f2b1ee8",
-     "fetched_at": "2026-12-16T05:34:15+00:00"
+     "fetched_at": "2026-12-17T05:35:05+00:00"
     }
    ]
   },
@@ -846,7 +841,7 @@
    "dimensions": "territorio",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_5,1.0",
    "updated": "2024",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -869,7 +864,7 @@
      "query": "dati",
      "rows": 231,
      "hash": "8549aa2e10fa48df",
-     "fetched_at": "2026-12-16T05:34:35+00:00"
+     "fetched_at": "2026-12-17T05:35:25+00:00"
     }
    ]
   },
@@ -883,7 +878,7 @@
    "dimensions": "sesso, età, dati grezzi/destagionalizzati",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,150_872,1.0",
    "updated": "2026-10",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -911,7 +906,7 @@
      "query": "italia",
      "rows": 1644,
      "hash": "fe66cf169129d4e2",
-     "fetched_at": "2026-12-16T05:34:58+00:00"
+     "fetched_at": "2026-12-17T05:35:48+00:00"
     }
    ]
   },
@@ -925,7 +920,7 @@
    "dimensions": "territorio, sesso",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_7,1.0",
    "updated": "2024",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -948,7 +943,7 @@
      "query": "dati",
      "rows": 399,
      "hash": "ac13f96f7f107a8b",
-     "fetched_at": "2026-12-16T05:35:19+00:00"
+     "fetched_at": "2026-12-17T05:36:05+00:00"
     }
    ]
   },
@@ -962,7 +957,7 @@
    "dimensions": "territorio, sesso",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
    "updated": "2024",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -985,7 +980,7 @@
      "query": "dati",
      "rows": 882,
      "hash": "313799348a63e5a7",
-     "fetched_at": "2026-12-16T05:35:36+00:00"
+     "fetched_at": "2026-12-17T05:36:27+00:00"
     }
    ]
   },
@@ -1056,7 +1051,7 @@
    "dimensions": "settore (Ateco), dati grezzi/corretti/destagionalizzati",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,115_333,1.0",
    "updated": "2026-10",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": "2026-12-12",
    "status": "ok",
    "error": null,
@@ -1079,7 +1074,7 @@
      "query": "italia",
      "rows": 3930,
      "hash": "ad834dc69307d855",
-     "fetched_at": "2026-12-16T05:36:17+00:00"
+     "fetched_at": "2026-12-17T05:37:33+00:00"
     }
    ]
   },
@@ -1093,7 +1088,7 @@
    "dimensions": "territorio",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
    "updated": "2024",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -1116,7 +1111,7 @@
      "query": "dati",
      "rows": 441,
      "hash": "a72936323c1983e7",
-     "fetched_at": "2026-12-16T05:36:36+00:00"
+     "fetched_at": "2026-12-17T05:37:46+00:00"
     }
    ]
   },
@@ -1130,7 +1125,7 @@
    "dimensions": "territorio",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
    "updated": "2024",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -1153,7 +1148,7 @@
      "query": "regioni",
      "rows": 84,
      "hash": "cf501766260724f4",
-     "fetched_at": "2026-12-16T05:36:55+00:00"
+     "fetched_at": "2026-12-17T05:38:06+00:00"
     }
    ]
   },
@@ -1167,7 +1162,7 @@
    "dimensions": "territorio, sesso",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_4,1.0",
    "updated": "2024",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -1190,7 +1185,7 @@
      "query": "dati",
      "rows": 1071,
      "hash": "12ba6f1dfe6949ef",
-     "fetched_at": "2026-12-16T05:37:15+00:00"
+     "fetched_at": "2026-12-17T05:38:26+00:00"
     }
    ]
   },
@@ -1204,7 +1199,7 @@
    "dimensions": "territorio",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_10,1.0",
    "updated": "2024",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -1227,7 +1222,7 @@
      "query": "dati",
      "rows": 252,
      "hash": "5d89ff6155e0ab85",
-     "fetched_at": "2026-12-16T05:37:36+00:00"
+     "fetched_at": "2026-12-17T05:38:47+00:00"
     }
    ]
   },
@@ -1241,7 +1236,7 @@
    "dimensions": "territorio, sesso",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_1,1.0",
    "updated": "2023",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "old",
    "error": null,
@@ -1264,7 +1259,7 @@
      "query": "dati",
      "rows": 1260,
      "hash": "57822434a7ce44c3",
-     "fetched_at": "2026-12-16T05:37:56+00:00"
+     "fetched_at": "2026-12-17T05:39:08+00:00"
     }
    ]
   },
@@ -1377,7 +1372,7 @@
    "dimensions": "territorio, sesso",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,DF_BES_TERRIT_1,1.0",
    "updated": "2023",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "old",
    "error": null,
@@ -1400,7 +1395,7 @@
      "query": "dati",
      "rows": 1260,
      "hash": "8ab7c7a8c6d56040",
-     "fetched_at": "2026-12-16T05:38:55+00:00"
+     "fetched_at": "2026-12-17T05:40:16+00:00"
     }
    ]
   },
@@ -1414,7 +1409,7 @@
    "dimensions": "territorio, indicatore",
    "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
    "updated": "2026",
-   "fetched": "2026-12-16",
+   "fetched": "2026-12-17",
    "new_data_seen": null,
    "status": "ok",
    "error": null,
@@ -1442,7 +1437,7 @@
      "query": "italia",
      "rows": 120,
      "hash": "fa47c0cf05b7fc07",
-     "fetched_at": "2026-12-16T05:39:14+00:00"
+     "fetched_at": "2026-12-17T05:40:32+00:00"
     },
     {
      "dataflow": "22_293_DF_DCIS_INDDEMOG1_1",
@@ -1457,7 +1452,7 @@
      "query": "regioni",
      "rows": 1008,
      "hash": "5310438111142f0e",
-     "fetched_at": "2026-12-16T05:39:34+00:00"
+     "fetched_at": "2026-12-17T05:41:12+00:00"
     }
    ]
   }

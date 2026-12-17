@@ -14,21 +14,21 @@
     "name": "Nic - mensili dal 2026 (base 2025)",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,167_745,1.0",
     "updated": null,
-    "fetched": "2026-12-16",
+    "fetched": "2026-12-17",
     "stale": false,
     "status": "ok",
     "last_period": "2026-11",
-    "provisional": true,
+    "provisional": false,
     "estimated": false,
     "unit": null
    },
-   "value": 5.5,
+   "value": 5.4,
    "valueFmt": {
     "d": 1,
     "u": "%"
    },
    "valueNote": "novembre 2026",
-   "title": "L'inflazione più alta di un anno fa: 5,5% a novembre 2026",
+   "title": "L'inflazione più alta di un anno fa: 5,4% a novembre 2026",
    "reading": "Un anno prima era 1,1% (novembre 2025). Dal gennaio 2000 il massimo è stato 11,8% (ottobre 2022), il minimo −0,6% (gennaio 2015).",
    "viz": {
     "type": "line",
@@ -1656,7 +1656,7 @@
        ],
        [
         322,
-        5.5
+        5.4
        ]
       ]
      }
@@ -1674,7 +1674,7 @@
      }
     ]
    },
-   "alt": "Grafico a linea: l'inflazione dal gennaio 2000 al novembre 2026. Ultimo valore 5,5%; massimo 11,8% (ottobre 2022), minimo −0,6% (gennaio 2015).",
+   "alt": "Grafico a linea: l'inflazione dal gennaio 2000 al novembre 2026. Ultimo valore 5,4%; massimo 11,8% (ottobre 2022), minimo −0,6% (gennaio 2015).",
    "table": {
     "head": [
      "Periodo",
@@ -2971,7 +2971,7 @@
      ],
      [
       "novembre 2026",
-      "5,5%"
+      "5,4%"
      ]
     ]
    },
@@ -2989,22 +2989,22 @@
     "name": "Nic - mensili dal 2026 (base 2025)",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,167_745,1.0",
     "updated": null,
-    "fetched": "2026-12-16",
+    "fetched": "2026-12-17",
     "stale": false,
     "status": "ok",
     "last_period": "2026-11",
-    "provisional": true,
+    "provisional": false,
     "estimated": false,
     "unit": null
    },
-   "value": 18.299999999999997,
+   "value": 18.8,
    "valueFmt": {
     "d": 1,
     "u": " punti"
    },
    "valueNote": "di distanza fra alimentari e casa ed energia",
-   "title": "Alimentari 3,1%, casa ed energia 21,4%: ordine invertito rispetto al gennaio 2016",
-   "reading": "L'inflazione nel novembre 2026: alimentari 3,1%, casa ed energia 21,4%. Nel gennaio 2016 l'ordine era opposto: alimentari sopra di 0,8 punti.",
+   "title": "Alimentari 2,8%, casa ed energia 21,6%: ordine invertito rispetto al gennaio 2016",
+   "reading": "L'inflazione nel novembre 2026: alimentari 2,8%, casa ed energia 21,6%. Nel gennaio 2016 l'ordine era opposto: alimentari sopra di 0,8 punti.",
    "viz": {
     "type": "line",
     "periods": [
@@ -3671,7 +3671,7 @@
        ],
        [
         130,
-        3.1
+        2.8
        ]
       ]
      },
@@ -4201,7 +4201,7 @@
        ],
        [
         130,
-        21.4
+        21.6
        ]
       ]
      }
@@ -4867,8 +4867,8 @@
      ],
      [
       "novembre 2026",
-      "3,1%",
-      "21,4%"
+      "2,8%",
+      "21,6%"
      ]
     ]
    },
@@ -4886,22 +4886,22 @@
     "name": "Nic - mensili dal 2026 (base 2025)",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,167_745,1.0",
     "updated": null,
-    "fetched": "2026-12-16",
+    "fetched": "2026-12-17",
     "stale": false,
     "status": "ok",
     "last_period": "2026-11",
-    "provisional": true,
+    "provisional": false,
     "estimated": false,
     "unit": null
    },
-   "value": 5.999999999999999,
+   "value": 5.8999999999999995,
    "valueFmt": {
     "d": 1,
     "u": " punti"
    },
    "valueNote": "di distanza fra trasporti e ristoranti e alloggi",
-   "title": "Trasporti 8,2%, ristoranti e alloggi 2,2%: ordine invertito rispetto al gennaio 2016",
-   "reading": "L'inflazione nel novembre 2026: trasporti 8,2%, ristoranti e alloggi 2,2%. Nel gennaio 2016 l'ordine era opposto: ristoranti e alloggi sopra di 2,1 punti.",
+   "title": "Trasporti 8,2%, ristoranti e alloggi 2,3%: ordine invertito rispetto al gennaio 2016",
+   "reading": "L'inflazione nel novembre 2026: trasporti 8,2%, ristoranti e alloggi 2,3%. Nel gennaio 2016 l'ordine era opposto: ristoranti e alloggi sopra di 2,1 punti.",
    "viz": {
     "type": "line",
     "periods": [
@@ -6098,7 +6098,7 @@
        ],
        [
         130,
-        2.2
+        2.3
        ]
       ]
      }
@@ -6765,7 +6765,7 @@
      [
       "novembre 2026",
       "8,2%",
-      "2,2%"
+      "2,3%"
      ]
     ]
    },
