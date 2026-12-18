@@ -14,12 +14,12 @@
     "name": "Indicatori demografici",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
     "updated": null,
-    "fetched": "2026-12-17",
-    "stale": true,
-    "status": "stale",
+    "fetched": "2026-12-18",
+    "stale": false,
+    "status": "ok",
     "last_period": "2025",
     "provisional": false,
-    "estimated": true,
+    "estimated": false,
     "unit": null
    },
    "value": 1.14,
@@ -291,12 +291,12 @@
     "name": "Indicatori demografici",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
     "updated": null,
-    "fetched": "2026-12-17",
-    "stale": true,
-    "status": "stale",
+    "fetched": "2026-12-18",
+    "stale": false,
+    "status": "ok",
     "last_period": "2025",
     "provisional": false,
-    "estimated": true,
+    "estimated": false,
     "unit": null
    },
    "value": 1.6470588235294117,
@@ -311,7 +311,7 @@
     "type": "map",
     "values": {
      "piedmont": 1.1,
-     "aosta-valley": 1.12,
+     "aosta-valley": 1.11,
      "liguria": 1.11,
      "lombardy": 1.16,
      "veneto": 1.16,
@@ -319,16 +319,16 @@
      "emilia-romagna": 1.14,
      "trentino-south-tyrol": 1.4,
      "tuscany": 1.08,
-     "umbria": 1.06,
+     "umbria": 1.07,
      "marche": 1.11,
-     "lazio": 1.05,
+     "lazio": 1.06,
      "abruzzo": 1.07,
-     "molise": 1.02,
+     "molise": 1.03,
      "campania": 1.22,
      "apulia": 1.11,
      "basilicata": 1.08,
      "calabria": 1.19,
-     "sicily": 1.23,
+     "sicily": 1.22,
      "sardinia": 0.85
     },
     "names": {
@@ -374,11 +374,11 @@
       "1,40"
      ],
      [
-      "Sicilia",
-      "1,23"
+      "Campania",
+      "1,22"
      ],
      [
-      "Campania",
+      "Sicilia",
       "1,22"
      ],
      [
@@ -403,7 +403,7 @@
      ],
      [
       "Valle d'Aosta",
-      "1,12"
+      "1,11"
      ],
      [
       "Liguria",
@@ -430,20 +430,20 @@
       "1,08"
      ],
      [
+      "Umbria",
+      "1,07"
+     ],
+     [
       "Abruzzo",
       "1,07"
      ],
      [
-      "Umbria",
+      "Lazio",
       "1,06"
      ],
      [
-      "Lazio",
-      "1,05"
-     ],
-     [
       "Molise",
-      "1,02"
+      "1,03"
      ],
      [
       "Sardegna",
@@ -463,7 +463,7 @@
     },
     "values": {
      "piedmont": 1.1,
-     "aosta-valley": 1.12,
+     "aosta-valley": 1.11,
      "liguria": 1.11,
      "lombardy": 1.16,
      "veneto": 1.16,
@@ -471,16 +471,16 @@
      "emilia-romagna": 1.14,
      "trentino-south-tyrol": 1.4,
      "tuscany": 1.08,
-     "umbria": 1.06,
+     "umbria": 1.07,
      "marche": 1.11,
-     "lazio": 1.05,
+     "lazio": 1.06,
      "abruzzo": 1.07,
-     "molise": 1.02,
+     "molise": 1.03,
      "campania": 1.22,
      "apulia": 1.11,
      "basilicata": 1.08,
      "calabria": 1.19,
-     "sicily": 1.23,
+     "sicily": 1.22,
      "sardinia": 0.85
     },
     "italia": 1.14
@@ -499,12 +499,12 @@
     "name": "Indicatori demografici",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
     "updated": null,
-    "fetched": "2026-12-17",
-    "stale": true,
-    "status": "stale",
+    "fetched": "2026-12-18",
+    "stale": false,
+    "status": "ok",
     "last_period": "2025",
     "provisional": false,
-    "estimated": true,
+    "estimated": false,
     "unit": null
    },
    "value": 20.0,
@@ -514,7 +514,7 @@
    },
    "valueNote": "regioni in calo",
    "title": "Dal 2015 la fecondità è scesa in tutte le 20 regioni",
-   "reading": "Fra 2015 e 2025 la variazione più ampia è nel Lazio (−0,31), la più contenuta in Basilicata (−0,10).",
+   "reading": "Fra 2015 e 2025 la variazione più ampia è nel Lazio (−0,30), la più contenuta in Basilicata (−0,10).",
    "viz": {
     "type": "dumbbell",
     "aLabel": "2015",
@@ -539,6 +539,11 @@
       "b": 1.22
      },
      {
+      "label": "Molise",
+      "a": 1.18,
+      "b": 1.03
+     },
+     {
       "label": "Puglia",
       "a": 1.26,
       "b": 1.11
@@ -546,12 +551,7 @@
      {
       "label": "Sicilia",
       "a": 1.38,
-      "b": 1.23
-     },
-     {
-      "label": "Molise",
-      "a": 1.18,
-      "b": 1.02
+      "b": 1.22
      },
      {
       "label": "Sardegna",
@@ -564,11 +564,6 @@
       "b": 1.1
      },
      {
-      "label": "Valle d'Aosta",
-      "a": 1.41,
-      "b": 1.12
-     },
-     {
       "label": "Lombardia",
       "a": 1.45,
       "b": 1.16
@@ -579,9 +574,14 @@
       "b": 1.14
      },
      {
+      "label": "Valle d'Aosta",
+      "a": 1.41,
+      "b": 1.11
+     },
+     {
       "label": "Lazio",
       "a": 1.36,
-      "b": 1.05
+      "b": 1.06
      }
     ]
    },
@@ -609,6 +609,11 @@
       "1,22"
      ],
      [
+      "Molise",
+      "1,18",
+      "1,03"
+     ],
+     [
       "Puglia",
       "1,26",
       "1,11"
@@ -616,12 +621,7 @@
      [
       "Sicilia",
       "1,38",
-      "1,23"
-     ],
-     [
-      "Molise",
-      "1,18",
-      "1,02"
+      "1,22"
      ],
      [
       "Friuli-Venezia Giulia",
@@ -632,6 +632,11 @@
       "Liguria",
       "1,32",
       "1,11"
+     ],
+     [
+      "Umbria",
+      "1,29",
+      "1,07"
      ],
      [
       "Abruzzo",
@@ -647,11 +652,6 @@
       "Toscana",
       "1,31",
       "1,08"
-     ],
-     [
-      "Umbria",
-      "1,29",
-      "1,06"
      ],
      [
       "Marche",
@@ -674,11 +674,6 @@
       "1,10"
      ],
      [
-      "Valle d'Aosta",
-      "1,41",
-      "1,12"
-     ],
-     [
       "Lombardia",
       "1,45",
       "1,16"
@@ -689,9 +684,14 @@
       "1,14"
      ],
      [
+      "Valle d'Aosta",
+      "1,41",
+      "1,11"
+     ],
+     [
       "Lazio",
       "1,36",
-      "1,05"
+      "1,06"
      ]
     ]
    },

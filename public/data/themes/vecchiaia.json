@@ -14,12 +14,12 @@
     "name": "Indicatori demografici",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
     "updated": null,
-    "fetched": "2026-12-17",
+    "fetched": "2026-12-18",
     "stale": false,
     "status": "ok",
     "last_period": "2026",
     "provisional": false,
-    "estimated": true,
+    "estimated": false,
     "unit": null
    },
    "value": 216.3,
@@ -55,6 +55,7 @@
      "2022",
      "2023",
      "2024",
+     "2025",
      "2026"
     ],
     "fmt": {
@@ -159,6 +160,10 @@
        ],
        [
         23,
+        207.7
+       ],
+       [
+        24,
         216.3
        ]
       ]
@@ -272,6 +277,10 @@
       "199,8"
      ],
      [
+      "2025",
+      "207,7"
+     ],
+     [
       "2026",
       "216,3"
      ]
@@ -291,45 +300,45 @@
     "name": "Indicatori demografici",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
     "updated": null,
-    "fetched": "2026-12-17",
+    "fetched": "2026-12-18",
     "stale": false,
     "status": "ok",
     "last_period": "2026",
     "provisional": false,
-    "estimated": true,
+    "estimated": false,
     "unit": null
    },
-   "value": 1.778635014836795,
+   "value": 1.7838479809976244,
    "valueFmt": {
     "d": 1,
     "u": " volte"
    },
-   "valueNote": "rapporto fra Sardegna e Trentino-Alto Adige",
-   "title": "In Sardegna l'indice di vecchiaia è 1,8 volte quello in Trentino-Alto Adige",
-   "reading": "L'indice di vecchiaia, 2026: massimo in Sardegna (299,7), minimo in Trentino-Alto Adige (168,5). Il dato nazionale è 216,3: 14 regioni su 20 stanno sopra.",
+   "valueNote": "rapporto fra Sardegna e Campania",
+   "title": "In Sardegna l'indice di vecchiaia è 1,8 volte quello in Campania",
+   "reading": "L'indice di vecchiaia, 2026: massimo in Sardegna (300,4), minimo in Campania (168,4). Il dato nazionale è 216,3: 14 regioni su 20 stanno sopra.",
    "viz": {
     "type": "map",
     "values": {
-     "piedmont": 248.3,
-     "aosta-valley": 237.4,
-     "liguria": 290.2,
-     "lombardy": 203.0,
-     "veneto": 221.4,
-     "friuli-venezia-giulia": 262.0,
-     "emilia-romagna": 218.6,
-     "trentino-south-tyrol": 168.5,
-     "tuscany": 251.7,
-     "umbria": 257.6,
-     "marche": 245.0,
-     "lazio": 209.6,
-     "abruzzo": 238.6,
-     "molise": 272.4,
-     "campania": 168.8,
-     "apulia": 219.7,
-     "basilicata": 250.2,
-     "calabria": 205.1,
-     "sicily": 192.0,
-     "sardinia": 299.7
+     "piedmont": 248.6,
+     "aosta-valley": 238.9,
+     "liguria": 291.0,
+     "lombardy": 202.7,
+     "veneto": 221.3,
+     "friuli-venezia-giulia": 262.3,
+     "emilia-romagna": 218.9,
+     "trentino-south-tyrol": 168.6,
+     "tuscany": 252.4,
+     "umbria": 258.9,
+     "marche": 245.4,
+     "lazio": 209.3,
+     "abruzzo": 238.9,
+     "molise": 274.8,
+     "campania": 168.4,
+     "apulia": 219.6,
+     "basilicata": 250.8,
+     "calabria": 205.4,
+     "sicily": 191.9,
+     "sardinia": 300.4
     },
     "names": {
      "piedmont": "Piemonte",
@@ -359,10 +368,10 @@
     "legend": "L'indice di vecchiaia",
     "callouts": [
      "sardinia",
-     "trentino-south-tyrol"
+     "campania"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per l'indice di vecchiaia (2026): massimo Sardegna 299,7, minimo Trentino-Alto Adige 168,5.",
+   "alt": "Mappa delle regioni italiane colorata per l'indice di vecchiaia (2026): massimo Sardegna 300,4, minimo Campania 168,4.",
    "table": {
     "head": [
      "Regione",
@@ -371,83 +380,83 @@
     "rows": [
      [
       "Sardegna",
-      "299,7"
+      "300,4"
      ],
      [
       "Liguria",
-      "290,2"
+      "291,0"
      ],
      [
       "Molise",
-      "272,4"
+      "274,8"
      ],
      [
       "Friuli-Venezia Giulia",
-      "262,0"
+      "262,3"
      ],
      [
       "Umbria",
-      "257,6"
+      "258,9"
      ],
      [
       "Toscana",
-      "251,7"
+      "252,4"
      ],
      [
       "Basilicata",
-      "250,2"
+      "250,8"
      ],
      [
       "Piemonte",
-      "248,3"
+      "248,6"
      ],
      [
       "Marche",
-      "245,0"
-     ],
-     [
-      "Abruzzo",
-      "238,6"
+      "245,4"
      ],
      [
       "Valle d'Aosta",
-      "237,4"
+      "238,9"
+     ],
+     [
+      "Abruzzo",
+      "238,9"
      ],
      [
       "Veneto",
-      "221,4"
+      "221,3"
      ],
      [
       "Puglia",
-      "219,7"
+      "219,6"
      ],
      [
       "Emilia-Romagna",
-      "218,6"
+      "218,9"
      ],
      [
       "Lazio",
-      "209,6"
+      "209,3"
      ],
      [
       "Calabria",
-      "205,1"
+      "205,4"
      ],
      [
       "Lombardia",
-      "203,0"
+      "202,7"
      ],
      [
       "Sicilia",
-      "192,0"
-     ],
-     [
-      "Campania",
-      "168,8"
+      "191,9"
      ],
      [
       "Trentino-Alto Adige",
-      "168,5"
+      "168,6"
+     ],
+     [
+      "Campania",
+      "168,4"
      ],
      [
       "Italia",
@@ -462,26 +471,26 @@
      "d": 1
     },
     "values": {
-     "piedmont": 248.3,
-     "aosta-valley": 237.4,
-     "liguria": 290.2,
-     "lombardy": 203.0,
-     "veneto": 221.4,
-     "friuli-venezia-giulia": 262.0,
-     "emilia-romagna": 218.6,
-     "trentino-south-tyrol": 168.5,
-     "tuscany": 251.7,
-     "umbria": 257.6,
-     "marche": 245.0,
-     "lazio": 209.6,
-     "abruzzo": 238.6,
-     "molise": 272.4,
-     "campania": 168.8,
-     "apulia": 219.7,
-     "basilicata": 250.2,
-     "calabria": 205.1,
-     "sicily": 192.0,
-     "sardinia": 299.7
+     "piedmont": 248.6,
+     "aosta-valley": 238.9,
+     "liguria": 291.0,
+     "lombardy": 202.7,
+     "veneto": 221.3,
+     "friuli-venezia-giulia": 262.3,
+     "emilia-romagna": 218.9,
+     "trentino-south-tyrol": 168.6,
+     "tuscany": 252.4,
+     "umbria": 258.9,
+     "marche": 245.4,
+     "lazio": 209.3,
+     "abruzzo": 238.9,
+     "molise": 274.8,
+     "campania": 168.4,
+     "apulia": 219.6,
+     "basilicata": 250.8,
+     "calabria": 205.4,
+     "sicily": 191.9,
+     "sardinia": 300.4
     },
     "italia": 216.3
    },
@@ -499,12 +508,12 @@
     "name": "Indicatori demografici",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_293_DF_DCIS_INDDEMOG1_1,1.0",
     "updated": null,
-    "fetched": "2026-12-17",
+    "fetched": "2026-12-18",
     "stale": false,
     "status": "ok",
     "last_period": "2026",
     "provisional": false,
-    "estimated": true,
+    "estimated": false,
     "unit": null
    },
    "value": 25.0,
@@ -556,7 +565,7 @@
      ],
      [
       "65 anni e più",
-      "25,1",
+      "25,2",
       25
      ]
     ]
