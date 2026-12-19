@@ -1,11 +1,11 @@
 {
  "_meta": {
-  "fetched_at": "2026-12-12T05:31:45Z",
+  "fetched_at": "2026-12-19T05:37:42Z",
   "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/all/latest",
   "version": null,
   "method": "api"
  },
- "count": 5081,
+ "count": 5099,
  "dataflows": [
   {
    "id": "101_1015",
@@ -14678,6 +14678,16 @@
    "dsd_version": "1.0"
   },
   {
+   "id": "24_1149_DF_DCIS_UNIONDEMO_3_YOUTH",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Classe di età, stato civile e sesso - Giovani",
+   "name_en": "Age class, marital status and sex - Youth",
+   "dsd": "DCIS_UNIONDEMO",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
    "id": "24_1149_DF_DCIS_UNIONDEMO_4",
    "version": "1.0",
    "agency": "IT1",
@@ -14713,6 +14723,16 @@
    "agency": "IT1",
    "name": "Uniti per età, anno di nascita e stato civile",
    "name_en": "Partners by age, year of birth and marital status",
+   "dsd": "DCIS_UNIONDEMO",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "24_1149_DF_DCIS_UNIONDEMO_7_YOUTH",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Uniti per età, anno di nascita e stato civile - Giovani",
+   "name_en": "Partners by age, year of birth and marital status - Youth",
    "dsd": "DCIS_UNIONDEMO",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -15438,11 +15458,31 @@
    "dsd_version": "1.0"
   },
   {
+   "id": "24_447_DF_DCIS_SPOSI_1_YOUTH",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Età, anno di nascita e stato civile - Giovani",
+   "name_en": "Age, year of birth and marital status - Youth",
+   "dsd": "DCIS_SPOSI",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
    "id": "24_447_DF_DCIS_SPOSI_2",
    "version": "1.0",
    "agency": "IT1",
    "name": "Età e durata della vedovanza",
    "name_en": "Age and duration of widowhood",
+   "dsd": "DCIS_SPOSI",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "24_447_DF_DCIS_SPOSI_2_YOUTH",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Età e durata della vedovanza - Giovani",
+   "name_en": "Age and duration of widowhood - Youth",
    "dsd": "DCIS_SPOSI",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -15458,11 +15498,31 @@
    "dsd_version": "1.0"
   },
   {
+   "id": "24_447_DF_DCIS_SPOSI_3_YOUTH",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Età e durata del divorzio - Giovani",
+   "name_en": "Age and duration of divorce - Youth",
+   "dsd": "DCIS_SPOSI",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
    "id": "24_447_DF_DCIS_SPOSI_4",
    "version": "1.0",
    "agency": "IT1",
    "name": "Rito, classe di età e titolo di studio",
    "name_en": "Rite, age class and education level",
+   "dsd": "DCIS_SPOSI",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "24_447_DF_DCIS_SPOSI_4_YOUTH",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Rito, classe di età e titolo di studio - Giovani",
+   "name_en": "Rite, age class and education level - Youth",
    "dsd": "DCIS_SPOSI",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -16598,6 +16658,16 @@
    "dsd_version": "1.0"
   },
   {
+   "id": "27_467_DF_DCIS_SEPARAZDEMCONG1_4_YOUTH",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Età alla separazione - coniugi - Giovani",
+   "name_en": "Age class at separation - spouses - Youth",
+   "dsd": "DCIS_SEPARAZDEMCONG1",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
    "id": "27_467_DF_DCIS_SEPARAZDEMCONG1_5",
    "version": "1.0",
    "agency": "IT1",
@@ -16623,6 +16693,16 @@
    "agency": "IT1",
    "name": "Età al matrimonio e anno di matrimonio",
    "name_en": "Age class at marriage and year of marriage",
+   "dsd": "DCIS_SEPARAZDEMCONG1",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "27_467_DF_DCIS_SEPARAZDEMCONG1_7_YOUTH",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Età al matrimonio e anno di matrimonio",
+   "name_en": "Age class at marriage and year of marriage - Youth",
    "dsd": "DCIS_SEPARAZDEMCONG1",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -16898,6 +16978,16 @@
    "dsd_version": "1.0"
   },
   {
+   "id": "27_470_DF_DCIS_DIVORDEMCONG1_4_YOUTH",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Età al divorzio - coniugi - Giovani",
+   "name_en": "Age class at divorce - spouses - Youth",
+   "dsd": "DCIS_DIVORDEMCONG1",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
    "id": "27_470_DF_DCIS_DIVORDEMCONG1_5",
    "version": "1.0",
    "agency": "IT1",
@@ -16923,6 +17013,16 @@
    "agency": "IT1",
    "name": "Età al matrimonio e anno di matrimonio",
    "name_en": "Age class at marriage and year of marriage",
+   "dsd": "DCIS_DIVORDEMCONG1",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "27_470_DF_DCIS_DIVORDEMCONG1_7_YOUTH",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Età al matrimonio e anno di matrimonio - Giovani",
+   "name_en": "Age class at marriage and year of marriage - Youth",
    "dsd": "DCIS_DIVORDEMCONG1",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27341,8 +27441,8 @@
    "id": "60_195_DF_DCIS_MUSVIS_1",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Musei ed istituzioni similari - Principali dati",
-   "name_en": "Museums and similar institutions - Key data",
+   "name": "Musei ed istituzioni similari - (anni 2015 - 2022)",
+   "name_en": "Museums and similar institutions - (years 2015 - 2022)",
    "dsd": "DCIS_MUSVIS",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27571,8 +27671,8 @@
    "id": "60_50_DF_DCCV_CTL_PERSONE_105",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Persone di 3 anni e più per motivi della pratica e della non pratica sportiva  - sesso e classe di età",
-   "name_en": "People aged 3 and over by reasons for participating or not participating in sports – sex and age group",
+   "name": "Persone di 3 anni e più per motivi della pratica sportiva  - sesso e classe di età",
+   "name_en": "People aged 3 and over by reasons for participating in sports – sex and age group",
    "dsd": "DCCV_CTL_PERSONE",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27581,8 +27681,8 @@
    "id": "60_50_DF_DCCV_CTL_PERSONE_106",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Persone di 15 anni e più per motivi della pratica e della non pratica sportiva - sesso e condizione occupazionale",
-   "name_en": "People aged 15 and over by reasons for participating or not participating in sports– sex and professional status",
+   "name": "Persone di 15 anni e più per motivi della pratica sportiva - sesso e condizione occupazionale",
+   "name_en": "People aged 15 and over by reasons for participating in sports– sex and professional status",
    "dsd": "DCCV_CTL_PERSONE",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27591,8 +27691,8 @@
    "id": "60_50_DF_DCCV_CTL_PERSONE_107",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Persone di 25 anni e più per motivi della pratica e della non pratica sportiva - sesso, classe di età e titolo di studio",
-   "name_en": "People aged 25 and over, by reasons for participating or not participating in sports – sex, age and educational attainment",
+   "name": "Persone di 25 anni e più per motivi della pratica sportiva - sesso, classe di età e titolo di studio",
+   "name_en": "People aged 25 and over by reasons for participating in sports – sex, age and educational attainment",
    "dsd": "DCCV_CTL_PERSONE",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27601,8 +27701,8 @@
    "id": "60_50_DF_DCCV_CTL_PERSONE_108",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Persone di 3 anni e più per motivi della pratica e della non pratica sportiva - ripartizione geografica, regione e tipo di comune",
-   "name_en": "People aged 3 and over by reasons for participating or not participating in sports – ripartizione geografica, regione e tipo di comune",
+   "name": "Persone di 3 anni e più per motivi della pratica sportiva - regione, ripartizione geografica e tipo di comune",
+   "name_en": "People aged 3 and over by reasons for participating in sports – regione, ripartizione geografica e tipo di comune",
    "dsd": "DCCV_CTL_PERSONE",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27611,8 +27711,8 @@
    "id": "60_50_DF_DCCV_CTL_PERSONE_109",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Persone di 3 anni e più per tipo di sport praticato - sesso e classe di età",
-   "name_en": "People aged 3 and over by type of sport practiced – sex and age group",
+   "name": "Persone di 3 anni e più che praticano sport per tipo di sport praticato e sesso",
+   "name_en": "People aged 3 and over who participate in sports by type of sport and sex",
    "dsd": "DCCV_CTL_PERSONE",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -27623,6 +27723,66 @@
    "agency": "IT1",
    "name": "Persone di 15 anni e più che hanno guardato programmi televisivi per dispositivo utilizzato per guardare programmi televisivi - sesso e condizione professionale",
    "name_en": "People aged 15 and over who watched TV programmes by device used to watch TV programmes – sex and professional status",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_110",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 3 anni e più che praticano sport per tipo di sport praticato e ripartizione territoriale",
+   "name_en": "People aged 3 and over who engage in sports by type of sport practiced and geographical area",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_111",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 3 anni e più che praticano sport per tipo di sport praticato - sesso e classe di età",
+   "name_en": "People aged 3 and over who participate in sports by type of sport - sex and age group",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_112",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 3 anni e più che non praticano sport per motivo per cui non praticano sport - sesso e classe di età",
+   "name_en": "People aged 3 and over who do not participate in sports, by reason for not participating – sex and age group",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_113",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 15 anni e più che non praticano sport per motivo per cui non praticano sport - sesso e condizione occupazionale",
+   "name_en": "People aged 15 and over who do not participate in sports, by reason for not participating – sex and employment status",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_114",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 25 anni e più che non praticano sport per motivo per cui non praticano sport- sesso, classe di età e titolo di studio",
+   "name_en": "People aged 25 and over who do not participate in sports, by reason for not participating – sex, age group, and level of education",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_115",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 3 anni e più che non praticano sport per motivo per cui non praticano sport - ripartizione geografica, regione e tipo di comune",
+   "name_en": "People aged 3 and over who do not participate in sports by reason for not participating – geographical breakdown, region and type of municipality",
    "dsd": "DCCV_CTL_PERSONE",
    "dsd_agency": "IT1",
    "dsd_version": "1.0"
@@ -28158,6 +28318,26 @@
    "dsd_version": "1.0"
   },
   {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_60",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 6 anni e più per tempo dedicato alle attività quotidiane in un giorno medio feriale e festivo - sesso e classe di età",
+   "name_en": "People aged 6 and over by time spent on daily activities on an average weekday and holiday – sex and age group",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
+   "id": "60_50_DF_DCCV_CTL_PERSONE_61",
+   "version": "1.0",
+   "agency": "IT1",
+   "name": "Persone di 6 anni e più per tempo dedicato alle attività quotidiane in un giorno medio feriale e festivo - ripartizione geografica, regione e tipo di comune",
+   "name_en": "People aged 6 and over by time spent on daily activities on an average weekday and holiday – geographical division, region and type of municipality",
+   "dsd": "DCCV_CTL_PERSONE",
+   "dsd_agency": "IT1",
+   "dsd_version": "1.0"
+  },
+  {
    "id": "60_50_DF_DCCV_CTL_PERSONE_7",
    "version": "1.0",
    "agency": "IT1",
@@ -28181,7 +28361,7 @@
    "id": "60_50_DF_DCCV_CTL_PERSONE_84",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Persone di 6 anni e più per la lingua e dialetto abitualmente usata in diversi contesti relazionali - sesso e classe di età",
+   "name": "Persone di 6 anni e più per la lingua e dialetto abitualmente usati in diversi contesti relazionali - sesso e classe di età",
    "name_en": "People aged 6 and over by language habitually used in various social contexts – sex and age group",
    "dsd": "DCCV_CTL_PERSONE",
    "dsd_agency": "IT1",
@@ -28191,7 +28371,7 @@
    "id": "60_50_DF_DCCV_CTL_PERSONE_85",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Persone di 6 anni e più per la lingua e dialetto abitualmente usata in diversi contesti relazionali - ripartizione geografica e tipo di comune",
+   "name": "Persone di 6 anni e più per la lingua e dialetto abitualmente usati in diversi contesti relazionali - ripartizione geografica e tipo di comune",
    "name_en": "People aged 6 and over by language habitually used in various social contexts – geographical division and type of municipality",
    "dsd": "DCCV_CTL_PERSONE",
    "dsd_agency": "IT1",
@@ -28201,7 +28381,7 @@
    "id": "60_50_DF_DCCV_CTL_PERSONE_86",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Persone di 25 anni e più per la lingua e dialetto abitualmente usata in diversi contesti relazionali - sesso e titolo di studio",
+   "name": "Persone di 25 anni e più per la lingua e dialetto abitualmente usati in diversi contesti relazionali - sesso e titolo di studio",
    "name_en": "People aged 25 and over by language habitually used in various social contexts – sex and educational attainment",
    "dsd": "DCCV_CTL_PERSONE",
    "dsd_agency": "IT1",
@@ -28211,7 +28391,7 @@
    "id": "60_50_DF_DCCV_CTL_PERSONE_87",
    "version": "1.0",
    "agency": "IT1",
-   "name": "Persone di 15 anni e più per la lingua e dialetto abitualmente usata in diversi contesti relazionali - condizione professionale",
+   "name": "Persone di 15 anni e più per la lingua e dialetto abitualmente usati in diversi contesti relazionali - condizione professionale",
    "name_en": "People aged 15 and over by language habitually used in various social contexts – professional status",
    "dsd": "DCCV_CTL_PERSONE",
    "dsd_agency": "IT1",
