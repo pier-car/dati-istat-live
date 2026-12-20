@@ -14,129 +14,129 @@
     "name": "Stranieri residenti al 1° gennaio",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,29_7,1.0",
     "updated": null,
-    "fetched": "2026-12-11",
-    "stale": true,
-    "status": "stale",
+    "fetched": "2026-12-20",
+    "stale": false,
+    "status": "ok",
     "last_period": "2026",
     "provisional": false,
-    "estimated": true,
+    "estimated": false,
     "unit": null
    },
-   "value": 94.32066951385502,
+   "value": 93.21700309268687,
    "valueFmt": {
     "d": 1
    },
    "valueNote": "ogni 1.000 abitanti, Italia",
    "title": "Ogni 1.000 abitanti: Emilia-Romagna in testa, Sardegna in coda",
-   "reading": "In Italia 94,3 ogni 1.000 abitanti (2026). Si va da 37,2 in Sardegna a 128,8 in Emilia-Romagna.",
+   "reading": "In Italia 93,2 ogni 1.000 abitanti (2026). Si va da 36,0 in Sardegna a 127,4 in Emilia-Romagna.",
    "viz": {
     "type": "bars",
     "fmt": {
      "d": 1
     },
     "ref": {
-     "v": 94.3207,
+     "v": 93.217,
      "label": "Italia"
     },
     "items": [
      {
       "label": "Emilia-Romagna",
-      "v": 128.7896,
+      "v": 127.3803,
       "hl": true
      },
      {
       "label": "Lombardia",
-      "v": 124.935,
+      "v": 123.8073,
       "hl": false
      },
      {
       "label": "Toscana",
-      "v": 122.5627,
+      "v": 120.8433,
       "hl": false
      },
      {
       "label": "Lazio",
-      "v": 116.0724,
+      "v": 115.6293,
       "hl": false
      },
      {
       "label": "Liguria",
-      "v": 113.9837,
+      "v": 112.5741,
       "hl": false
      },
      {
       "label": "Piemonte",
-      "v": 108.6736,
+      "v": 107.5653,
       "hl": false
      },
      {
       "label": "Umbria",
-      "v": 108.2637,
+      "v": 106.7904,
       "hl": false
      },
      {
       "label": "Veneto",
-      "v": 106.0838,
+      "v": 105.0202,
       "hl": false
      },
      {
       "label": "Friuli-Venezia Giulia",
-      "v": 105.9878,
+      "v": 104.5225,
       "hl": false
      },
      {
       "label": "Trentino-Alto Adige",
-      "v": 100.7217,
+      "v": 99.4968,
       "hl": false
      },
      {
       "label": "Marche",
-      "v": 94.8054,
+      "v": 93.5489,
       "hl": false
      },
      {
       "label": "Valle d'Aosta",
-      "v": 75.02,
+      "v": 74.3517,
       "hl": false
      },
      {
       "label": "Abruzzo",
-      "v": 74.9498,
+      "v": 74.036,
       "hl": false
      },
      {
       "label": "Calabria",
-      "v": 60.4425,
+      "v": 58.9465,
       "hl": false
      },
      {
       "label": "Basilicata",
-      "v": 53.6817,
-      "hl": false
-     },
-     {
-      "label": "Molise",
-      "v": 53.2454,
+      "v": 52.6291,
       "hl": false
      },
      {
       "label": "Campania",
-      "v": 52.8067,
+      "v": 51.8407,
+      "hl": false
+     },
+     {
+      "label": "Molise",
+      "v": 51.6186,
       "hl": false
      },
      {
       "label": "Sicilia",
-      "v": 46.0109,
+      "v": 45.156,
       "hl": false
      },
      {
       "label": "Puglia",
-      "v": 42.894,
+      "v": 42.0572,
       "hl": false
      },
      {
       "label": "Sardegna",
-      "v": 37.153,
+      "v": 36.0202,
       "hl": true
      }
     ]
@@ -150,83 +150,83 @@
     "rows": [
      [
       "Emilia-Romagna",
-      "128,8"
+      "127,4"
      ],
      [
       "Lombardia",
-      "124,9"
+      "123,8"
      ],
      [
       "Toscana",
-      "122,6"
+      "120,8"
      ],
      [
       "Lazio",
-      "116,1"
+      "115,6"
      ],
      [
       "Liguria",
-      "114,0"
+      "112,6"
      ],
      [
       "Piemonte",
-      "108,7"
+      "107,6"
      ],
      [
       "Umbria",
-      "108,3"
+      "106,8"
      ],
      [
       "Veneto",
-      "106,1"
+      "105,0"
      ],
      [
       "Friuli-Venezia Giulia",
-      "106,0"
+      "104,5"
      ],
      [
       "Trentino-Alto Adige",
-      "100,7"
+      "99,5"
      ],
      [
       "Marche",
-      "94,8"
+      "93,5"
      ],
      [
       "Valle d'Aosta",
-      "75,0"
+      "74,4"
      ],
      [
       "Abruzzo",
-      "74,9"
+      "74,0"
      ],
      [
       "Calabria",
-      "60,4"
+      "58,9"
      ],
      [
       "Basilicata",
-      "53,7"
-     ],
-     [
-      "Molise",
-      "53,2"
+      "52,6"
      ],
      [
       "Campania",
-      "52,8"
+      "51,8"
+     ],
+     [
+      "Molise",
+      "51,6"
      ],
      [
       "Sicilia",
-      "46,0"
+      "45,2"
      ],
      [
       "Puglia",
-      "42,9"
+      "42,1"
      ],
      [
       "Sardegna",
-      "37,2"
+      "36,0"
      ]
     ]
    },
@@ -244,12 +244,12 @@
     "name": "Stranieri residenti al 1° gennaio",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,29_7,1.0",
     "updated": null,
-    "fetched": "2026-12-11",
-    "stale": true,
-    "status": "stale",
+    "fetched": "2026-12-20",
+    "stale": false,
+    "status": "ok",
     "last_period": "2026",
     "provisional": false,
-    "estimated": true,
+    "estimated": false,
     "unit": null
    },
    "value": 19.0,
@@ -259,7 +259,7 @@
    },
    "valueNote": "regioni in aumento",
    "title": "Dal 2019 il numero di stranieri è salito in 19 regioni su 20",
-   "reading": "Fra 2019 e 2026 l'aumento maggiore è in Lombardia (+126.970), il calo più forte in Umbria (−735).",
+   "reading": "Fra 2019 e 2026 l'aumento maggiore è in Lombardia (+114.462), il calo più forte in Umbria (−2.134).",
    "viz": {
     "type": "dumbbell",
     "aLabel": "2019",
@@ -271,62 +271,62 @@
      {
       "label": "Lombardia",
       "a": 1130587.0,
-      "b": 1257557.0
-     },
-     {
-      "label": "Toscana",
-      "a": 396301.0,
-      "b": 448484.0
+      "b": 1245049.0
      },
      {
       "label": "Piemonte",
       "a": 411083.0,
-      "b": 462407.0
+      "b": 457204.0
+     },
+     {
+      "label": "Toscana",
+      "a": 396301.0,
+      "b": 441646.0
      },
      {
       "label": "Emilia-Romagna",
       "a": 529580.0,
-      "b": 576592.0
+      "b": 569317.0
      },
      {
       "label": "Campania",
       "a": 252228.0,
-      "b": 294065.0
+      "b": 288862.0
      },
      {
       "label": "Lazio",
       "a": 626748.0,
-      "b": 662709.0
+      "b": 660187.0
      },
      {
       "label": "Basilicata",
       "a": 22210.0,
-      "b": 28198.0
-     },
-     {
-      "label": "Calabria",
-      "a": 104735.0,
-      "b": 110463.0
+      "b": 27633.0
      },
      {
       "label": "Sardegna",
       "a": 52246.0,
-      "b": 57754.0
+      "b": 55971.0
+     },
+     {
+      "label": "Calabria",
+      "a": 104735.0,
+      "b": 107665.0
      },
      {
       "label": "Molise",
       "a": 13297.0,
-      "b": 15225.0
+      "b": 14737.0
      },
      {
       "label": "Valle d'Aosta",
       "a": 8084.0,
-      "b": 9194.0
+      "b": 9104.0
      },
      {
       "label": "Umbria",
       "a": 92827.0,
-      "b": 92092.0
+      "b": 90693.0
      }
     ]
    },
@@ -341,102 +341,102 @@
      [
       "Lombardia",
       "1.130.587",
-      "1.257.557"
-     ],
-     [
-      "Toscana",
-      "396.301",
-      "448.484"
+      "1.245.049"
      ],
      [
       "Piemonte",
       "411.083",
-      "462.407"
+      "457.204"
+     ],
+     [
+      "Toscana",
+      "396.301",
+      "441.646"
      ],
      [
       "Emilia-Romagna",
       "529.580",
-      "576.592"
+      "569.317"
      ],
      [
       "Campania",
       "252.228",
-      "294.065"
+      "288.862"
      ],
      [
       "Lazio",
       "626.748",
-      "662.709"
+      "660.187"
      ],
      [
       "Liguria",
       "137.806",
-      "172.342"
+      "170.002"
      ],
      [
       "Puglia",
       "132.092",
-      "165.797"
-     ],
-     [
-      "Veneto",
-      "481.916",
-      "515.298"
+      "162.535"
      ],
      [
       "Sicilia",
       "187.543",
-      "219.711"
+      "215.693"
+     ],
+     [
+      "Veneto",
+      "481.916",
+      "509.832"
      ],
      [
       "Friuli-Venezia Giulia",
       "105.902",
-      "126.496"
+      "124.589"
      ],
      [
       "Trentino-Alto Adige",
       "95.459",
-      "109.869"
+      "108.405"
      ],
      [
       "Abruzzo",
       "84.611",
-      "94.978"
+      "93.781"
      ],
      [
       "Marche",
       "130.903",
-      "140.296"
+      "138.262"
      ],
      [
       "Basilicata",
       "22.210",
-      "28.198"
-     ],
-     [
-      "Calabria",
-      "104.735",
-      "110.463"
+      "27.633"
      ],
      [
       "Sardegna",
       "52.246",
-      "57.754"
+      "55.971"
+     ],
+     [
+      "Calabria",
+      "104.735",
+      "107.665"
      ],
      [
       "Molise",
       "13.297",
-      "15.225"
+      "14.737"
      ],
      [
       "Valle d'Aosta",
       "8.084",
-      "9.194"
+      "9.104"
      ],
      [
       "Umbria",
       "92.827",
-      "92.092"
+      "90.693"
      ]
     ]
    },
@@ -454,21 +454,21 @@
     "name": "Stranieri residenti al 1° gennaio",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,29_7,1.0",
     "updated": null,
-    "fetched": "2026-12-11",
-    "stale": true,
-    "status": "stale",
+    "fetched": "2026-12-20",
+    "stale": false,
+    "status": "ok",
     "last_period": "2026",
     "provisional": false,
-    "estimated": true,
+    "estimated": false,
     "unit": null
    },
-   "value": 76663.0,
+   "value": 64067.0,
    "valueFmt": {
     "d": 0
    },
    "valueNote": "di distanza fra uomini e donne",
-   "title": "Uomini 2.818.095, donne 2.741.432: ordine invertito rispetto al 2019",
-   "reading": "Il numero di stranieri residenti nel 2026: uomini 2.818.095, donne 2.741.432. Nel 2019 l'ordine era opposto: donne sopra di 167.588.",
+   "title": "Uomini 2.777.617, donne 2.713.550: ordine invertito rispetto al 2019",
+   "reading": "Il numero di stranieri residenti nel 2026: uomini 2.777.617, donne 2.713.550. Nel 2019 l'ordine era opposto: donne sopra di 167.588.",
    "viz": {
     "type": "line",
     "periods": [
@@ -519,7 +519,7 @@
        ],
        [
         7,
-        2818095.0
+        2777617.0
        ]
       ]
      },
@@ -557,7 +557,7 @@
        ],
        [
         7,
-        2741432.0
+        2713550.0
        ]
       ]
      }
@@ -608,8 +608,8 @@
      ],
      [
       "2026",
-      "2.818.095",
-      "2.741.432"
+      "2.777.617",
+      "2.713.550"
      ]
     ]
    },

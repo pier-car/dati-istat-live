@@ -14,12 +14,12 @@
     "name": "Popolazione residente al 1° gennaio",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_289,1.0",
     "updated": null,
-    "fetched": "2026-12-18",
-    "stale": true,
-    "status": "stale",
+    "fetched": "2026-12-20",
+    "stale": false,
+    "status": "ok",
     "last_period": "2026",
     "provisional": false,
-    "estimated": true,
+    "estimated": false,
     "unit": null
    },
    "value": 17.0,
@@ -29,7 +29,7 @@
    },
    "valueNote": "regioni in calo",
    "title": "Dal 2019 la popolazione è scesa in 17 regioni su 20",
-   "reading": "Fra 2019 e 2026 l'aumento maggiore è in Lombardia (+54.861), il calo più forte in Campania (−171.588).",
+   "reading": "Fra 2019 e 2026 l'aumento maggiore è in Lombardia (+45.514), il calo più forte in Campania (−168.178).",
    "viz": {
     "type": "dumbbell",
     "aLabel": "2019",
@@ -41,62 +41,62 @@
      {
       "label": "Lombardia",
       "a": 10010833.0,
-      "b": 10065694.0
-     },
-     {
-      "label": "Emilia-Romagna",
-      "a": 4459453.0,
-      "b": 4477009.0
+      "b": 10056347.0
      },
      {
       "label": "Trentino-Alto Adige",
       "a": 1074034.0,
-      "b": 1090818.0
+      "b": 1089532.0
+     },
+     {
+      "label": "Emilia-Romagna",
+      "a": 4459453.0,
+      "b": 4469428.0
      },
      {
       "label": "Valle d'Aosta",
       "a": 125653.0,
-      "b": 122554.0
-     },
-     {
-      "label": "Friuli-Venezia Giulia",
-      "a": 1210414.0,
-      "b": 1193496.0
+      "b": 122445.0
      },
      {
       "label": "Molise",
       "a": 303790.0,
-      "b": 285940.0
+      "b": 285498.0
+     },
+     {
+      "label": "Friuli-Venezia Giulia",
+      "a": 1210414.0,
+      "b": 1191983.0
      },
      {
       "label": "Sardegna",
       "a": 1622257.0,
-      "b": 1554490.0
+      "b": 1553878.0
      },
      {
       "label": "Piemonte",
       "a": 4328565.0,
-      "b": 4255006.0
+      "b": 4250479.0
      },
      {
       "label": "Calabria",
       "a": 1912021.0,
-      "b": 1827571.0
+      "b": 1826487.0
      },
      {
       "label": "Puglia",
       "a": 3975528.0,
-      "b": 3865277.0
+      "b": 3864616.0
      },
      {
       "label": "Sicilia",
       "a": 4908548.0,
-      "b": 4775194.0
+      "b": 4776617.0
      },
      {
       "label": "Campania",
       "a": 5740291.0,
-      "b": 5568703.0
+      "b": 5572113.0
      }
     ]
    },
@@ -111,102 +111,102 @@
      [
       "Lombardia",
       "10.010.833",
-      "10.065.694"
-     ],
-     [
-      "Emilia-Romagna",
-      "4.459.453",
-      "4.477.009"
+      "10.056.347"
      ],
      [
       "Trentino-Alto Adige",
       "1.074.034",
-      "1.090.818"
+      "1.089.532"
+     ],
+     [
+      "Emilia-Romagna",
+      "4.459.453",
+      "4.469.428"
      ],
      [
       "Valle d'Aosta",
       "125.653",
-      "122.554"
-     ],
-     [
-      "Friuli-Venezia Giulia",
-      "1.210.414",
-      "1.193.496"
+      "122.445"
      ],
      [
       "Molise",
       "303.790",
-      "285.940"
+      "285.498"
+     ],
+     [
+      "Friuli-Venezia Giulia",
+      "1.210.414",
+      "1.191.983"
      ],
      [
       "Liguria",
       "1.532.980",
-      "1.511.988"
+      "1.510.134"
      ],
      [
       "Umbria",
       "873.744",
-      "850.627"
+      "849.262"
      ],
      [
       "Veneto",
       "4.884.590",
-      "4.857.460"
+      "4.854.610"
      ],
      [
       "Basilicata",
       "558.587",
-      "525.281"
+      "525.052"
      ],
      [
       "Abruzzo",
       "1.300.645",
-      "1.267.222"
+      "1.266.694"
      ],
      [
       "Marche",
       "1.520.321",
-      "1.479.832"
+      "1.477.965"
      ],
      [
       "Toscana",
       "3.701.343",
-      "3.659.222"
+      "3.654.699"
      ],
      [
       "Lazio",
       "5.773.076",
-      "5.709.444"
+      "5.709.515"
      ],
      [
       "Sardegna",
       "1.622.257",
-      "1.554.490"
+      "1.553.878"
      ],
      [
       "Piemonte",
       "4.328.565",
-      "4.255.006"
+      "4.250.479"
      ],
      [
       "Calabria",
       "1.912.021",
-      "1.827.571"
+      "1.826.487"
      ],
      [
       "Puglia",
       "3.975.528",
-      "3.865.277"
+      "3.864.616"
      ],
      [
       "Sicilia",
       "4.908.548",
-      "4.775.194"
+      "4.776.617"
      ],
      [
       "Campania",
       "5.740.291",
-      "5.568.703"
+      "5.572.113"
      ]
     ]
    },
@@ -224,45 +224,45 @@
     "name": "Popolazione residente al 1° gennaio",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_289,1.0",
     "updated": null,
-    "fetched": "2026-12-18",
-    "stale": true,
-    "status": "stale",
+    "fetched": "2026-12-20",
+    "stale": false,
+    "status": "ok",
     "last_period": "2026",
     "provisional": false,
-    "estimated": true,
+    "estimated": false,
     "unit": null
    },
-   "value": 82.13272516604925,
+   "value": 82.12950304218221,
    "valueFmt": {
     "d": 1,
     "u": " volte"
    },
    "valueNote": "rapporto fra Lombardia e Valle d'Aosta",
    "title": "Dove vive l'Italia: Lombardia la regione più popolosa, Valle d'Aosta la meno",
-   "reading": "La popolazione residente, 2026: massimo in Lombardia (10.065.694), minimo in Valle d'Aosta (122.554).",
+   "reading": "La popolazione residente, 2026: massimo in Lombardia (10.056.347), minimo in Valle d'Aosta (122.445).",
    "viz": {
     "type": "map",
     "values": {
-     "piedmont": 4255006.0,
-     "aosta-valley": 122554.0,
-     "liguria": 1511988.0,
-     "lombardy": 10065694.0,
-     "veneto": 4857460.0,
-     "friuli-venezia-giulia": 1193496.0,
-     "emilia-romagna": 4477009.0,
-     "trentino-south-tyrol": 1090818.0,
-     "tuscany": 3659222.0,
-     "umbria": 850627.0,
-     "marche": 1479832.0,
-     "lazio": 5709444.0,
-     "abruzzo": 1267222.0,
-     "molise": 285940.0,
-     "campania": 5568703.0,
-     "apulia": 3865277.0,
-     "basilicata": 525281.0,
-     "calabria": 1827571.0,
-     "sicily": 4775194.0,
-     "sardinia": 1554490.0
+     "piedmont": 4250479.0,
+     "aosta-valley": 122445.0,
+     "liguria": 1510134.0,
+     "lombardy": 10056347.0,
+     "veneto": 4854610.0,
+     "friuli-venezia-giulia": 1191983.0,
+     "emilia-romagna": 4469428.0,
+     "trentino-south-tyrol": 1089532.0,
+     "tuscany": 3654699.0,
+     "umbria": 849262.0,
+     "marche": 1477965.0,
+     "lazio": 5709515.0,
+     "abruzzo": 1266694.0,
+     "molise": 285498.0,
+     "campania": 5572113.0,
+     "apulia": 3864616.0,
+     "basilicata": 525052.0,
+     "calabria": 1826487.0,
+     "sicily": 4776617.0,
+     "sardinia": 1553878.0
     },
     "names": {
      "piedmont": "Piemonte",
@@ -295,7 +295,7 @@
      "aosta-valley"
     ]
    },
-   "alt": "Mappa delle regioni italiane colorata per la popolazione residente (2026): massimo Lombardia 10.065.694, minimo Valle d'Aosta 122.554.",
+   "alt": "Mappa delle regioni italiane colorata per la popolazione residente (2026): massimo Lombardia 10.056.347, minimo Valle d'Aosta 122.445.",
    "table": {
     "head": [
      "Regione",
@@ -304,87 +304,87 @@
     "rows": [
      [
       "Lombardia",
-      "10.065.694"
+      "10.056.347"
      ],
      [
       "Lazio",
-      "5.709.444"
+      "5.709.515"
      ],
      [
       "Campania",
-      "5.568.703"
+      "5.572.113"
      ],
      [
       "Veneto",
-      "4.857.460"
+      "4.854.610"
      ],
      [
       "Sicilia",
-      "4.775.194"
+      "4.776.617"
      ],
      [
       "Emilia-Romagna",
-      "4.477.009"
+      "4.469.428"
      ],
      [
       "Piemonte",
-      "4.255.006"
+      "4.250.479"
      ],
      [
       "Puglia",
-      "3.865.277"
+      "3.864.616"
      ],
      [
       "Toscana",
-      "3.659.222"
+      "3.654.699"
      ],
      [
       "Calabria",
-      "1.827.571"
+      "1.826.487"
      ],
      [
       "Sardegna",
-      "1.554.490"
+      "1.553.878"
      ],
      [
       "Liguria",
-      "1.511.988"
+      "1.510.134"
      ],
      [
       "Marche",
-      "1.479.832"
+      "1.477.965"
      ],
      [
       "Abruzzo",
-      "1.267.222"
+      "1.266.694"
      ],
      [
       "Friuli-Venezia Giulia",
-      "1.193.496"
+      "1.191.983"
      ],
      [
       "Trentino-Alto Adige",
-      "1.090.818"
+      "1.089.532"
      ],
      [
       "Umbria",
-      "850.627"
+      "849.262"
      ],
      [
       "Basilicata",
-      "525.281"
+      "525.052"
      ],
      [
       "Molise",
-      "285.940"
+      "285.498"
      ],
      [
       "Valle d'Aosta",
-      "122.554"
+      "122.445"
      ],
      [
       "Italia",
-      "58.942.828"
+      "58.907.354"
      ]
     ]
    },
@@ -395,28 +395,28 @@
      "d": 0
     },
     "values": {
-     "piedmont": 4255006.0,
-     "aosta-valley": 122554.0,
-     "liguria": 1511988.0,
-     "lombardy": 10065694.0,
-     "veneto": 4857460.0,
-     "friuli-venezia-giulia": 1193496.0,
-     "emilia-romagna": 4477009.0,
-     "trentino-south-tyrol": 1090818.0,
-     "tuscany": 3659222.0,
-     "umbria": 850627.0,
-     "marche": 1479832.0,
-     "lazio": 5709444.0,
-     "abruzzo": 1267222.0,
-     "molise": 285940.0,
-     "campania": 5568703.0,
-     "apulia": 3865277.0,
-     "basilicata": 525281.0,
-     "calabria": 1827571.0,
-     "sicily": 4775194.0,
-     "sardinia": 1554490.0
+     "piedmont": 4250479.0,
+     "aosta-valley": 122445.0,
+     "liguria": 1510134.0,
+     "lombardy": 10056347.0,
+     "veneto": 4854610.0,
+     "friuli-venezia-giulia": 1191983.0,
+     "emilia-romagna": 4469428.0,
+     "trentino-south-tyrol": 1089532.0,
+     "tuscany": 3654699.0,
+     "umbria": 849262.0,
+     "marche": 1477965.0,
+     "lazio": 5709515.0,
+     "abruzzo": 1266694.0,
+     "molise": 285498.0,
+     "campania": 5572113.0,
+     "apulia": 3864616.0,
+     "basilicata": 525052.0,
+     "calabria": 1826487.0,
+     "sicily": 4776617.0,
+     "sardinia": 1553878.0
     },
-    "italia": 58942828.0
+    "italia": 58907354.0
    },
    "method": "Valori regionali dell'ultimo periodo disponibile; colori su scala continua dal minimo al massimo.",
    "period": "2026"
@@ -432,12 +432,12 @@
     "name": "Popolazione residente al 1° gennaio",
     "url": "https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,22_289,1.0",
     "updated": null,
-    "fetched": "2026-12-18",
-    "stale": true,
-    "status": "stale",
+    "fetched": "2026-12-20",
+    "stale": false,
+    "status": "ok",
     "last_period": "2026",
     "provisional": false,
-    "estimated": true,
+    "estimated": false,
     "unit": null
    },
    "value": 27.0,
